@@ -38,7 +38,7 @@ The voices of returning characters match our first game's patch.
 | Athena | わたし; ～ですよ!, フフッ | Bright idol: sincere, polite, "Geez" when pouting |
 | Kensou | ワイ; Kansai ～や, ～やで, ほんま | Brash and warm: "Lemme tell ya", dropped g's; no phonetic dialect spelling |
 | Kaoru | polite, frail | Soft-spoken, considerate |
-| Cheng Sinzan | ワシ; money talk, ～アル / ～じゃ | Greedy showbiz manager: oily patter |
+| Cheng Sinzan | 私; lisping ～でしゅ, ふしゅ～ | Sleazy, greedy photographer: oily patter |
 | Kasumi | 私; ～です, ～ませ, formal; とおー! | Earnest and formal: "shall", few contractions, martial seriousness |
 | Kisarah | ボク; ～ネ, ～ヨ, アハハ | Tomboyish tease: "y'know~", "'kay?" |
 | Ai | アタシ; game slang, ～だよねー, bored drawl | Gamer girl: blunt, playful, game metaphors |

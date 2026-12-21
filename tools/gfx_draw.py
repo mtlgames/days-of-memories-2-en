@@ -165,7 +165,7 @@ def extra():
     for i, text in ((0, "Album"), (2, "Endings"), (4, "Sound")):
         for n in (i, i + 1):
             blank = load(f"com__obj_06.c{n % 2:02d}")
-            wipe_rows(blank, (12, 0, 96, blank.height), 10)
+            wipe_rows(blank, (12, 0, 100, blank.height), 10)
             relabel(f"com__obj_06.c{n:02d}", text, (10, 118), 0, base=blank, size=20, radius=2.5, slant=0.12)
 
 

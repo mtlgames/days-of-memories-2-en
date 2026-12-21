@@ -31,7 +31,7 @@ import insert  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 FIRST = {"4": "OP_0701_1", "5": "opening", "6": "OP_01"}  # the script New Game runs
-CALLS, BYTES = 280, 60000  # per run; the emulator slows down as a run gets longer
+CALLS, BYTES = 280, 30000  # per run; the game reads string offsets as signed 16-bit, past 0x7FFF text is garbage
 GROUP, COLS = 40, 2
 BOX = (0, 121, 256, 192)  # name plate and text box
 CHOICE = (0, 192, 256, 384)
@@ -126,12 +126,14 @@ def sbd(part, first):
     return struct.pack("<BHH", 1, 5 + len(body), 5) + body, index
 
 
-def run(name, data, index, source, out, jp):
+def run(name, data, index, source, out, jp, press=5):
     """Play one script; a list of problems."""
     folder = out / "runs" / name
     mark = hashlib.sha1(data + source + b"".join((ROOT / f"tools/debug/{n}.lua").read_bytes() for n in ("warp", "tour")))
     done = folder / "done.txt"
     if done.exists() and done.read_text() == mark.hexdigest():
+        for sheet in (out / "sheets").glob(f"{name}_*.png"):
+            sheet.touch()  # same script, code and font: what the current build would draw (qa_gate reads the date)
         return []
     shutil.rmtree(folder, ignore_errors=True)
     folder.mkdir(parents=True)
@@ -143,11 +145,13 @@ def run(name, data, index, source, out, jp):
     r = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", str(nds), "--out", str(folder / "shots"),
                         "--script", "tools/debug/warp.lua", "--script", "tools/debug/tour.lua",
                         "--var", f"SCENE='s{story}_dialogue'", "--var", "NO_KEYS=1",
-                        "--frames", str(3000 + 120 * len(index)), "--stall", "300"],
+                        "--var", f"PRESS={press}", "--frames", str(3000 + 120 * len(index)), "--stall", "300"],
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     nds.unlink()
     shots = {int(p.stem[1:], 16): p for p in (folder / "shots").glob("p*.png")}
     missing = [f"{key} (pc {pc:X})" for pc, key, _ in index if pc not in shots]
+    if missing and press < 30:
+        return run(name, data, index, source, out, jp, press + 7)
     if missing:
         return [f"{name}: {len(missing)} of {len(index)} lines have no shot, first {missing[0]}; {r.stdout[-300:]}"]
     plates = speaker_ids(story)

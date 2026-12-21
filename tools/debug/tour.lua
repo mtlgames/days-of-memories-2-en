@@ -11,7 +11,8 @@ L.on_before(function()
   if not last then return end
   if not shot then
     local t = n - at
-    if t >= 5 and t < 8 and submode() ~= WAIT_TAP then joypad.set({ A = true }) end  -- finish the typewriter
+    local press = PRESS or 5  -- a line that ends on this very frame is skipped: tour.py tries again with another
+    if t >= press and t < press + 3 and submode() ~= WAIT_TAP then joypad.set({ A = true }) end  -- finish the typewriter
     return
   end
   local t = n - shot

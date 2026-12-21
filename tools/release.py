@@ -26,13 +26,13 @@ MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
-    "build": None,      # PY + ["build.py"]
-    "tests": None,      # PY + ["tools/check.py"]
-    "smoke": None,      # PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"]
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
+    "build": PY + ["build.py"],
+    "tests": PY + ["tools/check.py"],
+    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    "jp_left": PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--sjis", "--known", "docs/jp_kept.txt"],
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/tour", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
+    "boxes": PY + ["tools/phase7_check.py"],  # re-extracts every string from the build, then the width gate (tools/fit.py)
+    "debug_off": [],    # the debug tool is emulator-side Lua (tools/debug/warp.lua); nothing is compiled into the ROM
     "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
 }
 # ---- end of CONFIG ----

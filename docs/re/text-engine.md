@@ -7,7 +7,7 @@ Loaded dynamically via `0x0202F1C4` / `0x0202F224` (`"%d\\scr\\%s.sbd"` and `"en
 
 - **Header (5 bytes):**
   - `+0`: `u8 = 0x01` (all 770 files)
-  - `+1`: `u16_le = file_size` (exact match in **770/770** files; max current size `21,083` B `/4/scr/Kyo_X05.sbd`, format limit `65,535` B)
+  - `+1`: `u16_le = file_size` (exact match in **770/770** files; max current size `21,083` B `/4/scr/Kyo_X05.sbd`, format limit `32,767` B: string offsets are read as signed 16-bit)
   - `+3`: `u16_le = 0x0005` (code entry offset in all 770 files)
 
 - **Top-level instructions** (`0x0201C998` dispatcher):

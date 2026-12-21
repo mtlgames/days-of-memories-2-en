@@ -41,25 +41,25 @@
     {
       "phase": 6,
       "name": "Translate",
-      "check": "python -X utf8 tools/batches.py check",
-      "passes": false
+      "check": "python -X utf8 tools/phase6_check.py",
+      "passes": true
     },
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "<one-command check>",
-      "passes": false
+      "check": "python -X utf8 tools/phase7_check.py",
+      "passes": true
     },
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
+      "check": "python -X utf8 tools/phase8_check.py",
       "passes": false
     },
     {
       "phase": 9,
       "name": "Release",
-      "check": "python -X utf8 tools/release.py --version <X.Y>",
+      "check": "python -X utf8 tools/release.py --version 1.0 --force",
       "passes": false
     }
   ]

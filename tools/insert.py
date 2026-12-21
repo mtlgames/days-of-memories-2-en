@@ -84,8 +84,8 @@ def rebuild_sbd(data: bytes, text: dict[int, list[bytes]]) -> bytes:
                 out += struct.pack("<BBBBH", 3, 0, 1, 3, o)
             out += struct.pack("<BH", 2, pc + 6)
             struct.pack_into("<BH", out, pc, 2, stub)
-    if len(out) > 0xFFFF:
-        raise ValueError(f"script is {len(out)} bytes, limit 65535")
+    if len(out) > 0x7FFF:  # the game reads string offsets as signed 16-bit
+        raise ValueError(f"script is {len(out)} bytes, limit 32767")
     struct.pack_into("<H", out, 1, len(out))
     return bytes(out)
 
