@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom-layout.md](rom-layout.md) | Header, NitroFS layout, scenario folder mapping, ARM9 moduleParams/autoload, free space | verified |
+| [font.md](font.md) | `/com/1212.bin` 12×12 1bpp format, Shift-JIS/ASCII mapping, ARM9 render/wrap/VWF hook sites | verified (ARM9 disassembly) |
+| [text-engine.md](text-engine.md) | `.sbd` script bytecode, string pool, control codes, 256B stack buffer, ARM9 string tables | verified (disassembly + 770-file parse) |
+| [graphics.md](graphics.md) | Complete UI BG/OBJ and scenario BG graphics-text survey, duplicates across `/4`, `/5`, `/6` | verified (all 117 UI + 46 BG renders) |
