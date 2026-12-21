@@ -149,16 +149,28 @@ def run(name, data, index, source, out, jp, press=5):
                        cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     nds.unlink()
     shots = {int(p.stem[1:], 16): p for p in (folder / "shots").glob("p*.png")}
-    missing = [f"{key} (pc {pc:X})" for pc, key, _ in index if pc not in shots]
+    _, sbd_strings, _ = extract.parse_sbd(data)
+    inline = set()  # dialogue calls without {eol}: the game appends the next call without waiting
+    for off, refs in sbd_strings.items():
+        if not jp and b"\x0b" not in data[off:data.index(0, off)]:
+            for pc, subop, _ in refs:
+                if subop == 0:
+                    inline.add(pc + 3 + 3 * data[pc + 2])
+    shown = {}
+    for i, (pc, key, subop) in enumerate(index):
+        target = pc if pc in shots else (index[i + 1][0] if pc in inline and i + 1 < len(index) else pc)
+        if target in shots:
+            shown[pc] = target
+    missing = [f"{key} (pc {pc:X})" for pc, key, _ in index if pc not in shown]
     if missing and press < 30:
         return run(name, data, index, source, out, jp, press + 7)
     if missing:
         return [f"{name}: {len(missing)} of {len(index)} lines have no shot, first {missing[0]}; {r.stdout[-300:]}"]
     plates = speaker_ids(story)
-    rows = {key: pc for pc, key, _ in index}
-    rows |= {plates[key]: pc for pc, key, _ in index if key in plates}  # the page shows its speaker's name plate too
+    rows = {key: shown[pc] for pc, key, _ in index}
+    rows |= {plates[key]: shown[pc] for pc, key, _ in index if key in plates}  # the page shows its speaker's name plate too
     (folder / "strings.tsv").write_text("".join(f"{key}\t{pc:X}\n" for key, pc in rows.items()), encoding="utf-8")
-    sheets(name, index, shots, out / "sheets")
+    sheets(name, index, {pc: shots[t] for pc, t in shown.items()}, out / "sheets")
     for p in shots.values():
         p.unlink()
     done.write_text(mark.hexdigest())
@@ -169,8 +181,8 @@ def sheets(name, index, shots, out):
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob(f"{name}_*.png"):
         old.unlink()
-    kinds = [("", PLACE_BOX if name.endswith("places") else BOX,GROUP, COLS, [i for i in index if i[2] == 0]),
-             ("choice", CHOICE, 12, 4, [i for i in index if i[2] != 0])]
+    kinds = [("", PLACE_BOX if name.endswith("places") else BOX, GROUP, COLS, [i for i in index if i[2] == 0]),
+             ("choice", CHOICE, 12, 2, [i for i in index if i[2] != 0])]
     for tag, box, group, cols, rows in kinds:
         w, h = box[2] - box[0], box[3] - box[1] + 10
         for k in range(0, len(rows), group):

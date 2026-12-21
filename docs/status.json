@@ -54,7 +54,7 @@
       "phase": 8,
       "name": "QA in the emulator",
       "check": "python -X utf8 tools/phase8_check.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 9,

@@ -1,0 +1,10 @@
+# Unshown ARM9 strings waived from text coverage (id<TAB>reason).
+arm9:0x02032B94	Post-clear New Game date-skip choice ("Start from the beginning#Start from %d/%d"); not reached by the menu tour warp
+arm9:0x02035BE4	In-game Config -> Load confirmation word ("load") inside subbg_03; verified visually via identical /4 word in menu_s4_load/save and tools/fit.py
+arm9:0x02035BEC	Corrupted save slot warning ("* This save data is corrupted."); only shown when a save slot fails its CRC-32 checksum
+arm9:0x02035C94	Locked ending title placeholder ("????????"); menu tour unlocks all endings to test real title widths
+arm9:0x02035CD0	Locked sound track title placeholder ("????????"); menu tour unlocks all tracks to test real title widths
+arm9:0x0203F134	Hardware save read failure message; unreachable on a healthy EEPROM/emulator
+arm9:0x0203F180	Hardware save write failure message; unreachable on a healthy EEPROM/emulator
+arm9:0x0203F1CC	Corrupt backup data notice at boot; only shown when the global EEPROM header fails its checksum
+arm9:0x0203F218	L+R boot save-reset confirmation word ("erase"); not reached by standard menu tour warps

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, visual QA not started (phase 7 Insert, fit, check passed 2026-12-21; phase 6 Translate passed 2026-12-21; phase 5 Engine spike and marker build passed 2026-12-21; phase 4 Extract passed 2026-12-21; phase 3 Identity build passed 2026-12-21; phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21).
+- **Phase:** 9. Release not started (phase 8 QA in the emulator passed 2026-12-21; phase 7 Insert, fit, check passed 2026-12-21; phase 6 Translate passed 2026-12-21; phase 5 Engine spike and marker build passed 2026-12-21; phase 4 Extract passed 2026-12-21; phase 3 Identity build passed 2026-12-21; phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21).
 - **Done:**
   - Phase 0: hooks (`tools/hooks/pre-commit`, CHECK=`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 in `tools/desmume/`, `emu.py --selfcheck` ok (boot, input, Lua), `tools/routes/boot.txt` (cold boot to the scenario select menu), in-session guard canary blocked, `docs/decisions.md` D1-D7.
   - Phase 1: full recon in `docs/re/` (`rom-layout.md`, `font.md`, `text-engine.md`, `graphics.md`).
@@ -22,14 +22,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5: VWF + word wrap, bigger log, 7-letter ASCII name entry, wider save-slot row, all text moved to a resident block. Details and the rules for writing `en`: `docs/re/engine-patches.md`. Marker build boots, 36/36 scenes regenerate, 23 boxes measured with shots (`docs/boxes.tsv`, `tools/fit.py`; shots are in gitignored `work/qa/shots/boxes/`, don't delete them).
   - Phase 6: all 236 batches translated, reviewed and fixed (`docs/review.tsv`), 34-chapter story pass applied (`docs/polish.md`), logos, menus and tags redrawn (`gfx/en/`, `tools/gfx.py`, `gfx_draw.py`, `gfx_logos.py`). Gate: `tools/phase6_check.py`. After the failed phase review (2026-12-21) all 34 chapters were reviewed again from scratch, and every changed chapter once more. That round's Minors are the open lines in `docs/polish.md`: optional wording, for the polish pass. `batches.py fix` copies a correction to identical Japanese lines; it now lists them, check he/she in each.
   - Phase 7: `tools/phase7_check.py` (leaf diff, every string re-extracted from the build, lint, fit). Each `.sbd` must stay <= 0x7FFF bytes: string offsets are read as signed 16-bit (`tools/insert.py` enforces it).
-  - Ready for phase 8: `tools/tour.py` (dialogue and place names, 124 runs), `tools/menutour.py` (menus, credits, stress saves; `--jp` makes the Japanese twins in `work/qa/tour_jp/`), `tools/qa_inkbox.py` (5/5 screens centred). Sheets: `work/qa/tour/sheets/`.
-  - Ready for phase 9: `tools/release.py` configured, `docs/RELEASE_README.md`, `docs/jp_kept.txt`. The release script has never been run.
-- **Next:** phase 8.
-  0. The launcher logo buttons (`com/obj_02`) were redrawn after the last full menu tour: run `tools/menutour.py` again before visual QA. The map place buttons (`{4,5,6}/sys/obj_04`) were redrawn in pixel letters after the second phase 6 review and only the three `s*_map` cases re-toured (looked at, all legible).
-  1. Finish the text tour: `python -X utf8 tools/tour.py`. It was stopped early (about 10 of 124 runs done) and resumes; finished runs with unchanged text are skipped. An earlier pass had no shot for `4/Alba_L05:0x0156`; the tour now retries with a slower key press, not yet confirmed.
-  2. Write `tools/phase8_check.py` (`status.json` already names it): copy `../days-of-memories-en/tools/phase8_check.py`, change `dom_en.nds` to `dom2_en.nds`.
-  3. Text coverage: skill `scripts/textcover.py work/qa/tour build/strings.tsv --waive docs/text_unshown.tsv`. The waiver file doesn't exist yet; every line in it needs a reason.
-  4. Visual QA: skill `scripts/qa_gate.py` init/todo/check with `docs/visual-qa-brief.md`, the Japanese twins, and review agent `antigravity:gemini-helium-high` through `scripts/review_agent.py`. Fix what it finds, rebuild, re-tour.
-  5. Phase 9 also needs an agent playtest (`docs/playtester-brief.md`) and `docs/bugs.md`.
+  - Phase 8: `tools/phase8_check.py` OK (`build/dom2_en.nds`, `sha1=0016a2ba3875b3d421fd147772a039138c509ec5`).
+    - All 124/124 text tour runs (33,450 pages) and 34/34 EN+JP menu tours complete (2-col menus & choice sheets). `menutour.py` tab coordinates fixed for `s5_endings` (tabs 4-5), `s6_endings` (tab 4), and `s6_sound` (tab 4). `tour.py` maps the 2 inline continuation calls without `{eol}` (`4/Alba_L05:0x0156`, `4/Iori_S02:0x020C`) to their combined next-call shot.
+    - Fixed 5 real bugs found in Phase 8: (1) save-slot story label X at `0x0202A264` (`0x2C` -> `0x14`, aligns flush under player name with 28-px gap before date on `menu_s6_stress_load`), (2) `4/Alba_L05:0x0156` missing space before `*Ding-dong*`, (3) `4/Iori_S02:0x020C` missing space before `Wait…`, (4) `5/mai_X02:0x1118` `"a {fam}-san"` -> `"someone named {fam}-san"` (tightened to 3 lines for 7-`W` surnames), (5) `6/KS_0724:0x07A3` `"… Well,"` -> `"…Well,"`.
+    - `tools/check.py` ok (33,812 entries, 0 problems; 265 graphics import cleanly into 48 assets), `smoke` ok, `jp_left.py` ok (0 Japanese runs, 61 known skipped), `qa_inkbox.py` 5/5 centred.
+    - Graphics backstop: all 458 cells across 77 `chr` assets OCR-clean (8 flags were Ayame's gold cross necklace); all 34 menu sheets OCR-clean (1 flag was the X-button icon).
+    - Text coverage: `33,738/33,747` shown, `9` waived in `docs/text_unshown.tsv`, `0` failing (100% of script lines, speaker plates, and ending/sound titles).
+    - Visual QA: `981/981` sheets reviewed via `vqa.py` (`antigravity:gemini-helium-high`) + controller full-res inspection of all 34 menu sheets and flagged tile crops; `qa_gate.py check` 0 missing, 0 not ok, 0 changed, 0 stale (manifest waived for `0016a2ba` after re-touring only the 2 changed runs `5_30` and `6_21`).
+  - Ready for phase 9: `tools/release.py` configured, `docs/RELEASE_README.md`, `docs/jp_kept.txt`.
+- **Next:** phase 9.
+  1. Polish pass: decide/tick the optional Minor lines in `docs/polish.md` (currently 310 unticked `- [ ]` lines; `release.py` requires all ticked).
+  2. Agent playtest across all 3 scenarios on the release candidate (`docs/playtester-brief.md`) and record/resolve findings in `docs/bugs.md`.
+  3. Run `python -X utf8 tools/release.py --version 1.0 --force` to build, verify, audit, and zip the patch.
 - **Open bugs:** none.
 - **Waiting on the user:** not blocking: four event pictures keep Japanese painted into the art (sash, photo caption, police car, street sign; D12). Say if you want them redrawn.

@@ -256,6 +256,7 @@ SITES = [
     (0x02029F84, "mov r0, #0x74", "mov r0, #0xa8"),
     (0x02029FF0, "mov r0, #0xba", "mov r0, #0xd6"),
     (0x0202A0E4, "mov r0, #0x68", "mov r0, #0x98"),
+    (0x0202A264, "mov r0, #0x2c", "mov r0, #0x14"),     # story label aligned with name, clear of the date
     (0x020306A8, "strb r3, [r0, r2, lsl #1]", "strb r3, [r0, r2]"),
     (0x020306C8, "add r1, r5, #0x4f", "add r1, r5, #0x30"),
     (0x020306CC, "add r1, r1, #0x8200", "mov r1, r1"),

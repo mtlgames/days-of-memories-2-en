@@ -61,6 +61,8 @@ All 282 rendered with `gfx.render` and looked at. Japanese is only in painted sc
 (sash `一日警察署長` "Police Chief for a Day", campaign banner behind Athena), `5/ev/17_KSM05s` (photo caption
 `入賞作品 〜巫女舞〜 井崎俊平`), `5/ev/23_AI01s` (police car `尾坂`), `5/ev/26_AI04` (street sign).
 
+## Character portraits (`/{4,5,6}/chr`, 77 assets, 458 cells)
+All 458 cells rendered with `gfx.render` and checked with `ocr_jp.py` (2026-12-21): **0 Japanese text** (8 hits were all `十` on Ayame's gold cross necklace in `6/chr/00_Ayame_a`).
+
 ## Remaining survey checks (phase 8)
-- `chr` (character portraits) not looked at one by one.
-- Check in-game runtime VRAM during phase 2/5 to confirm no text graphics are embedded outside `/com` and `/{4,5,6}/sys`.
+- Check in-game runtime menu sheets via `ocr_jp.py` and visual QA to confirm no text graphics are embedded outside `/com` and `/{4,5,6}/sys`.

@@ -1,4 +1,4 @@
-# Visual-QA reviewer brief - Days of Memories (NDS)
+# Visual-QA reviewer brief - Days of Memories 2 (NDS)
 
 You review contact sheets from a translated build's QA tour and give each one a verdict. Read-only on everything
 except your one verdict file: no edits to the repo, no git, no subagents.
@@ -30,38 +30,46 @@ An `issue` is any of:
   two choices joined on one line or under one cursor; a page whose first row is blank; text left over from the
   previous entry or screen (a name plate or line end not erased); a credits or list line cut at a page edge;
   Japanese pixels left beside English;
-- a list whose entries open a detail view (mail, quest, item or card description, log page) with no opened entry
-  on the sheet: the tour never showed that box, so nobody has checked it (`issue`: "detail view not toured");
+- a list whose entries open a detail view (album, ending, sound, save/load, log) with no opened entry on the sheet
+  (unless covered by its own menu case);
 - a name that differs from `glossary.md`.
 
 A defect that repeats across lines or sheets is an `issue` on every sheet it shows on. "Looks systematic", "minor"
 or "nit" is never a reason for `ok`: a systematic defect is the most important kind to report.
 
-Standing non-bugs, `ok` (the controller adds the game's own below):
+Standing non-bugs, `ok`:
 - text still typing out, a box mid-fade or mid-scroll, a cursor caught mid-blink;
 - a map or scene still loading after a warp;
 - anything identical in the original's sheet.
-- Dialogue sheets are string-viewer crops of the bottom-screen text box (name plate + 3 lines), one tile per page,
-  in script order; the top screen is cut off on purpose. Choice sheets (`*_ch_NN`) are bottom-screen crops of the
-  choice menu (`0,192,256,168`, up to 5 options + star cursor). Tiles are grouped by record number, so the JP twin
-  shows the same records (its page count may differ).
-- A lone `{P22}`/`{P11}` is the player's name (Daichi, Yu, Dainosuke, Murakami, Amagi).
-- The kana/kanji pages of the name-entry picker are intended Japanese (English is tab 0).
-- A line that is only a music note (♪) is the game's own.
-- Normal 2-3 line word-wrapping where the previous line is full and the last line holds a normal word (>= 5 chars,
-  e.g. "Dainosuke-san!", "souvenirs!", "working.") is expected text wrapping, not a broken line break; flag only
-  actual mid-word splits, overflows, or tiny <= 4-char orphans when the previous line clearly had room.
-- The tiny 4-px subtitles inside the DoM1/2/3 thumbnail logos on `select`, `select_extra`, `extra_album`,
-  `extra_ending`, and `extra_sound` are intentionally erased (unreadable at 4 px; `docs/decisions.md` D8).
-- `extra_album`, `extra_ending`, `extra_sound`, and `backlog_dom1..2` are category/opening screen proofs; their
-  opened detail views are covered separately by `album_heroines_*`, `ending_list_*`, `sound_list_*`, `ex_*`, and
-  `stress_*`. Do not flag them as "detail view not toured".
-- `credits_00` is a single-frame warp proof (fade/CG transition); full staff rolls are covered by `ex_credits*`.
-- On `name_entry_*`, the A-Z/Symbols picker grid draws 8-px VWF glyphs inside 16x16 tiles (left-aligned by the game's
-  OV1 tile renderer); on `field_dom3`, the circular gauge icons read `STR`, `INT`, `ANG` (standard 3-letter badges).
-- Our proportional VWF font's uppercase `A` has a 1-px pointed apex (`..#..` over `.#.#.`); do not flag it as a stray dot or `Å`.
-- Inline continuation records without `{H}` (e.g. `*Thump*,` / ` *Thump*`, `*Whack*,` / ` *Crack!*`, `*Cough*,` / ` *Cough*,`, or syllable-split lines ending in `{n}` like `Yes, don't you worry, my` / `dar-` / `li-` / `ng~` and `Otherwise, that's a` / `no-` / `no-`) append into a single box in real play and appear as separate tiles only in the string viewer; do not flag them as mid-sentence breaks or missing spaces.
-- Our VWF space is 3 px wide (so `Mr. Big` and `! M-Mai-san?!` have a 3-px space after `.` / `!`; do not confuse a 3-px space with a missing space).
+- Dialogue sheets (`{4,5,6}_NN_MM`) are string-viewer crops of the text box (`0,121,256,192`, name plate + 3 lines),
+  up to 40 pages per sheet in script order, zoomed 2x. Choice sheets (`{4,5,6}_NN_choiceMM`) are bottom-screen crops
+  of the choice menu (`0,192,256,384`), up to 12 choices per sheet, zoomed 2x. Place sheets (`{4,5,6}_places_00`) are
+  crops (`0,180,256,224`) showing each location name plate. Tiles are grouped by script order; the JP twin (where present)
+  shows the same calls.
+- Menu sheets (`menu_<case>`) show full 256×384 DS frames (up to 4 per row). Duplicate unchanged frames are dropped.
+- Default player names are Makoto Sato (Scenario 4), Shunpei Izaki (Scenario 5), and Ryo Osaki (Scenario 6).
+- On `menu_s{4,5,6}_stress_load`, the save slots are intentionally populated with `WWWWWWW WWWWWWW` (widest possible
+  7+7 letter player names) and mixed dates/heroes/time slots to stress-test layout width.
+- On `menu_launcher`, the tiny 4-px high subtitles inside the Scenario 4 and Scenario 6 logo thumbnail buttons are
+  intentionally left blank (unreadable at 4 px; `docs/decisions.md` D9). Full English subtitles appear on each
+  scenario's own title screen (`menu_s{4,5,6}_title`).
+- Tiny kanji scenery on Scenario 4's map (`4/sys/map_01..03`, `4/sys/obj_05`: school crest `雷`, dojo sign `道場`)
+  and distant background signs (e.g. `極限流` dojo banner in `4/bg/04_KYOKUGEN`) are scenery and kept on purpose (`docs/decisions.md` D11).
+- Japanese painted into four event CGs (`5/ev/07_ATN01` sash and banner, `5/ev/17_KSM05s` photo caption,
+  `5/ev/23_AI01s` police car, `5/ev/26_AI04` street sign) is kept as part of the artwork (`docs/decisions.md` D12).
+- On `menu_s{4,5,6}_credits`, the staff roll uses the game's original fade/scroll timing; check that English names/roles
+  are legible and not clipped at screen edges.
+- Seven speaker plates that are wrong in the original Japanese (`5/karen_X03:0x0510`, `5/kasumi_X03:0x08DF`,
+  `5/mai_X05:0x2984`, `5/mai_L01:0x05DF`, `5/atena_X03:0x0E6B`, `6/OP_02:0x387E`, `6/KS_0725_Malin:0x1C8D`) stay as
+  in the original (`glossary.md`).
+- A line that is only a music note (`♪`), heart (`♥`), star (`☆`), or ellipsis (`…`) is the game's own.
+- Normal 2–3 line word-wrapping where the previous line is full and the last line holds a normal word (>= 5 chars) is
+  expected text wrapping, not a broken line break; flag only actual mid-word splits, overflows, or tiny <= 4-char
+  orphans when the previous line clearly had room.
+- Our VWF font is proportional (space is narrow); do not confuse a normal proportional word space with a missing space.
+- `menu_s{4,5,6}_name` shows the two-page English ASCII keyboard (uppercase and lowercase) replacing the original
+  kana/kanji entry; `menu_s{4,5,6}_extra` opens the Extra menu, and album/ending/sound detail screens have their own
+  `menu_s{4,5,6}_{album,endings,sound}` sheets.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

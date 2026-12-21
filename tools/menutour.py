@@ -30,8 +30,10 @@ for s in "456":
         f"s{s}_extra": (f"s{s}_extra", 450, "180,28 128,84 76,140"),
         f"s{s}_album": (f"s{s}_album", 700, " ".join(f"{x},{y}" for y in (25, 75, 122) for x in (44, 128, 212)
                                                       if (x, y) != (44, 25))),  # a tap on the selected folder opens it
-        f"s{s}_endings": (f"s{s}_endings", 450, "- 34,16 80,16 80,16 80,16 128,16 128,16"),
-        f"s{s}_sound": (f"s{s}_sound", 450, "- 34,16 90,16 90,16 90,16 148,16 148,16"),
+        f"s{s}_endings": (f"s{s}_endings", 450, "- 31,16 79,16 79,16 127,16 127,16"
+                          + (" 175,16 175,16 223,16 223,16" if s == "5" else " 175,16 175,16" if s == "6" else "")),
+        f"s{s}_sound": (f"s{s}_sound", 450, "- 35,16 91,16 91,16 147,16 147,16"
+                        + (" 203,16 203,16" if s == "6" else "")),
         f"s{s}_map": (f"s{s}_map", 850, " ".join(f"35,{y}" for y in range(40, 181, 20))),
         f"s{s}_config": (f"s{s}_config", 1000, "128,114 128,83 50,182 -"),
         f"s{s}_credits": (f"s{s}_dialogue", 700, " ".join("-" * 30)),
@@ -100,7 +102,7 @@ def run(case, out, rom):
         if last is None or im.tobytes() != last:
             keep.append((p.stem, im))
         last = im.tobytes()
-    cols = min(4, len(keep))
+    cols = min(2, len(keep))
     page = Image.new("RGB", (260 * cols, 396 * -(-len(keep) // cols)), "white")
     draw = ImageDraw.Draw(page)
     for i, (name, im) in enumerate(keep):
