@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release not started (phase 8 QA in the emulator passed 2026-12-21; phase 7 Insert, fit, check passed 2026-12-21; phase 6 Translate passed 2026-12-21; phase 5 Engine spike and marker build passed 2026-12-21; phase 4 Extract passed 2026-12-21; phase 3 Identity build passed 2026-12-21; phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21).
+- **Phase:** 9. Release passed 2026-12-22: `release/Days_of_Memories_2_EN_v1.0.zip` built and verified (not published; `gh release create` is for the user). Playtest findings in `docs/bugs.md`; D13 in `docs/decisions.md`. (phase 8 QA in the emulator passed 2026-12-21; phase 7 Insert, fit, check passed 2026-12-21; phase 6 Translate passed 2026-12-21; phase 5 Engine spike and marker build passed 2026-12-21; phase 4 Extract passed 2026-12-21; phase 3 Identity build passed 2026-12-21; phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21).
 - **Done:**
   - Phase 0: hooks (`tools/hooks/pre-commit`, CHECK=`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 in `tools/desmume/`, `emu.py --selfcheck` ok (boot, input, Lua), `tools/routes/boot.txt` (cold boot to the scenario select menu), in-session guard canary blocked, `docs/decisions.md` D1-D7.
   - Phase 1: full recon in `docs/re/` (`rom-layout.md`, `font.md`, `text-engine.md`, `graphics.md`).
@@ -30,8 +30,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text coverage: `33,738/33,747` shown, `9` waived in `docs/text_unshown.tsv`, `0` failing (100% of script lines, speaker plates, and ending/sound titles).
     - Visual QA: `981/981` sheets reviewed via `vqa.py` (`antigravity:gemini-helium-high`) + controller full-res inspection of all 34 menu sheets and flagged tile crops; `qa_gate.py check` 0 missing, 0 not ok, 0 changed, 0 stale (manifest waived for `0016a2ba` after re-touring only the 2 changed runs `5_30` and `6_21`).
   - Ready for phase 9: `tools/release.py` configured, `docs/RELEASE_README.md`, `docs/jp_kept.txt`.
-- **Next:** phase 9.
-  1. Polish pass: decide/tick the optional Minor lines in `docs/polish.md` (currently 310 unticked `- [ ]` lines; `release.py` requires all ticked).
+- **Next:** nothing; all phases passed. User publishes the zip.
+  (done) 1. Polish pass: decide/tick the optional Minor lines in `docs/polish.md` (currently 310 unticked `- [ ]` lines; `release.py` requires all ticked).
   2. Agent playtest across all 3 scenarios on the release candidate (`docs/playtester-brief.md`) and record/resolve findings in `docs/bugs.md`.
   3. Run `python -X utf8 tools/release.py --version 1.0 --force` to build, verify, audit, and zip the patch.
 - **Open bugs:** none.

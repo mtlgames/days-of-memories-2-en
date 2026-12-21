@@ -60,7 +60,7 @@
       "phase": 9,
       "name": "Release",
       "check": "python -X utf8 tools/release.py --version 1.0 --force",
-      "passes": false
+      "passes": true
     }
   ]
 }
