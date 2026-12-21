@@ -1,0 +1,49 @@
+# Days of Memories 2 scene list for scene_states.py regen.
+# Columns: scene<TAB>addr=val[<TAB>frames]
+# CTX_ADDR = 0x022494E0 (scenario FSM state byte at +0x00):
+#   0x01=title, 0x06=name, 0x0B=map, 0x0E=script/dialogue/overlay, 0x11=extra, 0x13=album, 0x15=endings, 0x17=sound
+# Raw top-level screens check global save magic byte '2' (0x32) or live ARM9 state; scenario screens check CTX_ADDR+0x00.
+
+# Top-level boot & launcher
+snk_logo	0x0224A628=0x32	120
+title	0x0224A628=0x32	900
+launcher	0x0224A628=0x32	450
+
+# Scenario 4: Kare to Watashi no Atsui Natsu (/4, scen 0)
+s4_title	0x022494E0=0x01	600
+s4_name	0x022494E0=0x06	600
+s4_extra	0x022494E0=0x11	600
+s4_album	0x022494E0=0x13	600
+s4_endings	0x022494E0=0x15	600
+s4_sound	0x022494E0=0x17	600
+s4_dialogue	0x022494E0=0x0E	800
+s4_map	0x022494E0=0x0B	850
+s4_log	0x022494E0=0x0E	850
+s4_config	0x022494E0=0x0E	850
+s4_save	0x022494E0=0x0E	900
+s4_load	0x022494E0=0x01	700
+s4_ending_play	0x022494E0=0x0E	1100
+
+# Scenario 5: Koi wa Good Job! (/5, scen 1)
+s5_title	0x022494E0=0x01	600
+s5_name	0x022494E0=0x06	600
+s5_extra	0x022494E0=0x11	600
+s5_album	0x022494E0=0x13	600
+s5_endings	0x022494E0=0x15	600
+s5_sound	0x022494E0=0x17	600
+s5_dialogue	0x022494E0=0x0E	800
+s5_map	0x022494E0=0x0B	850
+s5_config	0x022494E0=0x0E	850
+s5_ending_play	0x022494E0=0x0E	1100
+
+# Scenario 6: Junpaku no Tenshi-tachi (/6, scen 2)
+s6_title	0x022494E0=0x01	600
+s6_name	0x022494E0=0x06	600
+s6_extra	0x022494E0=0x11	600
+s6_album	0x022494E0=0x13	600
+s6_endings	0x022494E0=0x15	600
+s6_sound	0x022494E0=0x17	600
+s6_dialogue	0x022494E0=0x0E	800
+s6_map	0x022494E0=0x0B	850
+s6_config	0x022494E0=0x0E	850
+s6_ending_play	0x022494E0=0x0E	1100

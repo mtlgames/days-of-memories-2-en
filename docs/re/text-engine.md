@@ -53,6 +53,7 @@ Loaded dynamically via `0x0202F1C4` / `0x0202F224` (`"%d\\scr\\%s.sbd"` and `"en
 2. **Exact speaker-name matching in `0x0202F2DC`:** Text before `\r` (with `0x0B/0x12/0x13/0x14` stripped) is `strcmp`'d against the scenario's ARM9 speaker name table (`[ctx+0xA0]`, count `[ctx+0xA4]`). Translated speaker names in `.sbd` **must** match the translated ARM9 speaker table verbatim.
 3. **Quote stripping in `0x0202F3E8..0x0202F4D4`:** When a speaker matches, the engine strips opening `「`/`『` (`8175`/`8177`) and closing `」`/`』` (`8176`/`8178`). Check behavior when switching to ASCII quotes in phase 5.
 4. **Choice box (`0x02024A44`):** Draws choices directly with `draw_char` (`0x020121B4`), starting at `x=0x10`, `y=0x2A (+0x18 if 2 choices, +0x08 if 3 choices)`, row stride `(8 - count) * 8` px.
+5. **Save/Load slot name field (observed in-game 2026-12-21):** A 7+7 ASCII name (`TestFam TestGiv`, 15 half-width chars = 90 px) collides with the date `7/1` in the Load screen slot header. Measure/cap max ASCII name length or adjust slot date x-offset in phase 5.
 
 ## ARM9 text regions (verified — Shift-JIS scan + pointer xrefs)
 All ARM9 strings are null-terminated Shift-JIS.

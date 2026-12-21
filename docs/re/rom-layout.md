@@ -38,9 +38,9 @@ Extensions: `.sbd` (770), `.ncgr` (529), `.nclr` (511), `.nanr` (428), `.ncer` (
 |---|---|---|
 | `/` | `DoM2DS.sdat` (740,672 B) | Sound archive |
 | `/com` | 266 files | `1212.bin` font, shared title/album/ending/sound/name-entry UI graphics |
-| `/4/` | `bg` (45), `chr` (92), `ev` (320), `scr` (320 `.sbd`), `sys` (60) | **Days of Memories ~Kare to Watashi no Atsui Natsu~** (otome; Kyo/Iori/K'/Ash/Terry/Ryo/Rock/Alba; default MC `井崎 俊平`) |
-| `/5/` | `bg` (45), `chr` (128), `ev` (384), `scr` (244 `.sbd`), `sys` (60) | **Days of Memories ~Koi wa Good Job!~** (Karen/Athena/Kasumi/Kisara/Ai/King/Mai/Sizuku; default MC `大崎 涼`) |
-| `/6/` | `bg` (48), `chr` (88), `ev` (424), `scr` (206 `.sbd`), `sys` (60) | **Days of Memories ~Junpaku no Tenshi-tachi~** (Ayame/Tsugumi/Elisabeth/Luise/Alice/Momoko/Malin/Ninon; default MC `沙藤 麻琴`) |
+| `/4/` | `bg` (45), `chr` (92), `ev` (320), `scr` (320 `.sbd`), `sys` (60) | **Days of Memories ~Kare to Watashi no Atsui Natsu~** (otome; Kyo/Iori/K'/Ash/Terry/Ryo/Rock/Alba; default MC `沙藤 麻琴`, ARM9 `0x0203ED08`/`0x0203ED10`, verified in-game) |
+| `/5/` | `bg` (45), `chr` (128), `ev` (384), `scr` (244 `.sbd`), `sys` (60) | **Days of Memories ~Koi wa Good Job!~** (Karen/Athena/Kasumi/Kisara/Ai/King/Mai/Sizuku; default MC `井崎 俊平`, ARM9 `0x02038BD4`, verified in-game) |
+| `/6/` | `bg` (48), `chr` (88), `ev` (424), `scr` (206 `.sbd`), `sys` (60) | **Days of Memories ~Junpaku no Tenshi-tachi~** (Ayame/Tsugumi/Elisabeth/Luise/Alice/Momoko/Malin/Ninon; default MC `大崎 涼`, ARM9 `0x0203B94C`/`0x0203B954`, verified in-game) |
 
 - Scenario folder mapping verified by rendering `/4/sys/LOGO.NCGR`, `/5/sys/LOGO.NCGR`, `/6/sys/LOGO.NCGR`, and matching speaker names in `/{4,5,6}/scr/*.sbd`.
 - **No prior English patch exists** (web search 2026-12-21: earlier GBAtemp projects for DoM 2/3 stalled or were cancelled).
