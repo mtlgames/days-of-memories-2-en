@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「{giv}♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}♪",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -28,8 +28,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "…………。{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "…",
+   "status": "done"
   },
   {
    "id": "5/opening:0x0A45",
@@ -40,8 +40,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「{giv}ってばぁ♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, {giv}♪",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -53,8 +53,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ん、うぅん……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mm… nngh…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -67,8 +67,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「{giv}ちゃん♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}-chan♪",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -80,8 +80,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『んぅ……むにゃむにゃ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mngh… *Mumble mumble*",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -93,8 +93,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「――いい加減起きなさいよ、この{r}バカッ！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Wake up already, you idiot!!",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -106,8 +106,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『おわあっ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -119,8 +119,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アンタねぇ、このアタシが、優しく起こしてあげてるっていうのに、いつまで寝てるのよ、いつまで！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly! Here I am, waking you up all nice and gentle, and you just keep on sleeping! How long is this going to take!?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -132,8 +132,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まったく、居候の分際で、いい気なもんね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Geez. You've got it pretty easy for a freeloader.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -145,8 +145,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『なんだカレンか……おはよう』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's just you, Karen… Morning.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -158,8 +158,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「おはよう。さっさと支度なさい！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Morning. Now hurry up and get ready!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -171,8 +171,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えっ、なんの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? For what?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -184,8 +184,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「取材よ取材！　アンタにはカメラマンとして付き合ってもらうからね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "A story, of course! You're coming along as my photographer.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -197,8 +197,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？　聞いてないよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What!? This is the first I've heard of it.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -210,8 +210,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「今、言ったわ。アタシが決めたことに、なんか文句ある？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I just told you. I've made up my mind. Got a problem with that?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -223,8 +223,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アタシが仕事振ってあげなきゃ、アンタ今日もまた父さんの雑用係よ。それでいいの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If I didn't throw some work your way, you'd be stuck as Dad's errand boy again today. Is that what you want?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -236,8 +236,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -249,8 +249,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「わかったらさっさと起きる！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you get the picture, then get up!!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -262,8 +262,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいはい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -275,8 +275,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「それじゃ父さん、{giv}借りるから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, Dad, I'm borrowing {giv}!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -288,8 +288,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『すみません、師匠』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry about this, Master.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -301,8 +301,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「おー行って来い行って来い」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, sure, off you go.",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -314,8 +314,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（桜華院（おうかいん）敏蔵といえば業界では、少しは名の知られたカメラマンだ。その人が俺の師匠にあたる）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(In our business, Toshizo Okain is a photographer of some renown. He's the man I'm apprenticed to.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -327,8 +327,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（で、こいつがその娘で、今はフリージャーナリストをやっている、桜華院カレン。俺の幼なじみでもある）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(And this is his daughter, Karen Okain. She's a freelance journalist now, and also my childhood friend.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -340,8 +340,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「{giv}、そのお転婆の手綱、しっかり握っといてくれよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, keep a tight grip on that wild filly's reins for me, will ya?",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -353,8 +353,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「父さん。アタシの方が、{giv}の面倒をみてあげてるの。勘違いしないでよね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Dad, I'm the one looking after {giv}. Don't get it backwards, okay?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -366,8 +366,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「はいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever you say.",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -379,8 +379,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「もう――あれ？　父さん何、暇なの？　いやらしい目で、グラビア雑誌なんか眺めちゃって」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Geez— Huh? What's this, Dad, got time to kill? Sitting there leering at a pinup magazine…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -392,8 +392,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「バカヤロー、仕事だ仕事。今度、この子を撮るかもしれなくてな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't be stupid, this is work! Work! I might be shooting this girl soon.",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -405,8 +405,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「へぇ、麻宮アテナじゃない」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, it's Athena Asamiya.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -418,8 +418,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カレン、知ってるの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You know her, Karen?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -431,8 +431,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「……アンタこそ、知らないの？　まったく、ホントにカメラ以外興味ないんだから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You mean you don't? Good grief, you really don't care about anything but cameras.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -444,8 +444,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『悪かったね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, excuse me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -457,8 +457,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「今売り出し中の新人アイドル。ファンを大事にする子らしくって、人気あるのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's a new idol who's on the rise right now. They say she really cares about her fans, so she's pretty popular.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -471,8 +471,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へぇ～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -484,8 +484,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「この辺りでグラビア撮影をやりたいんだってよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Seems they wanna do a pinup shoot around here.",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -497,8 +497,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「確かこの子、この街出身だったはずよ。だからじゃない」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty sure she's from this town. Maybe that's why.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -510,8 +510,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "師匠{r}「そんときゃ、{giv}も連れてくからな。カレン、今日みたいにいきなり連れ出すんじゃないぞ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "When that happens, I'm taking {giv} with me. So don't go dragging him off out of the blue like today, Karen.",
+   "status": "done",
    "speaker": "師匠"
   },
   {
@@ -523,8 +523,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「しょうがないわね～。あ、でもその撮影、アタシもついてくかも」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, all right. Ah, but I might just tag along on that shoot, too.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -536,8 +536,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『なんで？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "How come?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -549,8 +549,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「どこにネタが転がってるか、わからないじゃない」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You never know where you'll stumble on a story, do you?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -562,8 +562,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『やれやれ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -575,8 +575,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ほらほら、ちゃっちゃと歩く！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, come on, pick up those feet!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -588,8 +588,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『待てって。まだ取材先も聞いてないんだぞ――』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on! You haven't even told me where we're going yet—",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -601,8 +601,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「キャッ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Eek!",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -614,8 +614,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あっ、すみません！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, I'm so sorry!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -627,8 +627,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「い、いえ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's fine.",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -640,8 +640,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ゴメンなさい！　――ちょっと{giv}、アンタただでさえ荷物デカイんだから、気をつけなさいよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry about that! —Hey, {giv}, you're lugging around enough gear as it is, so watch where you're going!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -653,8 +653,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ゴ、ゴメン』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sorry.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -666,8 +666,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「本当に大丈夫ですから、気にしないで下さい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm all right, really. Please don't worry about it.",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -679,8 +679,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「――あら？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Hm?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -692,8 +692,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「何か？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Is something wrong?",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -705,8 +705,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「どこかで見たような……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I feel like I've seen you somewhere before…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -718,8 +718,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "!?",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -731,8 +731,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「き、気のせいですよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You must be imagining things.",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -744,8 +744,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「！　わかった！　アイドルの麻宮アテナちゃん！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! I've got it! That idol, Athena Asamiya-chan!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -757,8 +757,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "!!",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -770,8 +770,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「――に、よく似てるわね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—is who you look just like.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -783,8 +783,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「そんなこと、ないですよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, not at all.",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -796,8 +796,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「あ、あの、じゃあ私そろそろ……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, well, I should really be going…",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -809,8 +809,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ああ、ゴメンなさいね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. Sorry to keep you.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -822,8 +822,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「それじゃあ、失礼します」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, please excuse me.",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -835,8 +835,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「――ねぇ、アテナちゃん！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Hey, Athena-chan!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -848,8 +848,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女の子{r}{t13}「はい！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes!",
+   "status": "done",
    "speaker": "女の子"
   },
   {
@@ -861,8 +861,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -874,8 +874,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ふふん♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh♪",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -887,8 +887,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「――あぁっ！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Aaah!?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -900,8 +900,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ま～さか、こんなところで本物に会えるなんてね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well! Who'd have thought I'd meet the real thing in a place like this?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -913,8 +913,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「あのすみません、今はプライベートなので、その――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, I'm sorry, but this is my private time, so, well—",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -926,8 +926,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ああ、別にどうこうするつもりないから、安心して。――はい、アタシの名刺。こういう者です」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm not going to make a fuss or anything, so relax. —Here, my card. This is who I am.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -939,8 +939,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「フリージャーナリスト……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "A freelance journalist…",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -952,8 +952,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「といっても、芸能ネタは管轄外なんだけどね。何かあった時には、よろし{r}く～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Showbiz stories aren't really my beat, though. But if anything ever comes up, keep me in mind!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -965,8 +965,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「でも……あの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But… um…",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -978,8 +978,8 @@
    "box": "choice",
    "max": 255,
    "jp": "俺も名刺渡すか#ここは黙っていよう",
-   "en": "",
-   "status": "todo"
+   "en": "Give her my card, too#Better keep quiet here",
+   "status": "done"
   },
   {
    "id": "5/opening:0x1794",
@@ -990,8 +990,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの！　俺もこういう者で』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um! This is who I am.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1003,8 +1003,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「カメラマン、さん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're a photographer?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -1016,8 +1016,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『今度、師匠がグラビア撮影させて頂くかもしれないってことで。そうなったら、お世話になります！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "My master might be doing your pinup shoot soon. If it works out, we'll be in your care!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1029,8 +1029,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アンタ、何黙ってるのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, why are you just standing there?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1042,8 +1042,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1055,8 +1055,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あのねアテナちゃん、こいつ、今度アテナちゃんのグラビア撮影をする、カメラマンの弟子なの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You see, Athena-chan, this guy's apprenticed to the photographer who's going to do your next pinup shoot.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1068,8 +1068,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「そう、なんですか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is that so?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「そしてアタシは、そのカメラマンの娘。だから、全然関係ないってわけじゃないのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And I'm that photographer's daughter. So it's not like we're total strangers.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1094,8 +1094,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「そういうことだったんですか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, so that's what this is about.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -1107,8 +1107,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「だから、アナタがこの辺りにいたことは、アタシたちも口外しないから、安心して」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's why we won't tell a soul you were around here, either. So don't worry.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1120,8 +1120,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「そう言って頂けると、助かります」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you. That would be a real help.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -1133,8 +1133,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「――と、いけない！　アポの時間になっちゃう！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Oh, shoot! We're going to be late for our appointment!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1146,8 +1146,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}、ほら行くわよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, {giv}, let's go!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1159,8 +1159,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ああ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "R-Right.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1172,8 +1172,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「それじゃね、アテナちゃん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "See you around, Athena-chan.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1185,8 +1185,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「あ、はい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -1198,8 +1198,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ビックリした。芸能人が普通に歩いてるなんて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That was a surprise. I didn't expect to see a celebrity just walking down the street.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1211,8 +1211,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「そりゃあ、アイドルだって家へ帰るでしょ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure. Even idols go home, you know.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1224,8 +1224,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『家？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Home?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1237,8 +1237,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あの子、この街出身で、今でも実家から仕事に通ってるらしいから。あの辺りに住んでるんでしょ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's from this town, and I hear she still commutes to work from her parents' house. She must live around there.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1250,8 +1250,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ああ。だからバレたら困るのか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, so that's why she'd be in trouble if people found out.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1263,8 +1263,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「そ。間違っても言いふらすんじゃないわよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Right. So don't you dare go spreading it around.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1276,8 +1276,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わかってるって』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I know, I know.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1289,8 +1289,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それより、これから行くのは、なんの取材かいい加減教えて欲しいんだけどな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "More importantly, I'd really like you to tell me what story we're covering already.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ああ、地元のお店紹介よ。飲み屋さんだからね、昼間ならお客がいないから取材ＯＫってことで」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's a feature on a local place. It's a bar, so there are no customers in the daytime. That's why they okayed it.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1315,8 +1315,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ふーん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「気のない返事ねぇ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Try to sound a little interested.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1341,8 +1341,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないけどさ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's not that I'm not.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1354,8 +1354,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「スタジオで父さんのレフ板持ちやってるより、張り合いあるでしょ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's got to be more exciting than holding up reflectors in the studio for Dad, right?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1367,8 +1367,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『だからって、こき使わないでくれよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That doesn't mean you get to work me to the bone.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1380,8 +1380,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何言ってるの。幼なじみが住み込みで弟子入りしてるんだもの、使わない方が損じゃない！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about? My childhood friend's a live-in apprentice. It'd be a waste not to use him!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1393,8 +1393,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいはい……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1406,8 +1406,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ここよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Here we are.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1419,8 +1419,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『げっ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ack!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1432,8 +1432,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何よ、『げっ』って？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean, 'Ack'?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1445,8 +1445,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『俺、パス』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll pass.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1458,8 +1458,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「はぁ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1471,8 +1471,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『この店はダメ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not this place.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1484,8 +1484,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「どうしてよ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why not?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1497,8 +1497,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『だってここは――』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Because this is where—",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1510,8 +1510,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「カレンさ～ん♪　いらっしゃい、お待ちしていましたよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen-saaan♪ Welcome! I've been waiting for you!",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1523,8 +1523,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（こいつがいるからなんだよな……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Because this guy's here, that's why…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1536,8 +1536,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あぁヒデ、今日はよろしくね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Hide. Thanks for having us today.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1549,8 +1549,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「任せて下さい♪　誠心誠意、全身全霊をあげて、おもてなしさせて頂きますとも！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Leave everything to me♪ I shall entertain you with all my heart, body and soul!",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1562,8 +1562,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『相変わらず、調子いいなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Still as smooth as ever, I see.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「あれ？　{giv}じゃないか、どうしてここにいるんだい？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? If it isn't {giv}. What are you doing here?",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1588,8 +1588,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アタシが呼んだの。いいでしょ、気心の知れたカメラマンの方が」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I asked him to come. It's better to have a photographer who's an old pal, right?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1601,8 +1601,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「ヤダなぁカレンさん。{giv}とは永遠のライバルであって、気心が知れてるなんて仲じゃないですよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, please, Karen-san. {giv} is my eternal rival. We're hardly what you'd call pals.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1614,8 +1614,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それはお互い様』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "The feeling's mutual.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1627,8 +1627,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何言ってるの。子供の頃からつるんでるくせに」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you two talking about? You've been hanging out together since we were kids.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1640,8 +1640,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『腐れ縁だよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I just can't get rid of him.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1653,8 +1653,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「そうですとも」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Precisely.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1666,8 +1666,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ったく、来るんじゃなかった』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sheesh. I should've stayed home.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1679,8 +1679,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何よ、ヒデのおかげで、ここ話が通しやすかったんだから。ね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, it's thanks to Hide that it was so easy to set this up. Isn't that right?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1692,8 +1692,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「そうですとも！　さぁさぁ、店長もお待ちかねですよ、どーぞどーぞ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Precisely! Now, now, the manager is waiting for you, too. Right this way, right this way!",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1706,8 +1706,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ったく』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sheesh.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1719,8 +1719,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「賑やかだね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Lively in here, isn't it?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -1732,8 +1732,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あ、キングさん、今日はよろしくお願いします！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, King-san! Thank you for having us today!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1745,8 +1745,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「こちらこそ。あれ？　なんで{giv}くんがいるんだい？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "My pleasure. Hm? What brings you here, {giv}-kun?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -1758,8 +1758,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カレンに連れて来られたんですよ。まさかここの取材だとは思わなくて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen dragged me along. I had no idea this was the place she was covering.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1771,8 +1771,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「キングさん、{giv}のこと、知ってるんですか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "King-san, you know {giv}?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1784,8 +1784,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ああ、秀紀の幼なじみだろ？　カレンさんこそ、{giv}くんとは」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, he's Hideki's childhood friend, right? And how do you know {giv}-kun, Karen-san?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -1797,8 +1797,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アタシも幼なじみなんです。で、今は雇い主みたいなもので」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm his childhood friend, too. And these days, I'm sort of his employer.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1810,8 +1810,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『みたいなもの、じゃなくて、ギャラは払ってよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind 'sort of'. Pay me my fee.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1823,8 +1823,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ちゃんと考えてあるってば」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm giving it some thought, okay?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1836,8 +1836,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「やれやれ、{giv}はいつまで経っても、カレンさんに面倒をみてもらっているんだな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Dear, oh dear. After all these years, {giv} still needs Karen-san to look after him.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1849,8 +1849,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『なんだと？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What was that?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1862,8 +1862,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「子供の頃から、カレンさんがいなくちゃなんにもできないじゃないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ever since we were kids, you've never been able to do a thing without Karen-san.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1875,8 +1875,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「ボクみたいに、早く自分でしっかり仕事を見つけて、自活しないとね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You ought to hurry up, find yourself a proper job and stand on your own two feet, like me.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1888,8 +1888,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うるさい。俺だって、ちゃんと師匠のところに就職してる』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Shut up. I've got a proper job, too. I work for my master.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1901,8 +1901,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「でもやってることは、しょせんレフ板持ちだろ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But all you actually do there is hold up reflectors, right?",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1914,8 +1914,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『くっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1927,8 +1927,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「大体そこだって、カレンさんの口利きじゃないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And you only got that job because Karen-san put in a good word for you.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1940,8 +1940,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それは……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -1953,8 +1953,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まぁ{giv}の腕前は、子供の頃から知ってたからね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I've known how good {giv} is with a camera since we were kids.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1966,8 +1966,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「ダメですよカレンさん、いつまでもこいつを甘やかしちゃ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You mustn't, Karen-san. You can't go on spoiling him forever.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1979,8 +1979,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「こいつなんかさっさと見限って、ボクとめくるめく桃源郷に――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just give up on this guy, and come away with me to a dazzling paradise of—",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -1992,8 +1992,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あはは。考えとく」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha. I'll think about it.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2005,8 +2005,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「コラコラ、秀紀。取材で来てくれた方を口説かないように」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now, now, Hideki. No hitting on people who've come here to do a story.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2018,8 +2018,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「あ、すみません。いつもの癖で」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, my apologies. Force of habit.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -2031,8 +2031,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「{giv}くんも、気を悪くしないで。仕事が終わったら、また今晩にでも飲みにきなよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't take it to heart, {giv}-kun. Come by for a drink tonight, once you're done with work.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2044,8 +2044,8 @@
    "box": "choice",
    "max": 255,
    "jp": "あ、はい#ヒデがいなければ",
-   "en": "",
-   "status": "todo"
+   "en": "Oh, sure.#If Hide's not here.",
+   "status": "done"
   },
   {
    "id": "5/opening:0x275F",
@@ -2056,8 +2056,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sure.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2069,8 +2069,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「素直な返事でうれしいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's what I like to hear.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2082,8 +2082,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（さすがの秀紀も、オーナーでもあるキングさんに言われちゃ、おとなしくなるだろうしな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I guess even Hideki has to behave himself when it's King-san talking. King-san owns the place, after all.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2095,8 +2095,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「常連さんがひとり減っちゃ、売上に響くからね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Losing even one regular hurts our sales, you see.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2108,8 +2108,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんな理由ですか！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's the reason!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2121,8 +2121,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ははは、冗談だよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha, just kidding.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2134,8 +2134,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ヒデがいなければ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If Hide's not here.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2147,8 +2147,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「うーん、それは難しい相談だな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, now that's a tall order.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2160,8 +2160,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『なんでコイツみたいなの雇ってるんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why would you hire a guy like this, anyway?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2173,8 +2173,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「コイツ呼ばわりかよ、おい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, who are you calling 'a guy like this'?",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -2186,8 +2186,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「女性客受けはいいからね、彼がいてくれるととても助かる」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "He's popular with the ladies. It's a real help having him around.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2199,8 +2199,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それはまぁ、昔からそれだけが取り得ですからね、コイツ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, yeah. That's always been this guy's one and only strong point.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2212,8 +2212,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「フッ、バレンタインにカレンさんからの義理チョコひとつしか、ロクな戦果がなかった奴に言われてもね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. That's rich, coming from someone whose entire Valentine's haul was one obligation chocolate from Karen-san.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -2225,8 +2225,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わ、悪かったな！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, excuse me!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2238,8 +2238,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ははは」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2251,8 +2251,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「はいはいはい！　そろそろ取材始めていいかしら？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, okay, okay! Mind if we get this interview started?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2264,8 +2264,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ゴメン』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sorry.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2277,8 +2277,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まずはキングさんにインタビュー、お願いしたいんですけど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "King-san, I'd like to start by interviewing you, if that's all right.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2290,8 +2290,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ああ、いいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, go ahead.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -2303,8 +2303,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}、その間に店内の撮影、よろしくね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, you take pictures of the place in the meantime, okay?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2316,8 +2316,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わかったよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Got it.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2329,8 +2329,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まったくもう！　取材先でもめないでよね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly! Don't go picking fights when we're on a job, okay?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2342,8 +2342,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『もめたわけじゃ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I wasn't picking a fight…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2355,8 +2355,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ったく、アンタとヒデって、ホント仲がいいんだか悪いんだか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sheesh. I can never tell if you and Hide are best friends or worst enemies.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2368,8 +2368,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『よくはないよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're not friends.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2381,8 +2381,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「でもあの店、何度か飲みに行ってるんでしょ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But you've gone drinking there a few times, haven't you?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2394,8 +2394,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『キングさんがいるからね。話しやすいし、いい兄貴分だからさ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's because King-san's there. Easy to talk to, and like a cool big brother to me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2407,8 +2407,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ふーん……兄貴分、ねぇ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm… A big brother, huh?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2420,8 +2420,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まぁいいけど。そのキングさんも怒ってなかったみたいだし、これから気をつけてよね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, whatever. King-san didn't seem angry, either, so just be careful from now on.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2433,8 +2433,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『これから？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "From now on?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2446,8 +2446,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あの店もそうだけど、他にもいくつか別件で、取材の予定入ってるから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That bar's not the only one. I've got a few other stories lined up, too.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2459,8 +2459,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「今日だけでなく、しばらく付きあってもらうわよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "So it's not just today. You're going to be working with me for a while!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2472,8 +2472,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいはい。テーマとか、内容は？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. So what's the theme? What are they about?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2485,8 +2485,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「まずは、働く女性たち、かな。ペット美容室を女性ひとりで切り盛りしてる人がいるから、今度そこと――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "First up is working women, I guess. There's a woman who runs a pet salon all by herself, so next time we'll go there and—",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2498,8 +2498,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あっほら、例えばああいう女性」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, look! A woman like that one, for example.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2511,8 +2511,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ん？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2524,8 +2524,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ＯＬさんかな。にしては結構スタイルいいし、写真映えしそうだ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(An office lady, maybe? She's got quite a figure for one, though. I bet she'd look great in photos.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2537,8 +2537,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「美人よね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's gorgeous, isn't she?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2550,8 +2550,8 @@
    "box": "choice",
    "max": 255,
    "jp": "そうだね#そうかな",
-   "en": "",
-   "status": "todo"
+   "en": "She sure is.#You think so?",
+   "status": "done"
   },
   {
    "id": "5/opening:0x2EA2",
@@ -2562,8 +2562,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうだね。ちょっとモデルになってもらいたいかな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She sure is. I wouldn't mind having her model for me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2575,8 +2575,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうかな？　どこがどう、ってわけじゃないけど……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You think so? I can't put my finger on it, but…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2588,8 +2588,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何よ、ハッキリしなさいハッキリ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But what? Spit it out, would you?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2601,8 +2601,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、いや。なんかもっと、似合いそうな服装があると思って。ＯＬ姿が板に付いてないっていうか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, it's just… I feel like something else would suit her better. The office lady look doesn't seem natural on her.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2614,8 +2614,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ふーん。カメラマンらしい視点ね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. Spoken like a photographer.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2627,8 +2627,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「とにかく、ああいう女性に日頃の苦労や、将来の夢なんかを語ってもらおうって企画もあるわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, I'm also planning a piece where women like her talk about their daily struggles, dreams for the future and so on.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2640,8 +2640,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へぇ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2653,8 +2653,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「……本当にあの人に、声かけてみようかしら。なんかよさそうだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Maybe I really will go talk to her. I've got a good feeling about this one.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2666,8 +2666,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「よし。すみませーん！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Excuse me!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2679,8 +2679,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（やれやれ、相変わらず思いついたら即行動だなぁ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Good grief. Same as ever. The moment she thinks of something, she's off and doing it.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2692,8 +2692,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（案の定、いきなり名刺を差し出されて、向こうはビックリしてるぞ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Yep, just as I thought. She's shoved a business card at her out of nowhere, and now the poor woman's all startled.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2705,8 +2705,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アタシ、こういう者なんですけど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hi, this is who I am.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2718,8 +2718,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「フリージャーナリスト？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "A freelance journalist?",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2731,8 +2731,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ええ。ちょっとインタビューさせて欲しいんですけど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I was hoping I could interview you for a bit.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2744,8 +2744,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「えー、どんなことかしら？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? What about, I wonder?",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2757,8 +2757,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「働く女性ならではの、愚痴や苦労、夢なんかを聞かせて欲しいんです」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'd like to hear about the gripes, struggles and dreams that only a working woman would have.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2770,8 +2770,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「うーん、そうねぇ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, let me see…",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2783,8 +2783,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「別に構わないんだけど、今は得意先へ書類を届けに行く途中だから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really mind, but I'm on my way to deliver some documents to a client right now.",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2796,8 +2796,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「そうですかぁ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I see…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2809,8 +2809,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あ、でも、こっちは急ぎじゃないんで、よければ時間の空いた時にでも連絡下さい！　謝礼も出しますし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, but there's no rush on our end, so please get in touch whenever you have some free time! We'll pay you for it, too.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2822,8 +2822,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「あら嬉しい。でも、それは会社には内緒にしなくちゃね、バイト禁止だから。ふふふ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, how nice. I'll have to keep that a secret from the company, though. We're not allowed to have side jobs. Hee-hee.",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2835,8 +2835,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「その辺りは抜かりないですよ。それに、顔や会社名を出すのがＮＧってことであれば、ちゃんと考えますし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We've got that covered. And if you'd rather not show your face or name your company, we can work around that.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2848,8 +2848,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「あら、顔出しアリなの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, you'd be showing my face?",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2861,8 +2861,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ええ。よければですけど、こいつに写真撮らせますので」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, if you're okay with it. I'd have this guy take the photos.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2874,8 +2874,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ど、どうも』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hello there.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2887,8 +2887,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「ふーん。考えておくわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. I'll think about it.",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2900,8 +2900,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「よろしく♪　あ、お名前とか、お伺いしてもいいですか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Please do♪ Oh, may I ask your name?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2913,8 +2913,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "女性{r}「舞よ、不知火舞。これが名刺」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's Mai. Mai Shiranui. Here's my card.",
+   "status": "done",
    "speaker": "女性"
   },
   {
@@ -2926,8 +2926,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「はい、ありがとうございます！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Great, thank you very much!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2939,8 +2939,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「そちらの彼も、名刺戴けるかしら」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Might I have a card from your friend there, too?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -2952,8 +2952,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい。{fam}{giv}といいます。よろしくお願いします』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sure. My name's {giv} {fam}. It's nice to meet you.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -2965,8 +2965,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「桜華院カレンさんに、{fam}{giv}くんね。わかったわ、それじゃ今度連絡するから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen Okain-san and {giv} {fam}-kun, is it? All right, I'll be in touch soon.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -2978,8 +2978,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「よろしくお願いします！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're looking forward to it!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -2991,8 +2991,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「それじゃね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "See you, then.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -3004,8 +3004,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（舞さんか。なんか颯爽としてて、できるＯＬって感じだ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Mai-san, huh? She's got this dashing air about her, like a real career woman.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3017,8 +3017,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「なぁ～に見惚れてるのよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And just what are you gawking at!?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3030,8 +3030,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『イテッ！　殴るようなことじゃないだろ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ow! You didn't have to hit me!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3043,8 +3043,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「取材の時まで鼻の下伸ばしてたら、承知しないからね！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you're still drooling over her when we do the interview, you're going to get it!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3056,8 +3056,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わかってるよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I know, I know.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3069,8 +3069,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あー、疲れた！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aah, I'm beat!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3082,8 +3082,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『結局カレンのやつ、キングさんのところ以外にもいいように連れ回してくれてさ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, Karen dragged me all over the place. King-san's bar was just the start of it…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3095,8 +3095,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「アタシが何よ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What about me?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3108,8 +3108,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うわっ！？　なんだよいきなり入ってくんなよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!? Hey, don't just barge in here!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3121,8 +3121,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「独り言はドアを閉めてやりなさいよね。廊下に筒抜けだったわよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Then close the door when you talk to yourself. I could hear you all the way down the hall.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3134,8 +3134,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ぐっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3147,8 +3147,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「か弱い乙女とひとつ屋根の下に暮らしてるんだから、もう少し気を遣って欲しいわぁ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're living under the same roof as a delicate maiden, you know. I do wish you'd be a little more considerate.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3160,8 +3160,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『誰がか弱いんだよ、誰が！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Delicate!? Who's delicate!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3173,8 +3173,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あはは、お休み～♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, good night♪",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -3186,8 +3186,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『チェッ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Tch.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3199,8 +3199,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（…………）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3212,8 +3212,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（俺がここへ転がり込んだのは、写真家として身を立てたかったからで、雑用をこなすためじゃない）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I moved in here because I wanted to make it as a photographer, not so I could run errands.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3225,8 +3225,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（師匠は、元々キャリアもあるから、アイドルの写真撮影なんて仕事も舞い込んでくる）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Master already has a long career behind him, so even jobs like photographing idols come his way.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3238,8 +3238,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（俺は今のところ、カレンが振ってくれる雑誌の記事用写真がせいぜいで）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(As for me, the best I can get right now is taking photos for the magazine articles Karen throws my way.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3251,8 +3251,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（いやそれだって、駆け出しとしては恵まれてる方か）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Well, maybe even that makes me one of the lucky ones, for a beginner.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3264,8 +3264,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（だけど、もうちょっと何か……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Still, I wish there was something a little more…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3277,8 +3277,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（観た人を感動させたり、うならせるような、何か一点でいい、光るものがある写真を撮りたいよな……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Something that moves people, or takes their breath away. Just one is enough. I want to take a photo that really shines…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -3290,8 +3290,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……グゥ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Zzz.",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]
