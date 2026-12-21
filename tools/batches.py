@@ -487,12 +487,14 @@ def check_batch(batch, entries, terms):
 def merge(new, overwrite):
     """Refuses to replace different English unless told to, before anything is written. Copies of a line (twin) that
     have no English yet, or the same English as the line had, follow it."""
-    spread = {}
+    spread, asked = {}, set(new)
     for key, e in index().items():
         if key in new and twin(e):
             spread[twin(e)] = (e.get("en", ""), new[key])
     new = {**{k: spread[twin(e)][1] for k, e in index().items()
               if twin(e) in spread and e.get("en", "") in ("", spread[twin(e)][0])}, **new}
+    if overwrite and (copies := sorted(new.keys() - asked)):  # the same Japanese can need he in one scene, she in another
+        print("copies of the same line changed too (check each scene; give the odd one its own row): " + ", ".join(copies))
     if not overwrite:
         for _, _, entries in docs():
             for e in entries:

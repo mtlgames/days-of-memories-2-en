@@ -42,11 +42,12 @@ The voices of returning characters match our first game's patch.
 | Kasumi | 私; ～です, ～ませ, formal; とおー! | Earnest and formal: "shall", few contractions, martial seriousness |
 | Kisarah | ボク; ～ネ, ～ヨ, アハハ | Tomboyish tease: "y'know~", "'kay?" |
 | Ai | アタシ; game slang, ～だよねー, bored drawl | Gamer girl: blunt, playful, game metaphors |
-| King | 私; ～だぞ, ～だい, ～な | Cool bar owner: clipped, direct, protective of her brother |
+| King | 私; ～だぞ, ～だい, ～な | Cool bar owner: clipped, direct, protective of her brother; laughs "Heh." (ふふ) / "Heh-heh." (ふふふ) |
 | Mai | 私; ～わよ, ～かしら, ～じゃない | Breezy, flirty, proud: "Oh my", "isn't it?", "I wonder..." |
 | Hokutomaru | オイラ; ～っス / ～だい | Scrappy ninja kid: "Yessir!", "Master!" |
 | Shizuku | 私; ～よね, ～でしょ?, クスクス | Gentle tease: "Hee-hee", animal-lover softness |
 | Geese / Krauser | formal, menacing | Lordly; Krauser grander, archaic flavour |
+| Jhun Hoon | 私, お前/君; ～だ, ～ではないかね, 天誅だ | Athena's fanatic fan: formal, dramatic, chivalrous; calls Shunpei "camera brat" |
 
 ## Scenario 6 (script/6): *Junpaku no Tenshi-tachi*. The player is a boy in hospital
 | Speaker | JP markers | English devices |
@@ -60,7 +61,7 @@ The voices of returning characters match our first game's patch.
 | Momoko | モモコ / 桃子; ～の, childish | Sweet, sunny child: simple words |
 | Malin | あたし / まりん; うっさい, ～じゃん, キモイ | Bratty and foul-tempered: "Shut up!", "Ew", mean jokes |
 | Ninon | ワタシ; almost every line ends ～し, 黒魔術, ふんっ | Cold little witch: short scornful fragments; for ～し, a flat "Obviously." or "So there." tag on some lines (about one in four), never all |
-| Mignon | ミニョン (third person?); ～のぉ, white magic, スゴイ | Bubbly self-proclaimed genius: exclamation-heavy, clumsy |
+| Mignon | ミニョン when bubbly or theatrical, わたし when earnest or upset (EN: "Mignon" / "I", as in the JP); ～のぉ, white magic, スゴイ | Bubbly self-proclaimed genius: exclamation-heavy, clumsy |
 | Vanessa | 私; ～わよ, beer | Laid-back adult: wry, winking, always thirsty |
 | Magaki | 儂 / 我; old, grandiose | Sinister director: archaic, theatrical |
 | Shion | 俺, テメェ; モルモット, ～ぜ | Crude thug: threats, "guinea pig", "ya" |

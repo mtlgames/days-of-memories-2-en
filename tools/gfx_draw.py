@@ -323,7 +323,7 @@ def tags():
             colours = {c[:3] for _, c in jp.getcolors(1 << 16) if c[3]}
             ink, ring = [("f8f8f8", "000850"), ("f8f8f8", "a80028"), ("406878", "000020")][i % 3]
             _, y0, _, y1 = img.getbbox()
-            letter(img, names[i // 3], (0, y0, 64, y1), font=NARROW, size=13, fill=ink, outline=ring, radius=1.5,
+            letter(img, names[i // 3], (3, y0, 61, y1), font=NARROW, size=12, fill=ink, outline=ring, radius=1.0,
                    colours=colours)
             save(img, f"{s}__sys__obj_04.c{i + 1:02d}")
 

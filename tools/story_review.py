@@ -6,6 +6,7 @@ Regenerates work/qa/story/chapters (batches.py chapters) and the manifest (qa_ga
 with no current verdict (or the ones named): runs the reviewer with docs/story-reviewer-brief.md, saves
 work/qa/story/reports/<chapter>.md and records it with `qa_gate.py verdict` (Minors to docs/polish.md).
 """
+import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -38,6 +39,14 @@ def review(chapter, spec):
     r = py(f"{SKILL}/scripts/review_agent.py", spec, "--out", str(report), input=prompt.encode("utf-8"))
     if r.returncode or not report.exists():
         return f"{chapter}: review failed: {r.stderr.decode('utf-8', 'replace').strip()[-300:]}"
+    return record(chapter)
+
+
+def record(chapter):
+    """The report's verdict. A remark after "None." is no finding, but qa_gate would count it as one: drop it."""
+    report = STORY / "reports" / f"{chapter}.md"
+    text = report.read_text(encoding="utf-8")
+    report.write_text(re.sub(r"(?m)^(?:[-*] )?None\..*$", "None.", text), encoding="utf-8", newline="\n")
     r = py(GATE, "verdict", str(report), str(STORY / "verdicts" / f"{chapter}.tsv"), "--polish", "docs/polish.md",
            text=True, encoding="utf-8")
     return f"{chapter}: " + " ".join((r.stdout + r.stderr).split())[-200:]

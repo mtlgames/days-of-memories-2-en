@@ -111,6 +111,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 河川敷 | Riverbank | | map place | Riverbed |
 | ギース・タワー / ギースタワー | Geese Tower | | | |
 | ギース商事 | Geese Trading | | Geese's company | |
+| ギース商事様 | Geese Trading | | King's sarcasm: "The mighty Geese Trading"; no -sama | |
 | ギース商事さん | Geese Trading | | a company takes no -san in English | |
 | 住宅街 | Residential Area | | map place; lower case in a sentence | |
 | スポーツジム | Sports Gym / gym | | map place | |
@@ -156,5 +157,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - {giv} and {fam} may become "you" / "your" where English wants a pronoun; never invent one the Japanese line doesn't have.
 - Phone ring `*Brrring*`; door chime ♪カランコロンカラ～ン `*Ding-a-ling*`; school bell キーンコーンカーンコーン `*Ding-dong-dang-dong*`; doorbell ピンポーン `*Ding-dong*`; プイッ `*Turns away*`; camera カシャッ/パシャッ `*Snap*`; タッ `*Tap*`; タッタッタッ `*Tap tap tap*`; ダッ `*Dash*`; バキッ `*Crack*`; ドサッ `*Thud*`; ガチャ `*Click*`; ガーン `*Shock!*`.
 - シスター (Ayame): "nun"; "Sister" only when someone addresses her (she has a twin sister).
+- Tsugumi's のだ: "indeed" / "that it is" on some light lines only, joined by a comma where it fits. Never on her gravest lines (dying farewell, confession of love, experiment and granddaughter reveals), where it turns comic; third person and no contractions carry her voice there. A missing tag is not a finding.
+- おっぱい in Momoko's hug gag (6/Ayame_L04:0x03EB-0x054B): "chest", then her "pillow" line; softer on purpose, she is a child (D10). Not a finding.
 - A speaker plate that is wrong in the Japanese (5/karen_X03:0x0510, 5/kasumi_X03:0x08DF, 5/mai_X05:0x2984, 5/mai_L01:0x05DF, 5/atena_X03:0x0E6B, 6/OP_02:0x387E, 6/KS_0725_Malin:0x1C8D) stays as in the original.
 - トホホ -> `Boo-hoo...`; 眠り姫 -> Sleeping Beauty; 王子様 -> prince.

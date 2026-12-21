@@ -342,11 +342,11 @@ def launcher():
 
 def blank_subtitles():
     """com/obj_02 c00 c01 c04 c05: the logo buttons' 4 px subtitle is unreadable: wipe it, keep the rest."""
-    for cell, rows, cols in (("c00", (50, 56), (36, 97)), ("c01", (58, 64), (36, 97)), ("c04", (38, 44), (66, 102)),
-                             ("c05", (46, 52), (66, 102))):
+    for cell, rows, cols in (("c00", (49, 56), (36, 104)), ("c01", (57, 64), (36, 104)), ("c04", (39, 45), (56, 105)),
+                             ("c05", (47, 53), (56, 105))):
         name = f"com__obj_02.{cell}"
         img = d.load(name)
-        d.wipe_rows(img, (cols[0], rows[0], cols[1], rows[1]), 20)
+        d.wipe_rows(img, (cols[0], rows[0], cols[1], rows[1]), 12)  # x=12: left of the logo, whose swoosh starts at 17
         d.save(img, name)
 
 

@@ -8,14 +8,14 @@ Verified by rendering **all 117 unique Nitro BG/OBJ assets** from `/com`, `/4/sy
 - `/4/sys/win_01..03` (message and choice window frames) contain **no text**.
 - `/com/obj_01` (`New Game`, `Continue`, `Load Game`, `Extra`), `/com/obj_03..05` (portrait thumbnails), `/com/a_04..06_*` (album thumbnails), `/com/e_obj_02..04` (ending thumbnails), `/com/snk` (SNK Playmore logo), and `/{4,5,6}/sys/obj_05..06` (map icons/portraits) contain **no Japanese text**.
 - All 46 scenario backgrounds (`/{4,5,6}/bg`) were inspected: no UI text (only ambient art like the `極限流` dojo banner in `4/bg/04_KYOKUGEN` and distant street signs in `4/bg/06_TOWN`, `5/bg/13_SHOPPING`).
-- Tiny ambient building signs on Scenario 4's map (`4/sys/map_01..03` and `4/sys/obj_05` #1–2 school crest `雷`, #10–11 dojo sign `道場`); `5/sys/obj_05` uses English signs (`Cream Studio`, `SPORTS CLUB`, `BAR`). Decide during phase 6 whether to keep ambient kanji signs or redraw them.
+- Tiny ambient building signs on Scenario 4's map (`4/sys/map_01..03` and `4/sys/obj_05` #1–2 school crest `雷`, #10–11 dojo sign `道場`); `5/sys/obj_05` uses English signs (`Cream Studio`, `SPORTS CLUB`, `BAR`). Kept as scenery (D11).
 
 ## Japanese tile-drawn graphics inventory (all in scope per D5)
 
 ### Logos & title/menu banners
 | Asset(s) | Format | Japanese text | Notes |
 |---|---|---|---|
-| `/com/bg_05` | BG (NCGR+NCLR+NSCR) | `デイズ オブ メモリーズ 2` (small subtitle under English *Days of Memories 2*) | Main launcher logo; check whether official EN logo exists (D5) |
+| `/com/bg_05` | BG (NCGR+NCLR+NSCR) | `デイズ オブ メモリーズ 2` (small subtitle under English *Days of Memories 2*) | Main launcher logo. The big lettering is English already; only the small katakana strip was redrawn as "Days of Memories 2" |
 | `/4/sys/LOGO`, `/4/sys/subbg_01..02`, `/com/bg_02`, `/com/e_bg_01`, `/com/s_bg_01`, `/com/obj_02` (#0–1) | BG / OBJ | `〜彼と私の熱い夏〜` (subtitle under *Days of Memories*) | Scenario 4 logo (7 variants/copies: full, pink/yellow watermarks, album/ending/sound bg, launcher button normal/selected) |
 | `/5/sys/LOGO`, `/5/sys/subbg_01..02`, `/com/bg_03`, `/com/e_bg_02`, `/com/s_bg_02`, `/com/obj_02` (#2–3) | BG / OBJ | `恋はグッジョブ！` | Scenario 5 logo (7 variants/copies) |
 | `/6/sys/LOGO`, `/6/sys/subbg_01..02`, `/com/bg_04`, `/com/e_bg_03`, `/com/s_bg_03`, `/com/obj_02` (#4–5) | BG / OBJ | `〜純白の天使たち〜` (subtitle under *Days of Memories*) | Scenario 6 logo (7 variants/copies) |
@@ -54,6 +54,13 @@ Verified by rendering **all 117 unique Nitro BG/OBJ assets** from `/com`, `/4/sy
 | `/6/sys/obj_03` | OBJ (9 cells) | `病室`, `ラウンジ`, `診察室`, `屋上`, `プラネタリウム`, `礼拝堂`, `バイオスフィア`, `地下室`, `手術室` |
 | `/6/sys/obj_04` | OBJ (25 cells) | 3-state map buttons for first 7 locations (`病室` .. `バイオスフィア`, #1–21; #22–24 blank) |
 
-## Remaining survey checks (phase 2 / phase 8)
-- No `chr` or `ev` CGs were exhaustively inspected yet (expected to be character portraits and event illustrations); run `ocr_jp.py` on `/{4,5,6}/ev` during phase 6/8 or warp through album screens to catch any text baked into event CGs (letters, memos, newspaper clippings, "END" cards).
+- `/com/obj_02` #0-1 and #4-5: the 4 px subtitle is left blank in English (D9); #2-3 are redrawn.
+
+## Event CGs (`/{4,5,6}/ev`, 141 pictures, each with a smaller `s` copy)
+All 282 rendered with `gfx.render` and looked at. Japanese is only in painted scenery, kept (D12): `5/ev/07_ATN01`
+(sash `一日警察署長` "Police Chief for a Day", campaign banner behind Athena), `5/ev/17_KSM05s` (photo caption
+`入賞作品 〜巫女舞〜 井崎俊平`), `5/ev/23_AI01s` (police car `尾坂`), `5/ev/26_AI04` (street sign).
+
+## Remaining survey checks (phase 8)
+- `chr` (character portraits) not looked at one by one.
 - Check in-game runtime VRAM during phase 2/5 to confirm no text graphics are embedded outside `/com` and `/{4,5,6}/sys`.
