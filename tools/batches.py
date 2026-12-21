@@ -268,6 +268,8 @@ def kind(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
+    if term not in jp:  # hundreds of terms per line overflow the regex cache
+        return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if (a == 0 or kind(jp[a - 1]) != kind(term[0])) and (b == len(jp) or kind(jp[b]) != kind(term[-1])):
@@ -318,7 +320,7 @@ def problems(entry, en, terms):
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
-    if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
+    if re.search(r" {3,}", TOKEN.sub("x", en).strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
@@ -340,12 +342,12 @@ def problems(entry, en, terms):
             out += [f"phrasing Avoid: {a}" + (f" (prefer {ens[0]})" if ens else "") for a in avoid
                     if re.search(rf"(?<!\w){re.escape(a)}(?!\w)", en, re.I)]
             continue
-        out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
+        out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and a in en and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
     names = [j for jps, _, _ in terms for j in jps]
     for jp_form, en_form in HONORIFICS.items():
-        if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
+        if jp_form in jp_plain and any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
     if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
@@ -715,15 +717,16 @@ def main(argv):
         return check_all(entries, terms_, cmd == "lint")
     if cmd not in ("check", "merge") or not names:
         sys.exit(__doc__)
-    failed = 0
+    failed, good = 0, {}
     for batch in names:
         bad, rows = check_batch(batch, entries, terms_)
         failed += bool(bad)
         print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
         for line in bad:
             print("  " + line)
-        if cmd == "merge" and not bad:
-            merge(rows, overwrite)
+        good |= {} if bad else rows
+    if cmd == "merge" and good:  # all at once: a merge reads every script file
+        merge(good, overwrite)
     return 1 if failed else 0
 
 

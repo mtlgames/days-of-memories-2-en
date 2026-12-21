@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「{giv}……助けてくれないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}… could you help me?",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わわ！　アルバさん、どうしたんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Alba-san, what's wrong!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「手紙を送りたいのだが、ポストが見当たらなくてな……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I want to send a letter, but I can't find a mailbox anywhere…",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『なんだ、そんなことですか。近くにあるから、連れて行ってあげますよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is that all? There's one nearby, so I'll take you there.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ああ、ありがとう。{giv}は優しいな。学校でも人気者なのだろう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, thank you. You're very kind, {giv}. You must be popular at school, too.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないですよ。いちいち、オーバーなんだから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm not. You always exaggerate everything.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『――ここが、一番近い郵便局ですよ。手紙、アメリカの人にですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—This is the closest post office. Is your letter to someone in America?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ああ。これで、{giv}たちにどれだけお世話になっているか、みんなに知らせることができるよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Now I can let everyone know how well {giv} and her family are taking care of me.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなぁ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, come on…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「あ、{giv}じゃーん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hey, it's {giv}!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カオリ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kaori!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -153,8 +153,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「あ！　この前目撃したイイ男！　ちょっと、今日はちゃんと紹介しなさいよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! It's that gorgeous man I spotted the other day! C'mon, you're introducing me properly today!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -166,8 +166,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あわわ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahhh…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -179,8 +179,8 @@
    "box": "choice",
    "max": 255,
    "jp": "ただの居候だよ#ステキな人でしょ？",
-   "en": "",
-   "status": "todo"
+   "en": "He's just staying at our house#Isn't he wonderful?",
+   "status": "done"
   },
   {
    "id": "4/Alba_L02:0x0483",
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ただの居候さんだよ。パパの会社の人で、アメリカから来てるんだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "He's just staying at our house. He works at my papa's company, and he's here from America.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「イソウロウ！？　ちょっと、何が『ただの』よ。それ、ただごとじゃないわよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "At your house!? Hold on, what do you mean, \"just\"? There's nothing \"just\" about it!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「こんな映画スターみたいな高価な男と同居！？　ひとつ屋根の下！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're living with a high-class man like this, straight out of the movies!? Under the same roof!?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「なんでアンタだけそんなイイ目みるわけ！？　私と代わりなさいよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "How come you're the only one who gets to be so lucky!? Trade places with me!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カオリ、興奮しすぎ、興奮しすぎ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kaori, you're getting too worked up! Way too worked up!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「やぁ、こんにちは。君こそ、まるで女優のように美しい顔立ちとプロポーションじゃないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there. You're the one with the looks and figure of a beautiful actress.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「そんなぁ……。」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, stop…",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「あの、よかったら{giv}の家なんて狭いところじゃなくて、私の家に来ませんか？　お背中もお流ししますよ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, if you like, why not come to my house instead of {giv}'s tiny little place? I'll even scrub your back for you!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kaori!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ハハ、ずいぶんサービスの充実した家なんだね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, your house certainly offers a wide range of services.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「あなたのためなら、ホテルのスイートルームを取っても……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "For you, I'd even book a hotel suite…",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『もう、何言ってるのよ！　アルバさん、行きますよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, what are you saying!? Alba-san, we're leaving!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ふふ、ステキな人でしょ。今、いっしょに住んでるんだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee, isn't he wonderful? We're living together now.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「同棲！？　アンタ、私に内緒でいつのまに！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Living together!? When did that happen!? And you kept it a secret from me!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「{giv}、友人をからかうのは……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, you shouldn't tease your friend…",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうだね。あのねカオリ、アルバさんはパパの会社の人で……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I guess so. Listen, Kaori, Alba-san works at Papa's company, and…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「あんたをそんな子に育てた覚えはないわ！　この、裏切り者！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't raise you to be this kind of girl! You traitor!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -412,8 +412,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ダダッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Dash*",
+   "status": "done"
   },
   {
    "id": "4/Alba_L02:0x08C8",
@@ -424,8 +424,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ちょ、ちょっと……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "H-Hey, wait…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -437,8 +437,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ハハハ。{giv}は大胆だな。そんな風に紹介してくれるなんて、うれしいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha. You're very bold, {giv}. I'm flattered that you'd introduce me that way.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -450,8 +450,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そういうつもりじゃ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't mean it like that…",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

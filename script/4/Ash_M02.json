@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}『{giv}ー。みんなで屋上に行くぜぃ。おやつ食べよー』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, {giv}! We're all heading up to the roof. Snack time!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}「うん――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "パタパタ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Pitter-patter*",
+   "status": "done"
   },
   {
    "id": "4/Ash_M02:0x016C",
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……あ、アッシュ君。今日もひとりだな。誘ったらいっしょに来るかな？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Oh, it's Ash-kun. Alone again today. I wonder if he'd come if I asked him.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "choice",
    "max": 255,
    "jp": "ひとりが好きなんだ#アッシュ君も誘おう",
-   "en": "",
-   "status": "todo"
+   "en": "He likes being alone#Invite Ash-kun too",
+   "status": "done"
   },
   {
    "id": "4/Ash_M02:0x01E0",
@@ -73,8 +73,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ううん、アッシュ君はひとりでいるのが好きなんだよね）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(No, Ash-kun likes being by himself.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -86,8 +86,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（誘ってもどうせ、「キミたちとは付き合えないヨ」とか言うに決まってるし）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Even if I asked, he'd just say something like 'I can't be seen with you people.')",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（早く屋上に行こーっと）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Better hurry up to the roof!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "タタタ……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Tap tap tap*…",
+   "status": "done"
   },
   {
    "id": "4/Ash_M02:0x029B",
@@ -124,8 +124,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　屋上でお菓子パーティーするけど、いっしょに来ない？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ash-kun! We're having a snack party on the roof. Want to come?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -137,8 +137,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「どうしてボクが？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why would I?",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -150,8 +150,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『大勢で食べた方が楽しいでしょ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't it more fun to eat with lots of people?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「悪いけど、キミたちの食べる物じゃ口には……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, but the things you people eat don't suit my…",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -176,8 +176,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言って……アッシュ君、今すごくさみしそうな顔してたよ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You say that, but… Ash-kun, just now you looked really lonely, you know?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -202,8 +202,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『本当は、あまりひとりが好きじゃないんでしょ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You don't actually like being alone all that much, do you?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -215,8 +215,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「ハン、笑わせないでよ！　ふざけたこと言ってないで、さっさと行けば？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ha, don't make me laugh! Stop talking nonsense and run along.",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -228,8 +228,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ピシャンッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Slam*",
+   "status": "done"
   },
   {
    "id": "4/Ash_M02:0x0460",
@@ -240,8 +240,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……そんなに怒らなくてもいいのに』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…He didn't have to get so mad.",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

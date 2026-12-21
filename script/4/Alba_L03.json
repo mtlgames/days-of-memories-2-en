@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ママ、おなかすいた～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mama, I'm hungry~",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あれ、買い物に行ってるのか。』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, she's out shopping?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……わたしも、いつまでも子どもじゃないんだから、料理ぐらいしないとなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I'm not a kid anymore. I should at least be able to cook something.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうだ、アルバさんに手料理をごちそうしたら喜んでくれるかな！？　ちょっと、がんばっちゃおっと』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I know! Would Alba-san be happy if I treated him to a home-cooked meal!? Okay, I'm gonna give it my best shot!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガチャ、ガチャ、{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Clatter, clatter*",
+   "status": "done"
   },
   {
    "id": "4/Alba_L03:0x027D",
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "トントントントン……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Chop chop chop chop*…",
+   "status": "done"
   },
   {
    "id": "4/Alba_L03:0x0294",
@@ -86,8 +86,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ん？　何か騒がしいと思ったら、{giv}が料理していたのか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? I wondered what all the noise was. So you were cooking, {giv}.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ぜぇ、ぜぇ。あ、アルバさん。その、アルバさんに食べてほしくて……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Pant, pant*. Oh, Alba-san. Um, I wanted you to try my cooking…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「私に？　ああ、ありがとう。こんな素晴らしいディナーははじめてだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Me? Ah, thank you. I've never had such a splendid dinner before.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -125,8 +125,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（でも、すごい味になっちゃった……。こんなの食べさせたら、失神しちゃうかも……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(But it turned out tasting so awful… If I feed him this, he might pass out…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -138,8 +138,8 @@
    "box": "choice",
    "max": 255,
    "jp": "それでもがんばる#あきらめてインスタントに",
-   "en": "",
-   "status": "todo"
+   "en": "Keep at it anyway#Give up and go instant",
+   "status": "done"
   },
   {
    "id": "4/Alba_L03:0x03ED",
@@ -150,8 +150,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ううん、あきらめちゃダメだ！　なんとか食べれるものにしないと！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(No, I can't give up! I've gotta turn this into something you can actually eat!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えーい、完成！　アルバさん、めしあがれ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hiyah, it's finished! Dig in, Alba-san!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -176,8 +176,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「では、ありがたくいただくとしよう……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Then I shall gratefully partake…",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ぱくっ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Chomp*",
+   "status": "done"
   },
   {
    "id": "4/Alba_L03:0x04A6",
@@ -215,8 +215,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの、アルバさん？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, Alba-san?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -228,8 +228,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……とてもおいしいよ。{giv}、すばらしい腕前だ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…It's very good. You're a marvelous cook, {giv}.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -241,8 +241,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（アルバさん、無理して……！　料理、がんばらないといけないなぁ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Alba-san, you're forcing yourself…! I've really gotta work on my cooking.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -254,8 +254,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（もうダメだ。インスタントでごまかさないと！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(It's hopeless. I'll have to fake it with something instant!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あの、アルバさん。できたら運ぶんで、待っててください！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Alba-san, I'll bring it out when it's ready, so just wait there!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「わかった。楽しみにしてるよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. I'm looking forward to it.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……よし、たしか冷蔵庫に……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Okay, I'm pretty sure there's some in the fridge…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -306,8 +306,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガサ、ゴソ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Rustle, rummage*",
+   "status": "done"
   },
   {
    "id": "4/Alba_L03:0x062E",
@@ -318,8 +318,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、お待たせです！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry to keep you waiting, Alba-san!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -331,8 +331,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ありがとう。おいしそうだな。では、さっそくいただくよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you. It looks delicious. Then I'll dig right in.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -344,8 +344,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ふむ。よくできているじゃないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm. You've done very well.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へへ、そうでしょう～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, haven't I~?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -370,8 +370,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「で、この粉末スープは袋ごと食べるものなのかな？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, is one supposed to eat this powdered soup with the packet still on?",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -383,8 +383,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ああ！　しまった～……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aaah! Oh no~…",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

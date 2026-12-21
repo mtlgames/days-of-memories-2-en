@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "♪ピンポーン{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "♪*Ding-dong*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L04:0x01CE",
@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『は～い！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Coming!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「やあ、{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there, {giv}.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生にロック君、どうしたんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Terry-sensei, and Rock-kun! What brings you here?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「{giv}にはいろいろと世話になっているからな、ロックがどうしてもお礼がしたいと言って来たんだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You've done a lot for us, {giv}, so Rock here just had to come and thank you.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「オレじゃなくてテリーだろ！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That was you, Terry, not me!",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「{giv}、キッチンを貸してくれ。ロックが得意料理を披露するから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Lend us your kitchen, {giv}. Rock's gonna show off his specialty.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「テリー、無視するなよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Terry, quit ignoring me!",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『台所を貸すのはかまいませんが、そんなお礼だなんて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I don't mind if you use the kitchen, but you really don't need to thank us…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「ま、いいからいいから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, c'mon, don't worry about it.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「……わかったよ。やればいいんだろ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Fine. I'll do it, okay?",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしは何を手伝ったらいいかな？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What can I do to help?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「いいよ、{giv}。ぜんぶロックに任せちゃいな！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's OK, {giv}. Leave it all to Rock!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『でも……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "choice",
    "max": 255,
    "jp": "手伝う#お任せする",
-   "en": "",
-   "status": "todo"
+   "en": "Help out#Leave it to them",
+   "status": "done"
   },
   {
    "id": "4/Rock_L04:0x0434",
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『自分の家だし、そういうわけにはいきません』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "This is my house. I can't just sit around.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「そうか？　じゃあお願いするよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah? Then we'll take you up on that.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そこまで言うならお任せします。何かあったら呼んでください』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if you insist, I'll leave it to you. Just call me if you need anything.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「おう、楽しみにしててくれ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, you're in for a treat!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「テリーが作るわけじゃないだろ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're not even the one cooking, Terry.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カチャ、カチャ……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Clatter clatter…*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L04:0x053D",
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「テリー！　まだダメだって！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Terry! I said not yet!",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「ヘヘッ、１コぐらいいいじゃないか。味見係だよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heheh, what's the harm in just one? I'm the official taster.",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -306,8 +306,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「テリーがくったら、なくなっちまう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you start eating, Terry, there won't be any left.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -319,8 +319,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（わわ、楽しそうな風景……あのふたりって、いつもこうなのかな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Wow, they look like they're having so much fun… I wonder if those two are always like this?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（カオリがいたら垂涎ものだな、こりゃ……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(If Kaori were here, she'd be drooling…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「できたぜ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's ready.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わ～、おいしそう！　いただきま～す！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, that looks delicious! Thanks for the food!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -371,8 +371,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "もぐっ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Munch*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L04:0x0694",
@@ -383,8 +383,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『おいし～い！　お店の料理みたい～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's sooo good! It's like restaurant food!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -396,8 +396,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「だろ？　よかったな、ロック。うれしいもんだろ、女の子が喜んでくれると」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "See? Good for you, Rock. Feels great when a girl's happy with it, doesn't it?",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -409,8 +409,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「……バカ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Shut up.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -422,8 +422,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（わ、ロック君、照れてる照れてる！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Ooh, Rock-kun's embarrassed. He's totally embarrassed!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -435,8 +435,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「アンタ、女らしくないからな。意識しないですむよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're not girly at all. Makes it easy not to feel weird around you.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -448,8 +448,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えー！　何それ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! What's that supposed to mean!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -461,8 +461,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（スカートはけばよかったかなぁ。……でも、自然にしゃべってくれてるから、これでよかったのかも！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Maybe I should've worn a skirt… But he's talking to me so naturally, so maybe it's better this way!)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

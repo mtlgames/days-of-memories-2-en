@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ……アルバさん、リビングで仕事してるや』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh… Alba-san's working in the living room.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『すごいな、会社でも家でもお仕事なんて。なにか、わたしにやれることないかなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's amazing, working at the office and at home, too. I wonder if there's anything I can do for him?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "choice",
    "max": 255,
    "jp": "肩もみをする#仕事を手伝う",
-   "en": "",
-   "status": "todo"
+   "en": "Give him a shoulder massage#Help him with his work",
+   "status": "done"
   },
   {
    "id": "4/Alba_M05:0x018E",
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、肩凝ってるでしょう？　もんであげるから、じっとしててくださいね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alba-san, your shoulders must be stiff, right? I'll rub them for you, so hold still, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「なんだ？　突然どうしたのだ、{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What? What's this all of a sudden, {giv}?",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いいから、いいから！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind, never mind!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わー、すごく固い！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, they're super stiff!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「いいんだ、{giv}。そんなことしてくれなくとも」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's all right, {giv}. You needn't do this for me.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『疲れを放っておくと、仕事の効率も悪くなりますよ！　ほら、おとなしくしてください』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you just ignore your fatigue, you'll get less work done! Come on, be good and sit still.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……ありがとう。とても、気持ちいいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Thank you. That feels very good.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『もぅ、こんなになるまでほっといたらダメですよ！　いつでもしてあげるから、言ってくださいね？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, you can't let it get this bad! I'll do this for you anytime, so just say so, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、わたしもお手伝いします！　書類、片付かないでしょ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alba-san, I'll help you! There's no end to those documents, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「{giv}が？　申し出はうれしいが、これは重要な書類で……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You, {giv}? I appreciate the offer, but these are important documents, and…",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしにだって、少しくらいできますよ。ほら、貸して！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Even I can do a little. Come on, hand them over!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガチャッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Clatter*",
+   "status": "done"
   },
   {
    "id": "4/Alba_M05:0x0448",
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『きゃあ！　お茶がこぼれて……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! The tea spilled all over the…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……書類、返してもらおうか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I'd like my documents back, please.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『す、すいません……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sorry…",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

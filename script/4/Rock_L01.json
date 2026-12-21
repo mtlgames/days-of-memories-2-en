@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「{giv}、行くわよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, let's go!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わ、カオリ！　い、行くってどこへ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, Kaori! G-Go where?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「決まってるでしょ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Where do you think!?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ぐいっ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Yank*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L01:0x0243",
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ちょっとカオリ、バスケ部の追っかけならひとりで行ったらいいじゃない』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Kaori, if you want to chase after the basketball team, you can go by yourself!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あ、あそこにいるのは……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Oh, over there, isn't that…?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ロック君！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Rock-kun!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -114,8 +114,8 @@
    "box": "choice",
    "max": 255,
    "jp": "バスケ部に入るの？#見学に来たの？",
-   "en": "",
-   "status": "todo"
+   "en": "Are you joining the team?#Did you come to watch?",
+   "status": "done"
   },
   {
    "id": "4/Rock_L01:0x02FF",
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『バスケ部に入りたいの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Do you want to join the basketball team?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あれ、黙りこまれちゃった）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Uh-oh, he's gone silent on me.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「お～い、ロック！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, Rock!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「おまえもバスケ部に入るんだろ？　おまえならすぐにレギュラーだぜ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're joining the team too, aren't ya? You'll be a starter in no time!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「ああ、当たり前だろ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, of course I am.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「じゃあ、さっそく練習に入れよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, then hop on in and start practicing!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「ああっ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Got it!",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "タタッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Dash*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L01:0x0417",
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『行っちゃった……。ロック君、テリー先生の前ではあんな素直に話すんだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "There he goes… So Rock-kun talks that openly when he's with Terry-sensei.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「テリー先生に引き続いて、ロック君までバスケ部かぁ。これで私たちもマネージャーになるっきゃないわね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "First Terry-sensei, and now Rock-kun's on the basketball team too. We've got no choice but to become managers now!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『エ～、どうしてそうなるのよ～！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What? How does that follow!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『見学しに来たのかな？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Did you come to watch?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「……アンタには関係ない」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…It's got nothing to do with you.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "プイッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Turns away*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L01:0x054C",
@@ -306,8 +306,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -319,8 +319,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ありゃ、嫌われちゃったわねぇ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh. Looks like he hates you.",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『う、やっぱりそう思う？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, you think so too?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「でもあの感じだと、彼もバスケ部入るんじゃない？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But from the look of it, he'll be joining the team as well, don't you think?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「私たちも入部しちゃおうか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why don't we join, too?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -371,8 +371,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『エ～、無理だよぉー』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What? No way, I can't!",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

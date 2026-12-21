@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「いらっしゃい{giv}くん。来てるよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome, {giv}-kun. She's here.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え？　来てるって、誰がですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Who's here?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ほら――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Over there.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あ～、{giv}！　こっち来なさいよっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, {giv}! Get over here!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『げっ、何やってるんだよ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ack, what are you doing!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「何って、飲んでるに決まってるじゃないの。ねーヒデ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What does it look like? I'm drinking, obviously. Right, Hide?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「そうそう、カレンさんは日頃の疲れを癒しに、このボクの所へ来て下さったんだよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Quite so. Karen-san has come to me to have the weariness of her days soothed away.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「今日は精一杯おもてなししますからね、カレンさん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I shall entertain you with everything I've got tonight, Karen-san.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ありがと☆」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks☆",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（うわ、もうできあがってるんじゃないか、あれは……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Uh-oh, looks like she's already plastered…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -140,8 +140,8 @@
    "box": "choice",
    "max": 255,
    "jp": "ほっとこう#心配だ",
-   "en": "",
-   "status": "todo"
+   "en": "Leave her be#I'm worried",
+   "status": "done"
   },
   {
    "id": "5/karen_L10:0x03AF",
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……ほっとこう）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…I'll just leave her be.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「おや、いいのかい、いかなくて」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Sure you don't want to go over?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いいんですよ、ああなるともう、手に負えませんから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine. Once she gets like that, there's no handling her.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あっはっは、アタシが女王様ーっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha! I'm the queeeen!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「楽しそうなお嬢さんじゃないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Your young lady seems like fun.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『迷惑なだけですよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's nothing but a nuisance.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ふふ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ほっとくと、どうなるかわからないからなぁ……仕方ない）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(There's no telling what'll happen if I leave her alone… Guess I've got no choice.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……ったく、ほどほどにしときなよ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*… Honestly. Don't overdo it, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「なぁに言ってんのよ！　今日はとことん楽しむわよ～っ！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about!? Tonight we're gonna party all the way~!!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「そうこなくっちゃ！　さ、カレンさん、ぐいっっと」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's the spirit! Now then, Karen-san, bottoms up!",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「にゃははははっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Nyahahahaha!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ダメだ、これは……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's no use. She's too far gone…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「何言ってんだ、お前も飲めよ。ノリが悪いぞ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you saying? Have a drink yourself. Don't be such a wet blanket~",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『お前、ちゃんと責任取れよ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're gonna take responsibility for this, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「なんのこと～？　ボクはお客様を楽しませることが、第一だから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever do you mean~? Keeping my guests entertained is my number one priority.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『責任放棄するなよっ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't dodge your responsibility!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ちょっと{giv}！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, {giv}!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『は、はい！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, ma'am!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「そんなところで男同士の怪しい世界をつくってないで、アタシの話を聞きなさい、アタシの話をーっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Quit making your own shady little man-on-man world over there and listen to me! To meee!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -412,8 +412,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ほら見ろ……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(See what I mean…?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -425,8 +425,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}（いいじゃないか、カレンさんも色々大変なんだろうから、今日ぐらい羽目を外しても）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(What's the harm? I'm sure Karen-san has a lot on her plate. Let her cut loose for one night.)",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -438,8 +438,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（この後、きっと酔いつぶれるカレンを送っていくのは、俺なんだぞ！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Karen's gonna pass out, and I'm the one who'll have to haul her home!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -451,8 +451,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}（それはボクが代わってもいいよ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I'd be happy to take over that part for you.)",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -464,8 +464,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（――いや断る）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…No, forget it.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -477,8 +477,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「だぁからーぁっ！　アンタたち、何ヒソヒソ話してるのよーっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I saaaid! What are you two whispering abooout!?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -490,8 +490,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「いやぁ、すみませんカレンさん。カレンさんみたいな働く女性は美しいなぁって、話してたんですよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, do forgive us, Karen-san. We were just saying how beautiful a working woman like you is.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -503,8 +503,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「おべっか使ってもダメ！　罰として{r}アンタたちふたり、チューしなさい、チュー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Flattery won't work on me! As punishment, you two have to kiss! Smooch!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -516,8 +516,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ぃええっ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaaat!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -529,8 +529,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「仕方ないですね、お姫様の仰せとあらば」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We have no choice, then. If our princess commands it.",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -542,8 +542,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『って、何やる気になってるんだよ、お前は！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what are you getting all willing for!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -555,8 +555,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "秀紀{r}「{giv}、諦めろ。これがボクたちの運命なんだよ……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Give up, {giv}. This is our destiny…",
+   "status": "done",
    "speaker": "秀紀"
   },
   {
@@ -568,8 +568,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『気取っても意味がねーよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Acting cool about it doesn't make it any better!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -581,8 +581,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あっはっははは！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahahaha!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -594,8 +594,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「さぁ、朝まで飲み明かすわよー！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, we're drinking till morning!!",
+   "status": "done",
    "speaker": "カレン"
   }
  ]

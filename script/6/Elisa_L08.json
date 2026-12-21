@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "トントン{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Knock knock*",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L08:0x017A",
@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『失礼します』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「かけなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Have a seat.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『は、はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, ma'am.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（どうしたんだろ、なんか様子が変だぞ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I wonder what's up. She's acting kind of strange.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「妙な夢を見るという話を聞いたのだけど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I heard that you have been having strange dreams.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『え？　あ、はい……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Oh, yeah…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「どんな夢？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What sort of dreams?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『えーっと、大きな木が２本絡まってるんですけど、人間に見えなくもない木で……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Umm, there are two big trees tangled up together, and they kind of look like people, too…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『妙に不気味というか、なんかイヤな感じなんですよね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "They're weirdly creepy, I guess. They just give me a bad feeling.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「他には？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Anything else?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いや、それだけです』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, that's all.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「病院に来てから？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Has it been since you came to the hospital?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「わかりました」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Understood.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -204,8 +204,8 @@
    "box": "choice",
    "max": 255,
    "jp": "立ち去る#質問する",
-   "en": "",
-   "status": "todo"
+   "en": "Leave#Ask a question",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L08:0x03A8",
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『もういいですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Can I go now?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「えぇ、もう結構。妙な症状がある場合はすぐに報告に来なさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that is quite enough. If you have any strange symptoms, come and report them at once.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はい、わかりました』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, ma'am. Got it.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あの、それで、なにか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, so, is something wrong?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「いえ、特に問題はありません」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, there is no particular problem.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ちょっと不安なんですけど……入院してから見るようになった夢なんで……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm a little worried, though… I only started having that dream after I was hospitalized…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「大丈夫、心配無用。いざとなれば、私が守るわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It will be all right. There is no need to worry. If it comes to that, I will protect you.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ほんとですか！　その無敵のロケットおっぱ……！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Really!? With those invincible rocket boo…!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バシッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Smack*",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L08:0x0558",
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いってぇ！　な、なんで殴るんですか！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Owww! Wh-Why'd you hit me!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「なにか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Did you say something?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『い、いえ……なんでもないです』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "N-No… Nothing at all.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -371,8 +371,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（怒ってる顔より怖い……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(That's scarier than her angry face…)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

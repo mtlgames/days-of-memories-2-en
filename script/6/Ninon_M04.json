@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「……とにかく、薬を飲みなさい。君はなんのためにここに入院してるの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…In any case, take your medicine. What do you suppose you are in this hospital for?",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……ん？　なんか、声がする。こんな時間に、誰だ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Hm? I hear voices. Who's that, at this hour?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……別に、好きで入院してるわけじゃないし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I'm not in here because I like it. Obviously.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（エリザ先生とニノン？　こんな時間にどうしたんだ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Elisa-sensei and Ninon? What are they doing at this time of night?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「君は甘く見すぎている」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You are taking this far too lightly.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「重い病気じゃないと思ってるでしょうけど、どんな病でも油断すれば死につながる」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You may not believe your illness is a serious one, but with any illness, carelessness can lead to death.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「診察と治療をおろそかにはできないのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Neither examination nor treatment can be neglected.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「診察なんかしたって、どうせ治せないくせに……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You can examine me all you like. You won't be able to cure me anyway…",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「とにかく、その人形を離しなさい。ここには必要ありません」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "At any rate, let go of that doll. It has no place here.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「イヤッ！　さわらないで」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No! Don't touch her!",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（ニノン……本当に医者が嫌いなんだな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Ninon… She really does hate doctors.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -153,8 +153,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（エリザ先生も、こんな時間までねばって……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(And Elisa-sensei, sticking it out until this late at night…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -166,8 +166,8 @@
    "box": "choice",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}に話しかける#エリザベートに話しかける",
-   "en": "",
-   "status": "todo"
+   "en": "Talk to {t14}{t12}Ninon{t13}#Talk to Elisabeth",
+   "status": "done"
   },
   {
    "id": "6/Ninon_M04:0x0494",
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……ニノン、治療は大切だよ。少しは先生のこと、信じろ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Ninon, treatment's important. Have a little faith in the doctor.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……あなた、起きてたの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You were awake?",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『先生はニノンを助けるために必死にいってるんだぞ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's pushing this hard because she wants to save you, Ninon.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「そんなの……ウソだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's… a lie. Obviously.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「……しかたない、今日は退きましょう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Very well. I shall withdraw for today.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「だが、私は必ず君を完治させる。それは覚えていなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "However, I will cure you completely, without fail. Remember that.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……過去に病院となにかあったのか？　ニノン……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Did something happen between her and a hospital in the past? Ninon…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『エリザ先生、そんなムリヤリいってもダメですよ。相手はニノンです』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Elisa-sensei, it's no use trying to force it. This is Ninon you're dealing with.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「……あなたは黙ってなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You will be silent.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『まぁまぁ。病状が本格的になれば、ニノンも気が変わりますって』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now, now. Once the symptoms really kick in, Ninon's bound to change her mind.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『相手は小さな女の子なんだし、強引なのはやめましょうよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's just a little girl. Let's not get so pushy.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「……わかった。今日はもう遅い。また明日来ます」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Very well. It is late. I will come again tomorrow.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……明日来ても、同じだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Come tomorrow if you like. It'll be the same. So there.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（ニノン、いったいなんの病気なん{r}だ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(What kind of illness does Ninon have, anyway?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（こんなに元気だし、悪い病気じゃないよなぁ……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(She's this lively, so it can't be anything bad… can it?)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

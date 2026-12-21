@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あれ？　歌声が聴こえる。ルイーゼさんか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I hear singing. Is it Luise-san?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……違うな。これは、あやめさんの声だ……賛美歌……？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…No. That's Ayame-san's voice… A hymn…?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……は、眠れり…草の床に…はるかに響く……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…lies sleeping… on a bed of grass… echoing from afar…",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……？　壱塚つぐみが、あやめさんの子守唄で寝てる？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…? Is Tsugumi Ichizuka asleep to Ayame-san's lullaby?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（どうして、こんなとこで？　病室のベッドで寝ればいいのに）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Why here, though? She could just sleep in the bed in her room.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……音を立ててはダメですよ。今、眠ったところですから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Please do not make a sound. She has only just fallen asleep.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ……わかりました』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh… Okay.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……この子が寝るのは何ヶ月ぶりかしら」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I wonder how many months it has been since she last slept.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「がんばりすぎたから、少し休みましょうね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You have tried too hard, so let us rest for a little while.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『何ヶ月も寝てなかったんですか？　どういう体してんだか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She hasn't slept for months? What kind of body does she have?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……かわいそうに。もう、彼らの手にもてあそばれませんように」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Poor thing. May you never again be a plaything in their hands.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -178,8 +178,8 @@
    "box": "choice",
    "max": 255,
    "jp": "{t14}{t12}つぐみ{t13}を起こす#静かに出て行く",
-   "en": "",
-   "status": "todo"
+   "en": "{t14}Wake {t12}Tsugumi{t13} up#Leave quietly",
+   "status": "done"
   },
   {
    "id": "6/Ayame_L07:0x0440",
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……つぐみ。こんなところで寝たらダメだろ。起きろっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Tsugumi. You can't sleep in a place like this. Wake up!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}-san!",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}つぐみ{t13}{r}「ん……。どうしたのだ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mm… What is the matter?",
+   "status": "done",
    "speaker": "つぐみ"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん、どうして起こすのですか？　せっかく、安らかに寝ていたのに」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}-san, why would you wake her? She was sleeping so peacefully.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『すいません。でも……なんか、起こさないといけない気がしたので』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry. But… I just had this feeling that I had to wake her up.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……もう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Honestly.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}つぐみ{t13}{r}「ん？　{fam}{giv}がいるのだ。おはよーなのだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? It is {giv} {fam}. Good morning, indeed.",
+   "status": "done",
    "speaker": "つぐみ"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ああ、寝ぼけるなよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't talk in your sleep.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『じゃ、ジャマしたら悪いですね。俺、帰ります』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, I don't want to be in the way. I'm heading back.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「……ごめんなさい、{giv}さん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I am sorry, {giv}-san.",
+   "status": "done",
    "speaker": "あやめ"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（なんだか、見てはいけないものを見てしまった気がするな……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I can't help feeling like I saw something I shouldn't have…)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

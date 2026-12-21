@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「ちょっと、あなた」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『へ、俺？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, me?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「プラネタリウム、この子といっしょに見るの、付き合って」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Come to the planetarium and watch it with her and me.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『この子って……その抱いてる人形のこと？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Her… You mean that doll you're holding?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『勝手にひとりで見たらいいじゃないか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Can't you just go watch it by yourself?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「いいから、隣に座りなさい。命令だし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that. Sit next to me. That's an order.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……はいはい、わかりましたよ。なんだよ、着物まで着て』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Yeah, yeah, all right. What's the deal? You even dressed up in a kimono…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ドサッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Thud*",
+   "status": "done"
   },
   {
    "id": "6/Ninon_L06:0x02EB",
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……まぁ、ニノンとデートだと思えばいいか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Well, I'll just think of it as a date with Ninon.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『人形はしゃべらないし、これは貴重なスキンシップだよな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "The doll's not gonna talk, so this is some valuable bonding time.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「だまって。星は静かに見るものだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Be quiet. Stars are meant to be watched in silence.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……はいはい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Yeah, yeah.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -180,8 +180,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……俺、なんでこんなことに付き合わされてるんだ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Why am I getting dragged along on something like this?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -193,8 +193,8 @@
    "box": "choice",
    "max": 255,
    "jp": "何故なのかたずねる#人形をほめる",
-   "en": "",
-   "status": "todo"
+   "en": "Ask her why#Compliment the doll",
+   "status": "done"
   },
   {
    "id": "6/Ninon_L06:0x0419",
@@ -205,8 +205,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……なぁ、なんで俺が必要だったんだ？　ひとりでも見れるだろ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Hey, why'd you need me for this? You could've watched it by yourself, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -218,8 +218,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……別に、理由なんてないし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…There's no particular reason.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -231,8 +231,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……ひょっとして、俺って頼られてるのか？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Wait, could it be that she's relying on me?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -244,8 +244,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（人嫌いのニノンに誘われるなんて、すごいんじゃないか？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Getting invited by a girl who hates people as much as Ninon does… Isn't that kind of amazing?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -257,8 +257,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『こ、これからもいっしょに見てもいいぞ、プラネタリウム』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Y'know, I wouldn't mind watching the planetarium with you again sometime.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -270,8 +270,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ひとりより、ふたりの方が楽しいもんな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's more fun with two than all alone, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -283,8 +283,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『俺もニノンのことはかわいいと思うし、素直になったら、もっとかわいいんじゃないかなーって前から……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I do think you're cute, Ninon, and I've been thinking for a while that if you opened up, you'd be even cuter…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -296,8 +296,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「うるさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Shut up.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -309,8 +309,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……えっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Huh?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -322,8 +322,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「お姉ちゃんみたいにうるさい人、キライだし。もう、あなたとは来ないわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I hate people who are noisy like my sister. I'm not coming with you anymore. So there.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -335,8 +335,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「さよなら」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Goodbye.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -348,8 +348,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『えぇ～？　自分から誘っといて……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat? But you're the one who invited me…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -361,8 +361,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……その人形、かわいいな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…That doll's really cute.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -374,8 +374,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『人形の良さなんて俺にはわからないけど、その人形はなんか存在感あるよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I don't know what makes a doll good or bad, but there's something striking about that one.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -387,8 +387,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ニノンに似合ってると思うな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I think she suits you, Ninon.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -400,8 +400,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……これは、おばあさまにもらったものだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…My grandmother gave her to me.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -413,8 +413,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『へぇ、そういえばアンティークな感じだな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh yeah? Now that you mention it, she does look like an antique.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -426,8 +426,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……あなた、やっぱりヘンね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You really are strange.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -439,8 +439,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「人形なんて病院に持ってくるなって、みんなは言うのに」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone else tells me not to bring a doll to the hospital.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -452,8 +452,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『そうか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "They do?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -465,8 +465,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……もう一度、星が見たかったの。あなたと……この子といっしょに」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I wanted to see the stars once more. With you… and with her.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -478,8 +478,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……なんでかは、わからないけれど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I don't know why, though.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -491,8 +491,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……そうか。じゃ、じっくり見よう。星はだまって見るものだからな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I see. Then let's take our time and watch. Stars are meant to be watched in silence, after all.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -504,8 +504,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「そんなの、言われなくてもわかってるし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I know that without you telling me. Obviously.",
+   "status": "done",
    "speaker": "ニノン"
   }
  ]

@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "父{r}「じゃあ{giv}、頼んだぞ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, {giv}, I'm counting on you.",
+   "status": "done",
    "speaker": "父"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はーい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okaaay.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（えっと、パパが言ってたお店は……っと）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Let's see, the shop Dad was talking about is…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あれ？　京にぃだ……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Huh? It's Kyo-nii…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（いっしょにいる女の人、誰だろう。美人だなぁ……わたしもあんな長いきれいな黒髪がほしいな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Who's that woman with him? She's beautiful… I wish I had long, pretty black hair like that.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あの人、もしかして京にぃの彼女とか……。うー、ないない！　京にぃに限ってそんなこと。でも……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Could she be Kyo-nii's girlfriend…? Ugh, no, no way! Not Kyo-nii, of all people. But…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "choice",
    "max": 255,
    "jp": "声をかけてみる#邪魔しちゃ悪いかな",
-   "en": "",
-   "status": "todo"
+   "en": "Call out to him#I shouldn't interrupt",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L08:0x02C9",
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（よし！　声をかけてみよう！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Okay! I'll call out to him!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「それじゃ、確かに警告はしたわよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I have given you fair warning.",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「はっ、神楽も心配性になったもんだな。どっかのじゃじゃ馬みたいだぜ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hah, you've turned into a real worrier, Kagura. You're like a certain tomboy I know.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ちづる{r}{t13}「あなたに何かあったら、私も困るのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If something happened to you, it would be a problem for me as well.",
+   "status": "done",
    "speaker": "ちづる"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「はいはい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あ、行っちゃった……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Oh, she left…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ん？　{giv}じゃねぇか。どうしたんだ、ボーっとして」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Hey, it's {giv}. What are you staring into space for?",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「そんなもんつけて、デートか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All dressed up with that on. Got a date?",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ち、違うよ！　たまたまだよっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "N-No! I just happened to be wearing it!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「へぇ。革製か。いいな、俺に貸してくれよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. It's leather, too. Nice. Let me borrow it.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（京にぃ、こういうの好きだったんだ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(So Kyo-nii likes this kind of thing.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うん、いいよ。はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. Here you go.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「サンキュッ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（京にぃにあげちゃった。でも、喜んでくれたからいいよね）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I ended up giving it to Kyo-nii. But it made him happy, so that's okay.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それより京にぃ、今の人……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, Kyo-nii, that woman just now…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「あぁ、神楽のことか？　余計なおせっかい焼きにきやがったんだよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you mean Kagura? She just came to stick her nose into my business.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『警告……って言ってた』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She said something about… a warning.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ちょっと厄介ごとに巻き込まれそうでよ。ま、退屈しなくていいけどな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like I might get dragged into a bit of trouble. Eh, at least I won't be bored.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『大丈夫なの、京にぃ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Will you be okay, Kyo-nii?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ほんと心配性だな、{giv}は。大丈夫だって！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You really are a worrier, {giv}. I'll be fine!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……京にぃ、いつも「大丈夫だ」って言うけど、でも……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Kyo-nii always says \"I'll be fine,\" but…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……でも邪魔しちゃ悪いよね。よし！　パパのお使いもあるし、見なかったことにしよう！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…But I shouldn't interrupt. Okay! I've got Dad's errand to run, so I didn't see a thing!)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

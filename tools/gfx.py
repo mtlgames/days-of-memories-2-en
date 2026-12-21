@@ -97,7 +97,7 @@ def oams(data):
 
 
 def cell_pixels(cell, tiles):
-    """{(x, y): (tile, pixel in tile, bank)} of the topmost opaque sprite pixel, else any sprite's pixel there."""
+    """{(x, y): [(tile, pixel in tile, bank)]} of every sprite there, topmost first."""
     found = {}
     unit = 1 if tiles.bpp == 4 else 2
     for x, y, w, h, first, hf, vf, bank in cell:
@@ -108,9 +108,16 @@ def cell_pixels(cell, tiles):
                 if t >= len(tiles.tiles):
                     continue
                 at = sy % 8 * 8 + sx % 8
-                if tiles.tiles[t][at] or (x + px, y + py) not in found:
-                    found[x + px, y + py] = (t, at, bank if tiles.bpp == 4 else 0)
+                found.setdefault((x + px, y + py), []).insert(0, (t, at, bank if tiles.bpp == 4 else 0))
     return found
+
+
+def shown(stack, tiles, pal):
+    """RGB of a pixel seen through its sprites, None where all are transparent."""
+    for t, at, bank in stack:
+        if c := tiles.tiles[t][at]:
+            return pal[bank * 16 + c]
+    return None
 
 
 def box(cell):
@@ -134,9 +141,9 @@ def render(files, asset):
             continue
         x0, y0, x1, y1 = box(cell)
         img = Image.new("RGBA", (x1 - x0, y1 - y0))
-        for (x, y), (t, at, bank) in cell_pixels(cell, tiles).items():
-            if c := tiles.tiles[t][at]:
-                img.putpixel((x - x0, y - y0), (*pal[bank * 16 + c], 255))
+        for (x, y), stack in cell_pixels(cell, tiles).items():
+            if c := shown(stack, tiles, pal):
+                img.putpixel((x - x0, y - y0), (*c, 255))
         out[f"{name}.c{n:02d}.png"] = img
     return out
 
@@ -205,29 +212,57 @@ def put_screen(files, asset, img):
     files[asset + ".NCGR"], files[asset + ".NSCR"] = tiles.bytes(), bytes(screen)
 
 
-def put_cells(files, asset, images):
-    """images: {cell number: RGBA image}."""
+def plan(stack, want, tiles, pal, where, through=()):
+    """[(sprite pixel, colour index)] that make a pixel show `want`: lettering often is a sprite of its own over a bar,
+    so what already shows from below stays and only the sprites above it change. Tiles in `through` stay clear where
+    they are clear."""
+    out = []
+    for i, (t, at, bank) in enumerate(stack):
+        old = tiles.tiles[t][at]
+        if t in through and not old and i < len(stack) - 1:
+            out.append(((t, at, bank), 0))
+            continue
+        if shown(stack[i:], tiles, pal) == want:
+            return out + [(p, tiles.tiles[p[0]][p[1]]) for p in stack[i:]]
+        if want and shown(stack[i + 1:], tiles, pal) != want:
+            lo = bank * 16
+            try:
+                new = nearest(pal, want, lo + 1, lo + (16 if tiles.bpp == 4 else 256), where) - lo
+                return out + [((t, at, bank), new)] + [(p, tiles.tiles[p[0]][p[1]]) for p in stack[i + 1:]]
+            except ValueError:
+                if i == len(stack) - 1:
+                    raise
+        out.append(((t, at, bank), 0))
+    return out
+
+
+def put_cells(files, asset, images, through=frozenset()):
+    """images: {cell number: RGBA image}. Two cells that need different letters in a shared clear tile (a label sprite
+    that reaches over the row below) get them in the sprite under it: redone with that tile in `through`."""
     tiles, pal, cells = Tiles(files[asset + ".NCGR"]), palette(files, asset), oams(files[asset + ".NCER"])
-    writes = {}
+    writes, wants = {}, []
     for n, img in images.items():
         x0, y0, x1, y1 = box(cells[n])
         if img.size != (x1 - x0, y1 - y0):
             raise ValueError(f"{asset} cell {n}: image is {img.size}, cell {x1 - x0}x{y1 - y0}")
         img = img.convert("RGBA")
-        for (x, y), (t, at, bank) in cell_pixels(cells[n], tiles).items():
+        for (x, y), stack in cell_pixels(cells[n], tiles).items():
             *rgb, alpha = img.getpixel((x - x0, y - y0))
-            old = tiles.tiles[t][at]
-            lo = bank * 16
-            if not alpha:
-                new = 0
-            elif old and pal[lo + old] == tuple(rgb):
-                new = old
-            else:
-                new = nearest(pal, tuple(rgb), lo + 1, lo + (16 if tiles.bpp == 4 else 256), f"{asset} cell {n}") - lo
-            if writes.setdefault((t, at), (new, n))[0] != new:
-                raise ValueError(f"{asset}: cells {writes[t, at][1]} and {n} share tile {t} but differ")
-    for (t, at), (new, _) in writes.items():
+            want = tuple(rgb) if alpha else None
+            wants.append((n, stack, want))
+            for (t, at, _), new in plan(stack, want, tiles, pal, f"{asset} cell {n}", through):
+                # 0 may only mean "the bar below already shows it", so another cell's colour wins; checked below
+                writes[t, at] = writes.get((t, at)) or new
+    for (t, at), new in writes.items():
         tiles.tiles[t][at] = new
+    wrong = [(n, stack, want) for n, stack, want in wants if shown(stack, tiles, pal) != want]
+    below = {pixel[:2] for _, stack, _ in wrong for pixel in stack}
+    if tops := {s[0][0] for _, s, _ in wants if len(s) > 1 and any(p[:2] in below for p in s)} - through:
+        return put_cells(files, asset, images, through | tops)
+    if wrong:
+        for n, stack, want in wrong:
+            raise ValueError(f"{asset} cell {n}: tile {stack[0][0]} pixel {stack[0][1]} should show {want}, but a cell "
+                             f"that shares it makes it {shown(stack, tiles, pal)}")
     files[asset + ".NCGR"] = tiles.bytes()
 
 

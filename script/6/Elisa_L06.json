@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（うーん……腹が減ったな……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Hmm… I'm hungry…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガサッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Rustle*",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L06:0x01AD",
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "（ん？　なんだ？　誰か……いた？　気のせいか……）{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "(Hm? What was that? Was someone… there? Maybe I imagined it…)",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L06:0x01E2",
@@ -60,8 +60,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ、先生、どうしたんです？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Sensei, what's the matter?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -73,8 +73,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「不審な人物を見なかった？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Have you seen a suspicious person?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -86,8 +86,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ、さっき向こうの方で、なんとなーくですけど』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, just now, over that way, sort of, maybe…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『変な感じの人がいたようないなかったような……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "There might've been someone weird, or there might not've…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「どっち！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Which way!?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -125,8 +125,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『わ、わかんないですよ！　なんかいたような……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I-I don't know! I just kind of felt like someone was there…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -138,8 +138,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「わかったわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Understood.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -151,8 +151,8 @@
    "box": "choice",
    "max": 255,
    "jp": "見送る#呼び止める",
-   "en": "",
-   "status": "todo"
+   "en": "See her off#Stop her",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L06:0x0340",
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『なんか、物々しいな……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That sure looked serious…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -176,8 +176,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『先生！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -189,8 +189,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「なんです？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -202,8 +202,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ひとりで行くんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Are you going alone?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -215,8 +215,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「ええ、そうよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I am.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -228,8 +228,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『どうするんですか、危ない人だったら……俺も行きますよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What'll you do if it's someone dangerous? I'm coming with you.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -241,8 +241,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「心配には及ばないわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "There is no need for concern.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -254,8 +254,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いいですって、万が一の時は盾にくらいはなれますから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine. If worst comes to worst, I can at least be your shield.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「馬鹿を言うんじゃありません！　患者を盾にできますか！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Do not be absurd! How could I use a patient as a shield!?",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『言葉の綾ですよ。俺、入院患者の中で一番元気ですよ、たぶん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's just a figure of speech. I'm probably the healthiest patient in this whole hospital.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「気遣いはありがたいけれど、心配はいらないわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I appreciate the thought, but there is no need to worry.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -306,8 +306,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「不審者といっても、心当たりのある人物なの。危害を加えるような人間ではないわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Suspicious or not, I have an idea who it is. It is not a person who would do anyone harm.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -319,8 +319,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『知人が不審者なんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Your acquaintance is a prowler?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「言いたいことの最初と最後をつなげるとそうなるわね、じゃあ行くわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you join the beginning of what I said to the end, I suppose that is what you get. Now, I must go.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（知人が不審者……大変だな、天才外科医って）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Her acquaintance is a prowler… Being a genius surgeon sounds rough.)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

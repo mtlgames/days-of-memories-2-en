@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "♪ピンポーン{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Ding-dong*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_M02:0x016B",
@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はーい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Coming!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガチャ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Click*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_M02:0x0186",
@@ -47,8 +47,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「よう、{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, {giv}.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -60,8 +60,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『京にぃ！　どうしたの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kyo-nii! What's up?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -73,8 +73,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ちょっと頼みがあってな。いきなりで悪いんだけど、弁当作ってくれねぇか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Got a little favor to ask. I know it's sudden, but could you make me a boxed lunch?",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -86,8 +86,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へ？　なんで？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Why?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「これから大学に行くんだけどよ、真吾の奴が修行に行っちまったから、パンを買ってくる奴がいねぇんだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm off to the university, but Shingo went away to train, so there's nobody to go buy my bread.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『これから？　もう夕方だよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're going now? It's already evening.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -125,8 +125,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「特別講義ってやつだよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's what they call a special lecture.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -138,8 +138,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『京にぃが特別講義！？　あやしぃ～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You, at a special lecture, Kyo-nii!? That's fishy~",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -151,8 +151,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（勉強嫌いの京にぃがやる気になってる……でもこれから稽古に行かなきゃいけないし……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Kyo-nii hates studying, and now he's all motivated… But I have to get to practice…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -164,8 +164,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（でもあの京にぃが勉強を……うーん、どうしよう！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(But then, this is Kyo-nii we're talking about, actually studying… Hmm, what do I do!?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -177,8 +177,8 @@
    "box": "choice",
    "max": 255,
    "jp": "いいよ、作ってあげる#ごめん、急いでるんだ",
-   "en": "",
-   "status": "todo"
+   "en": "Sure, I'll make you one#Sorry, I'm in a hurry",
+   "status": "done"
   },
   {
    "id": "4/Kyo_M02:0x03C5",
@@ -189,8 +189,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いいよ、作ってあげる』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, I'll make you one.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -202,8 +202,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「さすが{giv}、愛してるぜ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's my {giv}! I love you!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -215,8 +215,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、あああ……あいしてる！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "L-L-L-Love me!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -228,8 +228,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「何真っ赤になってんだよ。ほら、早く作ってくれよ、焼き魚もな！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you turning bright red for? C'mon, hurry up and make it. And put in some grilled fish!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -241,8 +241,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『う、うん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -254,8 +254,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（もぉ、軽々しく言うんだから……ひとりであわててバカみたいじゃん、わたし）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Geez, he says it so lightly… And here I am getting flustered all by myself like an idiot.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ところで、特別講義って何の講義なの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, what's this special lecture about?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ん、あー……バイクツーリングの講義だ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Uhh… It's a lecture on motorcycle touring.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えぇ！　それってただのサークル活動じゃない！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What!? That's just a club activity!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -306,8 +306,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「ま、まぁそうとも言うかな？　どっちでもいいだろ、そんなの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, I guess you could call it that. Who cares which it is?",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -319,8 +319,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『む～……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph~…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ごめん、今から稽古に行かないといけなくて、急いでるんだ。また今度作ってあげるから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, I've got to get to practice, so I'm in a hurry. I'll make you one another time.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「そうかよ、もういい、今日は大学には行かねぇ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh yeah? Fine, forget it. I'm not going to the university today!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バタン！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Slam!*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_M02:0x0670",
@@ -370,8 +370,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（怒らせちゃった……もぉ、わたしのせいじゃないのに～！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I made him mad… Geez, it's not even my fault~!)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

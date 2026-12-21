@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ちょっと{giv}、大変！　リボンをつけたワニが公園に現れたらしいわよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, big news! They say an alligator wearing a ribbon showed up in the park!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『リボンをつけたワニぃ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "An alligator wearing a ribbon!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「とにかく、見に行くわよ！　ホラ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, let's go see it! Come on!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ぐいっ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Tug*",
+   "status": "done"
   },
   {
    "id": "4/Terry_M01:0x021C",
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ワニはどこに……わくわく』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Where's that alligator…? I can't wait!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「先生、連れてきたよ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei, I brought her~!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「おう、サンキュー、カオリ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, thanks, Kaori!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え？　まさかカオリ、テリー先生に頼まれて？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Kaori, don't tell me Terry-sensei put you up to this!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「そーゆーこと」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's riiight.",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『だまされた！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You tricked me!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「で、マネージャーの件は考えてくれたかな？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "So, have you thought about that manager job?",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -152,8 +152,8 @@
    "box": "choice",
    "max": 255,
    "jp": "引き受ける#断る",
-   "en": "",
-   "status": "todo"
+   "en": "Accept#Refuse",
+   "status": "done"
   },
   {
    "id": "4/Terry_M01:0x0336",
@@ -164,8 +164,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……わかりました。そこまで言うならやりますよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…All right. If you want me that badly, I'll do it.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「よしっ、それでこそ女よ、{giv}！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! Now that's a real woman, {giv}!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「サンキュー！　助かったぜ。よろしく頼むよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you! You're a lifesaver. I'm counting on you!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「試合も近いから練習は基本的に毎日だ。ふたりも、できるだけ来てくれよな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We've got a game coming up, so there's practice pretty much every day. Try to come as often as you can, you two!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え？　毎日ですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Every day?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（えらいこと引き受けちゃったな、う～ん）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Hmm, I think I've gotten myself into something big…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『悪いんですけど、いろいろ忙しいので、無理です……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, but I'm busy with a lot of things, so I can't…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「エー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "WHAT!?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「試合も近いってのに、人がいなくて困ってるんだ。毎日じゃなくてもいいから、頼むよ……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We've got a game coming up and nobody to help out. It doesn't have to be every day, so please…",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『う～ん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ちょっと{giv}。先生が困ってるっていうのに薄情ね！　そんな子だとは思わなかったわ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, {giv}! Sensei's in trouble and you're being so heartless! I didn't think you were that kind of girl!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うっ、そんな風に言われると』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Urk. When you put it like that…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「お願いだ！　助けてくれ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm begging you! Help me out!",
+   "status": "done",
    "speaker": "テリー"
   },
   {
@@ -333,8 +333,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……。もう、わかりました。やりますよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "… Oh, all right, already. I'll do it!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -346,8 +346,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「やったね、先生！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We did it, Sensei!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -359,8 +359,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「ＯＫ！　助かるよ。よろしくな、{giv}、カオリ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "OK! That's a big help. Glad to have you, {giv}, Kaori!",
+   "status": "done",
    "speaker": "テリー"
   }
  ]

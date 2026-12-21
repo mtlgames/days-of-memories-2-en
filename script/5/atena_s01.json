@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガヤガヤガヤ。{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Chatter chatter chatter*",
+   "status": "done"
   },
   {
    "id": "5/atena_s01:0x0110",
@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うわ、なんだかすごい人だかりができてるな。なんだろう？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, that's quite a crowd over there. Wonder what's going on?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "？？？{r}「すまないが、どいてくれないか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me, could you let me through?",
+   "status": "done",
    "speaker": "？？？"
   },
   {
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sure.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "？？？{r}「ありがとう。ファンクラブ会員としては、見逃せないイベントなんだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks. As a fan club member, I can't afford to miss this event.",
+   "status": "done",
    "speaker": "？？？"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ファンクラブ？？？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Fan club???",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "choice",
    "max": 255,
    "jp": "気になる#気にならない",
-   "en": "",
-   "status": "todo"
+   "en": "I'm curious#Not interested",
+   "status": "done"
   },
   {
    "id": "5/atena_s01:0x0210",
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『気になるな……。ちょっと、覗いていこう』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now I'm curious… Guess I'll go take a quick look.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ファン{r}「アテナちゃーん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Athena-chaaan!",
+   "status": "done",
    "speaker": "ファン"
   },
   {
@@ -125,8 +125,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ファン{r}「可愛い～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She's so cuuute!",
+   "status": "done",
    "speaker": "ファン"
   },
   {
@@ -138,8 +138,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あ、麻宮さんだ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Oh, it's Asamiya-san.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -151,8 +151,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「はーい押さないで押さないで～！　もう、その線から前に来ちゃダメだってば！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okaaay, no pushing, no pushing! Hey, I said nobody comes past that line!",
+   "status": "done",
    "speaker": "アイ"
   },
   {
@@ -164,8 +164,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（すごい人気だ。さすがアイドル）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(She's hugely popular. That's an idol for you.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「みなさーん、今日はお集まり頂き、ありがとうございます！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, everyone! Thank you so much for coming out today!",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「今日は一日署長として、精一杯がんばります！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm police chief for a day, and I'm going to give it everything I've got!",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ファン{r}「おおー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ooooh!",
+   "status": "done",
    "speaker": "ファン"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「みなさん、交通ルールを守って、安全運転でお願いしますね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, please obey the traffic rules and drive safely, okay?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ファン{r}「おおおー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ooooooh!",
+   "status": "done",
    "speaker": "ファン"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「お年寄りや子供に優しく。地域の安全のためにも、ご協力を！　アテナからのお願いです♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Be kind to children and the elderly, and help us keep our community safe! That's a request from Athena♪",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ファン{r}「うおおおー！！　アテナちゃーんっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Woooooah!! Athena-chaaan!",
+   "status": "done",
    "speaker": "ファン"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『す、すごい熱気だ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Th-The energy here is unreal.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『今忙しいし、いいか。行こう』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm busy right now, so never mind. Let's get going.",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

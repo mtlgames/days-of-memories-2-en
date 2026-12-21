@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、あれは……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is that…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「極限流です！　押忍、極限流です！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kyokugen karate! Osu, Kyokugen karate!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範、どうしたんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Master Ryo, what are you doing?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「ああ、{fam}。道場のチラシを配っているんだが、なかなかうまくいかなくて……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, {fam}. I'm handing out flyers for the dojo, but it's not going very well…",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うわぁ、道場の経営も大変なんですね。師範自ら、こんなことをするなんて……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, running a dojo sure is tough. The master himself has to do this kind of thing…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうだ、わたしもお手伝いします』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I know, I'll help you out.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「それは助かる！　ありがとう！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That'd be a big help! Thank you!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -101,8 +101,8 @@
    "box": "choice",
    "max": 255,
    "jp": "別々に配る#いっしょに配る",
-   "en": "",
-   "status": "todo"
+   "en": "Split up to hand them out#Hand them out together",
+   "status": "done"
   },
   {
    "id": "4/Ryo_L02:0x02FF",
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『手分けして配りましょう。わたし、道の向こう側で配りますね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Let's split up. I'll take the other side of the street.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「よろしくな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm counting on you.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（さあ、がんばるぞ！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Okay, let's do this!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「{giv}、何してるの？　バイト？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}, what are you doing? A part-time job?",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、カオリ～。そうだ、カオリにも、はい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Kaori! I know, here, you take one too.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ナニ？　空手入門者募集？　入門体験？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What's this? Karate students wanted? Trial lessons?",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「そんなドロくさいことできるわけないでしょ、女の私が」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I can't do something that grubby. I'm a girl, you know.",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『でも、ダイエットになるって女の人もいるよ。師範代も女性だし』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But some women say it's good for losing weight. One of the instructors is a woman, too.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ふ～ん、そうなんだ。ちょっと考えてみようかな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, is that right? Maybe I'll give it some thought.",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「そのチラシ何枚かちょうだい。クラスの子にも渡してあげるよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Give me a few of those flyers. I'll hand them out to the girls in our class.",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わ～、ありがと、カオリ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yay, thanks, Kaori!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ふふ、すぐになくなっちゃった！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee, they were all gone in no time!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「{fam}、ご苦労だったな。あれ、残りのチラシは？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good work, {fam}. Huh? Where are the rest of the flyers?",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『全部配り終わりましたよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I handed them all out!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「全部だって！　すごいじゃないか！　これで、門下生も急増だな！　ハハハ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All of them!? That's amazing! We'll be swamped with new disciples now! Hahaha!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（そんなにうまくいくとは思わないけど……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I don't think it'll go quite that well…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、がんばりますね！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll do my best, then!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「ああ、よろしく」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Great, I'm counting on you.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『無料体験やってます。よろしくお願いしま～す！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're offering free trial lessons. Please come give us a try!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「空手道場です、よろしくお願いしま～す！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're a karate dojo! Please come and join us!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}男{r}{t13}「空手だって？　汗くさいなぁ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karate? Yuck, sounds sweaty.",
+   "status": "done",
    "speaker": "男"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「何あの汚い道着、イヤ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Look at that filthy gi. Ewww!",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うっ……リョウ師範になんてことを』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh… How can they say that about Master Ryo…?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -412,8 +412,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「まあ、こんなものだろう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's about how it usually goes.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -425,8 +425,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ぜんぜん役に立てなかった……くやしいな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I wasn't any help at all… That's so frustrating.)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

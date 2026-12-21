@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「注射の時間だよ！　ほら、さっさと腕を出した出した～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Time for your shot! C'mon, hurry up and get that arm out~",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『楽しそうだな、アリス……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're really enjoying this, aren't you, Alice…?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「アレ？　この注射器、おかしいな。つまってるのか？　エイ、エイッ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Something's up with this syringe. Is it clogged? Hah! Hah!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おいおい、大丈夫か？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey now, are you sure that's safe?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ボフンッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Poof*",
+   "status": "done"
   },
   {
    "id": "6/Malin_M02:0x027F",
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「キャー！　針の先から花が！　なにコレ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Eeek! A flower popped out of the needle! What is this~?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『こ、この仕掛けはまさか……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This kind of trick could only be…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「まりんちゃんのステキサプライズでした～☆　アハハ、楽しかった？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It was a lovely surprise from Malin-chan~☆ Ahaha, did you have fun?",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おまえというやつは～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why, youuu…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「コラー！　医療器具で遊んじゃダメでしょーっっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! No playing around with medical equipment!!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -139,8 +139,8 @@
    "box": "choice",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}を叱る#ごまかす",
-   "en": "",
-   "status": "todo"
+   "en": "Scold {t14}{t12}Malin{t13}#Smooth things over",
+   "status": "done"
   },
   {
    "id": "6/Malin_M02:0x03A3",
@@ -151,8 +151,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いい加減にしろよ、まりん！　おまえのイタズラは命にかかわるぞ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Cut it out, Malin! Your pranks are gonna get somebody killed!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -164,8 +164,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「許しませーん！　メスでギッタギタにするよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I won't forgive you! I'll slice you to ribbons with a scalpel!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「そうは、いかないよん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not gonna happen~",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "するッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Slip*",
+   "status": "done"
   },
   {
    "id": "6/Malin_M02:0x0456",
@@ -202,8 +202,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ゴローンッ☆{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Tumble*☆",
+   "status": "done"
   },
   {
    "id": "6/Malin_M02:0x0465",
@@ -214,8 +214,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「きゃああ！　こんなところに、バナナの皮が……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Eeeek! What's a banana peel doing here…?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -227,8 +227,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「アハハ～。まりんちゃんに歯向かおうなんて、100年早いよ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha~ You're a hundred years too early to take on Malin-chan~",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -240,8 +240,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『アリス、ちがうんだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alice, you've got it wrong.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -253,8 +253,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『こいつは、つらい病院生活を少しでも楽しいものにしようと……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "She only wanted to make my rough hospital life a little more fun…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -266,8 +266,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『こいつなりの親切なんだ。勘弁してやってくれ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's her own way of being kind. Please, let her off the hook.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -279,8 +279,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「……ム～、しかたないわね。でも、こんなことはもうしちゃダメよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Hmmm, I guess I've got no choice. But you can't ever do this again, okay?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -292,8 +292,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はっ！　よく言い聞かせておきます！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, ma'am! I'll give her a good talking-to!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -305,8 +305,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「……なんでキミが謝るのさ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Why are you the one apologizing?",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -318,8 +318,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『どうせ、おまえは謝らないだろ。一応、俺の見舞い客だしな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're never gonna do it, are you? And you are here to visit me, after all.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -331,8 +331,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「……損な性格だね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You sure got stuck with a rotten deal of a personality.",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -344,8 +344,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おまえのせいだろ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And whose fault is that?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -357,8 +357,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「アハハ！　まりんちゃんがかわいいからって。キミは苦労がたえないなぁ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha! That's what you get when Malin-chan's this cute. You've got it so rough~",
+   "status": "done",
    "speaker": "まりん"
   }
  ]

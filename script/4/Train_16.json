@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「おはよう{giv}。いつまで寝てるの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good morning, {giv}. How long are you going to sleep?",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『う～ん、ママかぁ。いいの、夏休みなんだから！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm, Mom…? It's fine, I'm on summer vacation!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「いつまでたっても子どもねぇ。最近はやっとキレイになったと思ってたのに」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You'll always be a child, won't you? And here I was thinking you'd finally gotten prettier lately.",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『き、きれいぃ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "P-Prettier?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「ママ、わかるわよ。{giv}は好きな人ができたんでしょう？　ママにも紹介してね？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mom can tell, you know. There's someone you like, isn't there, {giv}? You'll introduce him to me, won't you?",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えっ、ええ～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Whaaat!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「何よ、ママに紹介できない人なの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What? Is he someone you can't introduce to your mom?",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -101,8 +101,8 @@
    "box": "choice",
    "max": 255,
    "jp": "紹介はできる#とても紹介できない",
-   "en": "",
-   "status": "todo"
+   "en": "I could introduce him#I could never introduce him",
+   "status": "done"
   },
   {
    "id": "4/Train_16:0x0322",
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『紹介はできるけど、でも、まだそんなんじゃ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I could introduce him, but it's not like that yet…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「まぁ。まだ片想いなのね。ママも若い頃を思い出すわ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my. So your love's still one-sided. It takes me back to when I was young!",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（もぉ、勝手に盛り上がってるんだから！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Geez, she's getting all excited on her own!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……って、わたし、誰をママに紹介するつもりなんだろ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Wait, who exactly am I planning to introduce to Mom?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなのできないよ！　ぜったいダメ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I can't do that! No way!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}母{r}{t13}「まぁ、つめたいわね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "My, how cold of you.",
+   "status": "done",
    "speaker": "母"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（紹介なんかしたら、ママ卒倒しちゃうよ！　ムリムリ！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(If I introduced him, Mom would faint! No way, no way!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（……って、わたしってば誰のこと言ってるんだろ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Wait, who am I even talking about?)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

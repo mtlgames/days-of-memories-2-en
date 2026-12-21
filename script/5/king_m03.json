@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『珍しいですね、キングさん。こんなところで何してるんですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't often see you here, King-san. What are you doing in a place like this?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ちょっと、ね。たまにはゆっくり考えごとをしたい時もあるさ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just… you know. Even I want to take my time and think now and then.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『しかし、似合わないっすね～』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Man, it doesn't suit you at all, though.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「何が？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What doesn't?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『キングさんと神社。なんかこう、ミスマッチというか、それがまた絵になるというか……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You and a shrine, King-san. It's kind of a mismatch, but then again, that's what makes it so picturesque…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「……バカ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Idiot.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カメラマン魂を揺さぶるっていうか。あ、１枚撮らせてもらってもいいですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It really stirs my photographer's soul. Oh, can I take a shot?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「あのなあ。人が悩んでいるときに、{giv}くんは……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now listen. Here I am with something on my mind, and you, {giv}-kun…",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『悩みって？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Something on your mind?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「あ、ああ。別に何でもないんだ。気にしなくていいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, uh… It's nothing, really. Don't worry about it.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -153,8 +153,8 @@
    "box": "choice",
    "max": 255,
    "jp": "悩みを聞く#とりあえず元気づける",
-   "en": "",
-   "status": "todo"
+   "en": "Ask what's troubling King#Try to cheer King up first",
+   "status": "done"
   },
   {
    "id": "5/king_m03:0x0393",
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いつも話を聞いてもらってばかりだから、たまには俺が聞き役になりますよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're always listening to me, so let me do the listening for once.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ああ、本当に大したことじゃないんだ。ただちょっと苦手な客がいてね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It really isn't a big deal. There's just a customer I have a hard time with.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へー。キングさんにも嫌なお客さんとかいるんですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. So even you have customers you don't like, King-san?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「嫌っていうわけじゃないんだけど、どうも不潔な相手と話すのが苦手なんだよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's not that I don't like them. I just have a hard time talking to anyone unclean.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『でも、お店でそんなお客さん見たことないですけど』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But I've never seen a customer like that at your place.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「……実は、ね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…The truth is…",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はい？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「店に入ってきた段階で我慢できなくなって、こっそり追い出しちゃってるんだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I can't stand it the moment they walk in, so I quietly throw them out.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あははは。でもキングさんのお店なんだから、お客さんを選んだっていいじゃないですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha. But it's your bar, King-san. Why shouldn't you pick your customers?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「そうかな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You think so?",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうですよ。そういうキングさんのお店の雰囲気が気に入って、お客さんも集まってくるんだから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I do. People come because they like the atmosphere of your place just as it is, King-san.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「そういってくれると、ちょっとホッとするよ。ありがとう、{giv}くん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hearing that is a bit of a relief. Thank you, {giv}-kun.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『元気出して下さい、キングさん！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Cheer up, King-san!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「{giv}くん……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}-kun…",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『キングさんにそんな顔されたら、なんだかお店に行きづらくなっちゃうじゃないですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If you make a face like that, King-san, it'll be hard for me to drop by your place.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『やっぱりキングさんは、堂々としててもらわないとね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It just isn't you unless you're standing tall, King-san.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「ああ、そうだな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, you're right.",
+   "status": "done",
    "speaker": "キング"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうですよ。秀紀だって不安になっちゃうし、お客さんだって心配しちゃいますよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I sure am. Even Hideki would start to fret, and your customers would worry, too.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キング{r}「わかった、わかった」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, all right.",
+   "status": "done",
    "speaker": "キング"
   }
  ]

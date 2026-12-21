@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「{fam}{giv}さーん、お食事でーす」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv} {fam}-saaan, time to eat!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ、ありがと、置いといて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, th-thanks. Just leave it there.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「今日は、このワタシが直接食べさせてあげるというオプション付きでーす！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Today's meal comes with a special option: I'll feed it to you personally!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『んぁ？　なに言ってんだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What are you talking about?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「はい、アァ～ンして、アァ～ン」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, open wide! Say \"aaah\"!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『本気で言ってたのかよ！　いいよ、自分で食うから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You were serious!? It's fine, I can feed myself.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ノンノノン、アァ～ンは？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, no. Where's my \"aaah\"?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「アァ～ンしないならお昼ご飯は抜きになるよ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No \"aaah,\" no lunch!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『なんでだよ！　ていうかさ、女の子がアァ～ンを連呼するなよな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why not!? And a girl shouldn't go around saying \"aaah\" over and over.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ハイハイ、いいから早く、アァ～ン」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, just hurry up and say \"aaah\"!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -140,8 +140,8 @@
    "box": "choice",
    "max": 255,
    "jp": "あぁ～ん……#いいって！",
-   "en": "",
-   "status": "todo"
+   "en": "\"Aaah\"…#I said no thanks!",
+   "status": "done"
   },
   {
    "id": "6/Alice_L02:0x035F",
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ、あぁ～ん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "A-Aaah…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "パクッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Chomp*",
+   "status": "done"
   },
   {
    "id": "6/Alice_L02:0x0380",
@@ -177,8 +177,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「はいよくできましたぁ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good boy! You did great!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ヤッターホメラレターって……ダメだ……情けない』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yay, I got praised… Oh, man… I'm pathetic.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「はい、どんどん行くよ！　アァ～ン！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, let's keep going! Say \"aaah\"!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あぁ～ん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aaah…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "（あぁ……俺のアイデンティティーが崩壊していく……）{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "(Ahh… My whole identity is crumbling…)",
+   "status": "done"
   },
   {
    "id": "6/Alice_L02:0x045F",
@@ -241,8 +241,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いいって、自分で食えるから！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm good, I can feed myself!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ん……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mmph…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "グイグイッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Shove shove*",
+   "status": "done"
   },
   {
    "id": "6/Alice_L02:0x04BB",
@@ -292,8 +292,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いててて！　あちっ！　熱いって！　無理に食べさすなって！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow, ow! Hot! That's hot! Don't force it on me!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -305,8 +305,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『わかった！　わかったから！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay! Okay, I give up!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -318,8 +318,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ワタシね、一度こうと決めたら絶対に貫くの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Once I decide to do something, I always see it through!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -331,8 +331,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『うん、とてもいいことだと思う。俺も見習わないと』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, that's a really good thing. I should learn from you.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -344,8 +344,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「そうだね、キミも見習わないとね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right! You should learn from me.",
+   "status": "done",
    "speaker": "アリス"
   }
  ]

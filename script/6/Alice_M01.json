@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「よっしゃ！　採血いくぞぉ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right! Let's draw some bloood!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おいおい、大丈夫かよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, are you sure about this?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「黙って！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Quiet!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『お、怒ってんの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "A-Are you mad?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「怒ってない、緊張してるの」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not mad, I'm nervous.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あ、あれ？　お前、手がプルプルしてないか？　ちょ、冗談だよな？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh? Aren't your hands shaking? W-Wait, you're kidding, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「大丈夫よ、私も立ち会うから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. I'll be right here watching.",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ヴァネッサさん……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Vanessa-san…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「アリス、慎重にね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Careful now, Alice.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「イエッサー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "プスッ！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Jab!*",
+   "status": "done"
   },
   {
    "id": "6/Alice_M01:0x032E",
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いってぇ～！！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Owwwww!!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「やっちゃった、ゴメン……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I blew it. Sorry…",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「慎重にって言ったのに、困った子ね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And after I told you to be careful. What am I going to do with you?",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ゴメン、{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, {giv}.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -204,8 +204,8 @@
    "box": "choice",
    "max": 255,
    "jp": "許す#ヴァネッサに頼む",
-   "en": "",
-   "status": "todo"
+   "en": "Forgive her#Ask Vanessa to do it",
+   "status": "done"
   },
   {
    "id": "6/Alice_M01:0x03D6",
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ま、まぁ、また次頑張ろうぜ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well, just do your best next time, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「また注射させてくれるの！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You'll let me stick you again!?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「また注射させてあげるの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're going to let her stick you again?",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……ヴァネッサさんまでビックリしてるよ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Even Vanessa-san's shocked.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『まぁ、この病院の入院患者の中でも、たぶん俺はダントツで健康だと思うからさ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'm probably the healthiest patient in this whole hospital by a mile.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「アリス、{fam}くんの屍を越えていきなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alice, step over {fam}-kun's dead body and keep moving forward.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いやいやいや！　死なない程度で！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, whoa, whoa! Just stop short of killing me!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「サンキュー！　次は頑張るから！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you! I'll do my best next time!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いいけど、次はヴァネッサさんでお願いするよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's okay, but next time, I'd like Vanessa-san to do it, please.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -333,8 +333,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「そうね、私がやる方がよさそうね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're right. It'd probably be better if I did it.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -346,8 +346,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「はい……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay…",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -359,8 +359,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『わ、悪いな、アリス。俺も小指の骨折で入院して死にたくはない……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sorry, Alice. I don't wanna get hospitalized for a broken pinkie and end up dead…",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

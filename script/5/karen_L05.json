@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わっ！？　カレン？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!? Karen?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「しーっ、黙って！　このまま歩いて」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Shh, quiet! Just keep walking.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『って――』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（腕組んできていきなりなんだ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(What's going on? Why'd she suddenly grab my arm?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「今、ちょっと取材中なの。で、相手に気づかれたくないから、カップルの振りしてよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm in the middle of covering a story. I don't want them to notice me, so pretend we're a couple.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……？　一体どんな取材？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh…? What kind of story is this?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「それは秘密。――ほら、笑顔笑顔」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's a secret. …Come on, smile, smile.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ああ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "O-Okay.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あくまで振りだからね、振り」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're only pretending, got it? Pretending.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいはい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -153,8 +153,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「あら、{giv}くん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, {giv}-kun!",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -166,8 +166,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『舞さん！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mai-san!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -179,8 +179,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「なぁに、デート？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What's this, a date?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -192,8 +192,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いやこれは……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, this is…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -205,8 +205,8 @@
    "box": "choice",
    "max": 255,
    "jp": "違うんです#そうなんです",
-   "en": "",
-   "status": "todo"
+   "en": "It's not what it looks like#That's right",
+   "status": "done"
   },
   {
    "id": "5/karen_L05:0x03A7",
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ち、違いますって』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's not what it looks like.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「そうなの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't it?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうですよ。彼女はただの幼なじみで――』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It really isn't. She's just a childhood friend, and…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}くぅん？　ちょおっと、あっちでお話しましょうかぁ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, {giv}-kuuun? How about you and I have a liiittle chat over there?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうなんです、どうしてもデートしたいって、言われちゃって』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. She told me she just had to go on a date with me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「あらそうなんだ。お盛んね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, is that so? You're quite the ladies' man, aren't you?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「誰がどうしても、ですって」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Who told you she \"just had to\"?",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『は・は・は……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ha… ha… ha…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「私はまだ仕事中だから、うらやましいわ。それじゃね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm still on the clock, so I envy you. Bye now~",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "See you!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「むぅ～……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Grrr…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「あっ！　ヤダ、見失っちゃったじゃないっ！　{giv}のバカ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Oh no, I lost them! {giv}, you idiot!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？　俺のせい？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat!? How is that my fault?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「当然でしょっ、もう役立たず！！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Of course it is! Ugh, you're useless!!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -412,8 +412,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……なんなんだよ、一体』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*… What was that all about?",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

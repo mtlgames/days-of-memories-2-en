@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ふぁあ。早く寝よ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Yawn*… Better get to bed…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あれ、アルバさんまだ起きてるの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, Alba-san, you're still up?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ああ、さっき、お父さんから家族のアルバムを見せてもらってね。{giv}は小さい頃から可愛いかったんだな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Your father was just showing me your family album. You've been a cute girl ever since you were little, {giv}.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『きゃー！！　そんなの、見ないでくださいよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Eeeek!! Don't look at that!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「どうしてだ。こんなに幸せな光景、どこに出しても恥ずかしくないだろう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Why not? Such a happy scene is nothing to be ashamed of, wherever you might show it.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『恥ずかしいですよー。だったら、アルバさんの写真も見せてくださいよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's embarrassing! Then you have to show me your pictures too, Alba-san!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「私のは……ないんだ。３つのときに、父と母を亡くしたからね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I… don't have any. I lost my father and mother when I was three, you see.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え……。じゃあ、アルバさんの家族って』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh… So then your family, Alba-san…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「双子の弟がひとりいるだけだ。今はサウスタウンで、私に代わり町と会社を支えている」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just my younger twin brother. He's in South Town now, supporting the town and the company in my place.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -127,8 +127,8 @@
    "box": "choice",
    "max": 255,
    "jp": "弟がいるなんてうらやましい#親がいないのはさみしいね",
-   "en": "",
-   "status": "todo"
+   "en": "I envy you, having a brother#It must be lonely without parents",
+   "status": "done"
   },
   {
    "id": "4/Alba_M03:0x039F",
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『弟さん？　わたし、兄弟いないからうらやましいなぁ。ステキな弟さんなんでしょうね！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You've got a brother? I'm an only child, so I'm jealous. I bet he's wonderful!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「周りを困らせてばかりの、しょうがない弟だがな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "He's a hopeless brother who does nothing but cause trouble for everyone around him.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言って、すごく幸せそうな顔してますよ。大好きなんですね、弟さんのこと』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You say that, but you look so happy. You must love your brother a lot.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「ム……。も、もう遅い。明日も早いから寝よう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mm… I-It's late. We have an early start tomorrow, so let's get some sleep.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ふふ、アルバさん、弟さんには弱いのかな？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee. Maybe Alba-san's got a soft spot for his brother?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……両親がいないなんて、大変だったんだろうな。それで、あんなにも大人に見えるのかなぁ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…It must've been so hard without any parents. Maybe that's why he seems so grown-up?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『えー、ママもパパもいないなんて、わたしなら考えられない。さみしいね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No mama or papa? I can't even imagine that. That must be lonely.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「そうだな……。でも、さみしいなんて考えるヒマはなかった」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I suppose so… But I never had time to think about being lonely.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そっか。その年でアメリカ支社のトップだなんて、若いころから働いてた証拠だもんね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Well, you're head of the American branch at your age, so you must've been working since you were really young.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「働くのが当たり前だったからな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Working was simply a matter of course for me.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（うーん、わたしには想像もできない世界だなぁ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Hmm, that's a world I can't even picture.)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、舞さん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Mai-san.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「{giv}くん、こんにちは」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there, {giv}-kun.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『今からお昼ですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Are you off to lunch?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「ええ、天気もいいし公園でお弁当食べようかなって。よかったら一緒にどう？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. It's such a lovely day, I thought I'd eat my lunch in the park. Care to join me?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -62,8 +62,8 @@
    "box": "choice",
    "max": 255,
    "jp": "喜んで！#せっかくだけど",
-   "en": "",
-   "status": "todo"
+   "en": "I'd love to!#Thanks, but…",
+   "status": "done"
   },
   {
    "id": "5/mai_s01:0x01D2",
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『喜んで！　――あ、でも何も持ってないや』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'd love to! …Oh, but I didn't bring any food.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「少し分けてあげましょうか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Shall I share some of mine?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いいんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Are you sure?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「ええ。今日はちょうど、多めに作ってあったし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Of course. I happened to make a little extra today.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『舞さんの手作りなんですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You made it yourself, Mai-san?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「そうよ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『へぇ、意外と言うか……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. That's kind of a surprise…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「何よ意外って」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And just what's so surprising about it?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いや、いかにもできるＯＬって思ってたから、逆に家事とかしないのかと勝手に思ってて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you're the picture of a sharp office lady, so I just figured you weren't the type to do housework.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「あらごめんなさいね。私こう見えても、家事得意なのよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, sorry to disappoint you. I may not look it, but I'm quite good around the house.",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うう……せっかくのお誘いなんですが、次の現場へ急がないといけないんですよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aww… I appreciate the invitation, but I have to rush to my next shoot.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「あらお仕事？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, work?",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ええ。向こうでカレンがもうスタンバってるはずなので』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Karen should already be there, waiting on me.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「あらあら。それは早く行かないと、怒られるわね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear. You'd better hurry then, or you'll get an earful~",
+   "status": "done",
    "speaker": "舞"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そういうことなんですよ、それじゃすみません！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's about the size of it. Sorry, I've gotta run!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "舞{r}「うん、またね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mm-hm. See you later.",
+   "status": "done",
    "speaker": "舞"
   }
  ]

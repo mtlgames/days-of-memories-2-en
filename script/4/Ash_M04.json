@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「……ああ、困ったわ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Oh dear, what shall I do?",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あれ、女の人が地面を見てる。落し物かな。髪の長い人だなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? That woman's looking at the ground. Did she drop something? Her hair's so long…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あの、どうかされたんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, is something wrong?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「ええ……鏡を落としてしまったみたいなんです。とても大事なものなのに……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes… I seem to have dropped my mirror. It's so very precious to me…",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それは大変ですね。わたし、こっちの方探してみますね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, that's awful. I'll look for it over this way.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「まぁ、ありがとうございます！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, thank you so much!",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うーん、ここらへんに落としたなら、すぐに見つかりそうだけどなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, if she dropped it around here, you'd think it would be easy to find.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キョロ、キョロ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Looks around*",
+   "status": "done"
   },
   {
    "id": "4/Ash_M04:0x0335",
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "クス、クス……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Snicker, snicker*…",
+   "status": "done"
   },
   {
    "id": "4/Ash_M04:0x0346",
@@ -125,8 +125,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え？　何か声が聞こえたような……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I thought I heard something…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -138,8 +138,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「アハハ♪　迷える子羊が２匹に増え　ちゃったね～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha ♪ Now there are two little lost lambs~",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -151,8 +151,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　ヤダ、そんなとこでのぞいてたの？　趣味が悪いよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ash-kun! Geez, have you been spying from over there? That's so creepy!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -164,8 +164,8 @@
    "box": "choice",
    "max": 255,
    "jp": "アッシュ君のしわざ？#アッシュ君もさがして",
-   "en": "",
-   "status": "todo"
+   "en": "Is this your doing, Ash-kun?#You help look too, Ash-kun",
+   "status": "done"
   },
   {
    "id": "4/Ash_M04:0x041F",
@@ -176,8 +176,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……まさかコレ、アッシュ君のしわざ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Ash-kun, don't tell me this is your doing?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -189,8 +189,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「どういうコト？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever do you mean?",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -202,8 +202,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君が隠したんでしょう！　このお姉さんの鏡！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You hid it, didn't you, Ash-kun! This lady's mirror!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -215,8 +215,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「……証拠もないのに決めつけ？　ボクのこと、盗人の目で見てたワケ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…No proof, and you've already decided it was me? You were looking at me as if I were a thief?",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -228,8 +228,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ……ゴメン。そういうわけじゃなくて』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh… Sorry. I didn't mean it like that…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -241,8 +241,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「ナンテネ♪　キミ、ムカつくけどイイ勘してるネッ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just kidding ♪ You're irritating, but you do have good instincts!",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キランッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Gleam*",
+   "status": "done"
   },
   {
    "id": "4/Ash_M04:0x0574",
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ！　鏡！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! The mirror!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「まぁ、返して！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, give it back!",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「ふたりとも、またボクとた～っぷり遊んでネ♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Do play with me lots and lots again, both of you ♪",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ポイッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Toss*",
+   "status": "done"
   },
   {
    "id": "4/Ash_M04:0x05E8",
@@ -319,8 +319,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君、ヒドイ……。どうしてこんなコトするんだろう）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Ash-kun, that's so mean… Why does he do things like this?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -332,8 +332,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君もボーっとしてないで、探してよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't just stand there spacing out, Ash-kun, help us look!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -345,8 +345,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「ボクが？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Me?",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -358,8 +358,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『困ってる人がいたら、助けるのが当然でしょ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "When somebody's in trouble, it's only natural to help, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -371,8 +371,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「アハハ♪　キミのそういうまっすぐなトコは、すごくカワイイと思うヨ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha ♪ I find that straightforward side of yours very cute, you know~",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -384,8 +384,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「でも、もっと人を疑った方が身のためだね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But for your own good, you ought to be more suspicious of people.",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -397,8 +397,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、鏡！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, the mirror!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -410,8 +410,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アッシュ{r}「これは返してあげるヨ♪」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll give this one back ♪",
+   "status": "done",
    "speaker": "アッシュ"
   },
   {
@@ -423,8 +423,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}女{r}{t13}「ああっ！　……無事で良かった」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aah! …Thank goodness it's all right.",
+   "status": "done",
    "speaker": "女"
   },
   {
@@ -436,8 +436,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君の人をからかう癖、なんとかしないとダメだよ……！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Somebody's got to break Ash-kun of his habit of toying with people…!)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

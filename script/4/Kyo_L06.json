@@ -22,8 +22,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はい、もしもし』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, hello?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「あ、{giv}？　これから出かけるわよ。せっかくの日曜日だし、イイ男探しにねっ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, {giv}? We're going out. It's Sunday, so let's go find ourselves some hunks!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -48,8 +48,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え～、今日は稽古もお休みだし、一日中ゴロゴロしようと思ってたのにぃ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, there's no practice today, so I was going to laze around all day long~",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「若者が年寄りくさいこと言ってんじゃないの！　１時間したら迎えに行くから、準備しててよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't talk like an old lady at your age! I'm coming to get you in an hour, so be ready!",
+   "status": "done",
    "speaker": "カオリ"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はーい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Fiiine.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "♪ピンポーン{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Ding-dong*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L06:0x02E5",
@@ -99,8 +99,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　早いなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? That was fast.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -112,8 +112,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ガチャ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Click*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L06:0x030A",
@@ -124,8 +124,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「よう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -137,8 +137,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『京にぃ？　どうしたの？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Kyo-nii? What's up?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -150,8 +150,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「たまには遊んでやろうと思ってな。ホラ、ツーリング行くから準備しろ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Figured I'd hang out with you for once. C'mon, we're going for a ride, so get ready.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -163,8 +163,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え、え～っ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, whaaat?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -176,8 +176,8 @@
    "box": "choice",
    "max": 255,
    "jp": "今日は無理なんだ#わかった、行こう",
-   "en": "",
-   "status": "todo"
+   "en": "I can't today#Okay, let's go",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L06:0x03C2",
@@ -188,8 +188,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ごめん、京にぃ。今日はこれからカオリと遊びに行く約束なんだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, Kyo-nii. I promised to go out with Kaori today.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -201,8 +201,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「は？　そんなの今度でいいじゃねぇか」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Do that some other time.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -214,8 +214,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うん……でも、カオリが先に誘ってくれたから』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah… But Kaori asked me first.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -227,8 +227,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「そうかよ。だったらひとりで行くよ。じゃあな！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh yeah? Then I'll go by myself. See ya!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -240,8 +240,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バタン！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Slam!*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L06:0x04B1",
@@ -252,8 +252,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（もぉ、気分屋なんだから！　なんでわたしの周りって強引な人ばっかりなんだろ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Geez, he's so moody! Why is everybody around me so pushy?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -265,8 +265,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わかった、行こう、京にぃ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, let's go, Kyo-nii!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -278,8 +278,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「よーし、そうこなくっちゃな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, that's more like it.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -291,8 +291,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『その代わり、楽しいとこに連れてってよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "But in return, you have to take me somewhere fun!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -304,8 +304,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「任せとけって」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to me.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -317,8 +317,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（カオリ、ごめん！　京にぃが誘ってくれるのなんて、珍しいんだ！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I'm sorry, Kaori! It's just so rare for Kyo-nii to invite me anywhere!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -330,8 +330,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（謝りの電話しないと……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I'll have to call her and apologize…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -343,8 +343,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「{giv}はたいがいズボンだから、バイクも乗せやすいな。スカートだと面倒でよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're usually in pants, so it's easy to get you on the motorcycle, {giv}. Skirts are such a hassle.",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -356,8 +356,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あっ、このパンツはいてよかった！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Ooh, I'm so glad I wore these pants!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -369,8 +369,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「よし、それじゃしっかりつかまってろよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, hold on tight!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -382,8 +382,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うん！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -395,8 +395,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}京{r}{t13}「飛ばすぜ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm gonna floor it!",
+   "status": "done",
    "speaker": "京"
   },
   {
@@ -408,8 +408,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ブオォォォン！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Vrooooom!*",
+   "status": "done"
   },
   {
    "id": "4/Kyo_L06:0x06F0",
@@ -420,8 +420,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（京にぃの背中、大きいな……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Kyo-nii's back is so big…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -433,8 +433,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ギュッ！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Squeeze!*",
+   "status": "done"
   }
  ]
 }

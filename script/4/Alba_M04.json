@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ああ、うっかり遅くなっちゃった。早く帰らないと怒られちゃうー』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, I didn't notice how late it was. If I don't get home soon, I'm gonna get yelled at!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あれ、あそこにいるのは……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, that person over there…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……くそっ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Dammit.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、仕事帰りですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alba-san, are you on your way home from work?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……ああ、{giv}か」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Ah, it's you, {giv}.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……何かあったんですか？　なんか、いつもと違う』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Did something happen? You seem different, somehow.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「いや、なんでもないよ。ちょっと仕事で疲れただけだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, it's nothing. I'm just a little tired from work.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -101,8 +101,8 @@
    "box": "choice",
    "max": 255,
    "jp": "嫌なこともありますよね#力になれることは言って下さい",
-   "en": "",
-   "status": "todo"
+   "en": "We all have bad days, don't we?#Tell me if I can do anything to help",
+   "status": "done"
   },
   {
    "id": "4/Alba_M04:0x026E",
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……嫌なこともありますよね。毎日、慣れない日本で仕事していたら』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…We all have bad days, don't we? Especially when you're working every day in Japan, and you're not used to it.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「う、うむ。そうだな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes. Quite so.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしも学校でいろんなことあります。でも、すぐ忘れることですよね！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "All kinds of stuff happens to me at school, too. But you forget it all in no time, right?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……そうだな。さぁ、暗いし早く帰ろう」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…You're right. Now, it's dark, so let's hurry home.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、多忙で疲れてるんだろうなぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alba-san must be so busy that he's worn out.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……何があったのか知らないですけど、わたしで力になれることなら言ってくださいね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I don't know what happened, but if there's anything I can do to help, please tell me, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしなんか、なんの役にも立たないと思うけど……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not that I think I'd be any use to you…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「……ありがとう。その言葉だけで十分だよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Thank you. Those words alone are plenty.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「さぁ、早くおいしいごはんを食べに帰ろう。おなかがペコペコだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now, let's hurry home and have a delicious meal. I'm starving.",
+   "status": "done",
    "speaker": "アルバ"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ポンッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Pat*",
+   "status": "done"
   },
   {
    "id": "4/Alba_M04:0x04A5",
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ！　子どもみたいに頭たたかないでくださいよ、もぅ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! Don't pat my head like I'm a kid, geez!",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

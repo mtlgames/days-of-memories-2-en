@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「{giv}さん、今日も頑張ってますね！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}-san, you're working hard again today, huh!",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いや、ちょっとサボるとすぐ体がなまってダメだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, the second I slack off a little, I get out of shape.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「そうですかぁ？　{giv}さんは、鍛えてる方だと思うけどなぁ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y'think so~? I'd say you keep yourself pretty fit, {giv}-san.",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「こんにちはーっ！{r}取材しに来ましたー！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hellooo! I'm here for an interview!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「カレンさんっ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen-san?",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カレン？　何しに来たんだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen? What are you doing here?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「言ったでしょ、取材だって」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I just told you, an interview.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「えっ、でもボク聞いてないヨ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? But nobody told me about it, y'know?",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「うん、アポ取ってないから」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Nope, 'cause I didn't make an appointment.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『アポなしかよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You just showed up!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「いやぁ、時間もないし、飛び込み取材の方がいい記事書けそうなのよ、今回は」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'm short on time, and I think I'd get a better article out of a surprise interview this time.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -153,8 +153,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「えーでも～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, but~",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -166,8 +166,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ゴメン！　お願い、協力して！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry! Please, help me out here!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -179,8 +179,8 @@
    "box": "choice",
    "max": 255,
    "jp": "カレンを怒る#キサラに頼む",
-   "en": "",
-   "status": "todo"
+   "en": "Tell Karen off#Ask Kisarah to help",
+   "status": "done"
   },
   {
    "id": "5/karen_L09:0x03DB",
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『カレン、そういうやり方は、相手に迷惑だろ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Karen, doing things that way just causes people trouble.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「えー、でも……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, but…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『でもも何もないの。俺だってお前が乱入してきて、ペース乱されてるわけだし』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No buts. You barging in is throwing me off my pace, too.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「むぅうぅぅうぅ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Mrrrrrgh…",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『お互い気分よく仕事した方が、よりいい記事が書けるんじゃないか？　ちゃんと手続きは踏もうよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Won't you write a better article if everyone's in a good mood while they work? Let's do this properly.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「わかった。今回は出直してくる」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay. I'll come back another time.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「キサラちゃんゴメンね、無理言って」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry for being so pushy, Kisarah-chan.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「あ、いいえ！　ちゃんとした取材なら、いつでも大歓迎ですよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no problem! If it's a proper interview, you're welcome anytime!",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「うん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『キサラさん、ゴメン。ちょっとだけでいいから、協力してあげてよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, Kisarah-san. Could you help her out, just for a little bit?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「さっすが{giv}！　話がわかる」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's my {giv}! You get it!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「う～ん、まぁ私はいいんですけどね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm… Well, it's fine by me, y'know.",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ありがとキサラちゃん！　じゃあ早速――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks, Kisarah-chan! Okay, let's get right to—",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "キサラ{r}「ああでも、あとでちゃんと話通しておいて下さいよ？　私だけ怒られたらイヤですもん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, but make sure you clear it with everybody afterwards, 'kay? I don't wanna be the only one who gets in trouble.",
+   "status": "done",
    "speaker": "キサラ"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「それは大丈夫、任せて！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No worries there, leave it to me!",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『やれやれ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief.",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

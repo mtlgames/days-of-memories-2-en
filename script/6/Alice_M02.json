@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「行くぞぉ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Here I gooo!",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『気合い入りすぎだって！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're way too fired up!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「がんばってね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Good luck.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ＹＥＡＨ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "YEAH!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -64,8 +64,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "プスッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Jab*",
+   "status": "done"
   },
   {
    "id": "6/Alice_M02:0x0261",
@@ -76,8 +76,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「まだよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not yet!",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -89,8 +89,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ん！　ま……まだまだぁ！　アリス、もう一発がんばれ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh! I-I'm not… done yet! Give it another shot, Alice!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -102,8 +102,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「イエッサー、ボス！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir, boss!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -115,8 +115,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「うーん……また失敗ね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm… Another miss.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -128,8 +128,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「やっぱり……ダメなのかな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe I'm just… no good at this.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -141,8 +141,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『アリス……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Alice…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -154,8 +154,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "（こ、ここは……！）{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "(Th-This is where I…!)",
+   "status": "done"
   },
   {
    "id": "6/Alice_M02:0x0360",
@@ -166,8 +166,8 @@
    "box": "choice",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}に代わってもらう#さらに励ます",
-   "en": "",
-   "status": "todo"
+   "en": "{t14}Have {t12}Vanessa{t13} take over#Cheer her on some more",
+   "status": "done"
   },
   {
    "id": "6/Alice_M02:0x038B",
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『すまん、アリス！　ここはヴァネッサさんに交代を！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, Alice! I'm calling in Vanessa-san to replace you!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「仕方ないわね、アリス。ちゃんと見てなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Guess there's no helping it, Alice. Watch closely, now.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「はい……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay…",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『あんまり、落ち込むなよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't let it get you down too much.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「うん……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah…",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『さっきよりはいい感じだった……気がする。まだあきらめるな！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That one felt better than the last… I think. Don't give up yet!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「うん……！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah…!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あら？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh?",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おぉ！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ＹＥＡＨ！　成功！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "YEAH! I did it!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「やったわね、アリス」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Nice work, Alice.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ふぅ……次は一発で成功してくれよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Phew… Next time, get it in one shot, okay?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「またやらせてくれるの！？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You'll let me do it again!?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『今度は一発で、な』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "In one shot this time, got it?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「{giv}……サンキュー。次はきっと一発だよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}… Thank you. Next time it'll be one shot, for sure!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「一発一発って……若いってこういうことよね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "One shot this, one shot that… Ah, to be young.",
+   "status": "done",
    "speaker": "ヴァネッサ"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『うぉーい、そこの大人！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, you there! The grown-up!",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

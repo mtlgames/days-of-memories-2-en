@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あ～あ、なんとなく公園に来ちゃったけど、やっぱりひとり……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Sigh… I just sort of wandered over to the park, but I'm still all alone…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あれ？　あそこに立ってるの、ロック君！？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Huh? Is that Rock-kun standing over there!?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（どうしたんだろう。なにか悩んでいる表情だけど……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(What's the matter? He looks like something's weighing on him…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（まさか、周りとうまくいかない{r}からって、よくないことを考えて{r}るんじゃ！？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Don't tell me he's thinking of doing something terrible because he doesn't get along with people!?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "choice",
    "max": 255,
    "jp": "話し掛ける#そっとしておく",
-   "en": "",
-   "status": "todo"
+   "en": "Talk to him#Leave him be",
+   "status": "done"
   },
   {
    "id": "4/Rock_L10:0x024F",
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（だったら止めなきゃ！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Then I have to stop him!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ロックくーん！！　早まったらダメだよぉー！！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Rock-kuuun!! Don't do anything raaash!!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「ん？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『悩み事は、思いつめる前に、まずは周りの人に相談しようよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "When you're troubled, talk to the people around you before you get desperate!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「何言ってるんだ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「ちょっと考え事してただけで、そんなに騒がれたらこっちが恥ずかしいよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I was just thinking. When you make that much of a fuss, I'm the one who's embarrassed.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『え？　わたしの早とちり？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I jumped to conclusions?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「オレのことはほっといてくれよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just leave me alone.",
+   "status": "done",
    "speaker": "ロック"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "プイッ{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Turns away*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L10:0x03C2",
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あっ、ロック君……恥ずかしいことしちゃったぁ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Rock-kun… Oh, I made a total fool of myself.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（って、そんなわけないよね。ロック君、そんな弱い人間じゃないもの）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(No, of course he isn't. Rock-kun's not that weak.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ロック君、抱えてることがあったら、言ってくれたらいいのに）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Rock-kun, if something's weighing on you, I wish you'd just tell me.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（少し話してくれるようになったと思ったら、最近、また避けられてるみたいだし……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I thought he'd started talking to me a little, but lately it feels like he's avoiding me again…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（本当のロック君って、どんな人なんだろう？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I wonder what the real Rock-kun is like?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ふぁさ……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Flutter…*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L10:0x0521",
@@ -267,8 +267,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（えっ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Huh?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -280,8 +280,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（青い、翼……？　天使の羽根……？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Blue… wings? Angel feathers…?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -293,8 +293,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ドキドキ……{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Ba-dump ba-dump…*",
+   "status": "done"
   },
   {
    "id": "4/Rock_L10:0x056E",
@@ -305,8 +305,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（アレ？　今の何？　幻？　錯覚？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Wait, what was that just now? A vision? My eyes playing tricks?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -318,8 +318,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（ううん、確かに見た！　ロック君の背中から青い羽根が生えているの）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(No, I definitely saw it! Blue feathers, growing from Rock-kun's back.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -331,8 +331,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（あんな天使のような羽根を持つ人が悪い人のはずがない！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Nobody with wings like an angel's could possibly be a bad person!)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -344,8 +344,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（わたしだけは何があってもずっと味方でいよう！　……うん！）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I'm going to be on his side, always, no matter what happens! …Yeah!)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

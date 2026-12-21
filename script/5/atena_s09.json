@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「こんにちは、{giv}さん」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, {giv}-san.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『こんにちは』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hello.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「{giv}さんは、この辺りにお住まいなんですか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Do you live around here, {giv}-san?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『今は、師匠のスタジオに住み込んでるんだ。桜華院スタジオ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Right now I'm living in at my master's place, Okain Studio.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「へぇ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, really?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さんは？　この辺り出身とは聞いたけど』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What about you, Asamiya-san? I heard you're from around here.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「あー……えっと」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh… Um…",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「本当は、事務所の人以外に言っちゃいけないことになってるんですけど」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Actually, I'm not supposed to tell anyone outside the agency.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ゴメン！　そっかアイドルだもんね、うかつに教えられるはずないよね。聞かなかったことにして』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sorry! Right, you're an idol. You can't just go around telling people that. Forget I asked.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「あ、いえ……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no…",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -140,8 +140,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「{giv}さんは、信用できる方だと思ってますし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I do think you're someone I can trust, {giv}-san.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -153,8 +153,8 @@
    "box": "choice",
    "max": 255,
    "jp": "それじゃ教えて#やっぱり聞かない",
-   "en": "",
-   "status": "todo"
+   "en": "Then tell me#I won't ask after all",
+   "status": "done"
   },
   {
    "id": "5/atena_s09:0x0386",
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ、教えてもらっていいかな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "In that case, would you mind telling me?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「はい。あの角を曲がって、小学校がありますよね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. You know the elementary school around that corner?",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『うん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「その先を――」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Just past that, you—",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "チャラッチャッチャ～♪{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Jingle-jangle-jing~♪*",
+   "status": "done"
   },
   {
    "id": "5/atena_s09:0x042F",
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「あ、ごめんなさい！　マネージャーから電話が」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm sorry! It's my manager calling.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ああ、どうぞ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right, go ahead.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「すみません」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「――もしもし？　はい、はい……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—Hello? Yes. Yes…",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「えー！　本当ですか？　わかりました、すぐに行きます！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What!? Really? All right, I'll be right there!",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「――すみません{giv}さん、急なお仕事が入ってしまって。すぐ行かないといけないんです」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "—I'm so sorry, {giv}-san. Some urgent work just came up, and I have to go right away.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、そうなんだ。じゃあ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, okay. Well then…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「はいっ、行ってきます！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Right, I'm off!",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -333,8 +333,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……結局教えてもらえなかったなぁ……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…So I never did get to find out…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -346,8 +346,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いや、やっぱりいいや。ここで聞くのは、知り合いだってことに甘えてるみたいで、なんかイヤだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, never mind. Asking now would feel like taking advantage of the fact that we know each other. I don't like that.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「ふふ、やっぱり{giv}さんは、信用できる人ですね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee. I knew you were someone I could trust, {giv}-san.",
+   "status": "done",
    "speaker": "アテナ"
   },
   {
@@ -385,8 +385,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうかな？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You think so?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -398,8 +398,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アテナ{r}「はいっ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I do!",
+   "status": "done",
    "speaker": "アテナ"
   }
  ]

@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（なんかもう指、絶対治ってる気がする。ギブスとったら小指動く気がする……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I feel like my finger's gotta be totally healed by now. If they took the cast off, I bet my pinky would move…)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……ん？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Hm?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（先生と院長だ……声をかけようか……）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(It's Sensei and the director… Should I say something to them?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "choice",
    "max": 255,
    "jp": "話が終わるまで待つ#今、話しかける",
-   "en": "",
-   "status": "todo"
+   "en": "Wait until they finish talking#Talk to them now",
+   "status": "done"
   },
   {
    "id": "6/Elisa_L07:0x0209",
@@ -61,8 +61,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}禍忌{t13}{r}「君に失望させられるとは思わなかったよ、では」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I did not think you would disappoint me so. Good day.",
+   "status": "done",
    "speaker": "禍忌"
   },
   {
@@ -74,8 +74,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『せんせー』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Senseiii!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「{fam}{giv}……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv} {fam}…",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『どうしたんですか？　あのおっさんになんか言われたんですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What's the matter? Did that old guy say something to you?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「おっさんではないわ、院長よ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "He is not \"that old guy.\" He is the director.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ほっとけばいいんですよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You should just ignore him.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『エリザ先生は天才外科医なんですから、堂々としていればいいんですって！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're a genius surgeon, Elisa-sensei. You should hold your head high!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「……堂々と……か」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Hold my head high… I see.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『そうそう！　医者が患者より元気なくてどうするんですか』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Exactly! What good is a doctor who's got less pep than her patients?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「明朗快活ね、あなたは。入院患者にしては、元気すぎるくらい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You are bright and cheerful indeed. Almost too lively for an inpatient.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『そりゃ、とっくに退院しててもおかしくないですもん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, yeah. It wouldn't have been weird if I'd been discharged ages ago.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「そうよね……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That is true…",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（ん……まずいこと言ったかな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Uh… Did I say something wrong?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ま、さすがに慣れましたけどね！　はは！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I've gotten used to it by now, though! Haha!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『せんせー！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Senseiii!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「あ……{fam}{giv}！？　ちょっと今……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah… {giv} {fam}!? I am in the middle of…",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}禍忌{t13}{r}「なんだ、君か。今大事な話をしているんだ、出ていきなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, it is only you. We are discussing an important matter. Leave us.",
+   "status": "done",
    "speaker": "禍忌"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『なんだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What's his deal?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「{fam}{giv}、出て行きなさい」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv} {fam}, please leave.",
+   "status": "done",
    "speaker": "エリザベート"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はーい』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Okaaay.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（ちぇっ、なんだよ）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Tch, what's with them?)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

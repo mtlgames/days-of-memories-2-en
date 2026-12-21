@@ -111,6 +111,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 河川敷 | Riverbank | | map place | Riverbed |
 | ギース・タワー / ギースタワー | Geese Tower | | | |
 | ギース商事 | Geese Trading | | Geese's company | |
+| ギース商事さん | Geese Trading | | a company takes no -san in English | |
 | 住宅街 | Residential Area | | map place; lower case in a sentence | |
 | スポーツジム | Sports Gym / gym | | map place | |
 | ペット美容室 | Pet Salon | | Shizuku's workplace | |

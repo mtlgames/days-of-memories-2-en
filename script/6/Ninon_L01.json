@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はぁ……俺、うまくやっていけるかな。入院ってはじめてなんだよな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*… I wonder if I'll get by okay in here. I've never been hospitalized before.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『かわいい子でもいれば、退屈な入院生活も華やかになるけど……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If there were a cute girl around, at least that'd brighten up this boring hospital life…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……あ、昨日のヘンな姉妹』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Oh, it's those weird sisters from yesterday.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『でもあの子、けっこうカワイイんだよな。お人形さんみたいで』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That girl's actually pretty cute, though. Like a little doll.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『同じ入院仲間だし、お友達になったら楽しいかも』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "We're both patients here. It might be fun to make friends with her.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バシーン！{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Smaaack!*",
+   "status": "done"
   },
   {
    "id": "6/Ninon_L01:0x02F1",
@@ -87,8 +87,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『イデデ！　……あっ、まりん』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeowch! …Oh, Malin.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -100,8 +100,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「鼻の下のばしてなに見てるワケ？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What're you ogling with that goofy look on your face, huh?",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -113,8 +113,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「今の顔、変質者そのものだったよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You looked like a total pervert just now.",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『誰がだ！　そんな意味で見てたわけじゃないよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Who's a pervert!? I wasn't looking at her like that!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……おじさん、けがらわしい目で見ないでくれる？　キモイし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Would you mind not looking at me with those filthy eyes, mister? It's creepy. Obviously.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『すっかりスケベおやじ扱い！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now I'm being treated like a full-blown dirty old man!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……俺の入院生活はどうなるんだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…What's gonna become of my hospital life?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "choice",
    "max": 255,
    "jp": "断固抗議する#認める",
-   "en": "",
-   "status": "todo"
+   "en": "Protest firmly#Admit it",
+   "status": "done"
   },
   {
    "id": "6/Ninon_L01:0x0458",
@@ -190,8 +190,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『違う！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -203,8 +203,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『俺はただ、変わった入院服だなぁと思っただけで、けっしてそのようなやましい気持ちは！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I was just thinking that's an unusual hospital gown, that's all! I had absolutely no indecent feelings whatsoever!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -216,8 +216,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「別に普通だし。気になるなら、あなたも着てみれば？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's perfectly normal. If you're so curious, why don't you try it on yourself?",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -229,8 +229,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「アハハ！　それサイコー。キミ、着させてもらいなよ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha! That's the best! C'mon, get her to let you wear it~",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -242,8 +242,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『なっ、なんで俺がっ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Why do I have to!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -255,8 +255,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「気になるから見てたんでしょ？　ウソじゃなきゃ着れるはずだし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You were looking because you were curious, right? If that isn't a lie, you should be able to wear it.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -268,8 +268,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「恥ずかしがらなくていいって。自分に素直になった方が楽しいよ～」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No need to be shy. It's more fun to be true to yourself, y'know~",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -281,8 +281,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……こんなとこにいる方が、病んでしまう』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…Being in here's gonna make me sick for real.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -294,8 +294,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……た、たしかに、カワイイなって思って見てましたよ。ええ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…F-Fine, yes, I was looking because I thought she was cute. Yep.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -307,8 +307,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『それがいけないことですか？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Is there something wrong with that?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -320,8 +320,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「うわ、開き直り。手に負えないって感じ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ew, now he's owning it. This guy's beyond help.",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -333,8 +333,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『それが自然だろ。やらしい気持ちじゃないよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's only natural, isn't it? I don't mean it in a dirty way.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -346,8 +346,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ただ、人形みたいだなって思っただけで……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I just thought she looked like a doll, that's all…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -372,8 +372,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（あれ？　怒ってる？　照れてるのかな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Huh? Is she mad? Or is she embarrassed?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -385,8 +385,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ニノン{t13}{r}「……そんなの、当たり前だし」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…That goes without saying. Obviously.",
+   "status": "done",
    "speaker": "ニノン"
   },
   {
@@ -398,8 +398,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}まりん{t13}{r}「うわ、ナマイキ―。あんなの顔だけで、性格サイアクだって」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, what a brat. All she's got is that face. Her personality's the pits.",
+   "status": "done",
    "speaker": "まりん"
   },
   {
@@ -411,8 +411,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（……ほんとに俺、無事に過ごせるかな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(…Am I really gonna make it through this in one piece?)",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

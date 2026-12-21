@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ゲホッ、ゲホッ！　うーん……風邪だな、これは』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "*Cough, cough*! Ugh… Yep, this is a cold.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ホントの病人になってしまった……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now I'm an actual sick person…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ハ～イ、{giv}、元気に入院してる？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hiii, {giv}! Are you having a healthy hospital stay?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『どういう状態だよ……まぁいいけど、じつはちょっと体がだるいんだよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What does that even mean…? Whatever. Truth is, I'm feeling a little run-down.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ホントに！？　なんで？　ありえなくない？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Seriously!? How come? That's impossible!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（体調不良訴えてここまで驚かれる入院患者は俺ぐらいだろうな）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(I must be the only patient who shocks people this much by saying he feels sick.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『なんでかな、ぐうたらしてたバチでも当たったかな』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Dunno. Maybe I'm being punished for lazing around.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「それだ！　じゃあ、天罰ついでに注射、行っとく……？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "That's it! Then to go with your divine punishment, how about a shot…?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -114,8 +114,8 @@
    "box": "choice",
    "max": 255,
    "jp": "頼む#断る",
-   "en": "",
-   "status": "todo"
+   "en": "Go ahead#No way",
+   "status": "done"
   },
   {
    "id": "6/Alice_L06:0x0390",
@@ -126,8 +126,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『必要とあらば頼むよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If I need one, go ahead.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -139,8 +139,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ワタシの注射、怖くないの？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're not scared of my shots?",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ちょっと下手なだけだろ？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're just a little clumsy with them, that's all.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『練習して上手くなりゃいいし、手伝いができるなら、体を貸すよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You only need practice to get better, and if I can help with that, I'll lend you my arm.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「{giv}、優しいね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You're so nice, {giv}.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『別に。ある程度尊敬してるんだよ、看護師の仕事をね』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not really. I've got a certain amount of respect for what nurses do.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「{giv}……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}…",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「お熱、計りまーす！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Time to take your temperature!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『おう、頼む……ん？　んんっ！！！！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, go ahead… Hm? Mmmph!!!!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『な……な……なに？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh… Wh… What?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ふふ、アリスの特効薬」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hee-hee. That's Alice's special medicine.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（キ……キス？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(A… A kiss?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（いやいやいや、え？　どうなってんだ？）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(No, no, no. Huh? What just happened?)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「これですぐによくなるよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "You'll be all better in no time!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「あっ！　言っとくけど、この特効薬使ったのは{giv}が初めてだからね！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Just so you know, you're the first person I've ever used that medicine on, {giv}!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「じゃ……じゃね！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "S… See ya!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -334,8 +334,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（ダメだ……本格的に熱、出てきた）{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "(Oh, man… Now I'm really coming down with a fever.)",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -347,8 +347,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『冗談でもやめてくれ、こりごりだ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't even joke about it. I've had more than enough.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -360,8 +360,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「フン！　どーせ下手くそですよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph! Yeah, yeah, so I'm terrible at it!",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -373,8 +373,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『怒るなって、それより熱っぽいんだけど……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't get mad. More importantly, I feel kinda feverish…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「知らない！　寝とけば？　じゃね」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Not my problem! Why don't you go to sleep? See ya.",
+   "status": "done",
    "speaker": "アリス"
   },
   {
@@ -399,8 +399,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『え……マジで？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh…? Seriously?",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]

@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「{fam}、『武道天覧会』は知っているな？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{fam}, you know about the Imperial Martial Arts Tournament, right?",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -23,8 +23,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はい、毎年この街で行われる格闘技の大会ですよね。去年、わたしも道場の応援に行きました』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it's the martial arts tournament held in this city every year. I went to cheer for the dojo last year.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -36,8 +36,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「うむ。今年もその開催日が迫ってきた」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Right. And this year's is coming up soon.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -49,8 +49,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「俺は今年も、ユリと組んでペアの部に出るつもりだ。道場の宣伝も兼ねてな」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm planning to team up with Yuri for the pairs division again this year. It'll be good publicity for the dojo, too.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -62,8 +62,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範とユリ師範なら、きっと今年も優勝ですよ！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "If it's you and Master Yuri, Master Ryo, I'm sure you'll win again this year!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -75,8 +75,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「うん、そうありたいところだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, that's what I'm hoping for.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -88,8 +88,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「で、{fam}だが……」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Now, about you, {fam}…",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -101,8 +101,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はい？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -114,8 +114,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「入門してから３年、そろそろ腕を試してみてはどうだろうか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "It's been three years since you joined. Isn't it about time you put your skills to the test?",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -127,8 +127,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ええっ、わたしですか！？』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What, me!?",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -140,8 +140,8 @@
    "box": "choice",
    "max": 255,
    "jp": "まだムリです#出ます！",
-   "en": "",
-   "status": "todo"
+   "en": "I'm not ready yet#I'll enter!",
+   "status": "done"
   },
   {
    "id": "4/Ryo_L09:0x0354",
@@ -152,8 +152,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしなんてまだムリですよ』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm nowhere near ready for that.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -165,8 +165,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「いや、そんなことはない。{fam}は十分強くなっているぞ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "No, that's not true. You've become plenty strong, {fam}.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -178,8 +178,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「それに大きな試合に出ることで、新たに見えてくるものもある。大丈夫、{fam}の実力は俺が保証するよ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "And a big match will show you things you've never seen before. Don't worry, I'll vouch for your ability, {fam}.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -191,8 +191,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……わかりました。リョウ師範がそこまで言ってくれるなら、わたしも出ます』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "…I understand. If you're willing to go that far for me, Master Ryo, then I'll enter too.",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -204,8 +204,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「ありがとう！　そう言ってくれると思ってたよ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you! I knew you'd say that!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -217,8 +217,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたし、リョウ師範の期待に応えるよう、がんばります！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll do my best to live up to your expectations, Master Ryo!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -230,8 +230,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたし、出ます！　出させてください！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll enter! Please let me enter!",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -243,8 +243,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「よく言った、{fam}！　それでこそ、我が極限流の同志だ！　その意気で優勝を目指せ！」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Well said, {fam}! That's our Kyokugen comrade! With that spirit, go for the championship!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -256,8 +256,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『いや、いきなり優勝は……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Um, the championship's a bit much for my first time…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -269,8 +269,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「何を言っている。出るからには優勝を目指す！　これが武道を志す者の気迫ってものだ」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about? If you enter, you aim to win! That's the spirit of someone on the path of martial arts!",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -282,8 +282,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「大丈夫、{fam}の実力は俺が保証する」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. I'll vouch for your ability, {fam}.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -295,8 +295,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！　がんばります！　リョウ師範に、早く追いつきたいから……』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, Master! I'll do my best! I want to catch up to you soon, Master Ryo…",
+   "status": "done",
    "speaker": "{giv}"
   },
   {
@@ -308,8 +308,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「ん？　何か言ったか？」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Did you say something?",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -321,8 +321,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『な、なんでもありません！』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing at all!",
+   "status": "done",
    "speaker": "{giv}"
   }
  ]
