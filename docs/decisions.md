@@ -15,3 +15,4 @@ D1-D3 and D5-D7 come from the owner's harness prompt (pre-set answers for every 
 | D5 | 2026-12-21 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-21 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints. |
 | D7 | 2026-12-21 | Existing saves / review agent | user saves; review agent | No saves provided: build the debug tool. Review agent `antigravity:gemini-4-neon-high` (harness setting). |
+| D8 | 2026-12-21 | Font and name length | digraph tiles, fixed half-width, VWF | Not asked, best default: the first game's MIT VWF font with engine word wrap; player names are up to 7 ASCII letters (the 8-byte save fields). |

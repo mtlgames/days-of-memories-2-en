@@ -1,0 +1,26 @@
+# Width gate: one row per box a string is drawn in, measured in the marker/ruler builds. Read by tools/fit.py and
+# the skill's boxes.py. Limits are the px= lines= bytes= words of the note. x = pixels from the screen's left edge.
+# group	wrap	line_max	shot	note
+dialogue	px	0	work/qa/shots/boxes/dialogue.png	px=212 lines=3; engine wraps at spaces (hook_char), text x=10, page icon at x=224
+choice	px	0	work/qa/shots/boxes/choice.png	px=228; one line per # option, text x=15, row ends at x=244; start prompt uses it too
+speaker	px	0	work/qa/shots/boxes/speaker.png	px=102; name plate, 17 digits show
+ending_row	px	0	work/qa/shots/boxes/ending_row.png	px=190 bytes=31; text x=47; fixed 32-byte field
+sound_row	px	0	work/qa/shots/boxes/sound_row.png	px=196 bytes=31; text x=40; fixed 32-byte field
+hint_bar	px	0	work/qa/shots/boxes/hint_bar.png	px=218; text x=12, back button at x=232
+hint_verb	px	0	work/qa/shots/boxes/hint_verb.png	px=100; "Load"/"Save", hint_tail follows the pen
+hint_tail	px	0	work/qa/shots/boxes/hint_tail.png	px=218; limit is hint_verb + hint_tail together
+map_prompt	px	0	work/qa/shots/boxes/map_prompt.png	px=188; centred on x=128, page icon at x=224
+name_noun	px	0	work/qa/shots/boxes/name_noun.png	px=59; redrawn alone when the field changes (engine clears x=48..107)
+name_tail	px	0	work/qa/shots/boxes/name_tail.png	px=177; limit is name_noun + name_tail together, both nouns must end where the tail starts
+name_line2	px	0	work/qa/shots/boxes/name_line2.png	px=177; text x=48, frame at x=225
+mc_name	px	0	work/qa/shots/boxes/mc_name.png	px=56 bytes=7; default names, 7 letters
+slot_label	px	0	work/qa/shots/boxes/slot_label.png	px=94; route name + suffix, x=44 up to the date at x=139
+slot_story	px	0	work/qa/shots/boxes/slot_story.png	px=90; x=152 to 242
+slot_time	px	0	work/qa/shots/boxes/slot_time.png	px=16; month ends at x=168, "/" + day follow it, hour + ":00" run x=214 to 242 (28 px for both)
+slot_broken	px	0	work/qa/shots/boxes/slot_broken.png	px=222; same row as the slot names, x=20 to 242
+profile	px	0	work/qa/shots/boxes/profile.png	px=110 lines=8; text x=144, screen edge at 256
+credit	px	0	work/qa/shots/boxes/credit.png	px=108 lines=10; wraps mid-word past 108
+thanks	px	0	work/qa/shots/boxes/thanks.png	px=182; text x=74
+notice	px	0	work/qa/shots/boxes/notice.png	px=176; centred white box x=38..219
+save_error	px	0	work/qa/shots/boxes/save_error.png	px=250; each line centred on a black screen
+reset_word	px	0	work/qa/shots/boxes/reset_word.png	px=36; word inside the subbg_03 confirm dialog art, x=96 to 132

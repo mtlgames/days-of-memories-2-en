@@ -1,6 +1,7 @@
 """Build build/dom2_en.nds from the checked dump.
 
-Phase 3: byte-identical unpack -> repack identity build via ndspy and tools/ndsrom.py.
+build_english(): engine patches (tools/engine.py), font (tools/font_en.py) and text (tools/insert.py, script/).
+build_bytes(): the unedited unpack -> repack, kept as the identity test.
 """
 import argparse
 import hashlib
@@ -13,6 +14,9 @@ import ndspy.rom
 ROOT = Path(__file__).resolve().parent
 sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import engine  # noqa: E402
+import font_en  # noqa: E402
+import insert  # noqa: E402
 import ndsrom  # noqa: E402
 
 ROM = ROOT / "rom" / "Days of Memories 2 (Japan).nds"
@@ -70,16 +74,55 @@ def build_bytes(orig: bytes, *, unpack_dir: Path | None = None, repack_all: bool
     return ndsrom.save(rom, orig)
 
 
+def build_english(orig: bytes, *, marker: bool = False, overrides: dict[str, str] | None = None) -> bytes:
+    """Engine patches + VWF font + every `en` in script/ (or marker text in every string)."""
+    rom = ndspy.rom.NintendoDSRom(orig)
+    glyphs = font_en.load()
+    table = insert.en_table(glyphs)
+    arm9_entries = insert.load(insert.SCRIPT / "arm9.json")
+    if marker:
+        names = insert.marker_names(arm9_entries)
+        insert.markers(arm9_entries, names)
+    overrides = dict(overrides or {})
+    for e in arm9_entries:
+        e["en"] = overrides.pop(e["id"], e["en"])
+    names = insert.speakers(arm9_entries)
+
+    font_path = "com/1212.bin"
+    rom.setFileByName(font_path, font_en.patch_font(bytes(rom.getFileByName(font_path)), glyphs))
+    for path in sorted(insert.SCRIPT.glob("[456]/*.json")):
+        entries = insert.load(path)
+        if marker:
+            insert.markers(entries, names)
+        for e in entries:
+            e["en"] = overrides.pop(e["id"], e["en"])
+        text = insert.sbd_text(entries, names, table)
+        if text:
+            rel = f"{path.parent.name}/scr/{path.stem}.sbd"
+            rom.setFileByName(rel, insert.rebuild_sbd(bytes(rom.getFileByName(rel)), text))
+    if overrides:
+        raise ValueError(f"--text ids not found: {sorted(overrides)}")
+
+    arm9 = bytearray(rom.arm9)
+    blob, syms = engine.hook_blob(font_en.widths(glyphs), insert.default_names(arm9_entries, table))
+    engine.patch_code(arm9, syms)
+    blob += insert.patch_arm9_text(arm9, arm9_entries, table, engine.BLOCK + len(blob))
+    rom.arm9 = engine.add_block(arm9, blob)
+    return ndsrom.save(rom, orig)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--out", type=Path, default=OUT, help="output .nds path")
-    ap.add_argument("--unpack-dir", type=Path, default=None, help="unpack/repack through this directory")
+    ap.add_argument("--out", type=Path, default=None, help="output .nds path")
+    ap.add_argument("--marker", action="store_true", help="marker text in every string -> build/dom2_marker.nds")
+    ap.add_argument("--text", action="append", default=[], metavar="ID=TEXT", help="override one string (QA builds)")
     args = ap.parse_args()
+    args.out = args.out or (OUT.with_name("dom2_marker.nds") if args.marker else OUT)
 
     t0 = time.monotonic()
     check_rom.check()
     orig = ROM.read_bytes()
-    built = build_bytes(orig, unpack_dir=args.unpack_dir, repack_all=True)
+    built = build_english(orig, marker=args.marker, overrides=dict(t.split("=", 1) for t in args.text))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes(built)
     sha1 = hashlib.sha1(built).hexdigest()

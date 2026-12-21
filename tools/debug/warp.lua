@@ -59,7 +59,6 @@ local ST_MAP      = 0x09
 local ST_MAP_IN   = 0x0B
 local ST_SCRIPT   = 0x0E
 local ST_EXTRA    = 0x10
-local ST_ALBUM    = 0x12
 local ST_ENDINGS  = 0x14
 local ST_SOUND    = 0x16
 
@@ -109,7 +108,7 @@ local SCENES = {
   s4_title       = { kind = "fsm",  scen = 0, state = ST_TITLE,   unlock = true, seed_slot = 1 },
   s4_name        = { kind = "fsm",  scen = 0, state = ST_NAME,    unlock = true },
   s4_extra       = { kind = "fsm",  scen = 0, state = ST_EXTRA,   unlock = true },
-  s4_album       = { kind = "fsm",  scen = 0, state = ST_ALBUM,   unlock = true },
+  s4_album       = { kind = "fsm",  scen = 0, state = ST_EXTRA,   unlock = true, album_tap = true },
   s4_endings     = { kind = "fsm",  scen = 0, state = ST_ENDINGS, unlock = true },
   s4_sound       = { kind = "fsm",  scen = 0, state = ST_SOUND,   unlock = true },
   s4_dialogue    = { kind = "play", scen = 0 },
@@ -127,7 +126,7 @@ local SCENES = {
   s5_title       = { kind = "fsm",  scen = 1, state = ST_TITLE,   unlock = true, seed_slot = 1 },
   s5_name        = { kind = "fsm",  scen = 1, state = ST_NAME,    unlock = true },
   s5_extra       = { kind = "fsm",  scen = 1, state = ST_EXTRA,   unlock = true },
-  s5_album       = { kind = "fsm",  scen = 1, state = ST_ALBUM,   unlock = true },
+  s5_album       = { kind = "fsm",  scen = 1, state = ST_EXTRA,   unlock = true, album_tap = true },
   s5_endings     = { kind = "fsm",  scen = 1, state = ST_ENDINGS, unlock = true },
   s5_sound       = { kind = "fsm",  scen = 1, state = ST_SOUND,   unlock = true },
   s5_dialogue    = { kind = "play", scen = 1 },
@@ -139,10 +138,11 @@ local SCENES = {
   s6_title       = { kind = "fsm",  scen = 2, state = ST_TITLE,   unlock = true, seed_slot = 1 },
   s6_name        = { kind = "fsm",  scen = 2, state = ST_NAME,    unlock = true },
   s6_extra       = { kind = "fsm",  scen = 2, state = ST_EXTRA,   unlock = true },
-  s6_album       = { kind = "fsm",  scen = 2, state = ST_ALBUM,   unlock = true },
+  s6_album       = { kind = "fsm",  scen = 2, state = ST_EXTRA,   unlock = true, album_tap = true },
   s6_endings     = { kind = "fsm",  scen = 2, state = ST_ENDINGS, unlock = true },
   s6_sound       = { kind = "fsm",  scen = 2, state = ST_SOUND,   unlock = true },
   s6_dialogue    = { kind = "play", scen = 2 },
+  s6_choice      = { kind = "play", scen = 2, sbd = "Luise_L06", to_choice = true },
   s6_map         = { kind = "play", scen = 2, overlay = "map" },
   s6_config      = { kind = "play", scen = 2, overlay = "config" },
   s6_ending_play = { kind = "fsm",  scen = 2, state = ST_ENDINGS, unlock = true, endings_tap = 1 },
@@ -165,6 +165,10 @@ local map_done = false
 local sbd_done = false
 local strview_done = false
 local last_ok = nil
+local choice_f = nil
+
+-- Choice box opened (0x02024A44): stop mashing A
+L.on_exec(0x02024A44, function() choice_f = choice_f or frame_now end)
 
 -- Track launcher idle loop (fires every frame in launcher)
 L.on_exec(PC_LAUNCHER_LP, function()
@@ -246,18 +250,19 @@ L.on_before(function()
       if frame_now % 70 >= 10 and frame_now % 70 < 18 then
         touch = { x = 35, y = 180, touch = true }
       end
-    elseif st == ST_SCRIPT then
+    elseif st == ST_SCRIPT and not NO_KEYS then
       if not dlg_f then dlg_f = frame_now end
       local dt = frame_now - dlg_f
       if cfg.overlay == "log" then
-        if dt >= 60 and dt < 68 then pad.X = true end
+        -- the game ignores X/START until the line is printed: ~150 frames for three full English lines
+        if dt >= 170 and dt < 178 then pad.X = true end
       elseif cfg.overlay == "config" then
-        if dt >= 60 and dt < 68 then pad.start = true end
+        if dt >= 170 and dt < 178 then pad.start = true end
       elseif cfg.overlay == "save" then
-        if dt >= 60 and dt < 68 then pad.start = true end
-        if dt >= 130 and dt < 138 then touch = { x = 128, y = 42, touch = true } end
-      elseif cfg.mash_a then
-        if dt >= 80 and dt < 88 then pad.A = true end
+        if dt >= 170 and dt < 178 then pad.start = true end
+        if dt >= 240 and dt < 248 then touch = { x = 128, y = 42, touch = true } end
+      elseif cfg.mash_a or cfg.to_choice then
+        if dt >= 80 and (dt - 80) % 24 < 8 and not choice_f and (cfg.to_choice or dt < 88) then pad.A = true end
       end
     end
   elseif cfg.kind == "fsm" and applied_fsm then
@@ -267,6 +272,13 @@ L.on_before(function()
       local dt = frame_now - load_f
       if (dt >= 50 and dt < 58) or (dt >= 100 and dt < 108) then
         touch = { x = 128, y = 121, touch = true }
+      end
+    elseif cfg.album_tap and st == 0x11 then
+      -- The album only shows its profile text when it is opened from the Extra menu
+      if not end_f then end_f = frame_now end
+      local dt = frame_now - end_f
+      if (dt >= 45 and dt < 53) or (dt >= 105 and dt < 113) then
+        touch = { x = 180, y = 28, touch = true }
       end
     elseif cfg.endings_tap and st == 0x15 then
       if not end_f then end_f = frame_now end

@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `font/en_font.txt` | Drawn for the first Days of Memories patch (`../days-of-memories-en`, `tools/font_en.py`) | MIT (same as repo) | yes | All English text (written over the half-width glyphs of `/com/1212.bin`) | Cut to 8x12 cells |

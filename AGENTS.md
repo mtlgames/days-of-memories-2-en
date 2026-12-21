@@ -5,6 +5,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py`        -> build/dom2_en.nds (checks the dump against `rom.sha1` first)
+- Marker:   `python -X utf8 build.py --marker` -> build/dom2_marker.nds (`<id>` text in every string)
+- Fit:      `python -X utf8 tools/fit.py`    (pixel width of every English string against `docs/boxes.tsv`; `--text "..."` shows one line wrapped)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/dom2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1500 --sheet` (phase 2 adds it; scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
