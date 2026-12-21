@@ -36,7 +36,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さんもちゃんと書いてきたのですか？　短冊」{eol}{n}",
-   "en": "Did you write one as well, {giv}-san? A wish for the Star Festival?",
+   "en": "Did you write one as well, {giv}-san? A wish for Tanabata?",
    "status": "done",
    "speaker": "あやめ"
   },
@@ -49,7 +49,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『いや、今日が七夕だってことも忘れてたんで』{eol}{n}",
-   "en": "No, I forgot that today was even the Star Festival.",
+   "en": "No, I forgot that today was even Tanabata.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -192,7 +192,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『……キッパリですね。あやめさんには煩悩ってもんがないんですか』{eol}{n}",
-   "en": "…That was quick. Don't you have any worldly desires, Ayame-san?",
+   "en": "…Well, that was blunt. Don't you have any worldly desires, Ayame-san?",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -205,7 +205,7 @@
    "box": "choice",
    "max": 255,
    "jp": "本当はあるんでしょ#さすがシスター",
-   "en": "You really do, don't you?#That's a sister for you",
+   "en": "You really do, don't you?#That's a nun for you",
    "status": "done"
   },
   {
@@ -321,7 +321,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『俺とはぜんぜん違うなぁ。さすがシスターですね』{eol}{n}",
-   "en": "You're nothing at all like me. That's a sister for you.",
+   "en": "You're nothing at all like me. That's a nun for you.",
    "status": "done",
    "speaker": "{giv}"
   },

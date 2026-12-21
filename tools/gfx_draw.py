@@ -195,12 +195,13 @@ def hud():
         name = f"4__sys__obj_01.c{12 + i}"
         jp = load(name)
         colours = {c[:3] for _, c in jp.getcolors(1 << 16) if c[3]}
-        letter(clear(jp), f"({day})", (0, 0, *jp.size), font=NARROW, size=12, radius=1.2, colours=colours,
+        # 20 px: the hour's tens digit starts right after
+        letter(clear(jp), day, (0, 0, 20, jp.height), font=NARROW, size=12, radius=1.2, colours=colours,
                gradient=["f8c0d0", "f890a8"] if i == 0 else ["70e8f8", "38a8e0"], outline="700020" if i == 0 else "000850")
         save(jp, name)
-    # one text sprite over two bars: same place in the sprite, 120 px apart
-    relabel("4__sys__obj_01.c24", "And then...", (30, 118), 25, size=12, gradient=["70e8f8", "38a8e0"], dy=-1)
-    save(same_letters("4__sys__obj_01.c24", load("4__sys__obj_01.c25"), (30, 118), 25, 120, 0), "4__sys__obj_01.c25")
+    # one 56 px text sprite over two bars: same place in the sprite, 120 px apart
+    relabel("4__sys__obj_01.c24", "And then...", (48, 104), 25, size=11, gradient=["70e8f8", "38a8e0"], dy=-1)
+    save(same_letters("4__sys__obj_01.c24", load("4__sys__obj_01.c25"), (48, 104), 25, 120, 0), "4__sys__obj_01.c25")
     for n in (0, 1):
         relabel(f"4__sys__obj_02.c{n:02d}", "Log", (18, 61), 17, size=11)
         relabel(f"4__sys__obj_02.c{n + 2:02d}", "Config", (21, 61), 61, size=11)
@@ -312,8 +313,9 @@ def tags():
             img = load(f"{s}__sys__obj_03.c{i:02d}")
             colours = {c[:3] for _, c in img.getcolors(1 << 16) if c[3]}
             clear(img)
-            letter(img, name, (0, 0, *img.size), font=NARROW, size=16, fill="f8f8f8", outline="b80030", radius=2,
-                   colours=colours)
+            # the game puts the picture's corner on the date bar: same left edge and rows as the Japanese
+            letter(img, name, (min(5, max(0, img.width - 60)), 1, img.width, 20), font=NARROW, size=16, fill="f8f8f8",
+                   outline="b80030", radius=2, colours=colours, align="left")
             save(img, f"{s}__sys__obj_03.c{i:02d}")
         for i in range(24 if s != "6" else 21):
             img = load(f"6__sys__obj_04.c{22 + i % 3}")

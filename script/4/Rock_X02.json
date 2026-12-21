@@ -115,7 +115,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "タッ{eol}{n}",
-   "en": "*Dash*",
+   "en": "*Tap*",
    "status": "done"
   },
   {
@@ -127,7 +127,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「ちょぉっと、{giv}……！」{eol}{n}",
-   "en": "Ohhh, {giv}…!",
+   "en": "Hold it riiight there, {giv}…!",
    "status": "done",
    "speaker": "？"
   },
@@ -386,8 +386,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{r}{t13}「{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}.",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -683,7 +683,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『まだみんないるし、帰ってないと思うんだけど……』{eol}{n}",
-   "en": "Everybody's still around, so I don't think Rock-kun's gone home yet…",
+   "en": "Everybody's still around, so I don't think he's gone home yet…",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -735,7 +735,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（うっ。やっぱりちょっと気になるな。どうなるのか、見に行こう……）{eol}{n}",
-   "en": "(Ugh. It does bug me a little, though. I'll go and see how it turns out…)",
+   "en": "(Ugh. I am a little curious, though. I'll go and see how it turns out…)",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -787,7 +787,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}男{r}{t13}「へぇ、俺を覚えていてくれたとは光栄だねぇ」{eol}{n}",
-   "en": "Heh, I'm honored you remember me.",
+   "en": "Heh, I'm honored ya still remember me.",
    "status": "done",
    "speaker": "男"
   },
@@ -800,7 +800,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}男{r}{t13}「だが、自分の父親を呼び捨てにしちゃいけねぇな、ロック・ハワード」{eol}{n}",
-   "en": "But you shouldn't go calling your own father by his bare name, Rock Howard.",
+   "en": "But you shouldn't go calling your own father just 'Geese' like that, Rock Howard.",
    "status": "done",
    "speaker": "男"
   },
@@ -865,7 +865,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「アンタたちか……」{eol}{n}",
-   "en": "Oh, it's you two…",
+   "en": "You two…",
    "status": "done",
    "speaker": "ロック"
   },
@@ -1072,7 +1072,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "ロック{r}「……あいつは、オレの父親の右腕だと言われていた、ビリーって男だ。でも、オレにはどうでもいい」{eol}{n}",
-   "en": "…His name's Billy. They called him my father's right-hand man. But I couldn't care less.",
+   "en": "…That guy's Billy. They called him my father's right-hand man. But I couldn't care less.",
    "status": "done",
    "speaker": "ロック"
   },
@@ -1085,7 +1085,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「ロック君のお父さんって、社長だっていう？」{eol}{n}",
-   "en": "Your dad… You mean the one who's a company president, Rock-kun?",
+   "en": "Your dad… He's a company president, right, Rock-kun?",
    "status": "done",
    "speaker": "カオリ"
   },

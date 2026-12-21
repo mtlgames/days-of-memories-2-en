@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}.",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -127,7 +127,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『それに合わせて、幹が螺旋状に絡まって、天高く伸びた木が揺れて……』{eol}{n}",
-   "en": "And in time with it, that tall, tall tree sways, with its trunks all twisted in a spiral…",
+   "en": "And in time with it, that towering tree sways, its trunks all twisted in a spiral…",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -256,7 +256,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『別になにか変なことが起こってるわけじゃないし、あれじゃないか？』{eol}{n}",
-   "en": "But it's not like anything bad is happening. You know what I think it is?",
+   "en": "But it's not like anything weird is happening. You know what I think it is?",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -528,7 +528,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「いいから」{eol}{n}",
-   "en": "Never you mind.",
+   "en": "Never mind that.",
    "status": "done",
    "speaker": "アリス"
   },

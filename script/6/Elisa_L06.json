@@ -47,8 +47,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「{fam}{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv} {fam}.",
+   "status": "done",
    "speaker": "？"
   },
   {
@@ -99,7 +99,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『変な感じの人がいたようないなかったような……』{eol}{n}",
-   "en": "There might've been someone weird, or there might not've…",
+   "en": "There might've been someone weird, or maybe not…",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -112,7 +112,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「どっち！」{eol}{n}",
-   "en": "Which way!?",
+   "en": "Which is it!?",
    "status": "done",
    "speaker": "エリザベート"
   },
@@ -306,7 +306,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「不審者といっても、心当たりのある人物なの。危害を加えるような人間ではないわ」{eol}{n}",
-   "en": "Suspicious or not, I have an idea who it is. It is not a person who would do anyone harm.",
+   "en": "Suspicious or not, I have an idea who it is. They are not the sort to do anyone harm.",
    "status": "done",
    "speaker": "エリザベート"
   },

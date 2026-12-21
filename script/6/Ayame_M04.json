@@ -138,7 +138,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}？{t13}{r}「そんな……{giv}さん？」{eol}{n}",
-   "en": "It cannot be… {giv}-san?",
+   "en": "Oh, no… {giv}-san?",
    "status": "done",
    "speaker": "？"
   },
@@ -255,7 +255,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『にしても、地下があったんですか。気づかなかったな～』{eol}{n}",
-   "en": "Still, I never noticed there was a basement.",
+   "en": "Still, there's a basement? I never even noticed~",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -307,7 +307,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はぁ……』{eol}{n}",
-   "en": "Okay…",
+   "en": "Right…",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -346,7 +346,7 @@
    "box": "choice",
    "max": 255,
    "jp": "地下室のことを訊く#おとなしく寝る",
-   "en": "Ask about the basement#Go quietly to sleep",
+   "en": "Ask about the basement#Be good and go to sleep",
    "status": "done"
   },
   {
@@ -514,7 +514,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（はぁ。とんでもない目にあったな）{eol}{n}",
-   "en": "(*Sigh*. What an awful time I had.)",
+   "en": "(*Sigh*. What a mess that was.)",
    "status": "done",
    "speaker": "{giv}"
   }

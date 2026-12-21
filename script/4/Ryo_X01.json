@@ -88,7 +88,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「ユリも、武道家として恥ずかしいと反省していた。しかし、起こってしまったことは仕方がない」{eol}{n}",
-   "en": "Yuri's kicking herself too. She said it's shameful for a martial artist. But what's done is done.",
+   "en": "Yuri feels terrible about it too. She said it's shameful for a martial artist. But what's done is done.",
    "status": "done",
    "speaker": "リョウ"
   },
@@ -179,7 +179,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「{giv}は未熟者なんかじゃないぞ。自信を持っていい」{eol}{n}",
-   "en": "You're no novice, {giv}. You can be confident in yourself.",
+   "en": "You're no novice, {giv}. You should have more confidence in yourself.",
    "status": "done",
    "speaker": "リョウ"
   },
@@ -386,7 +386,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『はい、お願いします！』{eol}{n}",
-   "en": "Yes, please, Master!",
+   "en": "Yes, Master! I'm ready!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -451,8 +451,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}『{fam}』{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{fam}.",
+   "status": "done",
    "speaker": "リョウ"
   },
   {
@@ -516,7 +516,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範……。すいませんでした、わたし、生意気なこと言って』{eol}{n}",
-   "en": "Master Ryo… I'm sorry. That was cheeky of me.",
+   "en": "Master Ryo… I'm sorry. I spoke out of turn.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -593,7 +593,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範の、ハッ！　足を引っ張らないように、ハッ！　基礎をしっかり、ハッ！』{eol}{n}",
-   "en": "I won't… hah! …drag Master Ryo down… hah! …so I'll get the basics… hah! …down pat… hah!",
+   "en": "I won't drag… hah! …Master Ryo down… hah! …so, solid basics… hah!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -632,7 +632,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「{fam}は本当にまじめだな。俺もいい刺激になるよ」{eol}{n}",
-   "en": "You're really dedicated, {fam}. It's a good inspiration for me, too.",
+   "en": "You're really dedicated, {fam}. It motivates me, too.",
    "status": "done",
    "speaker": "リョウ"
   },
@@ -723,7 +723,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「その前に、いままでの成果を見せてもらう簡単なテストをするから、そのつもりでいてくれ」{eol}{n}",
-   "en": "Before that, there'll be a simple test to show me the results of your training so far, so be prepared.",
+   "en": "Before that, I'll give you a simple test to see how your training's paid off so far, so be prepared.",
    "status": "done",
    "speaker": "リョウ"
   },
@@ -762,7 +762,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「明日に向けて今日の稽古はここまでにしよう。今夜はゆっくり体を休めてくれ」{eol}{n}",
-   "en": "Let's end today's training here, with tomorrow in mind. Give your body a good rest tonight.",
+   "en": "Let's end today's training here so you're ready for tomorrow. Give your body a good rest tonight.",
    "status": "done",
    "speaker": "リョウ"
   },
@@ -931,7 +931,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "リョウ{r}「うっ。と、とにかくそれを着て試合をがんばるんだ。きっと、全力を発揮できるはずだぞ！」{eol}{n}",
-   "en": "Ugh. A-Anyway, wear that and do your best in the matches. I'm sure you'll be able to give it your all!",
+   "en": "Urk. A-Anyway, wear that and do your best in the matches. I'm sure you'll be able to give it your all!",
    "status": "done",
    "speaker": "リョウ"
   },

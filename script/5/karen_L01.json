@@ -10,8 +10,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -283,7 +283,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「そうです！　海岸の平和も私が守るのです！」{eol}{n}",
-   "en": "Yes, sir! I'm protecting the peace of the beach, too!",
+   "en": "That's right! I'm protecting the peace of the beach, too!",
    "status": "done",
    "speaker": "アイ"
   },
@@ -386,7 +386,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「むぅ～……」{eol}{n}",
-   "en": "Grrr…",
+   "en": "Mrrgh…",
    "status": "done",
    "speaker": "カレン"
   },
@@ -464,7 +464,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「はい！　いいなぁ～、私も本当は、お仕事じゃなくて、プライベートで来たかったです」{eol}{n}",
-   "en": "Yes, it does! You're so lucky~ I kinda wish I'd come here for fun instead of work, too.",
+   "en": "Yes, it does! You're so lucky~ I really wish I'd come here for fun instead of work, too.",
    "status": "done",
    "speaker": "アイ"
   },
@@ -503,7 +503,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「はいっ！」{eol}{n}",
-   "en": "Yes, sir!",
+   "en": "Will do!",
    "status": "done",
    "speaker": "アイ"
   },
@@ -529,7 +529,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『あ、ちょ、腕――』{eol}{n}",
-   "en": "Ah, hey, my arm…",
+   "en": "Ah, hey, my arm—",
    "status": "done",
    "speaker": "{giv}"
   },

@@ -165,7 +165,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}つぐみ{t13}{r}「母親？　……覚えてないのだ」{eol}{n}",
-   "en": "Mother? …Tsugumi does not remember.",
+   "en": "Mother? …Tsugumi does not remember, indeed.",
    "status": "done",
    "speaker": "つぐみ"
   },
@@ -204,7 +204,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『家庭的な感じするし、さぞかし料理もうまいんだろうなぁ』{eol}{n}",
-   "en": "She seems like the homey type. I bet she's a really good cook, too.",
+   "en": "She seems like the domestic type. I bet she's a really good cook, too.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -308,7 +308,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}あやめ{t13}{r}「また病室を抜け出て……。{giv}さん、すみません。ほら、戻りますよ」{eol}{n}",
-   "en": "You slipped out of your room again… I'm sorry, {giv}-san. Come, we are going back.",
+   "en": "You slipped out of your room again… I am sorry, {giv}-san. Come, we are going back.",
    "status": "done",
    "speaker": "あやめ"
   },
@@ -334,7 +334,7 @@
    "box": "choice",
    "max": 255,
    "jp": "病室に戻る#引き止める",
-   "en": "Go back to your room#Stop her",
+   "en": "Go back to my room#Stop her",
    "status": "done"
   },
   {
@@ -411,7 +411,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ちょっと待ってください。あの……』{eol}{n}",
-   "en": "Wait a second, please. Um…",
+   "en": "Please wait a second. Um…",
    "status": "done",
    "speaker": "{giv}"
   },

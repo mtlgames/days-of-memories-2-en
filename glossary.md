@@ -121,6 +121,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | プラネタリウム | Planetarium | | | |
 | 礼拝堂 | Chapel | | | |
 | バイオスフィア | Biosphere | | hospital greenhouse | |
+| 朝永 | Tomonaga | | Kaori's surname | |
 | 地下室 | Basement | | | |
 | 手術室 | Operating Room | | | |
 | 霊安室 | morgue | | | |
@@ -154,4 +155,6 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - 師範 alone -> Master; 押忍 -> Osu!
 - {giv} and {fam} may become "you" / "your" where English wants a pronoun; never invent one the Japanese line doesn't have.
 - Phone ring `*Brrring*`; door chime ♪カランコロンカラ～ン `*Ding-a-ling*`; school bell キーンコーンカーンコーン `*Ding-dong-dang-dong*`; doorbell ピンポーン `*Ding-dong*`; プイッ `*Turns away*`; camera カシャッ/パシャッ `*Snap*`; タッ `*Tap*`; タッタッタッ `*Tap tap tap*`; ダッ `*Dash*`; バキッ `*Crack*`; ドサッ `*Thud*`; ガチャ `*Click*`; ガーン `*Shock!*`.
+- シスター (Ayame): "nun"; "Sister" only when someone addresses her (she has a twin sister).
+- A speaker plate that is wrong in the Japanese (5/karen_X03:0x0510, 5/kasumi_X03:0x08DF, 5/mai_X05:0x2984, 5/mai_L01:0x05DF, 5/atena_X03:0x0E6B, 6/OP_02:0x387E) stays as in the original.
 - トホホ -> `Boo-hoo...`; 眠り姫 -> Sleeping Beauty; 王子様 -> prince.

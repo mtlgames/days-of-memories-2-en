@@ -35,8 +35,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "PLLL{eol}{n}",
-   "en": "",
-   "status": "todo"
+   "en": "*Brrring*",
+   "status": "done"
   },
   {
    "id": "4/Iori_X04:0x05FD",
@@ -86,7 +86,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そりゃそうだよ！　あの庵さんと出かけるなんて、ありえない！』{eol}{n}",
-   "en": "Of course I do! Going out with Iori-san is just impossible!",
+   "en": "Of course I do! Going out with Iori-san, of all people? It's unbelievable!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -99,7 +99,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「私もビックリよ。悔しいけど、庵様にとって{giv}は特別な存在みたい」{eol}{n}",
-   "en": "I'm surprised too. I hate to admit it, but it looks like {giv} is someone special to Iori-sama.",
+   "en": "I'm surprised too. I hate to admit it, but it looks like you're someone special to Iori-sama.",
    "status": "done",
    "speaker": "カオリ"
   },
@@ -125,7 +125,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「孤高の炎である庵様が、誰かと待ち合わせて出かけるなんて奇跡よ、奇跡」{eol}{n}",
-   "en": "Iori-sama is a flame that burns alone. For him to arrange to meet someone and go out is a miracle, a miracle!",
+   "en": "Iori-sama is a flame that burns alone. For him to arrange to meet someone and go out is a miracle, I tell you!",
    "status": "done",
    "speaker": "カオリ"
   },
@@ -203,7 +203,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カオリ{r}「お高～いエステを予約しちゃってるのよねぇ。美しさに磨きをかけなきゃネ♪」{eol}{n}",
-   "en": "I've booked myself a veeery pricey spa treatment. A girl's got to polish her beauty♪",
+   "en": "I've booked myself a veeery pricey spa treatment. A girl's got to keep up her good looks♪",
    "status": "done",
    "speaker": "カオリ"
   },
@@ -488,7 +488,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『で、ですよねぇ。冗談ですよ、冗談』{eol}{n}",
-   "en": "O-Of course not. I'm kidding, just kidding.",
+   "en": "R-Right, of course. I'm kidding, just kidding.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -901,7 +901,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「負けることがあるとすれば、貴様の未熟さが原因となるだろう」{eol}{n}",
-   "en": "If there is any chance of our losing, your immaturity will be the cause.",
+   "en": "If there is any chance of our losing, your inexperience will be the cause.",
    "status": "done",
    "speaker": "庵"
   },
@@ -914,7 +914,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『わたしの未熟さ？　やっぱりまだまだヘタですか……わたし』{eol}{n}",
-   "en": "My immaturity? So I'm still a bad singer after all…",
+   "en": "My inexperience? So I'm still a bad singer after all…",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -992,7 +992,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「今すぐつかめるかもしれんし、一生つかめんこともある。そういうものだ」{eol}{n}",
-   "en": "You may grasp it this very moment, or you may never grasp it in your lifetime. That's what it is.",
+   "en": "You may grasp it this very moment, or you may never grasp it in your lifetime. That's how it is.",
    "status": "done",
    "speaker": "庵"
   },
@@ -1071,7 +1071,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「あの京にすらできることだ。他の人間にできぬはずがない、ということだ」{eol}{n}",
-   "en": "Even that Kyo can do it. I mean there's no reason another person couldn't.",
+   "en": "Even that Kyo can do it. There's no reason another person couldn't.",
    "status": "done",
    "speaker": "庵"
   },
@@ -1110,7 +1110,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『そうですね、タイムリミットはもうすぐそこですもんね。こうしちゃいられない！』{eol}{n}",
-   "en": "That's true, the time limit is right around the corner. I can't just sit around here!",
+   "en": "That's true, the deadline is right around the corner. I can't just sit around here!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1264,7 +1264,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「貴様の脆弱なのどが、本番で使い物にならなくなっては意味がない」{eol}{n}",
-   "en": "There's no point if that feeble throat of yours becomes useless on the day.",
+   "en": "There's no point if that feeble throat of yours becomes useless on the big day.",
    "status": "done",
    "speaker": "庵"
   },
@@ -1407,7 +1407,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「痛みに耐える体であっても、病でたやすく絶えることなど、幼子でも知っている」{eol}{n}",
-   "en": "A body that withstands pain can still be ended by illness, easily. Even a small child knows that.",
+   "en": "Even a body that withstands pain can easily be snuffed out by illness. A small child knows that much.",
    "status": "done",
    "speaker": "庵"
   },
@@ -1497,7 +1497,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（どうしよう、さっきの話の続きが気になるよぉ。でも聞いちゃいけないような気もするし……）{eol}{n}",
-   "en": "(What do I do? I really want to know the rest of that story. But I feel like I shouldn't ask, either…)",
+   "en": "(What do I do? I'm dying to know the rest of that story… But I feel like I shouldn't ask, either…)",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1898,7 +1898,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『ごめんなさい！　わたしが変なこと聞いたせいですね、ごめんなさい！』{eol}{n}",
-   "en": "I'm sorry! It's because I asked you something strange, isn't it? I'm so sorry!",
+   "en": "I'm sorry! It's because I asked you something I shouldn't have, isn't it? I'm so sorry!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1937,7 +1937,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}庵{r}{t13}「俺は帰る。貴様も無駄口をたたいてないで、のどを休めろ」{eol}{n}",
-   "en": "I'm leaving. Stop your chatter as well and rest your throat.",
+   "en": "I'm leaving. Stop running your mouth and rest your throat.",
    "status": "done",
    "speaker": "庵"
   },

@@ -10,7 +10,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "♪ピンポーン{eol}{n}",
-   "en": "♪*Ding-dong*",
+   "en": "*Ding-dong*",
    "status": "done"
   },
   {
@@ -177,7 +177,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「小１時間ほど、{giv}の生活指導についてうかがおう」{eol}{n}",
-   "en": "I'd like to spend an hour or so hearing about your guidance of {giv}'s daily life.",
+   "en": "I'd like to spend an hour or so discussing {giv}'s conduct guidance with you.",
    "status": "done",
    "speaker": "アルバ"
   },
@@ -190,7 +190,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "テリー{r}「セイカツシドー？」{eol}{n}",
-   "en": "\"Guidance\"?",
+   "en": "\"Conduct guidance\"?",
    "status": "done",
    "speaker": "テリー"
   },
@@ -203,7 +203,7 @@
    "box": "choice",
    "max": 255,
    "jp": "やめてよアルバさん#先生が軽すぎるの",
-   "en": "Stop it, Alba-san#Sensei is just too easygoing",
+   "en": "Stop it, Alba-san#Terry-sensei's just too easygoing",
    "status": "done"
   },
   {
@@ -306,7 +306,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「さすがは、{giv}だ。しっかりしている。将来も有望だな」{eol}{n}",
-   "en": "That's our {giv}. You have a good head on your shoulders. You have a promising future ahead of you.",
+   "en": "That's our {giv}. You have a good head on your shoulders, and a promising future ahead of you.",
    "status": "done",
    "speaker": "アルバ"
   },
@@ -384,7 +384,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（これが、朝のおまじないの効果なのかな……偶然？）{eol}{n}",
-   "en": "(Is this because of the good luck charm I did this morning…? Or just a coincidence?)",
+   "en": "(Is this because of the good luck ritual I did this morning…? Or just a coincidence?)",
    "status": "done",
    "speaker": "{giv}"
   }

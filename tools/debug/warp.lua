@@ -132,6 +132,7 @@ local SCENES = {
   s5_dialogue    = { kind = "play", scen = 1 },
   s5_map         = { kind = "play", scen = 1, overlay = "map" },
   s5_config      = { kind = "play", scen = 1, overlay = "config" },
+  s5_load        = { kind = "fsm",  scen = 1, state = ST_TITLE,   unlock = true, seed_slot = 1, title_tap = "load" },
   s5_ending_play = { kind = "fsm",  scen = 1, state = ST_ENDINGS, unlock = true, endings_tap = 1 },
 
   -- Scenario 6: Junpaku no Tenshi-tachi (scen 2)
@@ -145,6 +146,7 @@ local SCENES = {
   s6_choice      = { kind = "play", scen = 2, sbd = "Luise_L06", to_choice = true },
   s6_map         = { kind = "play", scen = 2, overlay = "map" },
   s6_config      = { kind = "play", scen = 2, overlay = "config" },
+  s6_load        = { kind = "fsm",  scen = 2, state = ST_TITLE,   unlock = true, seed_slot = 1, title_tap = "load" },
   s6_ending_play = { kind = "fsm",  scen = 2, state = ST_ENDINGS, unlock = true, endings_tap = 1 },
 }
 
@@ -311,6 +313,18 @@ L.on_frame(function(n)
   if cfg and cfg.kind == "fsm" and cfg.title_tap == "load" and applied_fsm and not load_f then
     if peek(CTX_ADDR) == ST_TITLE_IN then
       seed_save_slot(1, 2, 0, 0, 0)
+      if STRESS then  -- every slot, widest names, other days, places and heroes
+        for i = 1, 9 do
+          seed_save_slot(i, 1, 0, 0, 0)
+          local base = CTX_ADDR + 0x25C + i * 0x160
+          write_str(base + 0x04, "WWWWWWW")
+          write_str(base + 0x0C, "WWWWWWW")
+          -- the row shows hero (+0x4A) when the day (+0x4C) is 0 or past 0x1A; +0x4E = time slot
+          poke16(base + 0x4A, (i - 1) % ({ [0] = 9, 8, 3 })[cfg.scen])
+          poke16(base + 0x4C, 27 + (i - 1) % 5)
+          poke16(base + 0x4E, (i - 1) % 5)
+        end
+      end
       local sub = peek32(CTX_ADDR + 0x54)
       poke32(sub, peek32(sub) + 2)  -- enable Load Game button
       load_f = n

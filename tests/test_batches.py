@@ -35,6 +35,12 @@ def test_problems():
     assert batches.problems(line("はい#いいえ", "choice"), "Yes#No", []) == []
 
 
+def test_name_only_line_needs_english():
+    assert batches.needs_english(line("カレン{r}「{giv}」{eol}{n}"))
+    assert batches.needs_english(line("PLLL{eol}{n}"))
+    assert not batches.needs_english(line("{n}"))
+
+
 def test_repeated_long_lines_share_a_key_within_a_scenario():
     a, b = line("とても長い同じ台詞です{eol}{n}"), line("とても長い同じ台詞です{eol}{n}", key="4/U:0x20")
     c = line("とても長い同じ台詞です{eol}{n}", key="5/U:0x20")

@@ -1,6 +1,7 @@
 """Build build/dom2_en.nds from the checked dump.
 
-build_english(): engine patches (tools/engine.py), font (tools/font_en.py) and text (tools/insert.py, script/).
+build_english(): engine patches (tools/engine.py), font (tools/font_en.py), text (tools/insert.py, script/) and
+art (tools/gfx.py, gfx/en/).
 build_bytes(): the unedited unpack -> repack, kept as the identity test.
 """
 import argparse
@@ -16,6 +17,7 @@ sys.path.append(str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import engine  # noqa: E402
 import font_en  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 import ndsrom  # noqa: E402
 
@@ -102,6 +104,10 @@ def build_english(orig: bytes, *, marker: bool = False, overrides: dict[str, str
             rom.setFileByName(rel, insert.rebuild_sbd(bytes(rom.getFileByName(rel)), text))
     if overrides:
         raise ValueError(f"--text ids not found: {sorted(overrides)}")
+    if not marker:
+        art = gfx.RomFiles(rom, iter_nitrofs_paths(rom))
+        gfx.apply(art)
+        art.save()
 
     arm9 = bytearray(rom.arm9)
     blob, syms = engine.hook_blob(font_en.widths(glyphs), insert.default_names(arm9_entries, table))
@@ -125,6 +131,10 @@ def main() -> None:
     built = build_english(orig, marker=args.marker, overrides=dict(t.split("=", 1) for t in args.text))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_bytes(built)
+    if args.out == OUT:  # every string the tours must show; each run maps its own addresses, these only list the ids
+        ids = [e["id"] for p in sorted((ROOT / "script").rglob("*.json")) for e in insert.load(p) if e["en"]]
+        OUT.with_name("strings.tsv").write_text("".join(f"{k}\t{n:X}\n" for n, k in enumerate(ids, 1 << 32)),
+                                                encoding="utf-8")
     sha1 = hashlib.sha1(built).hexdigest()
     dt = time.monotonic() - t0
     rel_out = args.out.relative_to(ROOT) if args.out.is_relative_to(ROOT) else args.out

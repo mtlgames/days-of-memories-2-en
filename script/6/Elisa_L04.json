@@ -165,7 +165,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「わかりました」{eol}{n}",
-   "en": "Understood.",
+   "en": "Will do.",
    "status": "done",
    "speaker": "ヴァネッサ"
   },
@@ -230,7 +230,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『だって、たまたまアリスがいなくて、それでなんとなくここに来ただけですから』{eol}{n}",
-   "en": "I mean, Alice just happened to be out, and I only came here on a whim.",
+   "en": "I mean, Alice just happened to be out, so I just sort of wandered over here.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -398,7 +398,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「わかったわ、あとでアリスに話を聞くから。{fam}{giv}、もういいわね？」{eol}{n}",
-   "en": "Understood. I will ask Alice about it later. {giv} {fam}, are you all right now?",
+   "en": "Understood. I will ask Alice about it later. {giv} {fam}, you are all set now, yes?",
    "status": "done",
    "speaker": "エリザベート"
   },
@@ -411,7 +411,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『え？　あ、はい、快適っす、ありがとうございました』{eol}{n}",
-   "en": "Huh? Oh, yeah, it feels great. Thank you very much.",
+   "en": "Huh? Oh, yeah, it feels great. Thanks a lot!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -476,7 +476,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『はい、お陰様で快適っす、ありがとうございました』{eol}{n}",
-   "en": "Yes, it feels great, thanks to you. Thank you very much.",
+   "en": "Yep, it feels great, thanks to you. Thanks a lot!",
    "status": "done",
    "speaker": "{giv}"
   },

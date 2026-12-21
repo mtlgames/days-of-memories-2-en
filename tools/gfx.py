@@ -240,7 +240,9 @@ def put_cells(files, asset, images, through=frozenset()):
     """images: {cell number: RGBA image}. Two cells that need different letters in a shared clear tile (a label sprite
     that reaches over the row below) get them in the sprite under it: redone with that tile in `through`."""
     tiles, pal, cells = Tiles(files[asset + ".NCGR"]), palette(files, asset), oams(files[asset + ".NCER"])
-    writes, wants = {}, []
+    writes = {}
+    wants = [(n, stack, shown(stack, tiles, pal)) for n, cell in enumerate(cells) if cell and n not in images
+             for stack in cell_pixels(cell, tiles).values()]  # cells with no image must not change
     for n, img in images.items():
         x0, y0, x1, y1 = box(cells[n])
         if img.size != (x1 - x0, y1 - y0):
@@ -268,22 +270,28 @@ def put_cells(files, asset, images, through=frozenset()):
 
 def apply(files, folder=EN):
     """Import every PNG of folder into files ({NitroFS path: bytes}, changed in place)."""
-    cells, seen = {}, set()
+    cells, seen, before = {}, set(), dict(files)
     for path in sorted(folder.glob("*.png")):
         m = re.fullmatch(r"(.+?)(?:\.c(\d+))?\.png", path.name)
         asset = m[1].replace("__", "/")
-        copies = [f"{s}/{asset[2:]}" for s in "456"] if asset[2:] in SAME else [asset]
-        for a in copies:
-            if a + ".NCGR" not in files:
-                raise ValueError(f"{path.name}: no asset {a}")
-            seen.add(a)
-            with Image.open(path) as img:
-                if m[2]:
-                    cells.setdefault(a, {})[int(m[2])] = img.copy()
-                else:
-                    put_screen(files, a, img)
+        if asset + ".NCGR" not in files:
+            raise ValueError(f"{path.name}: no asset {asset}")
+        seen.add(asset)
+        with Image.open(path) as img:
+            if m[2]:
+                cells.setdefault(asset, {})[int(m[2])] = img.copy()
+            else:
+                put_screen(files, asset, img)
     for asset, images in cells.items():
         put_cells(files, asset, images)
+    for asset in [a for a in seen if a[2:] in SAME]:
+        for copy in (f"{s}/{asset[2:]}" for s in "56"):
+            for ext in (".NCGR", ".NSCR", ".NCER"):
+                if before.get(copy + ext) != before.get(asset + ext):
+                    raise ValueError(f"{copy}{ext} is not a copy of {asset}{ext}")
+                if asset + ext in files:
+                    files[copy + ext] = files[asset + ext]
+            seen.add(copy)
     return seen
 
 

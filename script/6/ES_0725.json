@@ -205,7 +205,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あなたも外に出たりしないようにね」{eol}{n}",
-   "en": "Don't you go outside, either.",
+   "en": "Make sure you don't leave your room, either.",
    "status": "done",
    "speaker": "ヴァネッサ"
   },
@@ -373,7 +373,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「なにも知らされていないの。現在調査班が動いているらしいけど」{eol}{n}",
-   "en": "I have been told nothing. I hear that an investigation team is at work now.",
+   "en": "I have been told nothing, though I hear that an investigation team is at work now.",
    "status": "done",
    "speaker": "エリザベート"
   },
@@ -555,7 +555,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}（はぁ、外の空気が吸いたくなってきた）{eol}{n}",
-   "en": "(Haah, I could use some fresh air.)",
+   "en": "(*Sigh*, I could use some fresh air.)",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -724,7 +724,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「……サンキュ、{giv}。でももういいんだよ」{eol}{n}",
-   "en": "…Thanks, {giv}. But it's okay now.",
+   "en": "…Thanks, {giv}. But it doesn't matter anymore.",
    "status": "done",
    "speaker": "アリス"
   },
@@ -737,7 +737,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『よくない！　行くぞ、アリス！』{eol}{n}",
-   "en": "It's not okay! Let's go, Alice!",
+   "en": "Yes, it does! Let's go, Alice!",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -841,7 +841,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}エリザベート{t13}{r}「意気衝天しているようだけど、私は今とても忙しいのよ」{eol}{n}",
-   "en": "You appear to be in exceedingly high spirits, but I am very busy at the moment.",
+   "en": "You appear to be remarkably fired up, but I am very busy at the moment.",
    "status": "done",
    "speaker": "エリザベート"
   },
@@ -1141,7 +1141,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ヴァネッサ{t13}{r}「まったく。この非常時に遊んでる場合？」{eol}{n}",
-   "en": "Honestly. Is this emergency any time to be fooling around?",
+   "en": "Honestly. We're in an emergency. Is this any time to be fooling around?",
    "status": "done",
    "speaker": "ヴァネッサ"
   },
@@ -1284,7 +1284,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『脅迫だろ、要するに』{eol}{n}",
-   "en": "In other words, it's blackmail.",
+   "en": "In other words, they're threatening you.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1362,7 +1362,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ああ、夕べ俺のところに来たよ、そいつ』{eol}{n}",
-   "en": "Yeah. Came by my room last night, that one.",
+   "en": "Yeah, that one came by my room last night.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1440,7 +1440,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『実験がどうとか言ってたな……まさか俺のことも実験体にするつもりか？』{eol}{n}",
-   "en": "I heard something about an experiment… Are they planning to make me a test subject, too?",
+   "en": "They were saying something about an experiment… Are they planning to make me a test subject, too?",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1492,7 +1492,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『考えすぎ……とは言えないな、もう』{eol}{n}",
-   "en": "You're overthinking it… is what I'd say, but I can't anymore.",
+   "en": "I'd like to say you're overthinking it… but I can't anymore.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1648,7 +1648,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「ワタシのことを待っててくれる患者さんがいる限りは、ワタシはナースだもん！」{eol}{n}",
-   "en": "As long as there are patients waiting for me, I'm a nurse!",
+   "en": "As long as there are patients waiting for me, I'm still a nurse, y'know!",
    "status": "done",
    "speaker": "アリス"
   },
@@ -1687,7 +1687,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}アリス{t13}{r}「{giv}……サンキュー」{eol}{n}",
-   "en": "{giv}… Thank you.",
+   "en": "{giv}… Thanks.",
    "status": "done",
    "speaker": "アリス"
   },
@@ -1802,7 +1802,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『ん？　なんか飛んできた……ってこれ、まりんの暗器？』{eol}{n}",
-   "en": "Hm? Something came flying at… Wait, is this one of Malin's hidden weapons?",
+   "en": "Hm? Something just came flying in… Wait, is this one of Malin's hidden weapons?",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -1905,7 +1905,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{t13}{r}『まりんも、もうちょっとかわいげがあればなぁ』{eol}{n}",
-   "en": "If only Malin were a bit more lovable, too.",
+   "en": "If only Malin had a bit more of that charm, too.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -2124,7 +2124,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ルイーゼ{t13}{r}「わたしはせっかくのチャンスだし、ここで寝泊りするわ」{eol}{n}",
-   "en": "It is a rare opportunity for me, so I am going to sleep here.",
+   "en": "It is a rare opportunity for me, so I will be staying here overnight.",
    "status": "done",
    "speaker": "ルイーゼ"
   },
@@ -2344,7 +2344,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}ルイーゼ{t13}{r}「うん、それはなんとなくわかるわ」{eol}{n}",
-   "en": "Yes, I do sort of understand that.",
+   "en": "Yes, I can sort of tell that.",
    "status": "done",
    "speaker": "ルイーゼ"
   },

@@ -182,6 +182,8 @@ def needs_english(entry):
     if entry.get("status") == "data" or entry.get("en"):
         return False
     text = TOKEN.sub("", body(entry))
+    if entry.get("box") == "dialogue" and ("{r}" in entry["jp"] or text.strip()):
+        return True  # only a name token, or Latin letters: the speaker name and quotes are still Japanese
     return any(c != " " and not " " <= c <= "~" for c in text)
 
 

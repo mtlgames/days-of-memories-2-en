@@ -538,7 +538,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『とっさのことだったからね。画的には少しぼやけてた方がキレイな気もするんだけど』{eol}{n}",
-   "en": "It was a split-second thing. Though as a picture, I feel like it's prettier a little blurred.",
+   "en": "It was a split-second thing. Though as a shot, I feel like it looks prettier a little blurry.",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -776,7 +776,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}（いやよくないから、とほほ）{eol}{n}",
-   "en": "(No, not \"whatever.\" Boo-hoo.)",
+   "en": "(No, not \"whatever.\" Boo-hoo…)",
    "status": "done",
    "speaker": "{giv}"
   },
@@ -881,7 +881,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「……{giv}、まさかとは思うけど、アンタとうとう本当に何かやったわけ？」{eol}{n}",
-   "en": "…{giv}, I hate to ask, but did you finally go and do something for real?",
+   "en": "…{giv}, tell me you didn't finally go and do something for real.",
    "status": "done",
    "speaker": "カレン"
   },
@@ -1049,8 +1049,8 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「{giv}」{eol}{n}",
-   "en": "",
-   "status": "todo",
+   "en": "{giv}.",
+   "status": "done",
    "speaker": "カレン"
   },
   {
@@ -1088,7 +1088,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「――で、捜査がどこまで進んでるのか、うまく聞き出してきて。ネタになるから」{eol}{n}",
-   "en": "—And find out how far the investigation's gotten while you're at it. I can use it for a story.",
+   "en": "—And see if you can coax out of her how far the investigation's gotten. I can use it for a story.",
    "status": "done",
    "speaker": "カレン"
   },
@@ -1218,7 +1218,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "カレン{r}「ま、しょーがないわね」{eol}{n}",
-   "en": "Oh, I guess there's no helping it.",
+   "en": "Oh, fine, I guess.",
    "status": "done",
    "speaker": "カレン"
   },
@@ -1401,7 +1401,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「油断しないっ！　予告時間まで、あと少しなんだよ？」{eol}{n}",
-   "en": "Don't let your guard down! It's almost the time in the warning!",
+   "en": "Don't let your guard down! It's almost time!",
    "status": "done",
    "speaker": "アイ"
   },
@@ -1973,7 +1973,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アイ{r}「ううぅぅぅ～～～っ……」{eol}{n}",
-   "en": "Uuuuuu~…",
+   "en": "Uuuuugh~…",
    "status": "done",
    "speaker": "アイ"
   },
@@ -2025,7 +2025,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "{t14}{t12}{giv}{r}{t13}『……ゴメン、つい撮るの忘れた』{eol}{n}",
-   "en": "…Sorry. I forgot to take one.",
+   "en": "…Sorry. I went and forgot to take one.",
    "status": "done",
    "speaker": "{giv}"
   },

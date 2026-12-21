@@ -48,7 +48,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "アルバ{r}「やぁ、{giv}。お風呂なら先に使わせていただいたよ」{eol}{n}",
-   "en": "Hello, {giv}. If you want the bath, I've already finished with it.",
+   "en": "Hello, {giv}. If you want the bath, I took the liberty of using it first.",
    "status": "done",
    "speaker": "アルバ"
   },
@@ -87,7 +87,7 @@
    "box": "choice",
    "max": 255,
    "jp": "出て行く#そのままいる",
-   "en": "Get out of there#Stay right where you are",
+   "en": "Walk out#Stay right here",
    "status": "done"
   },
   {
@@ -125,7 +125,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バタン！{eol}{n}",
-   "en": "*Slam*!",
+   "en": "*Slam!*",
    "status": "done"
   },
   {
@@ -241,7 +241,7 @@
    "box": "dialogue",
    "max": 255,
    "jp": "バターン！{eol}{n}",
-   "en": "*Thuuud*!",
+   "en": "*Thuuud!*",
    "status": "done"
   },
   {
