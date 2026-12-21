@@ -17,6 +17,30 @@ ROOT = gfx.ROOT
 ROUND, HEAVY = "MPLUSRounded1c-ExtraBold.ttf", "MPLUSRounded1c-Black.ttf"
 NARROW, POSTER = "SairaExtraCondensed-Bold.ttf", "LilitaOne-Regular.ttf"
 UP = 8
+PIXEL = "pixel"  # the hand-drawn letters below: scaled fonts smear at 4 px a letter (map place buttons)
+PIXELS = {  # rows from the top, 8 rows of capital height; g j p y go 2 rows lower
+    " ": ".", "'": "# #",
+    "A": ".#. #.# #.# #.# ### #.# #.# #.#", "B": "##. #.# #.# ##. #.# #.# #.# ##.",
+    "C": ".## #.. #.. #.. #.. #.. #.. .##", "D": "##. #.# #.# #.# #.# #.# #.# ##.",
+    "E": "### #.. #.. ##. #.. #.. #.. ###", "F": "### #.. #.. ##. #.. #.. #.. #..",
+    "G": ".## #.. #.. #.. #.# #.# #.# .##", "H": "#.# #.# #.# ### #.# #.# #.# #.#",
+    "I": "### .#. .#. .#. .#. .#. .#. ###", "K": "#..# #..# #.#. ##.. ##.. #.#. #..# #..#",
+    "L": "#.. #.. #.. #.. #.. #.. #.. ###", "M": "#...# ##.## #.#.# #.#.# #...# #...# #...# #...#",
+    "N": "#..# ##.# ##.# #.## #.## #..# #..# #..#", "O": ".##. #..# #..# #..# #..# #..# #..# .##.",
+    "P": "##. #.# #.# #.# ##. #.. #.. #..", "R": "##. #.# #.# #.# ##. #.# #.# #.#",
+    "S": ".### #... #... .##. ...# ...# ...# ###.",
+    "a": "... ... ##. ..# .## #.# #.# .##", "b": "#.. #.. ##. #.# #.# #.# #.# ##.",
+    "c": "... ... .## #.. #.. #.. #.. .##", "d": "..# ..# .## #.# #.# #.# #.# .##",
+    "e": "... ... .#. #.# ### #.. #.. .##", "f": ".# #. ## #. #. #. #. #.",
+    "g": "... ... .## #.# #.# #.# #.# .## ..# ##.",
+    "h": "#.. #.. ##. #.# #.# #.# #.# #.#", "i": "# . # # # # # #", "j": ".# .. .# .# .# .# .# .# .# #.",
+    "k": "#.. #.. #.# #.# ##. #.# #.# #.#", "l": "# # # # # # # #",
+    "m": "..... ..... ####. #.#.# #.#.# #.#.# #.#.# #.#.#", "n": "... ... ##. #.# #.# #.# #.# #.#",
+    "o": "... ... .#. #.# #.# #.# #.# .#.", "p": "... ... ##. #.# #.# #.# #.# ##. #.. #..",
+    "r": "... ... #.# ##. #.. #.. #.. #..", "s": "... ... .## #.. #.. .#. ..# ##.",
+    "t": ".. #. ## #. #. #. #. .#", "u": "... ... #.# #.# #.# #.# #.# .##",
+    "v": "... ... #.# #.# #.# #.# #.# .#.", "w": "..... ..... #.#.# #.#.# #.#.# #.#.# #.#.# .#.#.",
+    "x": "... ... #.# #.# .#. .#. #.# #.#", "y": "... ... #.# #.# #.# #.# #.# .## ..# ##."}
 
 
 def rgb(code):
@@ -33,9 +57,26 @@ def save(img, name):
     img.save(gfx.EN / f"{name}.png")
 
 
+def pixel_text(text, width):
+    """`text` in the PIXELS letters, 1 px apart. They have one size, so text wider than `width` is an error."""
+    img, x = Image.new("L", (6 * len(text), 10)), 0
+    for ch in text:
+        rows = PIXELS[ch].split()
+        for y, row in enumerate(rows):
+            for dx, dot in enumerate(row):
+                if dot == "#":
+                    img.putpixel((x + dx, y), 255)
+        x += len(rows[0]) + 1
+    if width and x - 1 > width:
+        raise ValueError(f"{text!r} is {x - 1} px wide, room for {width}")
+    return img.crop((0, 0, x - 1, img.height))
+
+
 def coverage(text, font, size, width=None, slant=0.0):
     """Letter coverage (0-255) at screen size, cropped to the ink. `size` is the font size in screen pixels; text wider
-    than `width` is condensed to fit."""
+    than `width` is condensed to fit. The PIXEL font ignores size and slant."""
+    if font == PIXEL:
+        return pixel_text(text, width)
     face = ImageFont.truetype(str(ROOT / "fonts" / font), size * UP)
     x0, y0, x1, y1 = face.getbbox(text)
     ascent, descent = face.getmetrics()
@@ -323,8 +364,7 @@ def tags():
             colours = {c[:3] for _, c in jp.getcolors(1 << 16) if c[3]}
             ink, ring = [("f8f8f8", "000850"), ("f8f8f8", "a80028"), ("406878", "000020")][i % 3]
             _, y0, _, y1 = img.getbbox()
-            letter(img, names[i // 3], (3, y0, 61, y1), font=NARROW, size=12, fill=ink, outline=ring, radius=1.0,
-                   colours=colours)
+            letter(img, names[i // 3], (2, y0, 62, y1), font=PIXEL, fill=ink, outline=ring, radius=1.0, colours=colours)
             save(img, f"{s}__sys__obj_04.c{i + 1:02d}")
 
 

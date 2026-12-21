@@ -25,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Ready for phase 8: `tools/tour.py` (dialogue and place names, 124 runs), `tools/menutour.py` (menus, credits, stress saves; `--jp` makes the Japanese twins in `work/qa/tour_jp/`), `tools/qa_inkbox.py` (5/5 screens centred). Sheets: `work/qa/tour/sheets/`.
   - Ready for phase 9: `tools/release.py` configured, `docs/RELEASE_README.md`, `docs/jp_kept.txt`. The release script has never been run.
 - **Next:** phase 8.
-  0. Map place buttons (`{4,5,6}/sys/obj_04`) and the launcher logo buttons (`com/obj_02`) were redrawn after the last menu tour: run `tools/menutour.py` again before visual QA.
+  0. The launcher logo buttons (`com/obj_02`) were redrawn after the last full menu tour: run `tools/menutour.py` again before visual QA. The map place buttons (`{4,5,6}/sys/obj_04`) were redrawn in pixel letters after the second phase 6 review and only the three `s*_map` cases re-toured (looked at, all legible).
   1. Finish the text tour: `python -X utf8 tools/tour.py`. It was stopped early (about 10 of 124 runs done) and resumes; finished runs with unchanged text are skipped. An earlier pass had no shot for `4/Alba_L05:0x0156`; the tour now retries with a slower key press, not yet confirmed.
   2. Write `tools/phase8_check.py` (`status.json` already names it): copy `../days-of-memories-en/tools/phase8_check.py`, change `dom_en.nds` to `dom2_en.nds`.
   3. Text coverage: skill `scripts/textcover.py work/qa/tour build/strings.tsv --waive docs/text_unshown.tsv`. The waiver file doesn't exist yet; every line in it needs a reason.

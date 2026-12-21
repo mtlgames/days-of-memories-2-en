@@ -534,3 +534,9 @@
 - [ ] `6/KS_0725_Ayame:0x38A1` - Ayame reflects that everything turned to ash - `hasn't it?` introduces a contraction into an otherwise stiffly formal sentence (`It has all`), unlike her `did I not?` at `0x31AE` - `…It has all turned to ash, has it not?`
 - [ ] `6/KS_0725_Tsugumi:0x3AED` - Tsugumi says she is completely recovered (`ピンピンなのだ`) - `fit as a fiddle` is slightly breezy/folksy for her flat register, and `Indeed.` stands alone - `It is fine. Thanks to Luise, Tsugumi is healthy and well, indeed.`
 - [ ] `6/KS_0725_Vanessa:0x0249` - Ryo realizes he was fighting air (`ひとり相撲`) - `running around for nothing` loses a touch of the solo-wrestling comedy image - `Which means… this whole time, I was basically wrestling with myself?`
+- [ ] `4/Alba_X04:0x1797`, `0x1890`, `4/ENC_T2_Night:0x01EE`, `4/ENC_T3_Night:0x01E0`, `4/ENC_T4_Night:0x024E`, `4/HZR_T2_NONE:0x00B8`, `4/HZR_T3_NONE:0x00B8`, `4/HZR_T4_NONE:0x00B8`, `4/Kyo_X05:0x28B5`, `6/Elisa_M03:0x063F` - trailing space in `en` - trim
+- [ ] `5/king_X03:0x0A8C`, `5/king_X03:0x1900` - King's `ふふっ` still `Heheh` - `Heh` as in `docs/style-reference.md`
+- [ ] `arm9:0x0203ECA0` - `From: Unknown` missing - restore if it fits
+- [ ] `arm9:0x020389B8`, `arm9:0x0203B5E0` - `Mobile & Game Studio` indented 1 space, not 2 - restore if it fits
+- [ ] `arm9:0x02032D20` - `& Thanks for` still `todo` with empty `en` - mark done
+- [ ] `4__sys__subobj_01.c20..c24` - soft outline on unselected `Normal`/`Fast`/`Page` (same contrast as the Japanese) - optional darker blue
