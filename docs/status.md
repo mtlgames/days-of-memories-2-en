@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21). `build.py` only copies the dump until phase 3.
+- **Phase:** 4. Extract, not started (phase 3 Identity build passed 2026-12-21; phase 2 Debug tool passed 2026-12-21; phase 1 Research and recon passed 2026-12-21; phase 0 Setup passed 2026-12-21).
 - **Done:**
   - Phase 0: hooks (`tools/hooks/pre-commit`, CHECK=`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 in `tools/desmume/`, `emu.py --selfcheck` ok (boot, input, Lua), `tools/routes/boot.txt` (cold boot to the scenario select menu), in-session guard canary blocked, `docs/decisions.md` D1-D7.
   - Phase 1: full recon in `docs/re/` (`rom-layout.md`, `font.md`, `text-engine.md`, `graphics.md`).
@@ -17,6 +17,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - String viewer (`warp.lua` `--var "VIEW_TEXT='...'"` / `SCENE='s4_strview'` with `--debugger`): hooks `0x0202F2DC` entry -> `0x0202F4E8` to display any text in the game's own pink dialogue box (verified in `work/qa/strview_proof/final.png`). Also supports `VIEW_SBD` override (`0x0202F20C`).
     - Corrected default MC names in `docs/re/rom-layout.md` (verified in-game + ARM9 init funcs): `/4`=`沙藤 麻琴`, `/5`=`井崎 俊平`, `/6`=`大崎 涼`.
     - Phase 5 notes discovered in-game: (1) 7+7 ASCII name (`TestFam TestGiv`, 15 half-width chars) collides with date `7/1` in Load slot header; (2) dialogue box fits ~38 half-width chars/line, char-by-char wrap with no English word-wrap.
-- **Next:** phase 3. Copy `ndsrom.py` into `tools/` and implement the byte-identical identity unpack/repack build in `build.py` with a pytest test.
+  - Phase 3: byte-identical identity build via `tools/ndsrom.py` (copied from skill) and `build.py` (`iter_nitrofs_paths`, `unpack_rom`, `repack_rom`, `build_bytes`). Verified all 2,791 NitroFS files are uncompressed, have unique lowercase paths, 0 Nitro2D/SDAT/SBD header size mismatches, and `/com/1212.bin` matches `8 + 8120 * 24` B. `tests/test_identity.py` checks `ndsrom.save`, in-memory unpack/repack, and disk unpack/repack of `arm9.bin`, `arm7.bin`, and all 2,791 NitroFS files (**3/3 passed**). `build.py` outputs `build/dom2_en.nds` with exact original SHA-1 (`510160692872490ff5a5335feaac4d4657253b11`, 0.42s) and passes `emu.py --smoke`.
+- **Next:** phase 4. Copy `tbl.py` into `tools/`, build `tbl/` table(s), extract all 770 `.sbd` scripts and ARM9 string tables to `script/`, and prove `encode(decode())` roundtrip and full range coverage as a test.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
