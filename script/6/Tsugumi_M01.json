@@ -1,0 +1,549 @@
+{
+ "source": "6/scr/Tsugumi_M01.sbd",
+ "entries": [
+  {
+   "id": "6/Tsugumi_M01:0x01D1",
+   "addr": "0x01D1",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おお。早寝早起きの朝日はきもちいいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0203",
+   "addr": "0x0203",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……まぁ、昼寝もしてる身分なんだが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぬぅ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0238",
+   "addr": "0x0238",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわっ！　……なんだ、つぐみも起きてたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……つぐみは起きてる。なぜなら寝ないからだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x02A9",
+   "addr": "0x02A9",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『は？　どういう意味だ。ひょっとして、昨日寝てないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x02EB",
+   "addr": "0x02EB",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみは眠らない。昨日も、一昨日も、その前も」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0328",
+   "addr": "0x0328",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おいおい、そんなに起きてて大丈夫かよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0358",
+   "addr": "0x0358",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『入院してるんだから、寝るのが基本だろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x038A",
+   "addr": "0x038A",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もう、眠るのはイヤなのだ。つぐみは一生分寝た」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x03CB",
+   "addr": "0x03CB",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「次に寝たら……きっともう、起きられないのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0406",
+   "addr": "0x0406",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……そんなに重い病気だったのか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0430",
+   "addr": "0x0430",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（そうか、やっと起き上がれるようになったから、病院内を歩き回ってるんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0482",
+   "addr": "0x0482",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だったら遊ばないと損だぞ。なにして遊ぶ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x04B6",
+   "addr": "0x04B6",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『屋上だからバレーボールとか、バドミントンがいいかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x04F4",
+   "addr": "0x04F4",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「つぐみ……また{giv}さんに迷惑かけてるの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0526",
+   "addr": "0x0526",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x053C",
+   "addr": "0x053C",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん、つぐみはあまり激しい運動ができないんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x057C",
+   "addr": "0x057C",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「お気持ちはうれしいですけど、遠慮させてください」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x05BB",
+   "addr": "0x05BB",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうですか……。なら、しかたないですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x05ED",
+   "addr": "0x05ED",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ほら、つぐみ。部屋に戻るわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x061A",
+   "addr": "0x061A",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もう、ベッドは嫌なのだ。つぐみはここで遊びたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x065D",
+   "addr": "0x065D",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0678",
+   "addr": "0x0678",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "体が大事だ#少しは遊ぼう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0690",
+   "addr": "0x0690",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ、無理するとまた入院が長引くぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x06C0",
+   "addr": "0x06C0",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気持ちはわかるが、お姉ちゃんの言うことは聞かないと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x06FE",
+   "addr": "0x06FE",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0713",
+   "addr": "0x0713",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ほら、つぐみ。{giv}さんもそう言ってるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0747",
+   "addr": "0x0747",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}は、つぐみと遊びたくないのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0778",
+   "addr": "0x0778",
+   "ptrs": [
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『遊びたくないってわけじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x07A0",
+   "addr": "0x07A0",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「部屋に戻る。あやめ、案内するのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x07D1",
+   "addr": "0x07D1",
+   "ptrs": [
+    "0x0145"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……{giv}さん、失礼します」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x07F7",
+   "addr": "0x07F7",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……なにを考えてるのか、わからんなあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0827",
+   "addr": "0x0827",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『少しくらい、いいでしょう、あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0857",
+   "addr": "0x0857",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『たまには体を動かした方が病気にもいいですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x088D",
+   "addr": "0x088D",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x08A6",
+   "addr": "0x08A6",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ、なにがしたいか言ってみろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x08D2",
+   "addr": "0x08D2",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……だるまさんが、ころんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x08FD",
+   "addr": "0x08FD",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ははは。じゃ、それに決まりだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0925",
+   "addr": "0x0925",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん、それなら活発に動かないし、いいですよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x0965",
+   "addr": "0x0965",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……しかたないですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_M01:0x098A",
+   "addr": "0x098A",
+   "ptrs": [
+    "0x01CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……うふ、うふ。つぐみ、うれしいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  }
+ ]
+}

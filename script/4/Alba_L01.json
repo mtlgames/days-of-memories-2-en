@@ -1,0 +1,326 @@
+{
+ "source": "4/scr/Alba_L01.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_L01:0x012F",
+   "addr": "0x012F",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L01:0x0148",
+   "addr": "0x0148",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、アルバさん？　イリュージョンでお食事ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x0186",
+   "addr": "0x0186",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「やぁ、{giv}！　君のお父さんに教えてもらって来たんだ。ここはいい店だね。とても気に入ったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x01E9",
+   "addr": "0x01E9",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですか。わたしたち雷門学園の生徒もよく来るんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x022B",
+   "addr": "0x022B",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「なら、ちょうど良い。学校帰りで、おなかがすいただろう。なんでも注文するといい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x0285",
+   "addr": "0x0285",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えぇ～！　そんな、悪いですよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x02AF",
+   "addr": "0x02AF",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「１ヶ月も世話になるのだ。これくらい、当然だろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x02EB",
+   "addr": "0x02EB",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「オーナー、この店の最高の料理を、この子に持ってきてくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x032F",
+   "addr": "0x032F",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「かしこまりました。フフッ、良かったな、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "4/Alba_L01:0x0364",
+   "addr": "0x0364",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いただきます！#こんなに食べれません！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L01:0x038A",
+   "addr": "0x038A",
+   "ptrs": [
+    "0x0080"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すいません……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x03A4",
+   "addr": "0x03A4",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、いただきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x03C6",
+   "addr": "0x03C6",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぱくぱく、もぐもぐ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L01:0x03DB",
+   "addr": "0x03DB",
+   "ptrs": [
+    "0x0092"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おいしぃぃ～！　いつも食べたかったけど、手が出せなかったんですよ、このステーキ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「フフ、見事な食べっぷりだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x045F",
+   "addr": "0x045F",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、わたし、はしたなかったですね。ごめんなさい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いや、そのままで良いよ。サウスタウンに置いてきたアイツを思い出す……。アイツも元気でやってると良いが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x0511",
+   "addr": "0x0511",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アメリカの友達？　大事な人なのかな……もぐもぐ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x054B",
+   "addr": "0x054B",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわ、こんなにたくさん食べれませんよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x057D",
+   "addr": "0x057D",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}は、私のような親しくない者におごられるのは迷惑だったか……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x05C8",
+   "addr": "0x05C8",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そういうわけじゃないですけど！　じゃあ、少しだけ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x0608",
+   "addr": "0x0608",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぱくぱく{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L01:0x0613",
+   "addr": "0x0613",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、おいしぃ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L01:0x062D",
+   "addr": "0x062D",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「元気いっぱい食べる方が可愛いよ。遠慮することない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L01:0x066B",
+   "addr": "0x066B",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うう、でも緊張しちゃうよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

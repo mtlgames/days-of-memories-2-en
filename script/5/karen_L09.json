@@ -1,0 +1,407 @@
+{
+ "source": "5/scr/karen_L09.sbd",
+ "entries": [
+  {
+   "id": "5/karen_L09:0x0180",
+   "addr": "0x0180",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「{giv}さん、今日も頑張ってますね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x01AB",
+   "addr": "0x01AB",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、ちょっとサボるとすぐ体がなまってダメだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x01E5",
+   "addr": "0x01E5",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうですかぁ？　{giv}さんは、鍛えてる方だと思うけどなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x0226",
+   "addr": "0x0226",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「こんにちはーっ！{r}取材しに来ましたー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0259",
+   "addr": "0x0259",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「カレンさんっ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x0275",
+   "addr": "0x0275",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン？　何しに来たんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「言ったでしょ、取材だって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x02C1",
+   "addr": "0x02C1",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えっ、でもボク聞いてないヨ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x02EB",
+   "addr": "0x02EB",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うん、アポ取ってないから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0311",
+   "addr": "0x0311",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アポなしかよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x032B",
+   "addr": "0x032B",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「いやぁ、時間もないし、飛び込み取材の方がいい記事書けそうなのよ、今回は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x037F",
+   "addr": "0x037F",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えーでも～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x0397",
+   "addr": "0x0397",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ゴメン！　お願い、協力して！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x03C1",
+   "addr": "0x03C1",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "カレンを怒る#キサラに頼む",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_L09:0x03DB",
+   "addr": "0x03DB",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、そういうやり方は、相手に迷惑だろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x040F",
+   "addr": "0x040F",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「えー、でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x042B",
+   "addr": "0x042B",
+   "ptrs": [
+    "0x00FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でもも何もないの。俺だってお前が乱入してきて、ペース乱されてるわけだし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x047D",
+   "addr": "0x047D",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「むぅうぅぅうぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0499",
+   "addr": "0x0499",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お互い気分よく仕事した方が、よりいい記事が書けるんじゃないか？　ちゃんと手続きは踏もうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x04FD",
+   "addr": "0x04FD",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x050F",
+   "addr": "0x050F",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「わかった。今回は出直してくる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0539",
+   "addr": "0x0539",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「キサラちゃんゴメンね、無理言って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0567",
+   "addr": "0x0567",
+   "ptrs": [
+    "0x012A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、いいえ！　ちゃんとした取材なら、いつでも大歓迎ですよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x05AF",
+   "addr": "0x05AF",
+   "ptrs": [
+    "0x0130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x05C1",
+   "addr": "0x05C1",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キサラさん、ゴメン。ちょっとだけでいいから、協力してあげてよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L09:0x0609",
+   "addr": "0x0609",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「さっすが{giv}！　話がわかる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x062E",
+   "addr": "0x062E",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「う～ん、まぁ私はいいんですけどね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x065C",
+   "addr": "0x065C",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ありがとキサラちゃん！　じゃあ早速――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0690",
+   "addr": "0x0690",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ああでも、あとでちゃんと話通しておいて下さいよ？　私だけ怒られたらイヤですもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/karen_L09:0x06EC",
+   "addr": "0x06EC",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それは大丈夫、任せて！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L09:0x0710",
+   "addr": "0x0710",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やれやれ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

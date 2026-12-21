@@ -1,0 +1,420 @@
+{
+ "source": "5/scr/sizuku_m03.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_m03:0x0154",
+   "addr": "0x0154",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　今日は犬と一緒じゃないんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x0184",
+   "addr": "0x0184",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うーん。ちょっと嫌なことがあったから、気分転換にね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x01C0",
+   "addr": "0x01C0",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x01D8",
+   "addr": "0x01D8",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「本当は昨日猫を引き取りにくるはずだったお客さまが、今日までこなかったのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x022A",
+   "addr": "0x022A",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、１日長く預かっちゃったんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x025A",
+   "addr": "0x025A",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「飼い主さんを待ってる猫の顔がなんだか寂しそうで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0296",
+   "addr": "0x0296",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『雫さんがいるのに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x02B4",
+   "addr": "0x02B4",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「それはそうよ。あの子たちにとって一番信頼できるのは、飼い主さんだもの……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0306",
+   "addr": "0x0306",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「私って、約束を守れない人とか、ウソをつく人が苦手なんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「だから余計に、ね。猫の顔を見てたら、なんだかやりきれない気分になっちゃって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x039E",
+   "addr": "0x039E",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「――{fam}くんは、ウソなんてつかないよね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x03CD",
+   "addr": "0x03CD",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "もちろん#つきたくないけど……",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_m03:0x03EB",
+   "addr": "0x03EB",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もちろんだよ。俺は今までウソなんてついたことないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x0429",
+   "addr": "0x0429",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……それ、ウソだよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0447",
+   "addr": "0x0447",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、なるべくつかないように気をつけてるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x047D",
+   "addr": "0x047D",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうよね。……まったくウソをつかないなんて、難しいよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x04BD",
+   "addr": "0x04BD",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほらそのお客さんだって、ついうっかり忘れちゃっただけなのかもしれないし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x050F",
+   "addr": "0x050F",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……うん、そうね。そう思うことにするわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x053F",
+   "addr": "0x053F",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『できれば、つきたくないけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x0569",
+   "addr": "0x0569",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『例えば、約束していても、予想外のことが起こって遅れちゃって、約束を守れないことってあるからね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x05D1",
+   "addr": "0x05D1",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うーん。それはそうだけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x05F7",
+   "addr": "0x05F7",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『初めからウソをつくつもりでなくても、結果としてウソになっちゃうことがある』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x064B",
+   "addr": "0x064B",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何もかも完璧に、思い通りになる人間なんていない。だから俺は、ウソをつかないなんて言えない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x06AF",
+   "addr": "0x06AF",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……はぁ。{fam}くんって、本当に正直な人だよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x06E2",
+   "addr": "0x06E2",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっかあ？　思ったことをただ口にしてるだけなんだけどさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x0724",
+   "addr": "0x0724",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん。なんだか悩んでるのがバカバカしくなっちゃった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0760",
+   "addr": "0x0760",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「悪気のないウソだってあるのよね。きっとあのお客さまだって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x07A6",
+   "addr": "0x07A6",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだよ。それにほら、よく言うじゃない。動物が好きな人に悪い人はいないって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x07FC",
+   "addr": "0x07FC",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふふふ、そうよね。私がお客さまを信頼しなきゃ、大事な家族を預けてもらえないしね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x0854",
+   "addr": "0x0854",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうそう。だから悩む必要なんてないんだよ、きっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m03:0x0890",
+   "addr": "0x0890",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……ありがとう、元気でたよ。さてと、早くお店に帰ってあの子たちの世話をしなくちゃね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m03:0x08EC",
+   "addr": "0x08EC",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、がんばってね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

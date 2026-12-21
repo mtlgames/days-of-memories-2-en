@@ -1,0 +1,429 @@
+{
+ "source": "4/scr/Rock_L08.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_L08:0x015F",
+   "addr": "0x015F",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『珍しいね、ロック君とこんなところで会うなんて。でも今日はライブ休みみたいだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x01B7",
+   "addr": "0x01B7",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ちょっと寄っただけだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x01D9",
+   "addr": "0x01D9",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カタン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L08:0x01E2",
+   "addr": "0x01E2",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、ベースギター？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x0200",
+   "addr": "0x0200",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x0212",
+   "addr": "0x0212",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ヴィィィーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L08:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（手馴れた手付き……。ロック君、ギター弾けるんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x025B",
+   "addr": "0x025B",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "何か弾いてよ#それ、ロックくんのギター？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L08:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x007D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ねぇ、ロック君、何か弾いてよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x02AB",
+   "addr": "0x02AB",
+   "ptrs": [
+    "0x0083"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「えっ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x02BF",
+   "addr": "0x02BF",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だって、できるんでしょ？　わたし聞きたいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x02F7",
+   "addr": "0x02F7",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……なんでオレが。知らねえよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ？　わたし馴れ馴れしすぎたかなぁ？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x0353",
+   "addr": "0x0353",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それ、ロックくんのギター？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x0379",
+   "addr": "0x0379",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「いや、そこに置いてあったから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x03A3",
+   "addr": "0x03A3",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君って、意外と大胆だなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x03CD",
+   "addr": "0x03CD",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビィンビィン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L08:0x03DC",
+   "addr": "0x03DC",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「何か聞きたい曲あるか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x0400",
+   "addr": "0x0400",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x0410",
+   "addr": "0x0410",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「これでもけっこううまいんだぜ、オレ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x0440",
+   "addr": "0x0440",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『弾いてくれるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x045C",
+   "addr": "0x045C",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（なんだか今日のロック君、いつもと違うみたい！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x0494",
+   "addr": "0x0494",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ああ、よくテリーからもリクエストもらったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x04CE",
+   "addr": "0x04CE",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっと、じゃあ……「マジカル少女ミニョンちゃん」のオープニング！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x051C",
+   "addr": "0x051C",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……なんだそれ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x053A",
+   "addr": "0x053A",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、ごめん！　昔見てたアニメなんだけど、アメリカにいたロック君が知っているはずないよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「アニメ、好きなのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x05C0",
+   "addr": "0x05C0",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『い、今は見てないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x05DE",
+   "addr": "0x05DE",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「アンタって、変なヤツだな。いいよ、オレが知ってるやつでよかったら弾いてやるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x0638",
+   "addr": "0x0638",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪♪♪{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L08:0x0641",
+   "addr": "0x0641",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、その曲、有名なアニメ映画の……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L08:0x066F",
+   "addr": "0x066F",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「昔、オレも子供だったころ、一度だけテリーにわがまま言って見に連れて行ってもらったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L08:0x06D1",
+   "addr": "0x06D1",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……やっぱり今日のロック君、とっても優しい！　いつまでも聴いていたいな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "source": "5/scr/kasumi_L01.sbd",
+ "entries": [
+  {
+   "id": "5/kasumi_L01:0x014E",
+   "addr": "0x014E",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「香澄ちゃん、もっとテンポよく！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x017A",
+   "addr": "0x017A",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x018C",
+   "addr": "0x018C",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ぐっと身体を反らして。うん、そうそう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x01BE",
+   "addr": "0x01BE",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はぁ、はぁ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x01D8",
+   "addr": "0x01D8",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「じゃあ、今日はこれぐらいにしておきましょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x020E",
+   "addr": "0x020E",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「う～ん。本当に効果あるのですか、これで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x0240",
+   "addr": "0x0240",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何やってんの、香澄さん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x0264",
+   "addr": "0x0264",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あ、あ、{fam}さん。ち、違うんですよ、これは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x0297",
+   "addr": "0x0297",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『違うって何が？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x02B1",
+   "addr": "0x02B1",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「いえ、あのですね。ちょっと体重が……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x02E1",
+   "addr": "0x02E1",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って香澄さん、ぜんぜん太ってないじゃん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x0313",
+   "addr": "0x0313",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「いや、あの……。実は見えないところが、ええと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x034F",
+   "addr": "0x034F",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうなの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x0369",
+   "addr": "0x0369",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「そう……じゃなくて、そんなことないですけど、なくもないですけど、あの、あの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x03BF",
+   "addr": "0x03BF",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あはは。香澄ちゃん、顔まっか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x03E9",
+   "addr": "0x03E9",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キサラさん、彼女は何やってたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x041B",
+   "addr": "0x041B",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ふふっ。{giv}さん、実はね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x043E",
+   "addr": "0x043E",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……キサラさん！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x045C",
+   "addr": "0x045C",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「香澄ちゃんは引っ込めるんじゃなくて、でっぱらせたいんだよね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x04A6",
+   "addr": "0x04A6",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ちょ、ちょっと！　{fam}さん、本当になんでもないんです！　聞かないで下さい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う～ん？？？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x0511",
+   "addr": "0x0511",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「……え、{giv}さん、まだわからないの？　ホント鈍いなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x0550",
+   "addr": "0x0550",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「香澄ちゃんはまだ１６なんだし、ほっといても大きくなるのにね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x059A",
+   "addr": "0x059A",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……それ以上何か仰ったら、キサラさんもただではすみませんよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x05E2",
+   "addr": "0x05E2",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あははっ、ごめーん。もう言わないから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x0614",
+   "addr": "0x0614",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……もしかして……胸？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L01:0x0636",
+   "addr": "0x0636",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「うっ……{fam}さん、ひどいです！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x065D",
+   "addr": "0x065D",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「{giv}さーん。気づくの遅すぎ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x0682",
+   "addr": "0x0682",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「う……う、う……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L01:0x069E",
+   "addr": "0x069E",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あー、泣かせたー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L01:0x06BE",
+   "addr": "0x06BE",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ！　悪いの俺なの？　えっ？　ええ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

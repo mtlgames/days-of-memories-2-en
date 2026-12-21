@@ -1,0 +1,174 @@
+{
+ "source": "4/scr/Ash_S03.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_S03:0x00DA",
+   "addr": "0x00DA",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ～、京にぃだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_S03:0x00F4",
+   "addr": "0x00F4",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「{giv}か。ひとりで買い物か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Ash_S03:0x0118",
+   "addr": "0x0118",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『京にぃこそ。用がないんだったら、いっしょに帰ろうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_S03:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あ、あそこでお爺さんに大荷物を背負わせてるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_S03:0x0198",
+   "addr": "0x0198",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「これは、これは。同じクラスの、たしか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_S03:0x01D0",
+   "addr": "0x01D0",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『{fam}{giv}だよ！　クラスメイトの名前ぐらい覚えてよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_S03:0x0208",
+   "addr": "0x0208",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「こいつ、{giv}の学校のやつか？　生っちろい奴だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Ash_S03:0x0240",
+   "addr": "0x0240",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「こちらの粗悪な男は、キミのお兄様かい？　ボンジュ～ル♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_S03:0x0286",
+   "addr": "0x0286",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「おい、しかも失礼きわまりないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Ash_S03:0x02B1",
+   "addr": "0x02B1",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君、京にぃはお兄ちゃんじゃないけど、お兄ちゃんみたいな存在で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_S03:0x0305",
+   "addr": "0x0305",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「貧乏人は、意味なく群れようとするからねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_S03:0x033D",
+   "addr": "0x033D",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「{giv}、こいつ殴ってもいいか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Ash_S03:0x0363",
+   "addr": "0x0363",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ああっ！　話しかけるんじゃなかった！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

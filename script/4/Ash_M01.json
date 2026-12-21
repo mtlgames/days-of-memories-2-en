@@ -1,0 +1,325 @@
+{
+ "source": "4/scr/Ash_M01.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_M01:0x0144",
+   "addr": "0x0144",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キーンコーンカーンコーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M01:0x015F",
+   "addr": "0x015F",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわわ、チャイム鳴っちゃった！　早く教室に戻らないと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x01A1",
+   "addr": "0x01A1",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M01:0x01AA",
+   "addr": "0x01AA",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あれ？　誰もいない。次って移動教室だっけ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x01E4",
+   "addr": "0x01E4",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「そんなにあわててどうしたんだい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_M01:0x0211",
+   "addr": "0x0211",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、アッシュ君！　授業は？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x0237",
+   "addr": "0x0237",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「みんな、先生に呼ばれてグラウンドに行ってるよ。早く行かないと、あの先生キビシイよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x0299",
+   "addr": "0x0299",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "グラウンドに行く#時間割を確かめる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M01:0x02BB",
+   "addr": "0x02BB",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『グラウンドだね。ありがとうっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x02E5",
+   "addr": "0x02E5",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピュウッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M01:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタッ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M01:0x0303",
+   "addr": "0x0303",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ、はぁ。あれぇ？　誰もいないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x0335",
+   "addr": "0x0335",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「アハハハハ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_M01:0x034E",
+   "addr": "0x034E",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……アッシュ君？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x036C",
+   "addr": "0x036C",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「キミ、走るの速いねぇ。すごい形相だったけど♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x03A8",
+   "addr": "0x03A8",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だって、グラウンドって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x03CA",
+   "addr": "0x03CA",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ウソだヨ！　この時間は音楽教室さ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x03FA",
+   "addr": "0x03FA",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だましたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x0412",
+   "addr": "0x0412",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「人聞きが悪いな。優雅なエスケープの時間をプレゼントしてあげたんじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x046A",
+   "addr": "0x046A",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「こんなに空が青いのに、せまい教室にとじこもる必要ないだろ～？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x04B6",
+   "addr": "0x04B6",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……もぅ、怒るよりもあきれちゃうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x04E4",
+   "addr": "0x04E4",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　先生、そんなこと言ってたかなぁ。たしかプリントだと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x052C",
+   "addr": "0x052C",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁっ、次は音楽教室じゃない！　アッシュ君、ウソついたね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M01:0x0572",
+   "addr": "0x0572",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「チェッ、バレたか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M01:0x0592",
+   "addr": "0x0592",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もー、そんなことするから友達できないんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

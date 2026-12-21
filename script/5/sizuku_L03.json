@@ -1,0 +1,382 @@
+{
+ "source": "5/scr/sizuku_L03.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_L03:0x0122",
+   "addr": "0x0122",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あ、{fam}くん。いらっしゃい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0143",
+   "addr": "0x0143",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お店の調子はどう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x0161",
+   "addr": "0x0161",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うーん。それがねえ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0181",
+   "addr": "0x0181",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ここってほら、割と高級住宅街でしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x01AF",
+   "addr": "0x01AF",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、そういえば高そうな犬を散歩させてる人たちが多いかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x01F1",
+   "addr": "0x01F1",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうそう。だから私もこの場所を選んだんだけどね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0229",
+   "addr": "0x0229",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「みんな、考えることは同じみたいで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0257",
+   "addr": "0x0257",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『というと……あ、ライバル店ができたとか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x028B",
+   "addr": "0x028B",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「まだできたわけじゃないんだけど、　ちょっとそんな話を聞いたの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x02D1",
+   "addr": "0x02D1",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん。でも、大丈夫だよ。巳沢さんの腕ならきっと負けないって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x031B",
+   "addr": "0x031B",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「だといいけどなあ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0339",
+   "addr": "0x0339",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『心配するようなことがあるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x0361",
+   "addr": "0x0361",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「なんだか、この住宅地に出店しようとしてるお店、ずいぶん大きなチェーン店らしいのよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x03BD",
+   "addr": "0x03BD",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とすると？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x03D3",
+   "addr": "0x03D3",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「広告力じゃかなわないでしょ。それに、系列店全部でコンテストを開いたりもしてるらしいから……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー、自分のペットを見て欲しいってお客さんは、そういうのが嬉しいのかあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x0489",
+   "addr": "0x0489",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうなのよ。もちろん私も今まで以上のサービスはするつもりだし、カットの技術にも自信はあるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x04EF",
+   "addr": "0x04EF",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0501",
+   "addr": "0x0501",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そんなに心配しなくても、大丈夫じゃないかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x053B",
+   "addr": "0x053B",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x0549",
+   "addr": "0x0549",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってさ、今までだって別に、宣伝に力入れたりしてなかったでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x0595",
+   "addr": "0x0595",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そういえば……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x05AD",
+   "addr": "0x05AD",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そりゃ、コンテストに出したいお客さんもいるかも知れないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x05F3",
+   "addr": "0x05F3",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『巳沢さんのカットが好きでお願いしますっていう人だってたくさんいると思うけどなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x064D",
+   "addr": "0x064D",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうよね。あ、ちょっと安心してきたかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x067D",
+   "addr": "0x067D",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それに、俺だって巳沢さんのお店の宣伝ぐらいできますよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x06BD",
+   "addr": "0x06BD",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「困った時は助け合い、か。そうよね。{fam}くん、ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L03:0x06FA",
+   "addr": "0x06FA",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですよ。何かあったらどんどん頼りにしてください』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L03:0x0738",
+   "addr": "0x0738",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふふ、私の方が年上なのにね。頼りにしてるわよ、{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  }
+ ]
+}

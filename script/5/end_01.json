@@ -1,0 +1,96 @@
+{
+ "source": "5/scr/end_01.sbd",
+ "entries": [
+  {
+   "id": "5/end_01:0x0058",
+   "addr": "0x0058",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかってるよ。何しろ俺はもう、カレンと一心同体なんだからな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_01:0x009E",
+   "addr": "0x009E",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「へっへー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/end_01:0x00B4",
+   "addr": "0x00B4",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いきなり言い出すんだもんなぁ……「アンタ、アタシと結婚しなさい！」って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_01:0x0106",
+   "addr": "0x0106",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あら？　アタシが相手じゃ不服だったのかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/end_01:0x0140",
+   "addr": "0x0140",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まさか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_01:0x0152",
+   "addr": "0x0152",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンが一緒なら、この先も退屈しないですみそうだしね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_01:0x0192",
+   "addr": "0x0192",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ならいいじゃない、ふふ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  }
+ ]
+}

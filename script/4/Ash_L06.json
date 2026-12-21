@@ -1,0 +1,325 @@
+{
+ "source": "4/scr/Ash_L06.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_L06:0x010D",
+   "addr": "0x010D",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううっ、いよいよスタートだぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x0135",
+   "addr": "0x0135",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「アハハ♪　すごいガチガチだね。それでちゃんと走れるのかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_L06:0x017C",
+   "addr": "0x017C",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　そんな格好で、なに優雅に休んでるの？　いっしょにがんばらないと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x01D6",
+   "addr": "0x01D6",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ボクはこの特等席で、大衆のみにくい争いを見学させてもらうよ。思う存分、戦ってごらん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L06:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ひとり日陰で、執事さんにあおいでもらってる。ズルイんだから……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x0286",
+   "addr": "0x0286",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "走るのが苦手なの？#わたしも休ませて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L06:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言って、本当は走るのが苦手なんでしょう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x02E8",
+   "addr": "0x02E8",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「なんだって？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L06:0x0304",
+   "addr": "0x0304",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『負けるのが恥ずかしいから逃げてるんでしょ。お見通しだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x0348",
+   "addr": "0x0348",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「……しかたない。たまには、大衆にボクの素晴らしさを知らしめてもいいだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L06:0x03A0",
+   "addr": "0x03A0",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "爺や{r}「坊ちゃま、本気ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "爺や"
+  },
+  {
+   "id": "4/Ash_L06:0x03C2",
+   "addr": "0x03C2",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L06:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……走るの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x03E3",
+   "addr": "0x03E3",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ヨーイ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L06:0x03F0",
+   "addr": "0x03F0",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L06:0x03F9",
+   "addr": "0x03F9",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ワー！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L06:0x0404",
+   "addr": "0x0404",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友１{r}「え……あの、１位のブロンドの髪、誰？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友１"
+  },
+  {
+   "id": "4/Ash_L06:0x0436",
+   "addr": "0x0436",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友２{r}「アッシュか！？　あいつ、あんなに速いのか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友２"
+  },
+  {
+   "id": "4/Ash_L06:0x0470",
+   "addr": "0x0470",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ウソ……アッシュ君って、あんなに身軽に走れる人だったんだ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x04B8",
+   "addr": "0x04B8",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『みんな、疲れてるのに、わたしも休ませてよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x04EE",
+   "addr": "0x04EE",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「アハハ！　自分の欲望に忠実なのはイイコトだよ！　おいで、おいで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L06:0x053C",
+   "addr": "0x053C",
+   "ptrs": [
+    "0x00E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ～い』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L06:0x054E",
+   "addr": "0x054E",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友１{r}「ちょっと{giv}、何のんびりしてんのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友１"
+  },
+  {
+   "id": "4/Ash_L06:0x057D",
+   "addr": "0x057D",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友２{r}「アンタそんな奴の仲間になんの！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友２"
+  },
+  {
+   "id": "4/Ash_L06:0x05AB",
+   "addr": "0x05AB",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うっ、みんなの目が痛い……とても休めないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

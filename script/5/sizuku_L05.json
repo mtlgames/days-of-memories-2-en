@@ -1,0 +1,408 @@
+{
+ "source": "5/scr/sizuku_L05.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_L05:0x0152",
+   "addr": "0x0152",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「こんにちは、{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x016D",
+   "addr": "0x016D",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『犬の散歩ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x0189",
+   "addr": "0x0189",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ええ。お客さんのだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x01A9",
+   "addr": "0x01A9",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「{fam}くんも暇だったら、一緒に散歩しない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x01D8",
+   "addr": "0x01D8",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええ、いいですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x01F4",
+   "addr": "0x01F4",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ところで{fam}くんは、犬派？　それとも猫派？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0225",
+   "addr": "0x0225",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x0237",
+   "addr": "0x0237",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「どっちが好きなのかなぁ……って、思って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0267",
+   "addr": "0x0267",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う～ん。どっちかっていうと、猫かなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x0297",
+   "addr": "0x0297",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「へー、どうして？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x02B1",
+   "addr": "0x02B1",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだか気ままな感じがして、いいじゃないですか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x02EB",
+   "addr": "0x02EB",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「でも、猫だとこうやって一緒に散歩できないよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、そっか。巳沢さんみたいな人がいつも一緒に散歩してくれるなら、犬もいいかもなあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x037D",
+   "addr": "0x037D",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「まったく……調子いいわねえ、{fam}くんは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x03AA",
+   "addr": "0x03AA",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本気ですよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x03C2",
+   "addr": "0x03C2",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「はいはい。じゃあ、私も本気に取っちゃおうかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x03F8",
+   "addr": "0x03F8",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……全然、本気にしてくれてないですね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x042A",
+   "addr": "0x042A",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふふふ。どうかしらね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0448",
+   "addr": "0x0448",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ巳沢さんは、どっちが好きなんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x047E",
+   "addr": "0x047E",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「私？　私は……そうね。{fam}くんの言ってたような、猫の気ままなところはすごく好き」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x04D3",
+   "addr": "0x04D3",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、一緒だ。猫派なんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あ、でも、でも、犬のね？　ご主人さまのことをずっと待ってるようなところも、大好きかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0557",
+   "addr": "0x0557",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……どっちですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x0575",
+   "addr": "0x0575",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「どっちって、言われても……困ったなぁ。どっちも違った可愛さがあるし……。決められない、かな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x05D9",
+   "addr": "0x05D9",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あははは。巳沢さんが先にした質問ですよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x060D",
+   "addr": "0x060D",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そ、そうなんだけどね。本当に困っ　ちゃったな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x0647",
+   "addr": "0x0647",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まぁトリマーやってるぐらいだし、どっちも大好きなんですよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x068D",
+   "addr": "0x068D",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そう。そうそう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x06A7",
+   "addr": "0x06A7",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はは。可愛いなあ、巳沢さんは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L05:0x06CF",
+   "addr": "0x06CF",
+   "ptrs": [
+    "0x0130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ちょっと、私の方が年上なんですからね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L05:0x06FF",
+   "addr": "0x06FF",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あははは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

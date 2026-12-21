@@ -1,0 +1,70 @@
+{
+ "source": "5/scr/end_05.sbd",
+ "entries": [
+  {
+   "id": "5/end_05:0x005B",
+   "addr": "0x005B",
+   "ptrs": [
+    "0x0027",
+    "0x0039",
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ハァ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_05:0x006F",
+   "addr": "0x006F",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "結局、アテナさんは他の写真家によって、写真集を作ることになった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_05:0x00B2",
+   "addr": "0x00B2",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "売上も評判もそこそこ、今じゃ忙しいらしくて、会うこともなくなった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_05:0x00F7",
+   "addr": "0x00F7",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……情けないわねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/end_05:0x0117",
+   "addr": "0x0117",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「逃がした魚は、大きかったわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  }
+ ]
+}

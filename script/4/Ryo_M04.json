@@ -1,0 +1,262 @@
+{
+ "source": "4/scr/Ryo_M04.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_M04:0x0105",
+   "addr": "0x0105",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M04:0x011E",
+   "addr": "0x011E",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "どんっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M04:0x0127",
+   "addr": "0x0127",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x0139",
+   "addr": "0x0139",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「あ、すまん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x0153",
+   "addr": "0x0153",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範！　珍しいですね、こんなところで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x0189",
+   "addr": "0x0189",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ。でも、キングがいなかったので帰るところだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（キングさんのことを呼び捨て！？　そういえば歳も近そうだし、もしかしてふたりはすごく仲がいい！？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「どうした{fam}？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x0248",
+   "addr": "0x0248",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "どういう知り合いか聞く#それは残念でしたね、と嫌味",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M04:0x027A",
+   "addr": "0x027A",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あのリョウ師範とキングさんって知り合いだったんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、昔、ユリが世話になってね。それ以来いい友達さ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x0300",
+   "addr": "0x0300",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『友達ですか、よかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x0320",
+   "addr": "0x0320",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ん、なにがよかったんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『い、いえなんでもないです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x036C",
+   "addr": "0x036C",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わたしったら、何で安心してるんだろう……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x03A0",
+   "addr": "0x03A0",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それはそれは、残念でしたねっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x03C8",
+   "addr": "0x03C8",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「そうだなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「……なんか今日の{fam}、顔が怖いぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M04:0x040B",
+   "addr": "0x040B",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんでもないですよっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M04:0x042D",
+   "addr": "0x042D",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「？　いったい、どうしたんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  }
+ ]
+}

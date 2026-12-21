@@ -1,0 +1,406 @@
+{
+ "source": "6/scr/Elisa_M01.sbd",
+ "entries": [
+  {
+   "id": "6/Elisa_M01:0x01C0",
+   "addr": "0x01C0",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……うん、完全に暇だな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x01E2",
+   "addr": "0x01E2",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "トントン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Elisa_M01:0x01ED",
+   "addr": "0x01ED",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{fam}{giv}、起きていますか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Elisa_M01:0x020E",
+   "addr": "0x020E",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、先生、こんばんは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x022E",
+   "addr": "0x022E",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「夜分にごめんなさい。あなたに会ってもらいたい人がいるの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_M01:0x027B",
+   "addr": "0x027B",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あっ！　怖いおっさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Elisa_M01:0x02A4",
+   "addr": "0x02A4",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いってぇ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x02BA",
+   "addr": "0x02BA",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「口を慎みなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_M01:0x02DF",
+   "addr": "0x02DF",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「エリザベート君、患者に手を上げるのはよくないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Elisa_M01:0x031A",
+   "addr": "0x031A",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「申し訳ありません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_M01:0x0341",
+   "addr": "0x0341",
+   "ptrs": [
+    "0x00F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{fam}{giv}くんだな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Elisa_M01:0x035A",
+   "addr": "0x035A",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『は、はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x036E",
+   "addr": "0x036E",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「私はこの聖アストライオス病院の院長をしている、禍忌だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『い、院長！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「君はエリザベート君の馬に蹴られてケガをしたと聞いた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x040A",
+   "addr": "0x040A",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「責任者として直接お詫びに上がった。申し訳なかったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x044B",
+   "addr": "0x044B",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、いや、別に……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x0469",
+   "addr": "0x0469",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「君にはここでゆっくりと過ごしていただく、もちろん費用は我々で持つ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x04B8",
+   "addr": "0x04B8",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、むしろ早く退院したいんですけど……宿題とか、あるし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x0500",
+   "addr": "0x0500",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「そのことならすでに学校と話がついている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x0535",
+   "addr": "0x0535",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「君は今、絶対安静ということになっているのでな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ちょっと困ります！#え！　ホントですか！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Elisa_M01:0x0598",
+   "addr": "0x0598",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え！　ちょっと困ります！　なんでですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x05CC",
+   "addr": "0x05CC",
+   "ptrs": [
+    "0x0151"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「心配無用よ、そして問答無用」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_M01:0x05FD",
+   "addr": "0x05FD",
+   "ptrs": [
+    "0x0157"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「飼い馬の不始末は飼い主の責任。きっちり果たさせていただくわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_M01:0x064E",
+   "addr": "0x064E",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、だから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x066A",
+   "addr": "0x066A",
+   "ptrs": [
+    "0x0163",
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「それでは、ゆっくり療養してくれたまえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Elisa_M01:0x069D",
+   "addr": "0x069D",
+   "ptrs": [
+    "0x0178"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『マジかよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x06B5",
+   "addr": "0x06B5",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え！　ホントですか！　やったぁ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_M01:0x06E1",
+   "addr": "0x06E1",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ありがとうございます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

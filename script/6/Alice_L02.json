@@ -1,0 +1,352 @@
+{
+ "source": "6/scr/Alice_L02.sbd",
+ "entries": [
+  {
+   "id": "6/Alice_L02:0x0145",
+   "addr": "0x0145",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{fam}{giv}さーん、お食事でーす」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Alice_L02:0x0168",
+   "addr": "0x0168",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、ありがと、置いといて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x018C",
+   "addr": "0x018C",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「今日は、このワタシが直接食べさせてあげるというオプション付きでーす！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x01E1",
+   "addr": "0x01E1",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『んぁ？　なに言ってんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0205",
+   "addr": "0x0205",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はい、アァ～ンして、アァ～ン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x0232",
+   "addr": "0x0232",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『本気で言ってたのかよ！　いいよ、自分で食うから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x026C",
+   "addr": "0x026C",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ノンノノン、アァ～ンは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x0295",
+   "addr": "0x0295",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「アァ～ンしないならお昼ご飯は抜きになるよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x02D0",
+   "addr": "0x02D0",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんでだよ！　ていうかさ、女の子がアァ～ンを連呼するなよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ハイハイ、いいから早く、アァ～ン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x0347",
+   "addr": "0x0347",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "あぁ～ん……#いいって！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L02:0x035F",
+   "addr": "0x035F",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、あぁ～ん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0377",
+   "addr": "0x0377",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パクッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L02:0x0380",
+   "addr": "0x0380",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はいよくできましたぁ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x03A7",
+   "addr": "0x03A7",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ヤッターホメラレターって……ダメだ……情けない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x03E1",
+   "addr": "0x03E1",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はい、どんどん行くよ！　アァ～ン！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x0414",
+   "addr": "0x0414",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あぁ～ん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0428",
+   "addr": "0x0428",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "（あぁ……俺のアイデンティティーが崩壊していく……）{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L02:0x045F",
+   "addr": "0x045F",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いいって、自分で食えるから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0487",
+   "addr": "0x0487",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x049C",
+   "addr": "0x049C",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x04AE",
+   "addr": "0x04AE",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "グイグイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L02:0x04BB",
+   "addr": "0x04BB",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いててて！　あちっ！　熱いって！　無理に食べさすなって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x04FF",
+   "addr": "0x04FF",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わかった！　わかったから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0525",
+   "addr": "0x0525",
+   "ptrs": [
+    "0x0119"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ワタシね、一度こうと決めたら絶対に貫くの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L02:0x055E",
+   "addr": "0x055E",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うん、とてもいいことだと思う。俺も見習わないと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L02:0x0598",
+   "addr": "0x0598",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「そうだね、キミも見習わないとね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  }
+ ]
+}

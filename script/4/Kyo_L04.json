@@ -1,0 +1,379 @@
+{
+ "source": "4/scr/Kyo_L04.sbd",
+ "entries": [
+  {
+   "id": "4/Kyo_L04:0x0137",
+   "addr": "0x0137",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ボディが、甘いぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Kyo_L04:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ゴオォォン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_L04:0x0165",
+   "addr": "0x0165",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、何！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x017B",
+   "addr": "0x017B",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「わかったか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x0192",
+   "addr": "0x0192",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x01A7",
+   "addr": "0x01A7",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「よし、そんじゃいつもの頼むわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x01D0",
+   "addr": "0x01D0",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「パンですね！　わかりました！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x01FB",
+   "addr": "0x01FB",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『コラ！　京にぃ、また真吾くんのことパシリ扱いして！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x0239",
+   "addr": "0x0239",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「あぁん？　なんだ、{giv}か。いいんだよ、真吾が好きでやってんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「そうっス、俺は尊敬する草薙さんに技を教えてもらえるだけで感激なんです。パンくらい安いもんですよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x02F2",
+   "addr": "0x02F2",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ほらな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x0305",
+   "addr": "0x0305",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（う～……真吾くんって、どうして京にぃを尊敬してるんだろ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x0347",
+   "addr": "0x0347",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "真吾に聞いてみる#京に聞いてみる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_L04:0x0367",
+   "addr": "0x0367",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ねぇ真吾くん。どうしてそんなに京にぃのこと尊敬してるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x03AB",
+   "addr": "0x03AB",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「よくぞ聞いてくれました！　思えばあれは運命的な出会いだったなぁ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x03FC",
+   "addr": "0x03FC",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「ちょうど１年前、俺の友だちが不良に絡まれて大ピンチに陥って、俺は助けに入ることをためらっちゃって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x046F",
+   "addr": "0x046F",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかった！　そこに通りかかった京にぃが、正義の味方よろしく不良をぶっ飛ばしちゃったんだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x04D3",
+   "addr": "0x04D3",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「えーっと、たしかに不良はぶっ飛ばしたんスけど、勢いで俺と友だちまでぶっ飛ばしちゃって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x053A",
+   "addr": "0x053A",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なにそれ。ぜんぜん正義の味方じゃない。というか、京にぃが一番の悪者みたい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x058E",
+   "addr": "0x058E",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「でも、その圧倒的な強さが忘れられなくて、後で追いかけて弟子入りしたんですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x05E7",
+   "addr": "0x05E7",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……真吾くんって、ヘンな人）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x060D",
+   "addr": "0x060D",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ま、要するに、俺の無敵の強さに憧れちまったってわけだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x064E",
+   "addr": "0x064E",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「その通りっス！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x066B",
+   "addr": "0x066B",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……ふたりとも、かなりヘン）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x0691",
+   "addr": "0x0691",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「それじゃ、パン買ってきます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_L04:0x06BC",
+   "addr": "0x06BC",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_L04:0x06CB",
+   "addr": "0x06CB",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ねぇ京にぃ。なんで京にぃってあんなに真吾くんに慕われてるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_L04:0x0717",
+   "addr": "0x0717",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「そんなこと俺が知るかよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_L04:0x073A",
+   "addr": "0x073A",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『京にぃ……適当なんだからぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

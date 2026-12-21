@@ -1,0 +1,31 @@
+{
+ "source": "4/scr/Ed_BadEnd.sbd",
+ "entries": [
+  {
+   "id": "4/Ed_BadEnd:0x0101",
+   "addr": "0x0101",
+   "ptrs": [
+    "0x0015"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ううっ、わたしにはまだまだ恋は早かったってことかな。男の人の気持ちって、むずかしい）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ed_BadEnd:0x015F",
+   "addr": "0x015F",
+   "ptrs": [
+    "0x001B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……このままじゃ終われない。何度でも立ち上がるぞ！　がんばれ{giv}、{r}オー！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

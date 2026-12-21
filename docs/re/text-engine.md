@@ -55,17 +55,27 @@ Loaded dynamically via `0x0202F1C4` / `0x0202F224` (`"%d\\scr\\%s.sbd"` and `"en
 4. **Choice box (`0x02024A44`):** Draws choices directly with `draw_char` (`0x020121B4`), starting at `x=0x10`, `y=0x2A (+0x18 if 2 choices, +0x08 if 3 choices)`, row stride `(8 - count) * 8` px.
 5. **Save/Load slot name field (observed in-game 2026-12-21):** A 7+7 ASCII name (`TestFam TestGiv`, 15 half-width chars = 90 px) collides with the date `7/1` in the Load screen slot header. Measure/cap max ASCII name length or adjust slot date x-offset in phase 5.
 
-## ARM9 text regions (verified — Shift-JIS scan + pointer xrefs)
-All ARM9 strings are null-terminated Shift-JIS.
+## ARM9 text regions (verified — pointer xrefs + full sweep + `tests/test_extract.py`)
+All ARM9 strings are null-terminated CP932 Shift-JIS (with `$c<byte>` color tags in credits, decoded as `{color:XX}`). Extracted to `script/arm9.json` (**414 entries**: 366 `todo`, 48 `data` — 48 `name_entry_jp`).
 
 | Address range | Contents | Notes |
 |---|---|---|
-| `0x02032C44..0x02032D80` | Shared UI prompts | Name entry (`名字`, `名前`, `を入力してください。`, `最大３文字です。`), map prompt (`移動先を選んでください。`), Extra unlock notice (`メニューから Ｅｘｔｒａ が選択できるようになりました。`) |
-| `0x02033ABC..0x02033E77` | Gallery / scenario labels | Short hero/event labels (`庵`, `京`, `雫`, `舞`, `きもだめし`, `仮面の少女`, etc.) |
-| `0x02033CF4..0x0203584E` | Name-entry kanji-by-reading tables | Kana + kanji lookup strings (used for JP name entry; keep/adapt with EN name entry) |
-| `0x02035C0C..0x02038BE4` | Scenario 4 strings | Date/time labels, Save/Load/Ending/Sound prompts, speaker names, ending titles, character profiles (`誕生日：...`), credits (`$c`), default MC `井崎` `俊平` |
-| `0x02038C9C..0x0203B958` | Scenario 5 strings | Speaker names, ending titles, profiles, credits (`$c`), default MC `大崎` `涼` (some ending titles around `0x0203A800` have 0 direct ptrs — check inline/table stride in phase 4!) |
-| `0x0203BBC0..0x0203ED18` | Scenario 6 strings | Speaker names, ending titles, profiles, credits (`$c`), default MC `沙藤` `麻琴` |
-| `0x0203F134..0x0203F2A9` | System/save error messages | Read/write error, corrupt backup notice, `初期化` |
+| `0x02032B94..0x02032D80` | Shared UI prompts (`shared_ui`, 11) | `最初からはじめる#%d月%d日からはじめる`, name entry (`名字`, `名前`, `を入力してください。`, `最大３文字です。`), map prompt (`移動先を選んでください。`), Extra unlock notice, `& Thanks for` / `      playing you!` |
+| `0x02033AB8..0x02033E77` | Gallery / scenario labels (`label`, 20) | Short hero/event labels (`庵`, `京`, `雫`, `舞`, `きもだめし`, `仮面の少女`, `ｴﾝﾄﾞﾚｽ･ｽﾊﾟｲﾗﾙ`, etc.) |
+| `0x02033CF8..0x0203584E` | Name-entry kanji-by-reading tables (`name_entry_jp`, 48) | Pointer slots at `0x02033ACC..0x02033B8C`; tagged `status: "data"` (keep/adapt with EN name entry in phase 5) |
+| `0x02035BE4..0x02038BE4` | **Scenario 5** (*Koi wa Good Job!*) strings | Shared UI prompts/date-time labels (`0x02035BE4..0x02035CE4`, 18), speaker table (`0x02037310`, 44/44 exact matches), ending tables (`0x020375B8` ×15, `0x020377BC` ×19), 8 profiles, credits (`$c`), default MC `井崎` `俊平` (`0x02038BD4`/`0x02038BDC`) |
+| `0x02038C9C..0x0203B958` | **Scenario 6** (*Junpaku no Tenshi-tachi*) strings | Speaker table (`0x0203A2DC`, 22/22 exact matches), ending tables (`0x0203A7DC` ×16, `0x0203A9E0` ×15), 8 profiles, credits (`$c`), default MC `大崎` `涼` (`0x0203B94C`/`0x0203B954`) |
+| `0x0203B9F8..0x0203BB90` | Shared DS staff credits | `Original staff`, `Nintendo DS staff`, `Executive Producer`..`Assistant Product Manager` |
+| `0x0203BBC0..0x0203ED18` | **Scenario 4** (*Kare to Watashi no Atsui Natsu*) strings | Speaker table (`0x0203D5A8`, 95/98 exact matches; other 3 are `{giv}`, SFX with `\r`, `部下－１`), ending tables (`0x0203D728` ×13, `0x0203D92C` ×12), 8 profiles, credits (`$c`), default MC `沙藤` `麻琴` (`0x0203ED08`/`0x0203ED10`) |
+| `0x0203F134..0x0203F2B0` | System/save error messages (`save_error`, 5) | Read/write error, corrupt backup notice, `初期化`, initializing notice |
 
-Note: ARM9 also contains ASCII credit headers (`Scenario Script`, `Original staff`, `Nintendo DS staff`, `Test Team`, `Debug`, `SNK PLAYMORE`, `Staff`) at `0x020389BC..`, `0x0203B5E4..`, `0x0203E985..`.
+### Fixed-stride ending title tables (verified — 90 entries)
+Each scenario has two ending-title struct arrays preceded by a `u32 count`, with fixed `0x20`-byte null-padded Shift-JIS slots (`max = 31` bytes each; trailing bytes strictly `0x00`):
+- Scenario 5: `0x020375B8` (15 entries), `0x020377BC` (19 entries)
+- Scenario 6: `0x0203A7DC` (16 entries), `0x0203A9E0` (15 entries)
+- Scenario 4: `0x0203D728` (13 entries), `0x0203D92C` (12 entries)
+
+## Extraction format (Phase 4 — `tools/extract.py`, `tbl/jp.tbl`, `script/`)
+- `tbl/jp.tbl`: 3,459 lines — control codes (`00={end}`, `0A={n}`, `0B={eol}`, `0D={r}`, `0F={fam}`, `10={giv}`, `12={t12}`, `13={t13}`, `14={t14}`, `2463={color:1}`), printable ASCII (`0x20..0x7E`), half-width katakana (`0xA1..0xDF`), and all 3,281 2-byte CP932 characters used across `.sbd` and ARM9. Zero duplicate Unicode mappings.
+- `script/{4,5,6}/<stem>.json`: 770 files, **33,398** unique `(file, offset)` strings (`max = 255` B for the `0x0202F2DC` stack buffer).
+- `script/arm9.json`: **414** entries (158 `speaker`, 90 `ending`, 48 `name_entry_jp` [`status: "data"`], 34 `credit`, 24 `profile`, 20 `label`, 18 `ui`, 11 `shared_ui`, 6 `mc_name`, 5 `save_error`).

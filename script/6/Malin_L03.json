@@ -1,0 +1,524 @@
+{
+ "source": "6/scr/Malin_L03.sbd",
+ "entries": [
+  {
+   "id": "6/Malin_L03:0x0205",
+   "addr": "0x0205",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あれ、樹になにか飾られてる……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ああ、短冊か。ここにも七夕ってイベントはあるんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x026D",
+   "addr": "0x026D",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「あなたも願い事を飾りにきたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Malin_L03:0x0298",
+   "addr": "0x0298",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん。これ、ぜんぶ病院の人たちの短冊ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x02D8",
+   "addr": "0x02D8",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そうよ。人の願いを叶えるには、この大樹の枝でも足りないみたいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x0329",
+   "addr": "0x0329",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ははは。願い事は尽きませんからね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0355",
+   "addr": "0x0355",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃ、俺も１枚書かせてもらおうかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0383",
+   "addr": "0x0383",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「ダッサーイ。{fam}、そんなことするの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Malin_L03:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おい、部外者が勝手に入ってくるなよ、まりん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x03E7",
+   "addr": "0x03E7",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「かわいい侵入者ね。あなたも１枚書く？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x041E",
+   "addr": "0x041E",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ジョーダンッ♪　アタシは神頼みも星頼みもしないタチなの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x0465",
+   "addr": "0x0465",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「願い事なんて、自力で叶えないと意味ないんだから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x04A6",
+   "addr": "0x04A6",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「こんなの、弱い人間のすることなんだヨッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x04DD",
+   "addr": "0x04DD",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そうかもな#そんなことない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_L03:0x04F7",
+   "addr": "0x04F7",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふん……そうかもな。たしかに他力本願かもしれないな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0535",
+   "addr": "0x0535",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「でしょー？　こんなとこ早く出ようよ、{fam}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x056B",
+   "addr": "0x056B",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃ、俺は弱い人間だから書かせてもらうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x059F",
+   "addr": "0x059F",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『みんな、早くよくなるようにってね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x05CB",
+   "addr": "0x05CB",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「{fam}……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x05E1",
+   "addr": "0x05E1",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そうね。人間の力はとてもささやかで、脆いものかもしれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x062C",
+   "addr": "0x062C",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「でも、願うことを知っているわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x065B",
+   "addr": "0x065B",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「願う力は、時に大きな力を呼ぶことがある」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x0694",
+   "addr": "0x0694",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「だから人は、なにかに願わずにはいられないのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x06D3",
+   "addr": "0x06D3",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……やめなよ、{fam}。そんなガキみたいなこと」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x070B",
+   "addr": "0x070B",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いいだろ。俺の勝手だ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x072B",
+   "addr": "0x072B",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「{fam}の願い事なんて、アタシが叶えるよ！　そんなの書く必要ない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x0777",
+   "addr": "0x0777",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……なに、いってるんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x079B",
+   "addr": "0x079B",
+   "ptrs": [
+    "0x0154"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……知らないっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x07BA",
+   "addr": "0x07BA",
+   "ptrs": [
+    "0x0172"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……なんなんだよ、いったい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x07E0",
+   "addr": "0x07E0",
+   "ptrs": [
+    "0x0181"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……頼もしい友達、ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Malin_L03:0x0807",
+   "addr": "0x0807",
+   "ptrs": [
+    "0x019D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなことないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0823",
+   "addr": "0x0823",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『自分の力じゃどうしようもできないことだって、あるだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0863",
+   "addr": "0x0863",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『神頼みぐらい誰だってするさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0889",
+   "addr": "0x0889",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミの願い事ってなにさ。アタシが叶えてあげるから、いってごらんよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x08DA",
+   "addr": "0x08DA",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりんに叶えられるわけないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x0904",
+   "addr": "0x0904",
+   "ptrs": [
+    "0x01CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「できるよ！　こんな辛気臭い病院から、いつでも出してあげれるし！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x0953",
+   "addr": "0x0953",
+   "ptrs": [
+    "0x01D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにをメチャクチャいってるんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x097D",
+   "addr": "0x097D",
+   "ptrs": [
+    "0x01D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……キミがここで居心地良さそうにしてるのが、気に食わないんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_L03:0x09CC",
+   "addr": "0x09CC",
+   "ptrs": [
+    "0x01DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……まりん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_L03:0x09E4",
+   "addr": "0x09E4",
+   "ptrs": [
+    "0x01E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「あなたの友達には嫌われてしまったみたいね、聖アストライオスは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  }
+ ]
+}

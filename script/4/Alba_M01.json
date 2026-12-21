@@ -1,0 +1,353 @@
+{
+ "source": "4/scr/Alba_M01.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_M01:0x0138",
+   "addr": "0x0138",
+   "ptrs": [
+    "0x0022"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「……{giv}！　早くしないと、夏が終わっちゃうわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_M01:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（え、カオリ？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x018A",
+   "addr": "0x018A",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「走らないと、みんなに置いてかれるわよ！　じゃ、お先～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_M01:0x01CB",
+   "addr": "0x01CB",
+   "ptrs": [
+    "0x0034"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あぁん、待ってよ！　わたしだってすぐに……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0201",
+   "addr": "0x0201",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M01:0x0208",
+   "addr": "0x0208",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅうっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M01:0x0213",
+   "addr": "0x0213",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガタン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M01:0x021E",
+   "addr": "0x021E",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あててて……寝ぼけちゃったぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0246",
+   "addr": "0x0246",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「日本では抱きついて目覚めるのがはやっているのかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_M01:0x0285",
+   "addr": "0x0285",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぎゃああ！　アルバさん、また！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x02AF",
+   "addr": "0x02AF",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「誰かを追いかけていたみたいだが、誰だったんだい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x02EB",
+   "addr": "0x02EB",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「いや、あの、その……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x030B",
+   "addr": "0x030B",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "夏#カオリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M01:0x0315",
+   "addr": "0x0315",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……駆け足で通り行く、夏を……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x033F",
+   "addr": "0x033F",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「それは日本人らしい、情緒ある言葉だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x0371",
+   "addr": "0x0371",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、そういうわけじゃないですけどぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x03A1",
+   "addr": "0x03A1",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}は、一瞬一瞬を大事に生きる子なんだね。私は、そういう人間は大好きだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x03F2",
+   "addr": "0x03F2",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そそそそそ、そんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0410",
+   "addr": "0x0410",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「しかし、今は夏より、学校を追いかける方が先かもしれないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x0456",
+   "addr": "0x0456",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0466",
+   "addr": "0x0466",
+   "ptrs": [
+    "0x00E9",
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー！　遅刻！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0480",
+   "addr": "0x0480",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『夢の中にカオリが出てきて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x04A8",
+   "addr": "0x04A8",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ああ、先日紹介してくれた友達だね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}はあの子のことが大好きなのか。かけがえのない友人は、命よりも大事だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x0527",
+   "addr": "0x0527",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですね……って、オーバーな話だなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M01:0x0559",
+   "addr": "0x0559",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「その親友が待ってる学校には、まだ行かなくていいのかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M01:0x059D",
+   "addr": "0x059D",
+   "ptrs": [
+    "0x0119"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "source": "6/scr/Ninon_S05.sbd",
+ "entries": [
+  {
+   "id": "6/Ninon_S05:0x00C1",
+   "addr": "0x00C1",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……うん。ここは病室よりよく眠れるな。……あれ？　ニノンが入ってきたぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x0113",
+   "addr": "0x0113",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x0128",
+   "addr": "0x0128",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あれ。すぐ出て行っちゃった。おい、ニノン！　見ていかないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「こんなとこに、用なんかないし。お姉ちゃんが来てないか、見ただけだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうか。てっきりニノンはプラネタリウムが好きだと思ってたけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x020D",
+   "addr": "0x020D",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「こんなの、ニセモノだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x0234",
+   "addr": "0x0234",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いいじゃん。せっかくだし、いっしょに見ようぜ。病室にこもっていても退屈だろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x028A",
+   "addr": "0x028A",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「別に……いいけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x02AB",
+   "addr": "0x02AB",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、あの星座！　有名だよな。……なんて名前だっけ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x02E7",
+   "addr": "0x02E7",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「オリオン座。そんなことも知らないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x031A",
+   "addr": "0x031A",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺、詳しくないからなぁ。あれは？　あのでっかい星』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x0356",
+   "addr": "0x0356",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……ほんと、なにも知らないのね。サイテーだわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x0393",
+   "addr": "0x0393",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……たしかに、成績はダントツで悪いが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S05:0x03C5",
+   "addr": "0x03C5",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「いいわ、ぜんぶ教えてあげる。星のこと。バカなあなたでも、わかるように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S05:0x041A",
+   "addr": "0x041A",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……こういう顔は、本当の少女みたいでかわいいんだけどなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

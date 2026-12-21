@@ -1,0 +1,471 @@
+{
+ "source": "5/scr/karen_L02.sbd",
+ "entries": [
+  {
+   "id": "5/karen_L02:0x0195",
+   "addr": "0x0195",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、カレン？　それに麻宮さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x01BF",
+   "addr": "0x01BF",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ね、アテナちゃん。ちょっとだけいいでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x01F7",
+   "addr": "0x01F7",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「うーん……お答えしたいんですけど、今はプライベートですから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x023F",
+   "addr": "0x023F",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、取材？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x0259",
+   "addr": "0x0259",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x026C",
+   "addr": "0x026C",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x027F",
+   "addr": "0x027F",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ちょっとね、今追ってるタレントがいて、アテナちゃんの知り合いだっていうから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x02D7",
+   "addr": "0x02D7",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そうなんですけど……お話できることと、できないこともありますし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0323",
+   "addr": "0x0323",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そこをなんとか！　お願い！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x034B",
+   "addr": "0x034B",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「う、う～ん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0363",
+   "addr": "0x0363",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アテナちゃん、困ってるみたいだけど……どうするかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x03A1",
+   "addr": "0x03A1",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "カレンを手伝う#アテナをかばう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_L02:0x03BF",
+   "addr": "0x03BF",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アテナちゃん、悪いんだけど、話せることだけでいいからさ。ちょっと協力してあげてくれないかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x0427",
+   "addr": "0x0427",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「う～ん……{giv}さんがそう言うなら、仕方ないですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0462",
+   "addr": "0x0462",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「私が話したって、言わないで下さいよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0494",
+   "addr": "0x0494",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「もちろん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x04AC",
+   "addr": "0x04AC",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……{giv}、恩に着るわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x04CB",
+   "addr": "0x04CB",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どういたしまして』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x04E7",
+   "addr": "0x04E7",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、アテナちゃん困ってるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x0511",
+   "addr": "0x0511",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「む～う」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x0525",
+   "addr": "0x0525",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ごめんなさい、本当に」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0547",
+   "addr": "0x0547",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「お答えできるようになったら、ちゃんとお話しますから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0587",
+   "addr": "0x0587",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……しょーがないわね。諦めるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x05B3",
+   "addr": "0x05B3",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アテナちゃんゴメンね、無理言って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x05E1",
+   "addr": "0x05E1",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「いえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x05F3",
+   "addr": "0x05F3",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_L02:0x0600",
+   "addr": "0x0600",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「それじゃ、失礼します」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/karen_L02:0x0622",
+   "addr": "0x0622",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ありがとうねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x063E",
+   "addr": "0x063E",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x0651",
+   "addr": "0x0651",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x0665",
+   "addr": "0x0665",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アテナちゃんって、いい子よね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x068F",
+   "addr": "0x068F",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x06A3",
+   "addr": "0x06A3",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}は、ああいうタイプが好みなワケ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x06D2",
+   "addr": "0x06D2",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え――！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_L02:0x06E8",
+   "addr": "0x06E8",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……なんでもない。じゃあね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_L02:0x0710",
+   "addr": "0x0710",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？？？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

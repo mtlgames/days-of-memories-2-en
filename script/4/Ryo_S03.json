@@ -1,0 +1,135 @@
+{
+ "source": "4/scr/Ryo_S03.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_S03:0x00A4",
+   "addr": "0x00A4",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんにちはー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S03:0x00BE",
+   "addr": "0x00BE",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、リョウ師範がいない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S03:0x00E4",
+   "addr": "0x00E4",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「すまんな、{fam}。庭に出てて時間のことをすっかり忘れてしまった。すぐに着替えてくる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S03:0x013F",
+   "addr": "0x013F",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『大丈夫です。それより、リョウ師範ともあろう人が稽古の時間を忘れるなんて、何をしていたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S03:0x01A9",
+   "addr": "0x01A9",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「家庭菜園用の畑を作っていたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S03:0x01D5",
+   "addr": "0x01D5",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『家庭菜園？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S03:0x01EB",
+   "addr": "0x01EB",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ほら、最近野菜も高いだろう？　だから買わなくてもすむようにしようと思ってな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S03:0x0243",
+   "addr": "0x0243",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へえ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S03:0x0255",
+   "addr": "0x0255",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「前にもやったことがあるんだが、これがなかなか楽しくてな～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S03:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（リョウ師範は笑ってるけど、もしかして野菜も買えないぐらい貧乏ってこと？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

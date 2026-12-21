@@ -1,0 +1,368 @@
+{
+ "source": "5/scr/kisara_L10.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_L10:0x015C",
+   "addr": "0x015C",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（――っと、あれは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x017C",
+   "addr": "0x017C",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「と、いうわけでボク、ダンスは得意中の得意なんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x01B6",
+   "addr": "0x01B6",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えー、ホントに～？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x01D6",
+   "addr": "0x01D6",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何やってんだヒデ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x01F2",
+   "addr": "0x01F2",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「おおっと{giv}、無粋な奴だなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x0217",
+   "addr": "0x0217",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ボクは今キサラちゃん相手に、恋とダンスの関係について、真面目に講義していたところなんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x027B",
+   "addr": "0x027B",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなもの関係があるはず――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x02A3",
+   "addr": "0x02A3",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ない#いやそうでもないか",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_L10:0x02BB",
+   "addr": "0x02BB",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あるはずない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x02D3",
+   "addr": "0x02D3",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「フッ、相変わらず甘いな{giv}は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x02F8",
+   "addr": "0x02F8",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってお前がナンパの口実に生み出した理論だろ、どうせ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x0338",
+   "addr": "0x0338",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「わかってないなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x0354",
+   "addr": "0x0354",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「情熱的なダンスのために、お互いの呼吸を合わせようとすればするほど、気持ちが通じ合うんだって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x03BC",
+   "addr": "0x03BC",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そこから恋の炎が燃え上がるっていうのも、ボクはありだと思うな～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x0408",
+   "addr": "0x0408",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうかなぁ？　ヒデにだまされてない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x0438",
+   "addr": "0x0438",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、いやそうでもないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x045C",
+   "addr": "0x045C",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「{giv}さんもそう思う？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x047B",
+   "addr": "0x047B",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まぁヒデの言うことだから、話半分だとしても』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x04B1",
+   "addr": "0x04B1",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「半分とはなんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x04CD",
+   "addr": "0x04CD",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ダンスって、ひとりじゃなくふたりで踊るやつだよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x050B",
+   "addr": "0x050B",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうそう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x0521",
+   "addr": "0x0521",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だったら、パートナーと恋することもあるんじゃないかな？　別にダンスに限った話じゃないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x0585",
+   "addr": "0x0585",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ずっと一緒にいて、息を合わせて何かをしようとすれば、そういう気持ちになることだって、あるのかなって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x05F3",
+   "addr": "0x05F3",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そう、まさにそれだよ。{giv}にしては察しがいいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/kisara_L10:0x062A",
+   "addr": "0x062A",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『にしてはとか言うなっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x064A",
+   "addr": "0x064A",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ボク、そういうの好きだな～。今度チークダンスとか社交ダンスも、ジムでやろっか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L10:0x06A6",
+   "addr": "0x06A6",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんのレッスンだか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L10:0x06C4",
+   "addr": "0x06C4",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えへへ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  }
+ ]
+}

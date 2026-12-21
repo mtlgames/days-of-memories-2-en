@@ -1,0 +1,379 @@
+{
+ "source": "4/scr/Rock_L01.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_L01:0x01D1",
+   "addr": "0x01D1",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}、行くわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x01EC",
+   "addr": "0x01EC",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、カオリ！　い、行くってどこへ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x021A",
+   "addr": "0x021A",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「決まってるでしょ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L01:0x0243",
+   "addr": "0x0243",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっとカオリ、バスケ部の追っかけならひとりで行ったらいいじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x0291",
+   "addr": "0x0291",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、あそこにいるのは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x02B5",
+   "addr": "0x02B5",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x02CB",
+   "addr": "0x02CB",
+   "ptrs": [
+    "0x0097",
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L01:0x02DD",
+   "addr": "0x02DD",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "バスケ部に入るの？#見学に来たの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L01:0x02FF",
+   "addr": "0x02FF",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『バスケ部に入りたいの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ、黙りこまれちゃった）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x0345",
+   "addr": "0x0345",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「お～い、ロック！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_L01:0x0362",
+   "addr": "0x0362",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おまえもバスケ部に入るんだろ？　おまえならすぐにレギュラーだぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L01:0x03B0",
+   "addr": "0x03B0",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ああ、当たり前だろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L01:0x03D0",
+   "addr": "0x03D0",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「じゃあ、さっそく練習に入れよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L01:0x03FA",
+   "addr": "0x03FA",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ああっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L01:0x040E",
+   "addr": "0x040E",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L01:0x0417",
+   "addr": "0x0417",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『行っちゃった……。ロック君、テリー先生の前ではあんな素直に話すんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x0465",
+   "addr": "0x0465",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「テリー先生に引き続いて、ロック君までバスケ部かぁ。これで私たちもマネージャーになるっきゃないわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x04D3",
+   "addr": "0x04D3",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『エ～、どうしてそうなるのよ～！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x04FF",
+   "addr": "0x04FF",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『見学しに来たのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x051F",
+   "addr": "0x051F",
+   "ptrs": [
+    "0x0161"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……アンタには関係ない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L01:0x0543",
+   "addr": "0x0543",
+   "ptrs": [
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L01:0x054C",
+   "addr": "0x054C",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x055E",
+   "addr": "0x055E",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ありゃ、嫌われちゃったわねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x0588",
+   "addr": "0x0588",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、やっぱりそう思う？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L01:0x05AA",
+   "addr": "0x05AA",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「でもあの感じだと、彼もバスケ部入るんじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x05E6",
+   "addr": "0x05E6",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「私たちも入部しちゃおうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L01:0x060E",
+   "addr": "0x060E",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『エ～、無理だよぉー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

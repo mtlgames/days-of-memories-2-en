@@ -1,0 +1,1160 @@
+{
+ "source": "6/scr/ES_0731_Luise.sbd",
+ "entries": [
+  {
+   "id": "6/ES_0731_Luise:0x037A",
+   "addr": "0x037A",
+   "ptrs": [
+    "0x000F",
+    "0x01D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0396",
+   "addr": "0x0396",
+   "ptrs": [
+    "0x0015"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『歌って、ルイーゼさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x03B8",
+   "addr": "0x03B8",
+   "ptrs": [
+    "0x001B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『これまでのルイーゼさんと、バイオスフィアのみんなとの絆を信じて！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0404",
+   "addr": "0x0404",
+   "ptrs": [
+    "0x0021"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさんの心は……きっとみんなに届いてるから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0442",
+   "addr": "0x0442",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もう一度、もう一度その声を響かせてください！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x047A",
+   "addr": "0x047A",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くん……わたしに、できるかしら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x04B0",
+   "addr": "0x04B0",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『できます！　絶対にできます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x04D8",
+   "addr": "0x04D8",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……わかった。やってみるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0505",
+   "addr": "0x0505",
+   "ptrs": [
+    "0x0069",
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪～♪～{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0510",
+   "addr": "0x0510",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「クックッ、自分で自分の首を絞めるとはな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0545",
+   "addr": "0x0545",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『黙れ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0557",
+   "addr": "0x0557",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お前は知らないんだ！　ルイーゼさんの歌に籠められた思いを！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x059D",
+   "addr": "0x059D",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「だったらやってみろよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x05C0",
+   "addr": "0x05C0",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「思いなんて陳腐なもんで、この現実を変えられるってんならな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0609",
+   "addr": "0x0609",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん、俺は信じてます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0633",
+   "addr": "0x0633",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ……あぁ、これだよ……ルイーゼさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0663",
+   "addr": "0x0663",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「な、なんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x067E",
+   "addr": "0x067E",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『体が……動く……バイオスフィアのみんなが……笑ってる……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x06C2",
+   "addr": "0x06C2",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}（みんな……ごめんなさい）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x06EB",
+   "addr": "0x06EB",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}（ほんとはもっと、きれいに歌いたかったのよね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0728",
+   "addr": "0x0728",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}（もっと、もっと美しい歌声を……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x075B",
+   "addr": "0x075B",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「……！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0772",
+   "addr": "0x0772",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「な、なんだこの音色は！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0797",
+   "addr": "0x0797",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「クッ！　お、俺の動きを……縛るの{r}か！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x07CD",
+   "addr": "0x07CD",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「な、なんだと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x07EC",
+   "addr": "0x07EC",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0806",
+   "addr": "0x0806",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「わたし……できたかな、{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0834",
+   "addr": "0x0834",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はい……！　こんなにもみんな生き生きとして……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x086E",
+   "addr": "0x086E",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「よかった……これで、少しは罪を償えたかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x08A9",
+   "addr": "0x08A9",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「う、ぐ……テメェ、いったい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x08D6",
+   "addr": "0x08D6",
+   "ptrs": [
+    "0x0153"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「すべての者にしあわせを……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0903",
+   "addr": "0x0903",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「すべての者に、よりよき命を……そう思いを籠めたわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0946",
+   "addr": "0x0946",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「どうやら、あなたにだけは届かなかったようだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0987",
+   "addr": "0x0987",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「ま、まさか……こんな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x09AE",
+   "addr": "0x09AE",
+   "ptrs": [
+    "0x016B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お前にはわかんなかったんだよ、ルイーゼさんの歌のすごさが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x09F2",
+   "addr": "0x09F2",
+   "ptrs": [
+    "0x0171"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰かを思い歌う、心の強さがな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0A1A",
+   "addr": "0x0A1A",
+   "ptrs": [
+    "0x0177"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「心の強さだと……くそっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0A3F",
+   "addr": "0x0A3F",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「これが、人間の強さだとでも言うのかよ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0A76",
+   "addr": "0x0A76",
+   "ptrs": [
+    "0x0183"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん、あとのことは警察に任せましょう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0AAE",
+   "addr": "0x0AAE",
+   "ptrs": [
+    "0x0189"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もうこれ以上、俺たちが罰を下す必要はなさそうだし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0AEA",
+   "addr": "0x0AEA",
+   "ptrs": [
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そうね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0B07",
+   "addr": "0x0B07",
+   "ptrs": [
+    "0x01B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ありがとう……{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0B2D",
+   "addr": "0x0B2D",
+   "ptrs": [
+    "0x01BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「あなたがいてくれなかったら、わたしはきっと大変な過ちを犯していたわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0B82",
+   "addr": "0x0B82",
+   "ptrs": [
+    "0x01C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なに言ってんですか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0BA0",
+   "addr": "0x0BA0",
+   "ptrs": [
+    "0x01C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん自身が、自分の歌でこいつらといっしょに勝ち取ったんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0BF0",
+   "addr": "0x0BF0",
+   "ptrs": [
+    "0x01CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ほんと、こいつらとルイーゼさんの絆には妬けますよ、正直』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0C32",
+   "addr": "0x0C32",
+   "ptrs": [
+    "0x01DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「わたしみたいな、とっつきにくい女の子でいいの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0C73",
+   "addr": "0x0C73",
+   "ptrs": [
+    "0x01E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ななな、なに言ってんですか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0C9B",
+   "addr": "0x0C9B",
+   "ptrs": [
+    "0x01E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさんは、どこか浮世離れしていて、誤解を受けやすいけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0CE7",
+   "addr": "0x0CE7",
+   "ptrs": [
+    "0x01EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『すごく自然体で、素直じゃないですか。俺、大好きですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0D27",
+   "addr": "0x0D27",
+   "ptrs": [
+    "0x01F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……うれしい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0D46",
+   "addr": "0x0D46",
+   "ptrs": [
+    "0x01F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くんは、仲間たちよりも誰よりも、わたしの一番の理解者になってくれそう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0DA2",
+   "addr": "0x0DA2",
+   "ptrs": [
+    "0x0204"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ザワザワ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0DB1",
+   "addr": "0x0DB1",
+   "ptrs": [
+    "0x020A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ほ、ほら、おかしなこと言うとこいつらがまた怒り出しますよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0DF7",
+   "addr": "0x0DF7",
+   "ptrs": [
+    "0x0219"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「フフ、そうね、ごめんなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0E24",
+   "addr": "0x0E24",
+   "ptrs": [
+    "0x021F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ふぅ……これで、一件落着……か{r}な？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0E53",
+   "addr": "0x0E53",
+   "ptrs": [
+    "0x0243"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0E5A",
+   "addr": "0x0E5A",
+   "ptrs": [
+    "0x0249"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0E65",
+   "addr": "0x0E65",
+   "ptrs": [
+    "0x024F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……退院して、もう１ヶ月か）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0E8B",
+   "addr": "0x0E8B",
+   "ptrs": [
+    "0x0255"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（結局、禍忌院長も紫苑も行方をくらまして、消息はつかめてないらしい……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0EDB",
+   "addr": "0x0EDB",
+   "ptrs": [
+    "0x025B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（聖アストライオスの経営はエリザ先生が引き継いだらしい）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0F1B",
+   "addr": "0x0F1B",
+   "ptrs": [
+    "0x0261"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あの先生ならきっと、バイオスフィアも健全に治療してくれるだろう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0F65",
+   "addr": "0x0F65",
+   "ptrs": [
+    "0x0267"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（たまに、すべて夢だったんじゃないかって思えてくる……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0FA5",
+   "addr": "0x0FA5",
+   "ptrs": [
+    "0x026D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（こうして元気に、旅行に出ていて……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x0FD3",
+   "addr": "0x0FD3",
+   "ptrs": [
+    "0x0273"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ルイーゼさんと、ふたりきりだなんてことが……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x100B",
+   "addr": "0x100B",
+   "ptrs": [
+    "0x027F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「少し緊張するわね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1032",
+   "addr": "0x1032",
+   "ptrs": [
+    "0x0285"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『大丈夫ですよ、ルイーゼさんなら。今度こそ、植物との交信に成功しますって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1084",
+   "addr": "0x1084",
+   "ptrs": [
+    "0x028B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「フフ、あなたがそう言ってくれるなら、きっとそうなんでしょうね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x10D3",
+   "addr": "0x10D3",
+   "ptrs": [
+    "0x0291"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういうことです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x10EF",
+   "addr": "0x10EF",
+   "ptrs": [
+    "0x0297"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「頼もしくなったわね、{fam}くん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x111F",
+   "addr": "0x111F",
+   "ptrs": [
+    "0x029D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺は最初から頼もしかったんですよ。ルイーゼさんが気付かなかっただけで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x116F",
+   "addr": "0x116F",
+   "ptrs": [
+    "0x02A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そうね……そうかもしれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x119C",
+   "addr": "0x119C",
+   "ptrs": [
+    "0x02A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『さあ、そんなことより早く交信を！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x11C8",
+   "addr": "0x11C8",
+   "ptrs": [
+    "0x02AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「もし……失敗したら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x11EF",
+   "addr": "0x11EF",
+   "ptrs": [
+    "0x02B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そのときは、成功するまでどこまでもついて行きますよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x122F",
+   "addr": "0x122F",
+   "ptrs": [
+    "0x02BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ずっと？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x124A",
+   "addr": "0x124A",
+   "ptrs": [
+    "0x02C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もちろん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1260",
+   "addr": "0x1260",
+   "ptrs": [
+    "0x02C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「うーん……困ったなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1287",
+   "addr": "0x1287",
+   "ptrs": [
+    "0x02CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにがです？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x129F",
+   "addr": "0x129F",
+   "ptrs": [
+    "0x02D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ちょっと……成功してほしくなくなっちゃった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x12DC",
+   "addr": "0x12DC",
+   "ptrs": [
+    "0x02D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なに言ってんですか。ほらほら、サクッと成功させちゃいましょう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1324",
+   "addr": "0x1324",
+   "ptrs": [
+    "0x02DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ふぅ……少しは頼もしくなったけど、女心はわからないままなのね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1373",
+   "addr": "0x1373",
+   "ptrs": [
+    "0x02E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1383",
+   "addr": "0x1383",
+   "ptrs": [
+    "0x02EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ううん、なんでもない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x13AA",
+   "addr": "0x13AA",
+   "ptrs": [
+    "0x02F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}（それがきっと、あなたらしさなんだものね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x13E3",
+   "addr": "0x13E3",
+   "ptrs": [
+    "0x0346"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「たくさん遊んでくれて、つぐみは嬉しいぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x141A",
+   "addr": "0x141A",
+   "ptrs": [
+    "0x034C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……ささやかなプレゼントを、受け取ってほしいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x145B",
+   "addr": "0x145B",
+   "ptrs": [
+    "0x0358"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「Congratulations、なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/ES_0731_Luise:0x1483",
+   "addr": "0x1483",
+   "ptrs": [
+    "0x035E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  }
+ ]
+}

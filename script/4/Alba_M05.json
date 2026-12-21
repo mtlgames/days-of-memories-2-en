@@ -1,0 +1,237 @@
+{
+ "source": "4/scr/Alba_M05.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_M05:0x00EA",
+   "addr": "0x00EA",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……アルバさん、リビングで仕事してるや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x011E",
+   "addr": "0x011E",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごいな、会社でも家でもお仕事なんて。なにか、わたしにやれることないかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x0174",
+   "addr": "0x0174",
+   "ptrs": [
+    "0x0034"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "肩もみをする#仕事を手伝う",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M05:0x018E",
+   "addr": "0x018E",
+   "ptrs": [
+    "0x0044"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、肩凝ってるでしょう？　もんであげるから、じっとしててくださいね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x01E4",
+   "addr": "0x01E4",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「なんだ？　突然どうしたのだ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M05:0x020F",
+   "addr": "0x020F",
+   "ptrs": [
+    "0x0059"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいから、いいから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x005F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わー、すごく固い！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x024D",
+   "addr": "0x024D",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いいんだ、{giv}。そんなことしてくれなくとも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M05:0x0282",
+   "addr": "0x0282",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『疲れを放っておくと、仕事の効率も悪くなりますよ！　ほら、おとなしくしてください』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x02DC",
+   "addr": "0x02DC",
+   "ptrs": [
+    "0x0083"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ありがとう。とても、気持ちいいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M05:0x030E",
+   "addr": "0x030E",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぅ、こんなになるまでほっといたらダメですよ！　いつでもしてあげるから、言ってくださいね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x0374",
+   "addr": "0x0374",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、わたしもお手伝いします！　書類、片付かないでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x03BE",
+   "addr": "0x03BE",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}が？　申し出はうれしいが、これは重要な書類で……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M05:0x03FD",
+   "addr": "0x03FD",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしにだって、少しくらいできますよ。ほら、貸して！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x043D",
+   "addr": "0x043D",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M05:0x0448",
+   "addr": "0x0448",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃあ！　お茶がこぼれて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M05:0x0470",
+   "addr": "0x0470",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……書類、返してもらおうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M05:0x0498",
+   "addr": "0x0498",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すいません……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

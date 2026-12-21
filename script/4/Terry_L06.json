@@ -1,0 +1,549 @@
+{
+ "source": "4/scr/Terry_L06.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L06:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ、はぁ。しんどかった。400m{r}リレー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「キャー、次は組み手よ、{giv}！　テリー先生出てくるわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L06:0x0362",
+   "addr": "0x0362",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範だけでなくて、テリー先生も？　まさかふたりが試合に……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x03AE",
+   "addr": "0x03AE",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「こうやって向かい合うのも久しぶりだな、リョウ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x03E8",
+   "addr": "0x03E8",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「悪いが、今回は勝たせてもらう。サウスタウンで闘った頃と、同じだと思わないでくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x0444",
+   "addr": "0x0444",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「へっ、言ってくれるじゃねーか。だが、俺もまだ引退する気はなくてね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x0492",
+   "addr": "0x0492",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ならばその拳、見せてもらおう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x04BC",
+   "addr": "0x04BC",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＯＫ、それじゃ始めるか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x04E0",
+   "addr": "0x04E0",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「位置について……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Terry_L06:0x04FC",
+   "addr": "0x04FC",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「始め！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Terry_L06:0x050E",
+   "addr": "0x050E",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「先生―！　がんばってー！　ほら、{giv}も応援しなさいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L06:0x054D",
+   "addr": "0x054D",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "リョウを応援する#テリーを応援する",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L06:0x056F",
+   "addr": "0x056F",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「パワーウェープ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x00FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「くっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x059F",
+   "addr": "0x059F",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、リョウ師範！　負けないで！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x05CB",
+   "addr": "0x05CB",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「うおぉぉぉ、飛燕疾風脚！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x05F1",
+   "addr": "0x05F1",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああっ！　でも、そんな遠い間合い{r}じゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0626",
+   "addr": "0x0626",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L06:0x062F",
+   "addr": "0x062F",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「とりゃっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x0647",
+   "addr": "0x0647",
+   "ptrs": [
+    "0x0145"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ウワアァァ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x0661",
+   "addr": "0x0661",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『飛燕疾風脚をフェイントにして、巴投げ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0695",
+   "addr": "0x0695",
+   "ptrs": [
+    "0x0151"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「おおおっ、極限流連舞拳！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x06BB",
+   "addr": "0x06BB",
+   "ptrs": [
+    "0x0187"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごい！　すごい……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x06DD",
+   "addr": "0x06DD",
+   "ptrs": [
+    "0x018D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "審判{r}「勝者、リョウ・サカザキさん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "審判"
+  },
+  {
+   "id": "4/Terry_L06:0x0705",
+   "addr": "0x0705",
+   "ptrs": [
+    "0x0193",
+    "0x029E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ワァー！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L06:0x0710",
+   "addr": "0x0710",
+   "ptrs": [
+    "0x01BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よっしゃあ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x072A",
+   "addr": "0x072A",
+   "ptrs": [
+    "0x01C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごい試合だったぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x074C",
+   "addr": "0x074C",
+   "ptrs": [
+    "0x01C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（なんか、テリー先生とリョウ師範、お互いの技を知ってるみたいに見えたけど、気のせいかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x07AE",
+   "addr": "0x07AE",
+   "ptrs": [
+    "0x01ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「虎煌拳！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x07C4",
+   "addr": "0x07C4",
+   "ptrs": [
+    "0x020E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「うっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x07D8",
+   "addr": "0x07D8",
+   "ptrs": [
+    "0x0214"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、テリー先生！　しっかり！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0802",
+   "addr": "0x0802",
+   "ptrs": [
+    "0x0223"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おぉぉ！　バーンナックル！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x082A",
+   "addr": "0x082A",
+   "ptrs": [
+    "0x0244"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「うわぁぁ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Terry_L06:0x0842",
+   "addr": "0x0842",
+   "ptrs": [
+    "0x024A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あたった！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0858",
+   "addr": "0x0858",
+   "ptrs": [
+    "0x0250"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「うおおおおっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x0874",
+   "addr": "0x0874",
+   "ptrs": [
+    "0x0286"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「す、すごい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L06:0x088C",
+   "addr": "0x088C",
+   "ptrs": [
+    "0x028C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「しゃがみ強Ｐ→強クラック→しゃがみ強Ｐ→強クラックのハメ技……。これを抜け出すのは不可能ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L06:0x08F4",
+   "addr": "0x08F4",
+   "ptrs": [
+    "0x0292"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、どういうこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0912",
+   "addr": "0x0912",
+   "ptrs": [
+    "0x0298"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "審判{r}「勝者、テリー・ボガードさん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "審判"
+  },
+  {
+   "id": "4/Terry_L06:0x093A",
+   "addr": "0x093A",
+   "ptrs": [
+    "0x02C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＯＫ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L06:0x094E",
+   "addr": "0x094E",
+   "ptrs": [
+    "0x02CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごい……リョウ師範に勝っちゃうなんて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L06:0x0980",
+   "addr": "0x0980",
+   "ptrs": [
+    "0x02D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（昔から拳を交えていた仲なのかなぁ、ふたりって……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "source": "6/scr/Ninon_L07.sbd",
+ "entries": [
+  {
+   "id": "6/Ninon_L07:0x01E1",
+   "addr": "0x01E1",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「薫ちゃ～ん！　今日も来たよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Ninon_L07:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「ありがとう、桃子ちゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/Ninon_L07:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いいなぁ。あんな風に毎日来てくれる友達がいて。友情って、美しい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0279",
+   "addr": "0x0279",
+   "ptrs": [
+    "0x0078",
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういえば、ニノンはお姉ちゃん以外の見舞い客、いないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x02D4",
+   "addr": "0x02D4",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『たとえばほら、学校の友達とか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0300",
+   "addr": "0x0300",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「そんなのいないし。いらないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x032D",
+   "addr": "0x032D",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうか……。まぁ、俺もそんな友人が多い方じゃないしな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x036D",
+   "addr": "0x036D",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}見舞いの子ども{t13}{r}「ママー、ドレスを着たお姉さんがベッドにいるよー。なんでー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "見舞いの子ども"
+  },
+  {
+   "id": "6/Ninon_L07:0x03C0",
+   "addr": "0x03C0",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……なんとも無邪気で真っ当な疑問』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x03EE",
+   "addr": "0x03EE",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母親{t13}{r}「しっ。病気なのよ。話しかけないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母親"
+  },
+  {
+   "id": "6/Ninon_L07:0x041D",
+   "addr": "0x041D",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ニノンの服装まで病気かよ。たしかに、浮いてるのは事実だけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0467",
+   "addr": "0x0467",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ニノン、気にするなよ。ああいう無神経なやつもたまには……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x04AB",
+   "addr": "0x04AB",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「別に平気だし。こんなの、いつものことだし。慣れてるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x04F0",
+   "addr": "0x04F0",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……いつものことなのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0512",
+   "addr": "0x0512",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「どこでも、そう言われてきたんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0545",
+   "addr": "0x0545",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「私は私が欲するがままに衣を選び、言葉を発する」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0582",
+   "addr": "0x0582",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「あんな低俗な人間の言うことなんか、気にするわけないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x05C7",
+   "addr": "0x05C7",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……ニノン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x05DF",
+   "addr": "0x05DF",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "はげます#しかる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_L07:0x05EF",
+   "addr": "0x05EF",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうだな。ニノンは変わってなんかないよ。だから、元気出せよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0635",
+   "addr": "0x0635",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……わたしは周りとは違うの。あんなのと同じでいたくないし。元気だし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0688",
+   "addr": "0x0688",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、そんな強がるなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x06A8",
+   "addr": "0x06A8",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「強がってないし。見当違いなこと言って、バカみたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x06E9",
+   "addr": "0x06E9",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんだ、人がせっかくはげましたら……。かわいくないヤツだなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x0735",
+   "addr": "0x0735",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『その言い方じゃ、友達のひとりも作ってないんだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x076F",
+   "addr": "0x076F",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いけないぞ～、そんなすねた考え方は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x079D",
+   "addr": "0x079D",
+   "ptrs": [
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「友達なんていらないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x07C2",
+   "addr": "0x07C2",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういいながら、人形は離さずに抱いてるんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x07FA",
+   "addr": "0x07FA",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やっぱり、人恋しいんだろう。素直になれよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x082E",
+   "addr": "0x082E",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「バカみたい！　ぜんぜん外れてるし！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0861",
+   "addr": "0x0861",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ああでも、俺はニノンの友達だしな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x088D",
+   "addr": "0x088D",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ちゃんと協調性もあるよなぁ、ニノンは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L07:0x08BD",
+   "addr": "0x08BD",
+   "ptrs": [
+    "0x01A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「とっ、友達なんかじゃないし！　協調性なんか持ってない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0904",
+   "addr": "0x0904",
+   "ptrs": [
+    "0x01AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「勝手なこといわないで、バカ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L07:0x0931",
+   "addr": "0x0931",
+   "ptrs": [
+    "0x01C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そうやってムキになるとこが、カワイイんだけどなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

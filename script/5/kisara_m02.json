@@ -1,0 +1,342 @@
+{
+ "source": "5/scr/kisara_m02.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_m02:0x0135",
+   "addr": "0x0135",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「はいお疲れ様、ドリンクどうぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x015F",
+   "addr": "0x015F",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、ありがとう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x017B",
+   "addr": "0x017B",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『んぐ、んぐ……はぁ、生き返る～。んぐ、んぐ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x01B1",
+   "addr": "0x01B1",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そういえば、{giv}さんってさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x01D6",
+   "addr": "0x01D6",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『んぐ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x01E8",
+   "addr": "0x01E8",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「彼女いないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x0204",
+   "addr": "0x0204",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ブハッ――！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x021E",
+   "addr": "0x021E",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「わっ、汚いなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゲホゲホッ……い、いきなりヘンなこと訊くからだよっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x0278",
+   "addr": "0x0278",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あははっ、ゴメンゴメン。ちょーっと気になってさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x02B4",
+   "addr": "0x02B4",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ほら、カレンさんと一緒に住んでたりするし。どうなの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x02F6",
+   "addr": "0x02F6",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『別に、カレンとはただの幼なじみだし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x0328",
+   "addr": "0x0328",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "彼女なんていないよ#今は欲しくないな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_m02:0x034C",
+   "addr": "0x034C",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『他に特別な相手もいないし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x0370",
+   "addr": "0x0370",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「じゃあ今フリーなんだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x0394",
+   "addr": "0x0394",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x03A8",
+   "addr": "0x03A8",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そっかそっか～。ふふーん♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x03D0",
+   "addr": "0x03D0",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ううん、べっつに～♪　さ、あとのレッスンも張り切っていこー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x042A",
+   "addr": "0x042A",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？？？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x043C",
+   "addr": "0x043C",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今は仕事というか、一人前になるためがんばらないといけないからなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x0488",
+   "addr": "0x0488",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『彼女なんてつくる余裕、ないかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x04B2",
+   "addr": "0x04B2",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうなんだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x04CE",
+   "addr": "0x04CE",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「恋人とかいた方が、仕事もやる気が出ると思うけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m02:0x050C",
+   "addr": "0x050C",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そういうキサラさんは？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m02:0x052E",
+   "addr": "0x052E",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「私は……内緒♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  }
+ ]
+}

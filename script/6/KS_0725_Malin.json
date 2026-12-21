@@ -1,0 +1,3833 @@
+{
+ "source": "6/scr/KS_0725_Malin.sbd",
+ "entries": [
+  {
+   "id": "6/KS_0725_Malin:0x0CCC",
+   "addr": "0x0CCC",
+   "ptrs": [
+    "0x003E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「逃げても無駄ですよ、{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0CF6",
+   "addr": "0x0CF6",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……やめてくれ、あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0D1E",
+   "addr": "0x0D1E",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『きみは、そんなことをしていい人じゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0D50",
+   "addr": "0x0D50",
+   "ptrs": [
+    "0x0059"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もう、とめられないんです……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0D7D",
+   "addr": "0x0D7D",
+   "ptrs": [
+    "0x005F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「さようなら、{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0D9F",
+   "addr": "0x0D9F",
+   "ptrs": [
+    "0x0065"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うあーーーっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0DB9",
+   "addr": "0x0DB9",
+   "ptrs": [
+    "0x006B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{fam}をいじめるのはそれまでよん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0DE1",
+   "addr": "0x0DE1",
+   "ptrs": [
+    "0x0071"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0DF5",
+   "addr": "0x0DF5",
+   "ptrs": [
+    "0x0077"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「誰？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E0A",
+   "addr": "0x0E0A",
+   "ptrs": [
+    "0x007D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ヒュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E13",
+   "addr": "0x0E13",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカァッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E20",
+   "addr": "0x0E20",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ぐあっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E39",
+   "addr": "0x0E39",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なっ！　このヨーヨーは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E5F",
+   "addr": "0x0E5F",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「お待たせ。間一髪って感じ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0E8A",
+   "addr": "0x0E8A",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん！　おまえ、どこから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0EB4",
+   "addr": "0x0EB4",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そんなのあとあと。とりあえず、逃げるが勝ちってね。ほら、手」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0EFF",
+   "addr": "0x0EFF",
+   "ptrs": [
+    "0x00D7",
+    "0x049C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F0F",
+   "addr": "0x0F0F",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅっ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F1C",
+   "addr": "0x0F1C",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「じゃ、いっくよー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F3F",
+   "addr": "0x0F3F",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お、おいっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F57",
+   "addr": "0x0F57",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F5E",
+   "addr": "0x0F5E",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……はぁ、はぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0F78",
+   "addr": "0x0F78",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あの地下室は、ここにもつながっていたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0FB0",
+   "addr": "0x0FB0",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「さて、とりあえずここまで逃げれば安心かな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x0FE9",
+   "addr": "0x0FE9",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミ、ケガはない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x100C",
+   "addr": "0x100C",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺は大丈夫だが……。いったい、なにがどうなってるんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x104E",
+   "addr": "0x104E",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん、おまえはいったい何者なんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x107E",
+   "addr": "0x107E",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いったでしょ？　アタシは組織の構成員のひとりにすぎないって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x10C9",
+   "addr": "0x10C9",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんなんだよ、その組織って！　悪を暴く正義の集まり！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x110B",
+   "addr": "0x110B",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「それはシークレットだね。ま、そういうことにしておこうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1152",
+   "addr": "0x1152",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それで、夜な夜な病院に侵入してたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1182",
+   "addr": "0x1182",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「調べるの大変だったんだからね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x11B1",
+   "addr": "0x11B1",
+   "ptrs": [
+    "0x018B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「過去の生体実験の数々や、院長の犯罪の数々」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x11EA",
+   "addr": "0x11EA",
+   "ptrs": [
+    "0x0191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「地下室とバイオスフィアの仕組みとかね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x121F",
+   "addr": "0x121F",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それを仕事で調べていたっていうのかよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1253",
+   "addr": "0x1253",
+   "ptrs": [
+    "0x01A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ヒドイもんだよ。禍忌がきてからの悪どさは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x128C",
+   "addr": "0x128C",
+   "ptrs": [
+    "0x01AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「壱塚あやめと両親は、実験をネタに利用され続けてきたってワケ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x12D7",
+   "addr": "0x12D7",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x12ED",
+   "addr": "0x12ED",
+   "ptrs": [
+    "0x01B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『上では人々を救う善良な医師を装って、下ではこんな非道なことをしてたんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1341",
+   "addr": "0x1341",
+   "ptrs": [
+    "0x01BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさんもつぐみも、その犠牲に……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1371",
+   "addr": "0x1371",
+   "ptrs": [
+    "0x01C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「さてと、{fam}を助け出すことはできたし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x13A3",
+   "addr": "0x13A3",
+   "ptrs": [
+    "0x01CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アタシはまた地下に戻りますか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x13D0",
+   "addr": "0x13D0",
+   "ptrs": [
+    "0x01D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミは家に戻りな。もう、この病院には近付かない方がいい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1417",
+   "addr": "0x1417",
+   "ptrs": [
+    "0x01D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『また地下に？　なんで出てきたのに戻るんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x144D",
+   "addr": "0x144D",
+   "ptrs": [
+    "0x01E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アタシの仕事はまだ終わってないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x147E",
+   "addr": "0x147E",
+   "ptrs": [
+    "0x01EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「疑惑が事実だった場合、その施設と生産物をすべて抹消せよともいわれている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x14D5",
+   "addr": "0x14D5",
+   "ptrs": [
+    "0x01F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「バッチリ、疑惑どおりの人間だったからね、禍忌」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1512",
+   "addr": "0x1512",
+   "ptrs": [
+    "0x01F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あの地下室は消滅しないといけないんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1547",
+   "addr": "0x1547",
+   "ptrs": [
+    "0x01FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『地下室をすべて消滅させる？　どうやって？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x157B",
+   "addr": "0x157B",
+   "ptrs": [
+    "0x020C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ちょっとハデなことしないとムリだけど、ダイジョーブ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x15BE",
+   "addr": "0x15BE",
+   "ptrs": [
+    "0x0212"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あのキモイ院長とチャイナ服以外は、いっさい危害のないようにともいわれてっからさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x161D",
+   "addr": "0x161D",
+   "ptrs": [
+    "0x0218"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「安心してよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1638",
+   "addr": "0x1638",
+   "ptrs": [
+    "0x021E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『違う！　俺が心配してるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1662",
+   "addr": "0x1662",
+   "ptrs": [
+    "0x0224"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「シスターと仮面ちゃんも、ちゃんと助け出すよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x169D",
+   "addr": "0x169D",
+   "ptrs": [
+    "0x022A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あのふたりは被害者だし、いろいろ協力もしてもらわないとね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x16E6",
+   "addr": "0x16E6",
+   "ptrs": [
+    "0x0230"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だから、違うって！　俺が一番心配してんのは、おまえだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x172A",
+   "addr": "0x172A",
+   "ptrs": [
+    "0x023F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「へ？　アタシ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1749",
+   "addr": "0x1749",
+   "ptrs": [
+    "0x0245"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『幼なじみがそんなアブネーことしようってのに、心配しないヤツがいるかよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x179B",
+   "addr": "0x179B",
+   "ptrs": [
+    "0x024B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなこと、させねぇよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x17BF",
+   "addr": "0x17BF",
+   "ptrs": [
+    "0x025A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そ、そんなこといわれても、これがアタシの仕事だし……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1804",
+   "addr": "0x1804",
+   "ptrs": [
+    "0x0260"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "仕事って何の仕事だよ#そんなの関係ない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x182A",
+   "addr": "0x182A",
+   "ptrs": [
+    "0x0270"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『仕事仕事って、何の仕事なんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1854",
+   "addr": "0x1854",
+   "ptrs": [
+    "0x0276"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……だから、シークレットだって言ってんじゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1891",
+   "addr": "0x1891",
+   "ptrs": [
+    "0x027C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「女の子の秘密にあまり踏み込んじゃいけないんダゾ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x18D0",
+   "addr": "0x18D0",
+   "ptrs": [
+    "0x0282"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なに茶化してんだよ。俺は本気で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x18FE",
+   "addr": "0x18FE",
+   "ptrs": [
+    "0x0291"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はいはい、話はここまで。{fam}はここで引き返して」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x193A",
+   "addr": "0x193A",
+   "ptrs": [
+    "0x0297"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「残った心配事は、まりんちゃんにお任せあーれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1975",
+   "addr": "0x1975",
+   "ptrs": [
+    "0x029D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1989",
+   "addr": "0x1989",
+   "ptrs": [
+    "0x02C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1990",
+   "addr": "0x1990",
+   "ptrs": [
+    "0x02CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわ！　……ゲホッ、ゲホッ。また煙かよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x19C4",
+   "addr": "0x19C4",
+   "ptrs": [
+    "0x02D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くっ……どこに行ったんだ、まりん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x19F2",
+   "addr": "0x19F2",
+   "ptrs": [
+    "0x02DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「さ、坊やはこれからお姉さんとランデブーよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1A2F",
+   "addr": "0x1A2F",
+   "ptrs": [
+    "0x02E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え……ヴァネッサさん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1A51",
+   "addr": "0x1A51",
+   "ptrs": [
+    "0x02EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ありがたいお話ですけどそんな場合じゃないんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1A8B",
+   "addr": "0x1A8B",
+   "ptrs": [
+    "0x02F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりんが！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1AA1",
+   "addr": "0x1AA1",
+   "ptrs": [
+    "0x02F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あの子なら心配ないわ。応援も今ここに向かっているところ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1AEC",
+   "addr": "0x1AEC",
+   "ptrs": [
+    "0x02FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「それより、身を守る術を持たないあなたは、ここで離脱するべきなの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1B3F",
+   "addr": "0x1B3F",
+   "ptrs": [
+    "0x0303"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あの子からも頼まれちゃったしね。わかって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1B7C",
+   "addr": "0x1B7C",
+   "ptrs": [
+    "0x0309"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ヴァネッサさん。あなたは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1BA4",
+   "addr": "0x1BA4",
+   "ptrs": [
+    "0x0318"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「女の子の秘密にあまり踏み込んじゃいけない……って言われたでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1BF9",
+   "addr": "0x1BF9",
+   "ptrs": [
+    "0x031E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「いきましょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1C18",
+   "addr": "0x1C18",
+   "ptrs": [
+    "0x0337"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『仕事だと？　そんなの関係ねーよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1C44",
+   "addr": "0x1C44",
+   "ptrs": [
+    "0x033D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「大丈夫だって。アタシ、仕事でミスしたこととか１度もないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1C8D",
+   "addr": "0x1C8D",
+   "ptrs": [
+    "0x0343"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}『昨日、自分のトラップにひっかかってたじゃねーか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1CCC",
+   "addr": "0x1CCC",
+   "ptrs": [
+    "0x0349"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あっ……あれは、あまりにもアタシの罠が秀逸で……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1D0D",
+   "addr": "0x1D0D",
+   "ptrs": [
+    "0x034F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とにかくダメだ。行くんなら、俺もいっしょに行く』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1D47",
+   "addr": "0x1D47",
+   "ptrs": [
+    "0x035E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はぁー？　助けた意味ないじゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1D78",
+   "addr": "0x1D78",
+   "ptrs": [
+    "0x0364"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミになにができるってゆーのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1DA9",
+   "addr": "0x1DA9",
+   "ptrs": [
+    "0x036A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりんを守るぐらいできるだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1DD1",
+   "addr": "0x1DD1",
+   "ptrs": [
+    "0x0370"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そりゃ、俺はケンカ慣れしてるわけでもないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1E09",
+   "addr": "0x1E09",
+   "ptrs": [
+    "0x0376"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『女と男じゃ体力が違うしな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1E2D",
+   "addr": "0x1E2D",
+   "ptrs": [
+    "0x0385"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……バッカみたい。　弱いくせに、ムリして」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1E66",
+   "addr": "0x1E66",
+   "ptrs": [
+    "0x03C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とにかく、それならいっしょに行くぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1E94",
+   "addr": "0x1E94",
+   "ptrs": [
+    "0x03CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あの院長達は、一発殴ってやらないと気がすまないしな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1ED2",
+   "addr": "0x1ED2",
+   "ptrs": [
+    "0x03D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1EDB",
+   "addr": "0x1EDB",
+   "ptrs": [
+    "0x03D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1EED",
+   "addr": "0x1EED",
+   "ptrs": [
+    "0x03EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いつの間にそんなに生意気なことがいえるようになったの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1F34",
+   "addr": "0x1F34",
+   "ptrs": [
+    "0x03F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「昔はアタシの後を追って、泣いてばかりだったくせに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1F75",
+   "addr": "0x1F75",
+   "ptrs": [
+    "0x03F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ちょっ、なにすんだよ！　顔近いって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1FA5",
+   "addr": "0x1FA5",
+   "ptrs": [
+    "0x03FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミはね、アタシが守らないといけないんだって、ずっと思ってたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x1FF6",
+   "addr": "0x1FF6",
+   "ptrs": [
+    "0x0403"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「10年も前から。キミが泣き虫だからさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2029",
+   "addr": "0x2029",
+   "ptrs": [
+    "0x0409"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「もうあの頃のキミとは違うのかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x205A",
+   "addr": "0x205A",
+   "ptrs": [
+    "0x040F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんで今、そんなこと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x207E",
+   "addr": "0x207E",
+   "ptrs": [
+    "0x0415"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『違うに決まってんだろ。もう18だぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x20AA",
+   "addr": "0x20AA",
+   "ptrs": [
+    "0x041B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おまえの何倍も強くなってんだからな、俺は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x20DE",
+   "addr": "0x20DE",
+   "ptrs": [
+    "0x0421"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ふーん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x20F5",
+   "addr": "0x20F5",
+   "ptrs": [
+    "0x0427"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミはどうなの？　アタシを守らな　きゃって思ったこと、ある？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2142",
+   "addr": "0x2142",
+   "ptrs": [
+    "0x042D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなの……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x215A",
+   "addr": "0x215A",
+   "ptrs": [
+    "0x0433"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ダメ。ちゃんとアタシの目を見てこたえて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2191",
+   "addr": "0x2191",
+   "ptrs": [
+    "0x0439"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「テキトーにこたえたら、まりんちゃんハンマーでぶん殴るから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x21DA",
+   "addr": "0x21DA",
+   "ptrs": [
+    "0x043F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『物騒だな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x21F2",
+   "addr": "0x21F2",
+   "ptrs": [
+    "0x0445"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「どうなの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x220D",
+   "addr": "0x220D",
+   "ptrs": [
+    "0x044B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ……あるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2225",
+   "addr": "0x2225",
+   "ptrs": [
+    "0x0451"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『普段は強気だけど、おまえ。いざってときは、守らなきゃって……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x226D",
+   "addr": "0x226D",
+   "ptrs": [
+    "0x0457"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……へぇ。そんなこと考えてくれてんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x22A2",
+   "addr": "0x22A2",
+   "ptrs": [
+    "0x045D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いつの間にか成長してたんだね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x22CF",
+   "addr": "0x22CF",
+   "ptrs": [
+    "0x0463"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『さっきからバカにしてんのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x22F7",
+   "addr": "0x22F7",
+   "ptrs": [
+    "0x0469"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「バカになんてしてない。よろこんでんの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x232C",
+   "addr": "0x232C",
+   "ptrs": [
+    "0x046F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "チュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2335",
+   "addr": "0x2335",
+   "ptrs": [
+    "0x0475"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『！？　ななな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2351",
+   "addr": "0x2351",
+   "ptrs": [
+    "0x047B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『今、なにした！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x236D",
+   "addr": "0x236D",
+   "ptrs": [
+    "0x048A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「やっぱり、キミとは行けない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2398",
+   "addr": "0x2398",
+   "ptrs": [
+    "0x0490"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミだけは、アタシが命に代えても守んないといけないからさ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x23E5",
+   "addr": "0x23E5",
+   "ptrs": [
+    "0x0496"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「だから、ここでサヨナラ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x240C",
+   "addr": "0x240C",
+   "ptrs": [
+    "0x04CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2415",
+   "addr": "0x2415",
+   "ptrs": [
+    "0x04D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x241E",
+   "addr": "0x241E",
+   "ptrs": [
+    "0x04D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『待てよ、まりん！　まりん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2444",
+   "addr": "0x2444",
+   "ptrs": [
+    "0x0517"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……さてと」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x245F",
+   "addr": "0x245F",
+   "ptrs": [
+    "0x051D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ジャマ者は置いてきたし、いっちょお片づけしますかね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x24A4",
+   "addr": "0x24A4",
+   "ptrs": [
+    "0x0523"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「しかし、このフロアを抹消となると、ずいぶん大掛かりになるな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x24EF",
+   "addr": "0x24EF",
+   "ptrs": [
+    "0x0529"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……またネズミが紛れ込んだようだな。紫苑、相手をしてやれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2534",
+   "addr": "0x2534",
+   "ptrs": [
+    "0x052F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「チッ。仕方ねぇな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2551",
+   "addr": "0x2551",
+   "ptrs": [
+    "0x0547"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「うわ。いきなり大ピンチって感じ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2582",
+   "addr": "0x2582",
+   "ptrs": [
+    "0x054D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「まーいっか。まりんにお任せっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x25B1",
+   "addr": "0x25B1",
+   "ptrs": [
+    "0x0571"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x25BA",
+   "addr": "0x25BA",
+   "ptrs": [
+    "0x057D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガキンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x25C5",
+   "addr": "0x25C5",
+   "ptrs": [
+    "0x058C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「ふん……。それなりに楽しませてくれるな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x25FA",
+   "addr": "0x25FA",
+   "ptrs": [
+    "0x0592"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「う～ん。やっぱり手ごわいわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2627",
+   "addr": "0x2627",
+   "ptrs": [
+    "0x0598"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「でも、まりんちゃんの武器は簡単にへこたれないんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x266C",
+   "addr": "0x266C",
+   "ptrs": [
+    "0x059E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「やっはー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2687",
+   "addr": "0x2687",
+   "ptrs": [
+    "0x05BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキーンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2694",
+   "addr": "0x2694",
+   "ptrs": [
+    "0x05C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「……けど、あまり時間はかけれねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x26C3",
+   "addr": "0x26C3",
+   "ptrs": [
+    "0x05C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「“撃其首則尾至、撃其尾則首至”　俺の攻めに間隙なんてねぇンだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2712",
+   "addr": "0x2712",
+   "ptrs": [
+    "0x05EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドガガガガッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2721",
+   "addr": "0x2721",
+   "ptrs": [
+    "0x05F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キャーッ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x273C",
+   "addr": "0x273C",
+   "ptrs": [
+    "0x05F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}（くっそー。ひとりじゃムリだったのかな～、この仕事）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x277D",
+   "addr": "0x277D",
+   "ptrs": [
+    "0x05FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}（はじめての大仕事だからはりきってたんだけどな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x27BE",
+   "addr": "0x27BE",
+   "ptrs": [
+    "0x0604"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}『まりんになにしてんだ、コラーッ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x27E9",
+   "addr": "0x27E9",
+   "ptrs": [
+    "0x0622"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドガガッシャーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x27FE",
+   "addr": "0x27FE",
+   "ptrs": [
+    "0x0631"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ウソ……キミ、いつの間にィ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x282D",
+   "addr": "0x282D",
+   "ptrs": [
+    "0x0637"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あんなので、おとなしく待つわけねーだろ！　アホ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2869",
+   "addr": "0x2869",
+   "ptrs": [
+    "0x063D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「それに、その武器はアタシの……どこから持ってきたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x28AE",
+   "addr": "0x28AE",
+   "ptrs": [
+    "0x0643"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ヴァネッサさんが来て、持っていけっていわれたんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x28EE",
+   "addr": "0x28EE",
+   "ptrs": [
+    "0x0649"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『これ全部まりんが作ったもんだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x291A",
+   "addr": "0x291A",
+   "ptrs": [
+    "0x064F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『病院に勝手に隠しやがって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x293E",
+   "addr": "0x293E",
+   "ptrs": [
+    "0x0655"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あ、あの女……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x295D",
+   "addr": "0x295D",
+   "ptrs": [
+    "0x065B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それともひとつ、ヴァネッサさんからお土産があるぜ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2999",
+   "addr": "0x2999",
+   "ptrs": [
+    "0x0661"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『このスイッチだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x29B3",
+   "addr": "0x29B3",
+   "ptrs": [
+    "0x0667"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「なにそれ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x29CE",
+   "addr": "0x29CE",
+   "ptrs": [
+    "0x066D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポチッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x29D7",
+   "addr": "0x29D7",
+   "ptrs": [
+    "0x069D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガガガガガーーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x29EC",
+   "addr": "0x29EC",
+   "ptrs": [
+    "0x06AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「ぐあああっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2A07",
+   "addr": "0x2A07",
+   "ptrs": [
+    "0x06B2",
+    "0x0A6D",
+    "0x0AF2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2A10",
+   "addr": "0x2A10",
+   "ptrs": [
+    "0x06C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「やった！　……で、でもなに？　この爆発」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2A47",
+   "addr": "0x2A47",
+   "ptrs": [
+    "0x06C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……さぁ？　俺はスイッチを押せっていわれただけだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2A87",
+   "addr": "0x2A87",
+   "ptrs": [
+    "0x06CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あのオバサン！　なんてもん、仕込んでんのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2AC4",
+   "addr": "0x2AC4",
+   "ptrs": [
+    "0x06DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「……虫ケラども、よくも私の研究を邪魔してくれたな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2B03",
+   "addr": "0x2B03",
+   "ptrs": [
+    "0x06E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ただではすまさんぞ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2B28",
+   "addr": "0x2B28",
+   "ptrs": [
+    "0x06E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気をつけろよ、まりん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2B4C",
+   "addr": "0x2B4C",
+   "ptrs": [
+    "0x0706"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いわれなくても、わかってるわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2B7D",
+   "addr": "0x2B7D",
+   "ptrs": [
+    "0x070C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ふん……私の力、思い知らせてくれよう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2BB0",
+   "addr": "0x2BB0",
+   "ptrs": [
+    "0x0712"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……もう、あなたの思い通りにはさせません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2BE5",
+   "addr": "0x2BE5",
+   "ptrs": [
+    "0x0718"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ぬ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2BF8",
+   "addr": "0x2BF8",
+   "ptrs": [
+    "0x0748"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2C01",
+   "addr": "0x2C01",
+   "ptrs": [
+    "0x074E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2C1B",
+   "addr": "0x2C1B",
+   "ptrs": [
+    "0x0754"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「くっ！　貴様、裏切るか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2C42",
+   "addr": "0x2C42",
+   "ptrs": [
+    "0x075A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん、まりんさん！　今です、早く！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2C76",
+   "addr": "0x2C76",
+   "ptrs": [
+    "0x0772"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「よぉーし！　いくわよ、{fam}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2CA0",
+   "addr": "0x2CA0",
+   "ptrs": [
+    "0x0778"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お、おう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2CB4",
+   "addr": "0x2CB4",
+   "ptrs": [
+    "0x077E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「せーのっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2CCD",
+   "addr": "0x2CCD",
+   "ptrs": [
+    "0x0790"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドガガガガガーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2CE2",
+   "addr": "0x2CE2",
+   "ptrs": [
+    "0x0796"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ぐ……き、貴様ら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2D05",
+   "addr": "0x2D05",
+   "ptrs": [
+    "0x07A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「もう逃げるわよ、{giv}、修道女！　あとはどうにでもできるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2D4B",
+   "addr": "0x2D4B",
+   "ptrs": [
+    "0x07AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おう！　あやめさん、こっちです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2D75",
+   "addr": "0x2D75",
+   "ptrs": [
+    "0x07EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……地下から煙が。地下はすべて燃やしてしまうのか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2DB1",
+   "addr": "0x2DB1",
+   "ptrs": [
+    "0x07F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（いや、その方がいいんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2DD3",
+   "addr": "0x2DD3",
+   "ptrs": [
+    "0x07F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「なに、しんみりしちゃってんの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2DFE",
+   "addr": "0x2DFE",
+   "ptrs": [
+    "0x0805"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや……あまりの出来事に、呆然としちゃって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2E34",
+   "addr": "0x2E34",
+   "ptrs": [
+    "0x0814"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「無理もないわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2E53",
+   "addr": "0x2E53",
+   "ptrs": [
+    "0x081A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……でも、キミが来てくれたから、アタシは助かったんだよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2E9C",
+   "addr": "0x2E9C",
+   "ptrs": [
+    "0x0820"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そこらへん、ちゃんとわかってる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2ECD",
+   "addr": "0x2ECD",
+   "ptrs": [
+    "0x0826"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わ、わかってるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2EE9",
+   "addr": "0x2EE9",
+   "ptrs": [
+    "0x0835"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そんなに、アタシを助けたかった？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2F1A",
+   "addr": "0x2F1A",
+   "ptrs": [
+    "0x083B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アタシが死んだら、悲しかった？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2F49",
+   "addr": "0x2F49",
+   "ptrs": [
+    "0x0841"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんで、そんなこときくんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2F71",
+   "addr": "0x2F71",
+   "ptrs": [
+    "0x0850"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミの気持ち、ちゃんとキミの口から聞きたいの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2FAE",
+   "addr": "0x2FAE",
+   "ptrs": [
+    "0x0856"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ごまかしたりしないで！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2FD5",
+   "addr": "0x2FD5",
+   "ptrs": [
+    "0x085C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そうだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x2FED",
+   "addr": "0x2FED",
+   "ptrs": [
+    "0x0862"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『助けたいから飛び込んでいったに決まってんだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3025",
+   "addr": "0x3025",
+   "ptrs": [
+    "0x0871"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アハハ。正直でヨロシ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x304C",
+   "addr": "0x304C",
+   "ptrs": [
+    "0x0877"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『からかってんのかよ、おまえ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3072",
+   "addr": "0x3072",
+   "ptrs": [
+    "0x087D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{giv}さん、まりんさん、ありがとうございました……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x30AC",
+   "addr": "0x30AC",
+   "ptrs": [
+    "0x089B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x30C6",
+   "addr": "0x30C6",
+   "ptrs": [
+    "0x08A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん、ごめんなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x30EA",
+   "addr": "0x30EA",
+   "ptrs": [
+    "0x08A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私がしたことは謝って許されることじゃありません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3129",
+   "addr": "0x3129",
+   "ptrs": [
+    "0x08AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「これから私は、罪を償うために生きます……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3162",
+   "addr": "0x3162",
+   "ptrs": [
+    "0x08C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「うちの組織は、ひょっとするとこのことを世間に公表するかもしれません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x31B5",
+   "addr": "0x31B5",
+   "ptrs": [
+    "0x08CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あやめさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x31D0",
+   "addr": "0x31D0",
+   "ptrs": [
+    "0x08D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「それでも、あなたは問題ないですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3203",
+   "addr": "0x3203",
+   "ptrs": [
+    "0x08D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……はい。むしろ、今はそれを望んでいます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x323C",
+   "addr": "0x323C",
+   "ptrs": [
+    "0x08DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「神の裁きを、人々に知られることを、私は……待ち望んでいました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3289",
+   "addr": "0x3289",
+   "ptrs": [
+    "0x08E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ま、まりん。なんとかならないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x32BB",
+   "addr": "0x32BB",
+   "ptrs": [
+    "0x08FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……なーんてね。ウ・ソ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x32E2",
+   "addr": "0x32E2",
+   "ptrs": [
+    "0x0901"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「終わった事件なのにそんなヤボなこと、させないよ。ま、安心しといて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3333",
+   "addr": "0x3333",
+   "ptrs": [
+    "0x0907"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お、おまえなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x334D",
+   "addr": "0x334D",
+   "ptrs": [
+    "0x090D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「まりんさん……優しいんですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x337A",
+   "addr": "0x337A",
+   "ptrs": [
+    "0x0922",
+    "0x0985"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3385",
+   "addr": "0x3385",
+   "ptrs": [
+    "0x0928"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3397",
+   "addr": "0x3397",
+   "ptrs": [
+    "0x092E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「まりん、さん……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x33BA",
+   "addr": "0x33BA",
+   "ptrs": [
+    "0x093D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「愚か者がっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x33D5",
+   "addr": "0x33D5",
+   "ptrs": [
+    "0x0955"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「まりんさん！　ぁ……あああ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3402",
+   "addr": "0x3402",
+   "ptrs": [
+    "0x0973"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「消えてもらうぞ……お前らには！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x342F",
+   "addr": "0x342F",
+   "ptrs": [
+    "0x098B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3447",
+   "addr": "0x3447",
+   "ptrs": [
+    "0x099A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「平凡に生きていればよかったものを」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3476",
+   "addr": "0x3476",
+   "ptrs": [
+    "0x09A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「悔やんでももう遅いぞ、小僧」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x349F",
+   "addr": "0x349F",
+   "ptrs": [
+    "0x09A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くそっ……バケモノめ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x34BF",
+   "addr": "0x34BF",
+   "ptrs": [
+    "0x09AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「さあ、終わりだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x34E0",
+   "addr": "0x34E0",
+   "ptrs": [
+    "0x09BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「もだえ死ね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x34FB",
+   "addr": "0x34FB",
+   "ptrs": [
+    "0x09C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……うおおおお！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3519",
+   "addr": "0x3519",
+   "ptrs": [
+    "0x09F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「させるかっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3536",
+   "addr": "0x3536",
+   "ptrs": [
+    "0x09FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ぬぅっ。まだ生きていたのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3561",
+   "addr": "0x3561",
+   "ptrs": [
+    "0x0A03"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3575",
+   "addr": "0x3575",
+   "ptrs": [
+    "0x0A09"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アタシが後ろから押さえているうちに、そこの暗器を使って！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x35BE",
+   "addr": "0x35BE",
+   "ptrs": [
+    "0x0A0F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はやくっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x35D9",
+   "addr": "0x35D9",
+   "ptrs": [
+    "0x0A15"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『暗器……これかっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x35F9",
+   "addr": "0x35F9",
+   "ptrs": [
+    "0x0A1B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "槍#ハンマー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3605",
+   "addr": "0x3605",
+   "ptrs": [
+    "0x0A2B",
+    "0x0ABC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よし、こいつで……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3625",
+   "addr": "0x3625",
+   "ptrs": [
+    "0x0A31"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3637",
+   "addr": "0x3637",
+   "ptrs": [
+    "0x0A37"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ダメだ！　こんなの使ったら、まりんも串刺しになっちまう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x367B",
+   "addr": "0x367B",
+   "ptrs": [
+    "0x0A3D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「なにやってんの、はやく！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x36A4",
+   "addr": "0x36A4",
+   "ptrs": [
+    "0x0A43"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ダメだ……まりん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x36C0",
+   "addr": "0x36C0",
+   "ptrs": [
+    "0x0A49"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おまえまで巻き添えにするなんて、俺には……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x36F8",
+   "addr": "0x36F8",
+   "ptrs": [
+    "0x0A55"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「坊やも強くなったじゃない。お姉さん、うれしいわ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3737",
+   "addr": "0x3737",
+   "ptrs": [
+    "0x0A61"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「アッパーカット！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3754",
+   "addr": "0x3754",
+   "ptrs": [
+    "0x0A67",
+    "0x0AEC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「グッ……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x376D",
+   "addr": "0x376D",
+   "ptrs": [
+    "0x0A85"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「間に合ったみたいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3794",
+   "addr": "0x3794",
+   "ptrs": [
+    "0x0A8B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ヴァネッサさん！？　いったい、今の技は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x37CA",
+   "addr": "0x37CA",
+   "ptrs": [
+    "0x0A91"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あなたはよく戦ったわ。もう安心よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x37FF",
+   "addr": "0x37FF",
+   "ptrs": [
+    "0x0A97"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「応援も到着したし、後はプロに任せて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3836",
+   "addr": "0x3836",
+   "ptrs": [
+    "0x0A9D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、そうですか……よくわからないけど、一件落着なのかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x387C",
+   "addr": "0x387C",
+   "ptrs": [
+    "0x0AA3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よかっ……た……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3898",
+   "addr": "0x3898",
+   "ptrs": [
+    "0x0AC2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よいしょーっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x38B2",
+   "addr": "0x38B2",
+   "ptrs": [
+    "0x0ACE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バカーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x38BF",
+   "addr": "0x38BF",
+   "ptrs": [
+    "0x0AF8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ハア、ハア、ハア……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x38DF",
+   "addr": "0x38DF",
+   "ptrs": [
+    "0x0AFE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x38EF",
+   "addr": "0x38EF",
+   "ptrs": [
+    "0x0B04"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やった……か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3909",
+   "addr": "0x3909",
+   "ptrs": [
+    "0x0B1C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「{fam}っ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x391F",
+   "addr": "0x391F",
+   "ptrs": [
+    "0x0B22"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガバッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3928",
+   "addr": "0x3928",
+   "ptrs": [
+    "0x0B28"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わっ……っと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3940",
+   "addr": "0x3940",
+   "ptrs": [
+    "0x0B2E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「よくやった！　こんなに頼もしくなっちゃってたんだね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3983",
+   "addr": "0x3983",
+   "ptrs": [
+    "0x0B34"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「守ってあげるつもりだったのに、守られたのはアタシの方だったみたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x39D4",
+   "addr": "0x39D4",
+   "ptrs": [
+    "0x0B3A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「もう10年前の泣き虫と同一人物とは、思えないなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3A13",
+   "addr": "0x3A13",
+   "ptrs": [
+    "0x0B40"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん……無事で、良かった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3A39",
+   "addr": "0x3A39",
+   "ptrs": [
+    "0x0B4F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「{fam}のおかげだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3A57",
+   "addr": "0x3A57",
+   "ptrs": [
+    "0x0B55"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なに言ってんだ。俺こそ、まりんがいなけりゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3A91",
+   "addr": "0x3A91",
+   "ptrs": [
+    "0x0B5B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……ねえ。さっきの、もう１回してあげよっか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3ACC",
+   "addr": "0x3ACC",
+   "ptrs": [
+    "0x0B61"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、さっきのって？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3AEA",
+   "addr": "0x3AEA",
+   "ptrs": [
+    "0x0B67"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いーから目を閉じる！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3B0F",
+   "addr": "0x3B0F",
+   "ptrs": [
+    "0x0B6D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はいはい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3B27",
+   "addr": "0x3B27",
+   "ptrs": [
+    "0x0B88"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……チュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3B34",
+   "addr": "0x3B34",
+   "ptrs": [
+    "0x0BB5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……退院して、もう１ヶ月か）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3B5A",
+   "addr": "0x3B5A",
+   "ptrs": [
+    "0x0BBB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（結局、あの地下室のことは闇から闇へと葬られたようだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3B98",
+   "addr": "0x3B98",
+   "ptrs": [
+    "0x0BC1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（まりんは、前のように生意気ざんまいだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3BC8",
+   "addr": "0x3BC8",
+   "ptrs": [
+    "0x0BC7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（たまに、すべて夢だったんじゃないかって思えてくる……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3C08",
+   "addr": "0x3C08",
+   "ptrs": [
+    "0x0BCD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{fam}～！　ねむい顔してんじゃない{r}ぞーっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3C39",
+   "addr": "0x3C39",
+   "ptrs": [
+    "0x0BD3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3C42",
+   "addr": "0x3C42",
+   "ptrs": [
+    "0x0BE8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわっ！　おまえ、くっつくなよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3C6E",
+   "addr": "0x3C6E",
+   "ptrs": [
+    "0x0BEE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「なんでよ。愛し合うふたりはいつでもいっしょなのよーん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3CB5",
+   "addr": "0x3CB5",
+   "ptrs": [
+    "0x0BF4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰が愛し合うふたりだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3CD5",
+   "addr": "0x3CD5",
+   "ptrs": [
+    "0x0BFA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「命がけでアタシのこと助けてくれたのに？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3D0C",
+   "addr": "0x3D0C",
+   "ptrs": [
+    "0x0C00"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そんな強がりいってもムダムダぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3D3B",
+   "addr": "0x3D3B",
+   "ptrs": [
+    "0x0C06"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、あのな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3D55",
+   "addr": "0x3D55",
+   "ptrs": [
+    "0x0C0C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ダイジョーブ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3D72",
+   "addr": "0x3D72",
+   "ptrs": [
+    "0x0C12"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミのことはまりんちゃんがいつでも守ってあげるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3DB5",
+   "addr": "0x3DB5",
+   "ptrs": [
+    "0x0C18"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「たのもしい彼女でしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3DDC",
+   "addr": "0x3DDC",
+   "ptrs": [
+    "0x0C1E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『彼女って、付き合ってることになってんのかよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3E12",
+   "addr": "0x3E12",
+   "ptrs": [
+    "0x0C24"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「お互いの気持ちがわかってんだから、トーゼンじゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3E53",
+   "addr": "0x3E53",
+   "ptrs": [
+    "0x0C2A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「命がけでアタシのこと守ってくれるキミ以外、彼氏なんてありえないんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3EAA",
+   "addr": "0x3EAA",
+   "ptrs": [
+    "0x0C30"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……おまえ、そろそろ組織とやらのこと教えろよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3EE2",
+   "addr": "0x3EE2",
+   "ptrs": [
+    "0x0C36"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『彼氏としては、心配でしょうがないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3F12",
+   "addr": "0x3F12",
+   "ptrs": [
+    "0x0C3C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「フフンッ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3F2D",
+   "addr": "0x3F2D",
+   "ptrs": [
+    "0x0C42"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミがもっともっとアタシのこと好きになったら、教えてあげるよーだっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3F80",
+   "addr": "0x3F80",
+   "ptrs": [
+    "0x0C97"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「たくさん遊んでくれて、つぐみは嬉しいぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3FB7",
+   "addr": "0x3FB7",
+   "ptrs": [
+    "0x0C9D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……ささやかなプレゼントを、受け取ってほしいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x3FF8",
+   "addr": "0x3FF8",
+   "ptrs": [
+    "0x0CA9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「Congratulations、なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Malin:0x4020",
+   "addr": "0x4020",
+   "ptrs": [
+    "0x0CAF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "source": "4/scr/Ryo_S02.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_S02:0x019D",
+   "addr": "0x019D",
+   "ptrs": [
+    "0x005A",
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんにちはー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x01B7",
+   "addr": "0x01B7",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よぉし、{fam}も来たし始めるぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x01E0",
+   "addr": "0x01E0",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ええっ、今日はこれだけ？　３人しかいないよぉ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x021C",
+   "addr": "0x021C",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生{r}「お願いしまーす！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生"
+  },
+  {
+   "id": "4/Ryo_S02:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、お願いしまーす！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x025A",
+   "addr": "0x025A",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ひえぇ、そのうちここの道場、閉鎖されたりしないよねぇ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x029A",
+   "addr": "0x029A",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「こら{fam}。拳が乱れているぞ、考え事は後にして、集中しろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x02DB",
+   "addr": "0x02DB",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あわわ、すいません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x02FB",
+   "addr": "0x02FB",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……って、この道場の行く末のことなのに、後回しになんてできないよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x0347",
+   "addr": "0x0347",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「待ってたぞ、{fam}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x0362",
+   "addr": "0x0362",
+   "ptrs": [
+    "0x00E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　他の門下生の人は？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x0388",
+   "addr": "0x0388",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「今日からは、門下生は{fam}一人だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x03C7",
+   "addr": "0x03C7",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ついに、おそれていたことが……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x03F1",
+   "addr": "0x03F1",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「お疲れ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x0407",
+   "addr": "0x0407",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハァ、ハァ、あ、ありがとうございました！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x043B",
+   "addr": "0x043B",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（さすがに一人の稽古はハードだわ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x0469",
+   "addr": "0x0469",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ほら、これでも飲め」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x0489",
+   "addr": "0x0489",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、お茶？　こんなの、出たことなかったのに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x04C3",
+   "addr": "0x04C3",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「いや、妹がお茶ぐらい出せと、うるさくてな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x0163"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ユリ師範が？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x0511",
+   "addr": "0x0511",
+   "ptrs": [
+    "0x0169"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ユリ{r}「お兄ちゃん、{giv}ちゃんは月謝を払ってくれるお客さんなんだよ。大事にしないと！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ユリ"
+  },
+  {
+   "id": "4/Ryo_S02:0x0566",
+   "addr": "0x0566",
+   "ptrs": [
+    "0x016F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「ユリ師範！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S02:0x057C",
+   "addr": "0x057C",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「だから、そういうことは人前で言うなって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S02:0x05B4",
+   "addr": "0x05B4",
+   "ptrs": [
+    "0x0184"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（やっぱり経営苦しいんだ。リョウ師範、なんだか尻にしかれてるって感じ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

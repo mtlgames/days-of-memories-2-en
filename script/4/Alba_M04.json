@@ -1,0 +1,250 @@
+{
+ "source": "4/scr/Alba_M04.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_M04:0x00F9",
+   "addr": "0x00F9",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、うっかり遅くなっちゃった。早く帰らないと怒られちゃうー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x0141",
+   "addr": "0x0141",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、あそこにいるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x0167",
+   "addr": "0x0167",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……くそっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x017F",
+   "addr": "0x017F",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、仕事帰りですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x01A7",
+   "addr": "0x01A7",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ああ、{giv}か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x01C2",
+   "addr": "0x01C2",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……何かあったんですか？　なんか、いつもと違う』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x01FC",
+   "addr": "0x01FC",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いや、なんでもないよ。ちょっと仕事で疲れただけだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "嫌なこともありますよね#力になれることは言って下さい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M04:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……嫌なこともありますよね。毎日、慣れない日本で仕事していたら』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x02B8",
+   "addr": "0x02B8",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「う、うむ。そうだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x02D8",
+   "addr": "0x02D8",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしも学校でいろんなことあります。でも、すぐ忘れることですよね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x0326",
+   "addr": "0x0326",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……そうだな。さぁ、暗いし早く帰ろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x0358",
+   "addr": "0x0358",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、多忙で疲れてるんだろうなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x038A",
+   "addr": "0x038A",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……何があったのか知らないですけど、わたしで力になれることなら言ってくださいね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x03E4",
+   "addr": "0x03E4",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしなんか、なんの役にも立たないと思うけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M04:0x0420",
+   "addr": "0x0420",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ありがとう。その言葉だけで十分だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x0454",
+   "addr": "0x0454",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「さぁ、早くおいしいごはんを食べに帰ろう。おなかがペコペコだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M04:0x049C",
+   "addr": "0x049C",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M04:0x04A5",
+   "addr": "0x04A5",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ！　子どもみたいに頭たたかないでくださいよ、もぅ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

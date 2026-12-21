@@ -1,0 +1,356 @@
+{
+ "source": "5/scr/kasumi_L04.sbd",
+ "entries": [
+  {
+   "id": "5/kasumi_L04:0x0136",
+   "addr": "0x0136",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、香澄さん？　なんだか、ずいぶん珍しい場所で会うなあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L04:0x017A",
+   "addr": "0x017A",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あ、{fam}さん。ちょっと調べたいことがあったのですが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x01B5",
+   "addr": "0x01B5",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「気づいたら、このようないかがわしい場所に……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x01ED",
+   "addr": "0x01ED",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おいおい。いかがわしいとは、ずいぶんなこと言ってくれるねえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0235",
+   "addr": "0x0235",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「申し訳ありません。ですが、どう見てもここは、いかがわしい場所だと思うのですが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x028D",
+   "addr": "0x028D",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「む、まだ言うか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x02A9",
+   "addr": "0x02A9",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まあまあ、キングさん。ここは俺に免じて、抑えて抑えて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L04:0x02E9",
+   "addr": "0x02E9",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くん、なんだい、この子は？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0312",
+   "addr": "0x0312",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『神社の巫女さんなんですよ、変わってるけど、悪い子じゃないですから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L04:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{fam}さんに変わっているなどと言われたくないですけれど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x039B",
+   "addr": "0x039B",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「それで、巫女さんがこんな“いかがわしい場所”に何の用だい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x03E3",
+   "addr": "0x03E3",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「実は、私の父さまが行方不明で、人の集まる場所なら何かわかるかと思ったのですが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x043B",
+   "addr": "0x043B",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ、そういうことか。だったら確かに、こういう場所は情報収集にうってつけだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0495",
+   "addr": "0x0495",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『協力してくれるんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L04:0x04B9",
+   "addr": "0x04B9",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ。構わないよ、別に。でもね、香澄ちゃんって言ったっけ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0501",
+   "addr": "0x0501",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x0513",
+   "addr": "0x0513",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ここはホストクラブなんだ。お父さんはここでは見つからないと思うけどなあ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0567",
+   "addr": "0x0567",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ホストクラブとは、一体どういった場所なのですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x05A3",
+   "addr": "0x05A3",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「あははは。そんなことも知らないでここに来たのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x05E3",
+   "addr": "0x05E3",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『格好いい男の人目当てに、女の子たちが集まる場所だよ、香澄さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L04:0x062B",
+   "addr": "0x062B",
+   "ptrs": [
+    "0x00F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「やはり、いかがわしい！　あ、すみません。でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x0667",
+   "addr": "0x0667",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「まぁもういいよ。だけど、どんな場所だって、そこにいる人には大切な場所なんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x06C1",
+   "addr": "0x06C1",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……そうですよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x06DD",
+   "addr": "0x06DD",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「お酒は飲めないだろうから、紅茶でもいれてあげるよ。せっかくだから楽しんでいくといい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x073D",
+   "addr": "0x073D",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ありがとうございます、キングさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L04:0x0769",
+   "addr": "0x0769",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「もちろん{giv}くんのおごりでね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/kasumi_L04:0x0790",
+   "addr": "0x0790",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええーっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

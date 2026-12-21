@@ -1,0 +1,303 @@
+{
+ "source": "5/scr/ai_L07.sbd",
+ "entries": [
+  {
+   "id": "5/ai_L07:0x0159",
+   "addr": "0x0159",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　どうしてアイがここに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x0183",
+   "addr": "0x0183",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「調査だよ！　怪盗SHIRANUIの手がかりを求めて、東奔西走中なの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x01CB",
+   "addr": "0x01CB",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「朝からこの調子で、ジムに来る人来る人に聞き込みやら調査やらでね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x0219",
+   "addr": "0x0219",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「……正直、ちょっと困ってるんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x0245",
+   "addr": "0x0245",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "好きにさせてあげてよ#俺が追い出そうか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/ai_L07:0x026D",
+   "addr": "0x026D",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まぁ好きにさせてあげてよ。悪気はないんだし、むしろ一生懸命なんだからさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x02BF",
+   "addr": "0x02BF",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それはわかるんだけどね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x02E5",
+   "addr": "0x02E5",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ねぇ、そこのキミ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x0303",
+   "addr": "0x0303",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えっ、ボク？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x031D",
+   "addr": "0x031D",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「さっきからコソコソ……それに、身のこなしもSHIRANUIっぽいような」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x0367",
+   "addr": "0x0367",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「え・え・え・え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x0385",
+   "addr": "0x0385",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こらこら待て待てアイ！　なんでもかんでも疑うそのクセやめろ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x03CD",
+   "addr": "0x03CD",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「だってだって～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x03E7",
+   "addr": "0x03E7",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ハァ……面倒な子が居座っちゃったなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x0417",
+   "addr": "0x0417",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺がうまく言って追い出そうか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x0441",
+   "addr": "0x0441",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうしてもらえるかな？　ちょっと営業妨害にもなってて、ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x0487",
+   "addr": "0x0487",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アイ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x0497",
+   "addr": "0x0497",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ん、何なに？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x04AF",
+   "addr": "0x04AF",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『SHIRANUIなら、オフィス街の方で見かけたって、さっき噂になってたよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L07:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ホントに！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x0511",
+   "addr": "0x0511",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「こうしちゃいられないよ！　すぐ行くね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L07:0x0543",
+   "addr": "0x0543",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「サンキュー、{giv}さん♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/ai_L07:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやいや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "source": "4/scr/Terry_L07.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L07:0x0178",
+   "addr": "0x0178",
+   "ptrs": [
+    "0x003B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「あっ、{giv}！　ウッキーを見なかったか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x01A9",
+   "addr": "0x01A9",
+   "ptrs": [
+    "0x0041"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うっきー？？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x01C1",
+   "addr": "0x01C1",
+   "ptrs": [
+    "0x0047"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「猿のウッキーだよ。家出したまま、帰らないんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x01FB",
+   "addr": "0x01FB",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そういえば、この前からそんな噂を聞いたような』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0233",
+   "addr": "0x0233",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生のペットだったんですか？　わたしもいっしょに探します！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x027F",
+   "addr": "0x027F",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「サンキュー、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x029C",
+   "addr": "0x029C",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ええっと、どこで見たって言ってたっけ？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x02CE",
+   "addr": "0x02CE",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "公園#河川敷",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L07:0x02DA",
+   "addr": "0x02DA",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きっと自然も多いし、この公園にいるはずですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0312",
+   "addr": "0x0312",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だろう？　俺もそう思って探していたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うっきー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x035C",
+   "addr": "0x035C",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ウッキー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x0374",
+   "addr": "0x0374",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はあ。いないですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0396",
+   "addr": "0x0396",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「疲れただろう？　{giv}はもういいよ、あとは俺ひとりで探すから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x03DB",
+   "addr": "0x03DB",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい……。お役に立てなくてすいません』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x040B",
+   "addr": "0x040B",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ドントウォーリー。ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x0435",
+   "addr": "0x0435",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『河川敷を探してみませんか？　そこで見たって話を聞きました』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0479",
+   "addr": "0x0479",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＲＥＡＬＬＹ？　よし、行こう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x04A5",
+   "addr": "0x04A5",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、いた！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x04BB",
+   "addr": "0x04BB",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ウッキー！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x04D5",
+   "addr": "0x04D5",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウッキー{r}「ウキッ、キー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウッキー"
+  },
+  {
+   "id": "4/Terry_L07:0x04F3",
+   "addr": "0x04F3",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L07:0x04FE",
+   "addr": "0x04FE",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？　お猿さんのパンチから衝撃波が！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0536",
+   "addr": "0x0536",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＨＡＨＡＨＡ！　やっぱりウッキーだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x0568",
+   "addr": "0x0568",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生、ぜんぜん平気？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x058E",
+   "addr": "0x058E",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウッキー{r}「ウキキー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウッキー"
+  },
+  {
+   "id": "4/Terry_L07:0x05A8",
+   "addr": "0x05A8",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅうっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L07:0x05B3",
+   "addr": "0x05B3",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「心配かけやがって、こいつ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x05DB",
+   "addr": "0x05DB",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よ、よかったですね、テリー先生』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L07:0x0605",
+   "addr": "0x0605",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}のおかげだよ。サンキュー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L07:0x062E",
+   "addr": "0x062E",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（さすがはテリー先生のペットだ。格闘技も強いんだろうなぁ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

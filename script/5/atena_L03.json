@@ -1,0 +1,511 @@
+{
+ "source": "5/scr/atena_L03.sbd",
+ "entries": [
+  {
+   "id": "5/atena_L03:0x0195",
+   "addr": "0x0195",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x01A8",
+   "addr": "0x01A8",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さん。今日はオフ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はい。だからウィンドウショッピングしたいなーって思って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x020E",
+   "addr": "0x020E",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なるほど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0222",
+   "addr": "0x0222",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「ねぇあれ、麻宮アテナじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x024E",
+   "addr": "0x024E",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x025E",
+   "addr": "0x025E",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「まさかぁ。……あ、でも、ちょっと似てるかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0296",
+   "addr": "0x0296",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（まずいかも……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x02B0",
+   "addr": "0x02B0",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「い、行きましょうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x02D0",
+   "addr": "0x02D0",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうだね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x02E8",
+   "addr": "0x02E8",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「聞いてみたら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0304",
+   "addr": "0x0304",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「えー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（早くここを離れた方がいいな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x033C",
+   "addr": "0x033C",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "自然にさりげなく#即ダッシュで逃走！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L03:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ここはあくまで自然に、さりげなく……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0390",
+   "addr": "0x0390",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『む、向こうのお店を見に行こうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x03BA",
+   "addr": "0x03BA",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そ、そうですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x03D6",
+   "addr": "0x03D6",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あはは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x03E8",
+   "addr": "0x03E8",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「隣にいるの誰？　マネージャー？　彼氏？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x041C",
+   "addr": "0x041C",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「ヤダ、あんなしょぼいのが彼氏？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0448",
+   "addr": "0x0448",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……がっくり）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0460",
+   "addr": "0x0460",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「{giv}さん……ごめんなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x0483",
+   "addr": "0x0483",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あーいや、気にしないで。俺も気にしてないから。はは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x04C5",
+   "addr": "0x04C5",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ここは三十六計逃げるにしかず）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x04ED",
+   "addr": "0x04ED",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『走ろう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0501",
+   "addr": "0x0501",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ええっ！？　あ、待って下さい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x052D",
+   "addr": "0x052D",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「あ、逃げた！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0547",
+   "addr": "0x0547",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「じゃあやっぱり本物？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0569",
+   "addr": "0x0569",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（しまった、余計に注目を浴びた）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0591",
+   "addr": "0x0591",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あー、向こうにバンド・オブ・ファイターズが！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_L03:0x05CB",
+   "addr": "0x05CB",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「えっ、ウソ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x05E3",
+   "addr": "0x05E3",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "通行人{r}「や～ん、庵さま～♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "通行人"
+  },
+  {
+   "id": "5/atena_L03:0x0603",
+   "addr": "0x0603",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ほら今の内よ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_L03:0x061F",
+   "addr": "0x061F",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x0633",
+   "addr": "0x0633",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まったく……すぐ行動に移ったのはほめてあげてもいいけど、もっとうまくやりなさいよねっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_L03:0x0695",
+   "addr": "0x0695",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐっ、面目ない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L03:0x06AF",
+   "addr": "0x06AF",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「カレンさん、どうもありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L03:0x06E5",
+   "addr": "0x06E5",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「いいから、今は騒ぎにならない内に逃げるっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_L03:0x071B",
+   "addr": "0x071B",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はいっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  }
+ ]
+}

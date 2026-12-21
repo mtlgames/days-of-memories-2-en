@@ -1,0 +1,277 @@
+{
+ "source": "6/scr/Elisa_S04.sbd",
+ "entries": [
+  {
+   "id": "6/Elisa_S04:0x00CA",
+   "addr": "0x00CA",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『退屈だ……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x00E2",
+   "addr": "0x00E2",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『退屈ってしのぐもんなんだよなぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x0110",
+   "addr": "0x0110",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『しのぐってことは、やっぱつらいってことだよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x0148",
+   "addr": "0x0148",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "トントン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Elisa_S04:0x0153",
+   "addr": "0x0153",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「入りますよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Elisa_S04:0x016A",
+   "addr": "0x016A",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、先生。こんにちは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x018A",
+   "addr": "0x018A",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「調子はどう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x01AD",
+   "addr": "0x01AD",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『問題ないです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「なにか欲しいものは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x01F0",
+   "addr": "0x01F0",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もうちょっと刺激が欲しいくらいです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x021E",
+   "addr": "0x021E",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「面白いことを言うわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x0249",
+   "addr": "0x0249",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうですか？　こっちはわりと真剣なんですけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x0281",
+   "addr": "0x0281",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「耳かきでもしてあげましょうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『へ？　耳かき？　刺激的ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x02E0",
+   "addr": "0x02E0",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「メスでやれば刺激的よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x030B",
+   "addr": "0x030B",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……それは耳そぎですよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x032F",
+   "addr": "0x032F",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「今日のあなたは面白いわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『今日の先生は……猟奇的ですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「患者さんとここまで無駄な話をするのは珍しいわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S04:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それは……とても光栄ですが、耳そぎは辞退させていただきます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S04:0x040F",
+   "addr": "0x040F",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「そう、残念ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  }
+ ]
+}

@@ -1,0 +1,2012 @@
+{
+ "source": "5/scr/kasumi_X03.sbd",
+ "entries": [
+  {
+   "id": "5/kasumi_X03:0x0759",
+   "addr": "0x0759",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「おはようございます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/kasumi_X03:0x0779",
+   "addr": "0x0779",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x078D",
+   "addr": "0x078D",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「ねぇ。起きて下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/kasumi_X03:0x07AD",
+   "addr": "0x07AD",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うぅ……もうちょっとだけ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x07D5",
+   "addr": "0x07D5",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「朝ごはんのお支度ができてますよ、{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0806",
+   "addr": "0x0806",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――あれ！？　なんで香澄さんが、俺の部屋に……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0840",
+   "addr": "0x0840",
+   "ptrs": [
+    "0x005D",
+    "0x0369"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0852",
+   "addr": "0x0852",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、そうか！　昨晩……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0876",
+   "addr": "0x0876",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい。カレンさんは、もう起きていらっしゃいます。{giv}さんも、早く来て下さいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x08CB",
+   "addr": "0x08CB",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x08DF",
+   "addr": "0x08DF",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}『カレンと違って、なんて優しい起こし方なんだ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0919",
+   "addr": "0x0919",
+   "ptrs": [
+    "0x0084",
+    "0x0117",
+    "0x028E",
+    "0x034B",
+    "0x044C",
+    "0x0503",
+    "0x0752"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X03:0x0922",
+   "addr": "0x0922",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おはよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0936",
+   "addr": "0x0936",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「遅い！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x094A",
+   "addr": "0x094A",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「見なさいよこれ、香澄ちゃんったらすごいのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0982",
+   "addr": "0x0982",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ！　美味しそうだなぁ……全部香澄さんが作ったの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x09C2",
+   "addr": "0x09C2",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「私はいつも、母の手伝いをしていますから……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x09F8",
+   "addr": "0x09F8",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンも見習ったら？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0A18",
+   "addr": "0x0A18",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシだって手伝ったわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0A3E",
+   "addr": "0x0A3E",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……何を？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0A54",
+   "addr": "0x0A54",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「…………テーブル拭いた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0A78",
+   "addr": "0x0A78",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わはははは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0A8E",
+   "addr": "0x0A8E",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「さぁおふたりとも、冷めない内にお召し上がり下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0ACA",
+   "addr": "0x0ACA",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、そうだね。――じゃあ、いただきます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0AFC",
+   "addr": "0x0AFC",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うまい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0B14",
+   "addr": "0x0B14",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うん、美味しい～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0B32",
+   "addr": "0x0B32",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『沸騰直前に弱火にしたおかげで、口いっぱいに風味が広がるこの味噌汁』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0B7E",
+   "addr": "0x0B7E",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さっとお湯を通しただけだから、素材の歯ごたえも活きてる！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0BC2",
+   "addr": "0x0BC2",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『加えてこの出し巻き卵。薄味のダシが朝の体を優しく包み込む』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0C06",
+   "addr": "0x0C06",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そして、なんというふわふわ感……そうか！　浮き粉を使ったのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0C4E",
+   "addr": "0x0C4E",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『小麦粉のでんぷんをつなぎに使うことで、口当たりがここまで変わってくるとは！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0CA4",
+   "addr": "0x0CA4",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『緑のほうれん草を間に散らすことで目にも楽しい。さらにはこの焼き鮭！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0CF2",
+   "addr": "0x0CF2",
+   "ptrs": [
+    "0x0156"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『パリッとした食感に口中にとろける油。これはまさに、味の――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0D38",
+   "addr": "0x0D38",
+   "ptrs": [
+    "0x0177"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バシィッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X03:0x0D47",
+   "addr": "0x0D47",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「黙って食べなさい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0D67",
+   "addr": "0x0D67",
+   "ptrs": [
+    "0x0183"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ッテテ……はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0D81",
+   "addr": "0x0D81",
+   "ptrs": [
+    "0x0189"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ふふふ。{giv}さん、大げさですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0DA8",
+   "addr": "0x0DA8",
+   "ptrs": [
+    "0x018F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやあ。本当にうまいよ、これ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0DD0",
+   "addr": "0x0DD0",
+   "ptrs": [
+    "0x019E",
+    "0x021C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0DF2",
+   "addr": "0x0DF2",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ふぅ……ところで、だいたいの事情は香澄さんから聞いたわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0E36",
+   "addr": "0x0E36",
+   "ptrs": [
+    "0x01BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、うん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0E4A",
+   "addr": "0x0E4A",
+   "ptrs": [
+    "0x01C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「家に帰りたくないっていうのも、わかるんだけどね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0E8A",
+   "addr": "0x0E8A",
+   "ptrs": [
+    "0x01C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0E9C",
+   "addr": "0x0E9C",
+   "ptrs": [
+    "0x01CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0EAE",
+   "addr": "0x0EAE",
+   "ptrs": [
+    "0x01D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『この前、居候のひとりやふたり大丈夫って言ってたよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0EEE",
+   "addr": "0x0EEE",
+   "ptrs": [
+    "0x01E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――アンタ、もしかして……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0F16",
+   "addr": "0x0F16",
+   "ptrs": [
+    "0x01E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『頼むよ。もうちょっとだけでいい、香澄さんをここにおいてやってくれないか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0F6A",
+   "addr": "0x0F6A",
+   "ptrs": [
+    "0x01F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x0F7F",
+   "addr": "0x0F7F",
+   "ptrs": [
+    "0x01FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「だけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0F97",
+   "addr": "0x0F97",
+   "ptrs": [
+    "0x0204"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺があのお父さんの誤解をちゃんと解くまで！　頼むよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x0FD7",
+   "addr": "0x0FD7",
+   "ptrs": [
+    "0x020A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ハァ、わかったわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x0FFB",
+   "addr": "0x0FFB",
+   "ptrs": [
+    "0x0210"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『助かる。師匠にも俺からちゃんと話すから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x102D",
+   "addr": "0x102D",
+   "ptrs": [
+    "0x0216"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「当然。だけど、夏休みの間だけよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1059",
+   "addr": "0x1059",
+   "ptrs": [
+    "0x022B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「いいのよ、香澄ちゃんには同情するから。あとはこのバカに任せて、くつろいでて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x10B1",
+   "addr": "0x10B1",
+   "ptrs": [
+    "0x0231"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x10C1",
+   "addr": "0x10C1",
+   "ptrs": [
+    "0x0240"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それにしても……プロポーズとは、ねぇ。{giv}もやる時は意外とやるじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1112",
+   "addr": "0x1112",
+   "ptrs": [
+    "0x0246"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ？　いや、俺は撮影のために』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x113C",
+   "addr": "0x113C",
+   "ptrs": [
+    "0x024C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はいはい、ごちそうさま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1160",
+   "addr": "0x1160",
+   "ptrs": [
+    "0x025B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、カレン！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1180",
+   "addr": "0x1180",
+   "ptrs": [
+    "0x026A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ふふ。これでしばらくは、ずっと一緒にいられますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x11BC",
+   "addr": "0x11BC",
+   "ptrs": [
+    "0x0270"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（気のせいか、誤解が広まったり、深まったりしているような……はは）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1206",
+   "addr": "0x1206",
+   "ptrs": [
+    "0x02D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あの、{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x121D",
+   "addr": "0x121D",
+   "ptrs": [
+    "0x02D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1231",
+   "addr": "0x1231",
+   "ptrs": [
+    "0x02DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「今、お暇でしょうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1251",
+   "addr": "0x1251",
+   "ptrs": [
+    "0x02E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、とくにやらなきゃいけないことはないよ。……お父さんへの対策を考えること以外は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x12B1",
+   "addr": "0x12B1",
+   "ptrs": [
+    "0x02F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……すみません、ご心労をおかけします」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x12E1",
+   "addr": "0x12E1",
+   "ptrs": [
+    "0x02F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、いや、そういうつもりで言ったわけじゃないんだ。気にしないで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x132D",
+   "addr": "0x132D",
+   "ptrs": [
+    "0x0306"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1341",
+   "addr": "0x1341",
+   "ptrs": [
+    "0x030C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「よろしければ、気分転換も兼ねて、ご一緒にお買い物へ行きませんか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x138D",
+   "addr": "0x138D",
+   "ptrs": [
+    "0x0312"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、いいよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x13A5",
+   "addr": "0x13A5",
+   "ptrs": [
+    "0x0318"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ふふ。{giv}さんの食べたいもの、何でも作ってさしあげますから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x13E8",
+   "addr": "0x13E8",
+   "ptrs": [
+    "0x031E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そいつは楽しみだなあ。じゃ、行こうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1418",
+   "addr": "0x1418",
+   "ptrs": [
+    "0x032D",
+    "0x05B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はいっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x142A",
+   "addr": "0x142A",
+   "ptrs": [
+    "0x036F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか、やけに楽しそうだね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1450",
+   "addr": "0x1450",
+   "ptrs": [
+    "0x0375"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「だって、こんな風にふたりで歩けるなんて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1486",
+   "addr": "0x1486",
+   "ptrs": [
+    "0x037B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「今までこんな女の子らしいことなんて、ほとんどする機会がありませんでしたし……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x14DE",
+   "addr": "0x14DE",
+   "ptrs": [
+    "0x0381"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだよな……。お父さんは行方不明で、その上神社の仕事に、お稽古事だもんなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1536",
+   "addr": "0x1536",
+   "ptrs": [
+    "0x0390"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「もちろん、ずっと今のままというわけにはいかないことは、わかっています。ですが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1592",
+   "addr": "0x1592",
+   "ptrs": [
+    "0x0396"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん。夏休みの間だけでも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x15BA",
+   "addr": "0x15BA",
+   "ptrs": [
+    "0x039C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "一緒にいよう#一緒に遊ぼう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X03:0x15D4",
+   "addr": "0x15D4",
+   "ptrs": [
+    "0x03B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『できるだけ、一緒にいよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x15F8",
+   "addr": "0x15F8",
+   "ptrs": [
+    "0x03BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さんも、私と一緒にいたいと、思って下さるのですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1637",
+   "addr": "0x1637",
+   "ptrs": [
+    "0x03C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ああ。こうやって一緒に歩いたり、色々話してると……なんか、幸せだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x168B",
+   "addr": "0x168B",
+   "ptrs": [
+    "0x03D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「よかった……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x16A3",
+   "addr": "0x16A3",
+   "ptrs": [
+    "0x03E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一緒に遊ぼう。プールにゲーセン、遊園地……どこでも行けるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x16E9",
+   "addr": "0x16E9",
+   "ptrs": [
+    "0x03E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「私は……{giv}さんと、ただ一緒にいるだけでも、構いませんよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x172A",
+   "addr": "0x172A",
+   "ptrs": [
+    "0x03F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x173C",
+   "addr": "0x173C",
+   "ptrs": [
+    "0x03FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1754",
+   "addr": "0x1754",
+   "ptrs": [
+    "0x0404"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……父さま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x176A",
+   "addr": "0x176A",
+   "ptrs": [
+    "0x040A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ど、どこに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1782",
+   "addr": "0x1782",
+   "ptrs": [
+    "0x0410"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あそこです、ほら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x179E",
+   "addr": "0x179E",
+   "ptrs": [
+    "0x041F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――うわっ！　逃げよう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x17C2",
+   "addr": "0x17C2",
+   "ptrs": [
+    "0x042E",
+    "0x066B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はいっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x17D6",
+   "addr": "0x17D6",
+   "ptrs": [
+    "0x046A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ふぅ。ついてきてないよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1800",
+   "addr": "0x1800",
+   "ptrs": [
+    "0x0470"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「え、ええ、大丈夫だと思います」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1828",
+   "addr": "0x1828",
+   "ptrs": [
+    "0x0476"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………ハァ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1840",
+   "addr": "0x1840",
+   "ptrs": [
+    "0x047C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「どうされました？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x185C",
+   "addr": "0x185C",
+   "ptrs": [
+    "0x0482"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの占いさ……一体、どこまでが災いなのかな、って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1898",
+   "addr": "0x1898",
+   "ptrs": [
+    "0x0488"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x18AA",
+   "addr": "0x18AA",
+   "ptrs": [
+    "0x048E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こうやってふたりで過ごしてる時間も、災いだったりするのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x18F2",
+   "addr": "0x18F2",
+   "ptrs": [
+    "0x0494"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……災いは、確かにまだ過ぎ去ったわけではないようです。ですが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x193E",
+   "addr": "0x193E",
+   "ptrs": [
+    "0x04A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さんは、私とこうしているのも災いだとお思いなのですか……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1985",
+   "addr": "0x1985",
+   "ptrs": [
+    "0x04A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、思わない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x199F",
+   "addr": "0x199F",
+   "ptrs": [
+    "0x04B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……え」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x19B1",
+   "addr": "0x19B1",
+   "ptrs": [
+    "0x04BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もし……もしもこれがそうだったとしても、災いもそんな悪いもんじゃないかな、と思ってさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1A11",
+   "addr": "0x1A11",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1A25",
+   "addr": "0x1A25",
+   "ptrs": [
+    "0x04CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『むしろ、ずっと終わらなくてもいいよ、こんな災いなら』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1A63",
+   "addr": "0x1A63",
+   "ptrs": [
+    "0x04D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ふふ。本当ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1A81",
+   "addr": "0x1A81",
+   "ptrs": [
+    "0x04DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ。ただ……お父さんだけは、何とかしないとなあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1ABD",
+   "addr": "0x1ABD",
+   "ptrs": [
+    "0x04E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「頼りにしております、{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1AE2",
+   "addr": "0x1AE2",
+   "ptrs": [
+    "0x054E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふぅ……あー美味しかった。ごちそうさま』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1B14",
+   "addr": "0x1B14",
+   "ptrs": [
+    "0x0554"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ホント、美味しかったわ～。ごちそうさま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1B48",
+   "addr": "0x1B48",
+   "ptrs": [
+    "0x055A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい、おそまつさまでした」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1B6C",
+   "addr": "0x1B6C",
+   "ptrs": [
+    "0x0560"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……ふふふ。家族以外の方に召し上がって頂くのって、なんだか新鮮な気持ちになれますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1BCA",
+   "addr": "0x1BCA",
+   "ptrs": [
+    "0x0566"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1BDC",
+   "addr": "0x1BDC",
+   "ptrs": [
+    "0x056C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい。門限が厳しかったので、家族以外と夕食を食べたり、ご馳走したりなんて機会がなくて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1C40",
+   "addr": "0x1C40",
+   "ptrs": [
+    "0x0572"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ここなら門限なんて気にしなくていいから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1C72",
+   "addr": "0x1C72",
+   "ptrs": [
+    "0x0581"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「だからって遊び呆けてるんじゃないわよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1CA6",
+   "addr": "0x1CA6",
+   "ptrs": [
+    "0x0587"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかってるって。でも、せっかく香澄さんがいるんだからさ。少しぐらいいいだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1CFE",
+   "addr": "0x1CFE",
+   "ptrs": [
+    "0x0596"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まぁ、そりゃちょっとぐらいなら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1D2A",
+   "addr": "0x1D2A",
+   "ptrs": [
+    "0x059C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――あ、そうだ！　確か花火が残ってたろ？　今からやらないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1D70",
+   "addr": "0x1D70",
+   "ptrs": [
+    "0x05A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「花火ですか。わぁ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1D90",
+   "addr": "0x1D90",
+   "ptrs": [
+    "0x05A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まぁ……いいんじゃない。夏の風物詩だし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1DC4",
+   "addr": "0x1DC4",
+   "ptrs": [
+    "0x05AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃ、決まりだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1DDE",
+   "addr": "0x1DDE",
+   "ptrs": [
+    "0x05DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シュー、パチパチパチッ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X03:0x1DF9",
+   "addr": "0x1DF9",
+   "ptrs": [
+    "0x05F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「わぁっ、キレイですね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1E1D",
+   "addr": "0x1E1D",
+   "ptrs": [
+    "0x05F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『夏といえば、やっぱこれでしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1E45",
+   "addr": "0x1E45",
+   "ptrs": [
+    "0x05FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうねぇ……。あとどうせなら、今度はみんなで浴衣でも着ましょうか。香澄ちゃんにも貸してあげるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1EB3",
+   "addr": "0x1EB3",
+   "ptrs": [
+    "0x0605"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はいっ、ありがとうございます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1EDB",
+   "addr": "0x1EDB",
+   "ptrs": [
+    "0x0614"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ちょっと……何よ、あれ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1F05",
+   "addr": "0x1F05",
+   "ptrs": [
+    "0x061A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あの……姿は。――まさかっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1F31",
+   "addr": "0x1F31",
+   "ptrs": [
+    "0x0629"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……と、父さま！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x1F4F",
+   "addr": "0x1F4F",
+   "ptrs": [
+    "0x0638"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ええっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1F67",
+   "addr": "0x1F67",
+   "ptrs": [
+    "0x065F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「――かぁすぅみぃぃぃぃ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X03:0x1F8D",
+   "addr": "0x1F8D",
+   "ptrs": [
+    "0x0665"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふたりともっ、逃げろ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1FAF",
+   "addr": "0x1FAF",
+   "ptrs": [
+    "0x0671"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……え、ちょっと待ってよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x1FD7",
+   "addr": "0x1FD7",
+   "ptrs": [
+    "0x06A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x1FF3",
+   "addr": "0x1FF3",
+   "ptrs": [
+    "0x06A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「なんなのよ、あれ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2015",
+   "addr": "0x2015",
+   "ptrs": [
+    "0x06AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ですから……私の父さまです……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x203F",
+   "addr": "0x203F",
+   "ptrs": [
+    "0x06B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それがなんで、夜中に叫びながら現れるのよっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2079",
+   "addr": "0x2079",
+   "ptrs": [
+    "0x06B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……だから、そういう人なんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x20A3",
+   "addr": "0x20A3",
+   "ptrs": [
+    "0x06C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……香澄ちゃんが逃げ出したくなる気持ち、なんとなくわかったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x20ED",
+   "addr": "0x20ED",
+   "ptrs": [
+    "0x06CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「でも……いいところもたくさんあるんですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x2121",
+   "addr": "0x2121",
+   "ptrs": [
+    "0x06D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そりゃ、そうでしょうけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2147",
+   "addr": "0x2147",
+   "ptrs": [
+    "0x06DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「私に古武術を教えてくれたのも、父さまですし……。本当は優しい人なんですが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x219F",
+   "addr": "0x219F",
+   "ptrs": [
+    "0x06E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「んー……目に入れても可愛い娘に、{giv}なんて悪い虫がついちゃって、我を忘れてるってとこかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2206",
+   "addr": "0x2206",
+   "ptrs": [
+    "0x06EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言われてもなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x222A",
+   "addr": "0x222A",
+   "ptrs": [
+    "0x06F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ハァ。とにかくほとぼりの冷めたところで、一度ウチに戻りましょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2278",
+   "addr": "0x2278",
+   "ptrs": [
+    "0x06FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「あの……私もよろしいのですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x22A2",
+   "addr": "0x22A2",
+   "ptrs": [
+    "0x0701"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あんなの見せられちゃ、帰りなさいとは言えないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x22E0",
+   "addr": "0x22E0",
+   "ptrs": [
+    "0x0710"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ありがとうございますっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X03:0x2304",
+   "addr": "0x2304",
+   "ptrs": [
+    "0x071F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ただし、{giv}は一刻も早く、ちゃんと事情を説明しにいくこと！　わかった？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kasumi_X03:0x2355",
+   "addr": "0x2355",
+   "ptrs": [
+    "0x0725"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかってるよ。とはいえ、あの親父さんだからなぁ……とほほ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X03:0x2399",
+   "addr": "0x2399",
+   "ptrs": [
+    "0x074C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

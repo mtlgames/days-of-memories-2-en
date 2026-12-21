@@ -1,0 +1,430 @@
+{
+ "source": "4/scr/Ash_L10.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_L10:0x01AC",
+   "addr": "0x01AC",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "PLLL{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L10:0x01B3",
+   "addr": "0x01B3",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、わたしのケータイだ。カオリから？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x01E5",
+   "addr": "0x01E5",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L10:0x01EC",
+   "addr": "0x01EC",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}、大変よ！　大至急、教室に来て！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x021B",
+   "addr": "0x021B",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えぇ？　何事だろ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x023B",
+   "addr": "0x023B",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「アンタ、どこ行ったか知らない？　トロフィー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x0275",
+   "addr": "0x0275",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『トロフィー？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x028D",
+   "addr": "0x028D",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「体育大会でもらったじゃない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x02B7",
+   "addr": "0x02B7",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「教室に、わざわざ神棚までつくってみんなで大事にしてたのに、今朝来てみたらなくなってたんだって！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x0323",
+   "addr": "0x0323",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友１{r}「夏休みだから、ドロボーのしわざじゃないかって言ってて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友１"
+  },
+  {
+   "id": "4/Ash_L10:0x0369",
+   "addr": "0x0369",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "級友２{r}「あれ、中は木だけど、有名な彫り師さんが作ってるもので、けっこう、価値があるらしいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "級友２"
+  },
+  {
+   "id": "4/Ash_L10:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、泥棒なんて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x03E9",
+   "addr": "0x03E9",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ヤァ、キミたち。暑い中、ご苦労だねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_L10:0x041A",
+   "addr": "0x041A",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x0434",
+   "addr": "0x0434",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「チョット！　またアンタの仕業じゃないでしょうね。おちょくるのも、いい加減にしなさいヨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x0498",
+   "addr": "0x0498",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「は？　あの薄汚れたトロフィー？　ボクが盗ったりするワケないじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L10:0x04EA",
+   "addr": "0x04EA",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x04FA",
+   "addr": "0x04FA",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "本当に？#アッシュ君を信じよう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L10:0x0518",
+   "addr": "0x0518",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君、本当に？　正直に言うなら今のうちだよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x0556",
+   "addr": "0x0556",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ちょっと、本気でボクのこと疑ってるの？　ふざけないでヨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L10:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「貧乏人がよってたかって、言いがかりもはなはだしいよっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L10:0x05E4",
+   "addr": "0x05E4",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あ、ちょっと！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x0600",
+   "addr": "0x0600",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君……ひどいこと言っちゃったかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x0636",
+   "addr": "0x0636",
+   "ptrs": [
+    "0x0130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『みんな、アッシュ君はこう言ってるんだから信じようよ。原因は他にあるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x0686",
+   "addr": "0x0686",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そりゃ、私だって証拠もないのに断定するわけじゃないけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x06CE",
+   "addr": "0x06CE",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とにかく、もう一度みんなで探そう？　きっとみつかるよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x0710",
+   "addr": "0x0710",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そうね。じゃ、私は廊下の方見てくるから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_L10:0x0746",
+   "addr": "0x0746",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L10:0x074D",
+   "addr": "0x074D",
+   "ptrs": [
+    "0x0160"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしも、職員室で聞いてみようっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x077B",
+   "addr": "0x077B",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「バカだな……キミは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_L10:0x079A",
+   "addr": "0x079A",
+   "ptrs": [
+    "0x0175"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L10:0x07AA",
+   "addr": "0x07AA",
+   "ptrs": [
+    "0x017B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「キミみたいな人間は、きっと人生ソンするんだろうねって言ったのサ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L10:0x07FA",
+   "addr": "0x07FA",
+   "ptrs": [
+    "0x0193"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？？　どういう意味だろ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

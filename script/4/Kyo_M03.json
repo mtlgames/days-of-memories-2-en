@@ -1,0 +1,367 @@
+{
+ "source": "4/scr/Kyo_M03.sbd",
+ "entries": [
+  {
+   "id": "4/Kyo_M03:0x016E",
+   "addr": "0x016E",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「買い物したら遅くなっちゃったわね。でも、これなんか{giv}にピッタリ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Kyo_M03:0x01B9",
+   "addr": "0x01B9",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと派手じゃない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x01DB",
+   "addr": "0x01DB",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いいのよ、少しくらい派手なほうが。地味な顔してるんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Kyo_M03:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、何気にひどいこと言ってない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0253",
+   "addr": "0x0253",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「フフ、すぐムキになるところがカワイイんだから♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Kyo_M03:0x028F",
+   "addr": "0x028F",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「なに、危ない会話してんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Kyo_M03:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、京にぃ……と真吾くん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x02DC",
+   "addr": "0x02DC",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「ども、こんばんは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M03:0x02FB",
+   "addr": "0x02FB",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「お子様はあんまり遅くならないうちに帰れよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M03:0x0330",
+   "addr": "0x0330",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そういう京にぃたちは帰らないの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x035C",
+   "addr": "0x035C",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「バーカ、これから遊びに行くんだよ。夜はまだまだこれからだからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M03:0x03A7",
+   "addr": "0x03A7",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「珍しく草薙さんがごはんに誘ってくれたんですよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M03:0x03E4",
+   "addr": "0x03E4",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうなんだ。それじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0408",
+   "addr": "0x0408",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いっしょに遊ぼう#ふたりで楽しんでね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_M03:0x042C",
+   "addr": "0x042C",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『みんなでいっしょに遊ぼう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0452",
+   "addr": "0x0452",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「冗談だろ。今日は男同士で遊び明かすんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M03:0x0487",
+   "addr": "0x0487",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え～つまんない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x04A1",
+   "addr": "0x04A1",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「また今度遊んでやるよ。じゃあな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M03:0x04CE",
+   "addr": "0x04CE",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、京にぃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x04E6",
+   "addr": "0x04E6",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（も～京にぃの「また今度」はアテにならないんだから）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0522",
+   "addr": "0x0522",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……京にぃと真吾くんがひと晩かけて「遊ぶ」って、なにするんだろう？　想像つかないなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0582",
+   "addr": "0x0582",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『男同士水入らず、ふたりで楽しんでね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x05B0",
+   "addr": "0x05B0",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「おう、{giv}もちょっとはわかってきたじゃねぇか。真吾、行くぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M03:0x05F4",
+   "addr": "0x05F4",
+   "ptrs": [
+    "0x0119"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M03:0x0609",
+   "addr": "0x0609",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_M03:0x0616",
+   "addr": "0x0616",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}ったら、遠慮しちゃってぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Kyo_M03:0x063D",
+   "addr": "0x063D",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、何が？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M03:0x0653",
+   "addr": "0x0653",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ま、とぼけるつもりならいいけど？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  }
+ ]
+}

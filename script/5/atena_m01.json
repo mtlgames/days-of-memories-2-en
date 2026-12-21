@@ -1,0 +1,564 @@
+{
+ "source": "5/scr/atena_m01.sbd",
+ "entries": [
+  {
+   "id": "5/atena_m01:0x01D7",
+   "addr": "0x01D7",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「ぐぬ……うぬぬぬぬ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_m01:0x01F5",
+   "addr": "0x01F5",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『師匠、どうしました？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0215",
+   "addr": "0x0215",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「うぬぬぬぬ……どうも昨日の、カレンが作った飯にあたったらしい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_m01:0x025D",
+   "addr": "0x025D",
+   "ptrs": [
+    "0x0042",
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0273",
+   "addr": "0x0273",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「失礼なこと言わないでよっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_m01:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「本当に大丈夫なの？　バカ親父」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_m01:0x02C5",
+   "addr": "0x02C5",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「うーむ……ぐぬぬ……いや本当にまずいな……。おい、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_m01:0x0304",
+   "addr": "0x0304",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「オメェ、今日の撮影、俺の代わりに撮ってこい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_m01:0x034C",
+   "addr": "0x034C",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日の撮影って、確か……麻宮アテナのグラビアですよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x038E",
+   "addr": "0x038E",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「ワシだってそんな真似、したかねぇが、動けそうにねぇんだ。悪りぃが、腹ぁくくって行ってこい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_m01:0x03F2",
+   "addr": "0x03F2",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0408",
+   "addr": "0x0408",
+   "ptrs": [
+    "0x0099",
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_m01:0x0411",
+   "addr": "0x0411",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「それはあらへんで！　わいらは桜華院センセにお願いしたんや！　それをアシスタントの若造が代理やて！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すみません！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「こないに人をバカにした話はないやろ？　アテナ、帰らせてもらお」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x04E9",
+   "addr": "0x04E9",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "申し訳ありません！#でも、撮らせて下さい！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_m01:0x0525",
+   "addr": "0x0525",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本当に……申し訳ありません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x054D",
+   "addr": "0x054D",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ふん……行こうや、アテナ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x0573",
+   "addr": "0x0573",
+   "ptrs": [
+    "0x00FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あ、うん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………くっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x05A5",
+   "addr": "0x05A5",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すみません！　自分が力不足なのは承知しています！　でも、撮らせてみて頂けないでしょうか！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x060B",
+   "addr": "0x060B",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「なんやて？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x0623",
+   "addr": "0x0623",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これでも師匠のところで基礎はみっちりやってきました！　毎日の修行も怠っていないつもりです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0687",
+   "addr": "0x0687",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうか、試してみては頂けないでしょうか！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x06BD",
+   "addr": "0x06BD",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「君なぁ、そない駆け出しの新人に、ウチのアテナを任せられるわけ――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x070B",
+   "addr": "0x070B",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「いいじゃない、拳崇」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x072B",
+   "addr": "0x072B",
+   "ptrs": [
+    "0x0167"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アテナ……あのなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x074B",
+   "addr": "0x074B",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「私だってまだまだ新人だもの。お互い新人っていう方が、気楽に撮影できてうれしいな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x07A7",
+   "addr": "0x07A7",
+   "ptrs": [
+    "0x0173"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x07BF",
+   "addr": "0x07BF",
+   "ptrs": [
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x07D1",
+   "addr": "0x07D1",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……ふぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x07E7",
+   "addr": "0x07E7",
+   "ptrs": [
+    "0x0191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ええか？　スケジュール押しとるから、仕方なく任せるんやで？　しょーもないもん撮ったら承知せんで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_m01:0x0853",
+   "addr": "0x0853",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0869",
+   "addr": "0x0869",
+   "ptrs": [
+    "0x019D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「どうぞよろしくお願いします、{giv}さん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x089A",
+   "addr": "0x089A",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……拳崇はああ言ってますけど、お互い肩の力を抜いて、楽しく撮影しましょうね♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_m01:0x08F4",
+   "addr": "0x08F4",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとう、麻宮さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0914",
+   "addr": "0x0914",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（麻宮さんも、気を遣ってくれてるんだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0946",
+   "addr": "0x0946",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そして……俺がカメラマンとして独り立ちする、最初の一歩になるかもしれない）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x099A",
+   "addr": "0x099A",
+   "ptrs": [
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（せっかくもらったチャンスだ。がんばろう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x09CE",
+   "addr": "0x09CE",
+   "ptrs": [
+    "0x01C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、いきます！　よろしくお願いします！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_m01:0x0A04",
+   "addr": "0x0A04",
+   "ptrs": [
+    "0x01C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はいっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  }
+ ]
+}

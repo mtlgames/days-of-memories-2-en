@@ -1,0 +1,338 @@
+{
+ "source": "4/scr/Rock_M04.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_M04:0x0155",
+   "addr": "0x0155",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「王子ー！　こっち向いて～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Rock_M04:0x017F",
+   "addr": "0x017F",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「やれやれ、朝練だっていうのに、この歓声なんとかならないかねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M04:0x01C9",
+   "addr": "0x01C9",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これじゃ練習にならないよ。わたし、注意してくる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x0203",
+   "addr": "0x0203",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あ、やめといた方がいいと思うけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M04:0x0235",
+   "addr": "0x0235",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M04:0x023E",
+   "addr": "0x023E",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、練習の邪魔なので、もう少し静かにしてもらえませんか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x0282",
+   "addr": "0x0282",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「なによぉ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Rock_M04:0x029C",
+   "addr": "0x029C",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギロリッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M04:0x02A7",
+   "addr": "0x02A7",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うわぁ、にらまれちゃったよぉ～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x02D1",
+   "addr": "0x02D1",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ちゃんと注意しつづける#応援も大事だ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M04:0x02F5",
+   "addr": "0x02F5",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（で、でもここで負けちゃダメだ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x031F",
+   "addr": "0x031F",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちゃんと練習ができなかったら、バスケ部が困るんですっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x035F",
+   "addr": "0x035F",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「……練習ができないと、王子が困るかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Rock_M04:0x0391",
+   "addr": "0x0391",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}「私たち、王子に嫌われたら困るぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/Rock_M04:0x03BD",
+   "addr": "0x03BD",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぞろぞろ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M04:0x03CC",
+   "addr": "0x03CC",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（よ、よかった。行ってくれたよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x03F4",
+   "addr": "0x03F4",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「……おい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_M04:0x0409",
+   "addr": "0x0409",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、ロック君、今の見てたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x0431",
+   "addr": "0x0431",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……その、助かった、よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M04:0x0455",
+   "addr": "0x0455",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x0465",
+   "addr": "0x0465",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「な、なんでもないよ。じゃ、オレ練習があるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M04:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……今のって、感謝されたのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x04CB",
+   "addr": "0x04CB",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うう～ん、でも応援が増えてバスケ部がやる気になっているのも確かだし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x051D",
+   "addr": "0x051D",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（怒らせると怖いし、まあいっか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M04:0x0545",
+   "addr": "0x0545",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "すごすご……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M04:0x0554",
+   "addr": "0x0554",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ね、だから言ったでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  }
+ ]
+}

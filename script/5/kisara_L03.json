@@ -1,0 +1,277 @@
+{
+ "source": "5/scr/kisara_L03.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_L03:0x0105",
+   "addr": "0x0105",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ボクは、運動神経に自信あったから{r}ね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x0138",
+   "addr": "0x0138",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「アイはねー、反射神経かな？　動体視力とかはいいよ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_L03:0x0176",
+   "addr": "0x0176",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんの話？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x018C",
+   "addr": "0x018C",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「お互いの得意分野、かな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x01B0",
+   "addr": "0x01B0",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}は、盗撮技術？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_L03:0x01CB",
+   "addr": "0x01CB",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『違うっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x01DF",
+   "addr": "0x01DF",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ほら、ボクは体を動かすのが好きだし得意だったから、今の仕事に就いたわけじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x023D",
+   "addr": "0x023D",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「アイはもう、天職なのです！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_L03:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「{giv}さんは？　なんか向いてると思ったから、カメラマンになったんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x02CC",
+   "addr": "0x02CC",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだなぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x02E6",
+   "addr": "0x02E6",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "単純に好きだから#女の子が撮りたくて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_L03:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうだろう？　とにかく、単純に写真を撮るのが好きで飛び込んだ世界だからね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんまり向き不向きとか、考えたことないかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x0394",
+   "addr": "0x0394",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「へぇ、情熱家なんだ。意外～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x03BC",
+   "addr": "0x03BC",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x03D2",
+   "addr": "0x03D2",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「うん、そういう気持ちだけで突き進むのも、悪くないと思う。ボクは好きだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x0426",
+   "addr": "0x0426",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやぁ、単に可愛い女の子が撮れるかなって思って……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L03:0x0464",
+   "addr": "0x0464",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「サイテー……不純だぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L03:0x0486",
+   "addr": "0x0486",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「逮捕ー……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_L03:0x049C",
+   "addr": "0x049C",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわっ待って！　冗談だってば！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

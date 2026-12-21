@@ -1,0 +1,418 @@
+{
+ "source": "6/scr/end_13.sbd",
+ "entries": [
+  {
+   "id": "6/end_13:0x01A0",
+   "addr": "0x01A0",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ～、長かった。俺も今日でようやく退院か』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『後半はなにが原因で入院したのかもすっかり忘れてたけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0218",
+   "addr": "0x0218",
+   "ptrs": [
+    "0x003D",
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とにかく退院が決まってよかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0242",
+   "addr": "0x0242",
+   "ptrs": [
+    "0x0043",
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『しっかし、もう夏休みか。これからどうしたもんかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0280",
+   "addr": "0x0280",
+   "ptrs": [
+    "0x005B",
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「退院おめでとう、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x02A2",
+   "addr": "0x02A2",
+   "ptrs": [
+    "0x0061",
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ありがとう。アリスも元気でな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x02CA",
+   "addr": "0x02CA",
+   "ptrs": [
+    "0x0067",
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『また遊びに来るよ。それじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x02F4",
+   "addr": "0x02F4",
+   "ptrs": [
+    "0x0076",
+    "0x009D",
+    "0x00FA",
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_13:0x02FD",
+   "addr": "0x02FD",
+   "ptrs": [
+    "0x0085",
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？　どうした、袖なんかつかんで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0329",
+   "addr": "0x0329",
+   "ptrs": [
+    "0x008B",
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「お願い、ちょっと待って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x0350",
+   "addr": "0x0350",
+   "ptrs": [
+    "0x0091",
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0368",
+   "addr": "0x0368",
+   "ptrs": [
+    "0x0097",
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「コレ、持っていって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x038F",
+   "addr": "0x038F",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんだこれ、手紙？　いや違う、これは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x03C3",
+   "addr": "0x03C3",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんで請求書！？　先生が、俺の入院はタダって言ってただろ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x040B",
+   "addr": "0x040B",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだか中途半端な気分だけど、ここを出たらみんなともオサラバだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0455",
+   "addr": "0x0455",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんだこれ、手紙？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0473",
+   "addr": "0x0473",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（いや違う、これは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0493",
+   "addr": "0x0493",
+   "ptrs": [
+    "0x0145"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんで請求書！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x04AF",
+   "addr": "0x04AF",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『先生が、俺の入院はタダって言ってただろ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x0151"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「治療費はね！　それは、あなたが食堂で飲み食いした経費」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x052A",
+   "addr": "0x052A",
+   "ptrs": [
+    "0x0157"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あそこはウチとは別会計なんだよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x055B",
+   "addr": "0x055B",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「帰りに清算していってね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x0584",
+   "addr": "0x0584",
+   "ptrs": [
+    "0x0163"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x0169"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「それじゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/end_13:0x05B9",
+   "addr": "0x05B9",
+   "ptrs": [
+    "0x0175"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、おい！　鬼だなアイツ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x05DD",
+   "addr": "0x05DD",
+   "ptrs": [
+    "0x017B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_13:0x05E6",
+   "addr": "0x05E6",
+   "ptrs": [
+    "0x0181"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　もう１枚、なんかメモが挟まってる？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x061A",
+   "addr": "0x061A",
+   "ptrs": [
+    "0x0187"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x062A",
+   "addr": "0x062A",
+   "ptrs": [
+    "0x018D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ。これ、アリスのメルアドか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x0656",
+   "addr": "0x0656",
+   "ptrs": [
+    "0x0193"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やれやれ、１ヶ月の入院で手にしたのが、請求書とナースのメルアドだけかよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_13:0x06AC",
+   "addr": "0x06AC",
+   "ptrs": [
+    "0x0199"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ま、いいか。さっそくアリスをデートに誘ってみるかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

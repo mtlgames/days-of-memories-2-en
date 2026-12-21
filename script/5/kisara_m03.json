@@ -1,0 +1,460 @@
+{
+ "source": "5/scr/kisara_m03.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_m03:0x01A5",
+   "addr": "0x01A5",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「逮捕ーっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/kisara_m03:0x01BF",
+   "addr": "0x01BF",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、アイか！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x01DD",
+   "addr": "0x01DD",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ざーんねんでした、ボクでーす！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0209",
+   "addr": "0x0209",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょ、脅かさないでよ……はぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あははっ、ゴメン。似てた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0259",
+   "addr": "0x0259",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんなの真似しないでよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x027F",
+   "addr": "0x027F",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あんなの……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_m03:0x0299",
+   "addr": "0x0299",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ出たっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x02AF",
+   "addr": "0x02AF",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「もうっ、ひどいなぁ！　{giv}失礼だ{r}よっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_m03:0x02DD",
+   "addr": "0x02DD",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いや、いきなり人を犯罪者扱いするのも失礼だろ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x0319",
+   "addr": "0x0319",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「まぁまぁふたりとも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0339",
+   "addr": "0x0339",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「元はといえば、{giv}さんが怪しいのがいけないんだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0374",
+   "addr": "0x0374",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺かよっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x038C",
+   "addr": "0x038C",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「{giv}さん、いい人なんだけどねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x03B5",
+   "addr": "0x03B5",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「いかにもプロカメラマン、ってオーラが足りないんだよ。だから誤解されちゃうんじゃないかな、きっと」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0421",
+   "addr": "0x0421",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、お～らぁ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x043B",
+   "addr": "0x043B",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうそう。今のままだと、ただのカメラ好きのお兄さんって感じだもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0489",
+   "addr": "0x0489",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「怪しいよねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_m03:0x04A1",
+   "addr": "0x04A1",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『失礼だなぁ、ふたりとも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x04C3",
+   "addr": "0x04C3",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、ゴメン、けなしてるわけじゃないんだよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ただ{giv}さんはもうちょっと、堂々とした方がいいんじゃないかなって思ったんだ。俺はカメラマンだぞって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0568",
+   "addr": "0x0568",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「いつもどっか自信なさそうにしてるように見えるんだもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x05AA",
+   "addr": "0x05AA",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは……まぁ、カメラマンとしてまだ未熟だから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x05E4",
+   "addr": "0x05E4",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x05FC",
+   "addr": "0x05FC",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「未熟でもなんでも、プロなんだからさ、胸張ってなきゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x063E",
+   "addr": "0x063E",
+   "ptrs": [
+    "0x0117"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ボクだってまだ未熟者だけど、自信もってやってなくちゃ、生徒さんたちも不安に思うしね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x069E",
+   "addr": "0x069E",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「アイもアイもー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_m03:0x06BA",
+   "addr": "0x06BA",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アイはもうちょっと謙虚にして』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x06E2",
+   "addr": "0x06E2",
+   "ptrs": [
+    "0x013B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ブーブーッ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/kisara_m03:0x06FA",
+   "addr": "0x06FA",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でもそっか、プロとしての自信かぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x072A",
+   "addr": "0x072A",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x0742",
+   "addr": "0x0742",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「その方が、きっと{giv}さん、カッコいいと思うしね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x077B",
+   "addr": "0x077B",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_m03:0x0789",
+   "addr": "0x0789",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「さーって、それじゃボクもう行かなくちゃ。まったね～♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_m03:0x07CB",
+   "addr": "0x07CB",
+   "ptrs": [
+    "0x0195"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

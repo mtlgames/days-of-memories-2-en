@@ -1,0 +1,394 @@
+{
+ "source": "4/scr/Alba_L09.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_L09:0x0199",
+   "addr": "0x0199",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ、このぬいぐるみカワイイ！　取りたいな～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x01D1",
+   "addr": "0x01D1",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}はずいぶん、こどもっぽいものが好きなのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_L09:0x0209",
+   "addr": "0x0209",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、ネオジオランドに来るなんてめずらしいですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ム？　あそこにあるのは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x0273",
+   "addr": "0x0273",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ビリヤードがどうかしたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x029F",
+   "addr": "0x029F",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いや……うむ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x02BD",
+   "addr": "0x02BD",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、やりたいんでしょう！　もう、素直に言ったらいいのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x02FF",
+   "addr": "0x02FF",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ムム……しかし……{giv}が、そう言うのなら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x0336",
+   "addr": "0x0336",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アルバさんって、ビリヤード好きなのかなぁ。わたしも、カオリとしたことはあるけど……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x0394",
+   "addr": "0x0394",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "教えてください#勝負！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L09:0x03AA",
+   "addr": "0x03AA",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃ、教えてください、ビリヤード。わたし、ヘタなんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x03EC",
+   "addr": "0x03EC",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「そうか。なら１ゲーム、楽しむとしよう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x041E",
+   "addr": "0x041E",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「最近は仕事ばかりでキューをにぎっていなかったから、勘がにぶっているかもしれないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x047C",
+   "addr": "0x047C",
+   "ptrs": [
+    "0x00C8",
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キュ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L09:0x0487",
+   "addr": "0x0487",
+   "ptrs": [
+    "0x00CE",
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガコン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L09:0x0492",
+   "addr": "0x0492",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えー、すごくうまい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x04B2",
+   "addr": "0x04B2",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「大丈夫、ゆっくり教えるから。まず、指はこう開いて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x04F4",
+   "addr": "0x04F4",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はわわ、緊張する……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x0516",
+   "addr": "0x0516",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ん？　{giv}はずいぶんかわいいリングをしてるんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x0551",
+   "addr": "0x0551",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、それは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x056B",
+   "addr": "0x056B",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「プレゼントしてくれる男の子が多いんだな。さぞ、もてるんだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x05B5",
+   "addr": "0x05B5",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うっ、パパからもらったのだけど……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x05E3",
+   "addr": "0x05E3",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わたしはアルバさんから欲しいなぁ、なーんて）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x0619",
+   "addr": "0x0619",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、わたしと勝負です！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x0643",
+   "addr": "0x0643",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}がわたしと？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x065E",
+   "addr": "0x065E",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『負けた方がジュースおごりですからね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x068E",
+   "addr": "0x068E",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いいだろう。{giv}の実力を私に見せてくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x06BF",
+   "addr": "0x06BF",
+   "ptrs": [
+    "0x016B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひえぇ～、すごくうまい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L09:0x06E3",
+   "addr": "0x06E3",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}、勝負は相手を見極めてから挑むものだ。相手を間違えると、ケガをするぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L09:0x0736",
+   "addr": "0x0736",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おそれいりました……うぅぅ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

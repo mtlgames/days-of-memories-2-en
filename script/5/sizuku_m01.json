@@ -1,0 +1,484 @@
+{
+ "source": "5/scr/sizuku_m01.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_m01:0x01CF",
+   "addr": "0x01CF",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「やあ、いらっしゃい。でもまだ店は開けてないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x0209",
+   "addr": "0x0209",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう言わずに、何か冷たいものでも飲ませて下さいよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0247",
+   "addr": "0x0247",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「しょうがないな。秀紀、熱いお茶でも出してあげな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょ、ちょっと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x02A1",
+   "addr": "0x02A1",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「こんにちはー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/sizuku_m01:0x02BB",
+   "addr": "0x02BB",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　巳沢さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x02D7",
+   "addr": "0x02D7",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おや、ふたりは知り合いかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x0301",
+   "addr": "0x0301",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええ。えーっと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x031F",
+   "addr": "0x031F",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふふ。散歩仲間ですよね、{fam}くんとは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x034A",
+   "addr": "0x034A",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ははは、そうかもね。巳沢さんとキングさんはどうして知り合いなの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0396",
+   "addr": "0x0396",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おやおや。うちのマロンを雫さんが抱いてるのに、わからないのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x03E4",
+   "addr": "0x03E4",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、もしかしてキングさんは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x040E",
+   "addr": "0x040E",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうなの。私のお店の大切なお客さまよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x043C",
+   "addr": "0x043C",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「いやいや。私の方こそ、いつもマロンの面倒を見てもらって。雫さんには世話になりっぱなしだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x04A2",
+   "addr": "0x04A2",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「キングさんは、私がお店を開いてすぐからの、大切なお客さまですから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x04EC",
+   "addr": "0x04EC",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかし、マロンはずいぶんとおとなしくしてるなあ。ちょっと写真撮ってもいい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0542",
+   "addr": "0x0542",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ、いいよ。かわいく撮っておくれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x0574",
+   "addr": "0x0574",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パシャッ！　パシャッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_m01:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「こうやってお客さんのペットを撮影してもらって、写真をサービスしたら喜ばれそうね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x05E5",
+   "addr": "0x05E5",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「よかったらうちの専属カメラマンにならないかな、{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x0622",
+   "addr": "0x0622",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0636",
+   "addr": "0x0636",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おや？　{giv}くんはウチでホストを目指すんじゃなかったっけ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x067B",
+   "addr": "0x067B",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "動物写真も悪くないかな#師匠のもとで頑張ります",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_m01:0x06A9",
+   "addr": "0x06A9",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん。動物写真も結構おもしろいかも知れないなあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x06E5",
+   "addr": "0x06E5",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「でしょ。今すぐにってわけじゃないけど、色んなサービスに挑戦してみたいのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x0737",
+   "addr": "0x0737",
+   "ptrs": [
+    "0x0140"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「確かに、トリマーと撮影スタジオが一緒にあったら、写真も撮っておきたいと思うかも知れないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x079D",
+   "addr": "0x079D",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ペットを飼ってる人なら、みんなそう思いますよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x07D5",
+   "addr": "0x07D5",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん……。もちろん、もっと修行して一人前になってからだけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0821",
+   "addr": "0x0821",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、考えておくよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x083F",
+   "addr": "0x083F",
+   "ptrs": [
+    "0x0161"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「よろしくね、{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x085A",
+   "addr": "0x085A",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやー、まだまだ半人前だし、当分は師匠のスタジオで修行しないとね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x08A6",
+   "addr": "0x08A6",
+   "ptrs": [
+    "0x0183"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……うーん、残念」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x08C0",
+   "addr": "0x08C0",
+   "ptrs": [
+    "0x0189"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、師匠のところで仕事しながらでも、雫さんのお店に顔を出すことはできるしさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_m01:0x0918",
+   "addr": "0x0918",
+   "ptrs": [
+    "0x0198"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうだよね。トリミングの終わる時間を伝えておけばいいんだもんね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x0960",
+   "addr": "0x0960",
+   "ptrs": [
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「撮った写真はうちの店に貼ってもいいよ。宣伝になるかも知れないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_m01:0x09AC",
+   "addr": "0x09AC",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「本当ですか？　じゃあ、もし実際にやることになったら、ぜひお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_m01:0x09FC",
+   "addr": "0x09FC",
+   "ptrs": [
+    "0x01B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん。その時までに写真の腕を磨いておくよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "source": "4/scr/K_M04.sbd",
+ "entries": [
+  {
+   "id": "4/K_M04:0x011A",
+   "addr": "0x011A",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくん、お散歩？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x0138",
+   "addr": "0x0138",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「んなこと聞いてどうすんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x015E",
+   "addr": "0x015E",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『べっつに。ね、この公園、懐かしいよね。昔、よくふたりで遊んでたよねぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x01AE",
+   "addr": "0x01AE",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……あぁ。お前が近所の犬に追いかけられて、ピーピー泣いてたのは憶えてるぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x0202",
+   "addr": "0x0202",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そんなことあったっけ？#憶えてるよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_M04:0x0224",
+   "addr": "0x0224",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　そんなことあったっけ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x024C",
+   "addr": "0x024C",
+   "ptrs": [
+    "0x0071"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ、つまんねぇ話をしちまったぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x0278",
+   "addr": "0x0278",
+   "ptrs": [
+    "0x0077"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ご、ごめん、忘れちゃってて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x02A2",
+   "addr": "0x02A2",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……しょせん、過去に意味なんてねぇってことか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x02DA",
+   "addr": "0x02DA",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_M04:0x02E3",
+   "addr": "0x02E3",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくん！　ああもう、せっかく和やかな空気になりかけたのにっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x032B",
+   "addr": "0x032B",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『憶えてくれてるんだ、うれしい！　あの頃は、いつもけーくんが助けてくれたね。たのもしかったナァ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x0393",
+   "addr": "0x0393",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「クッ……つまんねぇことまで思い出してんじゃねぇ！　さっさと忘れろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x03DF",
+   "addr": "0x03DF",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううん、あの頃のことは絶対忘れないよ。わたしにとって、すごく大切な思い出なんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x043D",
+   "addr": "0x043D",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「思い出……か。お前の記憶には、意味があるんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x0477",
+   "addr": "0x0477",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくんの記憶もそうだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x049B",
+   "addr": "0x049B",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしだけが憶えてたってしょうがないの。ふたりとも憶えてるから、今こうして笑って振り返れるんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x0507",
+   "addr": "0x0507",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……そうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M04:0x051D",
+   "addr": "0x051D",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしたの？　けーくん、ヘンな顔』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M04:0x0549",
+   "addr": "0x0549",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……別に、なんでもねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source": "5/scr/ENC_T2_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "5/ENC_T2_Afternoon:0x002B",
+   "addr": "0x002B",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『スタジオにいても暑いな…』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ENC_T2_Afternoon:0x004F",
+   "addr": "0x004F",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、でかけよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

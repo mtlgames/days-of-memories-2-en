@@ -1,0 +1,262 @@
+{
+ "source": "4/scr/Ryo_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_M02:0x00F9",
+   "addr": "0x00F9",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんにち……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0111",
+   "addr": "0x0111",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キャア！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0125",
+   "addr": "0x0125",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M02:0x012C",
+   "addr": "0x012C",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「あ、すまん！　汗をかいたから拭いていたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x0164",
+   "addr": "0x0164",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『説明はいいから、早く何か着てください！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0196",
+   "addr": "0x0196",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ばさっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M02:0x019F",
+   "addr": "0x019F",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よし、もういいぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x01BD",
+   "addr": "0x01BD",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほっ。ビックリしましたよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x01E3",
+   "addr": "0x01E3",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……でも、リョウ師範のさっきの体、ちょっとやせてたような）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0227",
+   "addr": "0x0227",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "一段と引き締まりましたね#体調悪いのですか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_M02:0x0253",
+   "addr": "0x0253",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一段と体、引き締まったんじゃないですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0287",
+   "addr": "0x0287",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「え、そうか？　そう見えたのならそうかもしれないな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x02C5",
+   "addr": "0x02C5",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}は、男の体にくわしいんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x02EE",
+   "addr": "0x02EE",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やだ、くわしくなんかありません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x031A",
+   "addr": "0x031A",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範、体調が悪いのですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「え？　そんなことはないぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x036C",
+   "addr": "0x036C",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、なんかやせたみたい……食事、ちゃんととってますか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x03B0",
+   "addr": "0x03B0",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「も、もちろんだ！　格闘家にスタミナは重要だからな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_M02:0x03F0",
+   "addr": "0x03F0",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（もしかして、道場の経営が苦しくて、食費が足りないんじゃ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_M02:0x0436",
+   "addr": "0x0436",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（こんどお弁当作って持ってこようかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

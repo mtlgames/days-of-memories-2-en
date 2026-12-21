@@ -1,0 +1,212 @@
+{
+ "source": "4/scr/Train_16.sbd",
+ "entries": [
+  {
+   "id": "4/Train_16:0x019C",
+   "addr": "0x019C",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「おはよう{giv}。いつまで寝てるの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x01C6",
+   "addr": "0x01C6",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う～ん、ママかぁ。いいの、夏休みなんだから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x01FE",
+   "addr": "0x01FE",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「いつまでたっても子どもねぇ。最近はやっとキレイになったと思ってたのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x024F",
+   "addr": "0x024F",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『き、きれいぃ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x0269",
+   "addr": "0x0269",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「ママ、わかるわよ。{giv}は好きな人ができたんでしょう？　ママにも紹介してね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x02BD",
+   "addr": "0x02BD",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ、ええ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x02D5",
+   "addr": "0x02D5",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「何よ、ママに紹介できない人なの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x0302",
+   "addr": "0x0302",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "紹介はできる#とても紹介できない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_16:0x0322",
+   "addr": "0x0322",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『紹介はできるけど、でも、まだそんなんじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x035A",
+   "addr": "0x035A",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「まぁ。まだ片想いなのね。ママも若い頃を思い出すわ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x0399",
+   "addr": "0x0399",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（もぉ、勝手に盛り上がってるんだから！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……って、わたし、誰をママに紹介するつもりなんだろ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x0407",
+   "addr": "0x0407",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなのできないよ！　ぜったいダメ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「まぁ、つめたいわね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_16:0x0458",
+   "addr": "0x0458",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（紹介なんかしたら、ママ卒倒しちゃうよ！　ムリムリ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_16:0x0496",
+   "addr": "0x0496",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……って、わたしってば誰のこと言ってるんだろ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

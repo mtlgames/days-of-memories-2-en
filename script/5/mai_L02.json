@@ -1,0 +1,407 @@
+{
+ "source": "5/scr/mai_L02.sbd",
+ "entries": [
+  {
+   "id": "5/mai_L02:0x0180",
+   "addr": "0x0180",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はぁ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x0196",
+   "addr": "0x0196",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さん、どうかしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あ、{giv}さん。……実はその、今、着物を着る仕事のお話を戴いているんですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x020F",
+   "addr": "0x020F",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇ、よさそうじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「それがよくないんですよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x0257",
+   "addr": "0x0257",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんで？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x026B",
+   "addr": "0x026B",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「その……普通の着物よりも、胸元をはだけるとか、スリットがあるとか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x02B9",
+   "addr": "0x02B9",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x02C9",
+   "addr": "0x02C9",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そ、想像しないで下さい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x02EF",
+   "addr": "0x02EF",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ご、ごめん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0305",
+   "addr": "0x0305",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ちょっと恥ずかしいんですよね……あ、よかったら意見聞かせて下さい。これが資料です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x0363",
+   "addr": "0x0363",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どれどれ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0377",
+   "addr": "0x0377",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うわこれは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0391",
+   "addr": "0x0391",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（どういうコンセプトなんだろう？　真っ赤なだけでも派手なのに、胸元も脚も大胆に見せちゃって……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x03F9",
+   "addr": "0x03F9",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「どう思いますか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x0417",
+   "addr": "0x0417",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いいんじゃない？#これはすごすぎ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_L02:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これはこれで、いいんじゃない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0461",
+   "addr": "0x0461",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「えっ、そう思います？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x0483",
+   "addr": "0x0483",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さすがにこれはすごすぎるね。麻宮さんのイメージには合わないかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x04CD",
+   "addr": "0x04CD",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ですよねぇ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x04E9",
+   "addr": "0x04E9",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「私は普通に着れそうだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L02:0x050B",
+   "addr": "0x050B",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x051D",
+   "addr": "0x051D",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わっ、舞さん、いつの間に』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0541",
+   "addr": "0x0541",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「いいじゃない、こういう衣装。見た目派手だし、かっこいいわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L02:0x0583",
+   "addr": "0x0583",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そ、そうですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん……まぁ確かに、舞さんなら似合いそうだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x05DD",
+   "addr": "0x05DD",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「でしょ？　それで扇子を持って舞い踊るとか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L02:0x060F",
+   "addr": "0x060F",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x0623",
+   "addr": "0x0623",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（舞さんノリノリだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L02:0x063F",
+   "addr": "0x063F",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「うぅ……私もそのぐらいがんばらないといけませんね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/mai_L02:0x067D",
+   "addr": "0x067D",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや待って！　人にはそれぞれ向き不向きとか、イメージとかあるから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "source": "4/scr/Rock_L04.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_L04:0x01BF",
+   "addr": "0x01BF",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪ピンポーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L04:0x01CE",
+   "addr": "0x01CE",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『は～い！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x01E2",
+   "addr": "0x01E2",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「やあ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x01F7",
+   "addr": "0x01F7",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生にロック君、どうしたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x022B",
+   "addr": "0x022B",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}にはいろいろと世話になっているからな、ロックがどうしてもお礼がしたいと言って来たんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「オレじゃなくてテリーだろ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x02B8",
+   "addr": "0x02B8",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}、キッチンを貸してくれ。ロックが得意料理を披露するから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x02FD",
+   "addr": "0x02FD",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリー、無視するなよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『台所を貸すのはかまいませんが、そんなお礼だなんて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x035D",
+   "addr": "0x035D",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ま、いいからいいから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x037F",
+   "addr": "0x037F",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……わかったよ。やればいいんだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x03AD",
+   "addr": "0x03AD",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしは何を手伝ったらいいかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x03D9",
+   "addr": "0x03D9",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「いいよ、{giv}。ぜんぶロックに任せちゃいな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x040E",
+   "addr": "0x040E",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x0422",
+   "addr": "0x0422",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "手伝う#お任せする",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L04:0x0434",
+   "addr": "0x0434",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『自分の家だし、そういうわけにはいきません』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x0468",
+   "addr": "0x0468",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そうか？　じゃあお願いするよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x0492",
+   "addr": "0x0492",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そこまで言うならお任せします。何かあったら呼んでください』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おう、楽しみにしててくれ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x04FE",
+   "addr": "0x04FE",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリーが作るわけじゃないだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x0528",
+   "addr": "0x0528",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カチャ、カチャ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L04:0x053D",
+   "addr": "0x053D",
+   "ptrs": [
+    "0x00FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリー！　まだダメだって！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x0565",
+   "addr": "0x0565",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ヘヘッ、１コぐらいいいじゃないか。味見係だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x059F",
+   "addr": "0x059F",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリーがくったら、なくなっちまう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x05CD",
+   "addr": "0x05CD",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わわ、楽しそうな風景……あのふたりって、いつもこうなのかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x0613",
+   "addr": "0x0613",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（カオリがいたら垂涎ものだな、こりゃ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x0645",
+   "addr": "0x0645",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「できたぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x065B",
+   "addr": "0x065B",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ～、おいしそう！　いただきま～す！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x068B",
+   "addr": "0x068B",
+   "ptrs": [
+    "0x0154"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "もぐっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L04:0x0694",
+   "addr": "0x0694",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おいし～い！　お店の料理みたい～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x06C0",
+   "addr": "0x06C0",
+   "ptrs": [
+    "0x0169"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だろ？　よかったな、ロック。うれしいもんだろ、女の子が喜んでくれると」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L04:0x0712",
+   "addr": "0x0712",
+   "ptrs": [
+    "0x0178"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……バカ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x0728",
+   "addr": "0x0728",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わ、ロック君、照れてる照れてる！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x0754",
+   "addr": "0x0754",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「アンタ、女らしくないからな。意識しないですむよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L04:0x0790",
+   "addr": "0x0790",
+   "ptrs": [
+    "0x019D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えー！　何それ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L04:0x07AC",
+   "addr": "0x07AC",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（スカートはけばよかったかなぁ。……でも、自然にしゃべってくれてるから、これでよかったのかも！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

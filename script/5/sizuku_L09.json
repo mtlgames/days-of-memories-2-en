@@ -1,0 +1,405 @@
+{
+ "source": "5/scr/sizuku_L09.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_L09:0x0176",
+   "addr": "0x0176",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「{fam}くん。ちょっと頼みたいことがあるんだけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x01AD",
+   "addr": "0x01AD",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ちょっと待って下さい。今、仕事を片付けちゃうから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x01ED",
+   "addr": "0x01ED",
+   "ptrs": [
+    "0x0055",
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パシャッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_L09:0x01FA",
+   "addr": "0x01FA",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、次で最後かな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0216",
+   "addr": "0x0216",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パシャッパシャッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_L09:0x022B",
+   "addr": "0x022B",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、終了っと。――終わったよ、巳沢さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x025F",
+   "addr": "0x025F",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「{fam}くんもプロのカメラマンなんだ{r}ね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x028B",
+   "addr": "0x028B",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どういうこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x02A5",
+   "addr": "0x02A5",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「レンズを覗くと顔が違うね、やっぱり。ちょっと見直しちゃった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x02E9",
+   "addr": "0x02E9",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしたのさ。そんなにほめられると気持ち悪いなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0325",
+   "addr": "0x0325",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そんなプロのカメラマンさんに、ちょっとお願いがあります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x0365",
+   "addr": "0x0365",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、そういうこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0383",
+   "addr": "0x0383",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あら、見直したっていうのは、本当よ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はは、どうだか。それで、頼みって何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x03E1",
+   "addr": "0x03E1",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あのね。この子の写真を撮って欲しいのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x0411",
+   "addr": "0x0411",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『このプードル、巳沢さんがトリミングしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0447",
+   "addr": "0x0447",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そうなの。飼い主さんが喜んでくれて、写真に残しておきたいって言われたのよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x049B",
+   "addr": "0x049B",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そのぐらいお安い御用だよ。じゃあすぐ撮っちゃおうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x04D9",
+   "addr": "0x04D9",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_L09:0x04E2",
+   "addr": "0x04E2",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_L09:0x04EF",
+   "addr": "0x04EF",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……動物を撮るのって、意外と難しいな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x051F",
+   "addr": "0x051F",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「くすっ。やっぱりほめなくてもよかったかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x0553",
+   "addr": "0x0553",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひどいなあ。だってぜんぜん止まってくれないんだよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0591",
+   "addr": "0x0591",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ちょっと待って。――ほら、いい子だからおとなしくしててね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x05D3",
+   "addr": "0x05D3",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "犬{r}「くぅ～ん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "犬"
+  },
+  {
+   "id": "5/sizuku_L09:0x05E5",
+   "addr": "0x05E5",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「{fam}くん、これなら大丈夫でしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x060A",
+   "addr": "0x060A",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へえ。さすがというか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x062E",
+   "addr": "0x062E",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、あとで現像してお店に持っていくよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_L09:0x0662",
+   "addr": "0x0662",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ありがとう、{fam}くん。飼い主さんもきっと喜んでくれるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_L09:0x069F",
+   "addr": "0x069F",
+   "ptrs": [
+    "0x0154"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "犬{r}「キャンキャンッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "犬"
+  },
+  {
+   "id": "5/sizuku_L09:0x06B7",
+   "addr": "0x06B7",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あなたも嬉しいの？　うふふ、良かったわねー、可愛く撮ってもらえて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  }
+ ]
+}

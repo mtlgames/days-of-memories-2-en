@@ -1,0 +1,222 @@
+{
+ "source": "4/scr/Rock_M01.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_M01:0x00FF",
+   "addr": "0x00FF",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ずいぶん遅くなっちゃった。早く帰ろうっと）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x0133",
+   "addr": "0x0133",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、あれは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x014D",
+   "addr": "0x014D",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君も今帰るとこなのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x0177",
+   "addr": "0x0177",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君、お疲れ様～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x0199",
+   "addr": "0x0199",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M01:0x01AB",
+   "addr": "0x01AB",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スタスタスタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M01:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「あ、あれ……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "もう一度大きな声で言う#だまって見送る",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M01:0x01FA",
+   "addr": "0x01FA",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x0210",
+   "addr": "0x0210",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "たたたっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M01:0x021B",
+   "addr": "0x021B",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お疲れ様！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「あ、ああ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M01:0x0247",
+   "addr": "0x0247",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……じゃあな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M01:0x0261",
+   "addr": "0x0261",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M01:0x0268",
+   "addr": "0x0268",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（やっぱり、あいさつは基本だもんね。さっきは聞こえてなかったのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも、ちゃんと返してくれてよかった！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M01:0x02E6",
+   "addr": "0x02E6",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（疲れているのかな……？　いいや、そっとしとこう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

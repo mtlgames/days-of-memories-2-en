@@ -1,0 +1,291 @@
+{
+ "source": "5/scr/ai_s10.sbd",
+ "entries": [
+  {
+   "id": "5/ai_s10:0x00F4",
+   "addr": "0x00F4",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あーアイ！　ちょうどいいところに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x0120",
+   "addr": "0x0120",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「何？　悪の秘密結社でも見つけた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x014C",
+   "addr": "0x014C",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……見つけたいの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x016A",
+   "addr": "0x016A",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「悪の巣窟に単身乗り込んで、群がる敵を叩きのめす、ヒーローアクションものってやっぱり燃えるよね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ゲームの話でしょ、それは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x01FC",
+   "addr": "0x01FC",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなんじゃなくて、ほら』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x0220",
+   "addr": "0x0220",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うん？　何、その包み？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x0242",
+   "addr": "0x0242",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さっき、仕事で撮影に行った先でもらったんだよ。多いからお裾分け』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x028C",
+   "addr": "0x028C",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「！？　買収する気？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x02BC",
+   "addr": "0x02BC",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「警官に袖の下なんて、悪人だよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x02E6",
+   "addr": "0x02E6",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなつもりじゃないって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「どんなつもりだろうと、断固として拒否するもん！　受け取らないよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x0356",
+   "addr": "0x0356",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか。美味しいのに、ここのとろサーモン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x038A",
+   "addr": "0x038A",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x039A",
+   "addr": "0x039A",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『仕方ない、さっさと持ち帰って、カレンにでもあげるかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x03DA",
+   "addr": "0x03DA",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「う……う……うぅぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x03F8",
+   "addr": "0x03F8",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_s10:0x0406",
+   "addr": "0x0406",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「それは……それは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x0426",
+   "addr": "0x0426",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「私が一番好きなお刺身が、とろサーモンだって知っての嫌がらせっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x0472",
+   "addr": "0x0472",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うわーん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_s10:0x0486",
+   "addr": "0x0486",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……素直に受け取ればいいのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

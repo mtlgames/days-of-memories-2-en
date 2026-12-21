@@ -1,0 +1,562 @@
+{
+ "source": "6/scr/Alice_L07.sbd",
+ "entries": [
+  {
+   "id": "6/Alice_L07:0x01BC",
+   "addr": "0x01BC",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Alice_L07:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おぉ、アリス。お疲れさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x01EE",
+   "addr": "0x01EE",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あのさ、{giv}……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　どした？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0226",
+   "addr": "0x0226",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「夢の……話なんだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『夢……あぁ、同じ夢見るってやつな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「最近は、どう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0296",
+   "addr": "0x0296",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん、相変わらず見るなぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんか、最近は音楽みたいなのが聞こえてきたり』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x02F8",
+   "addr": "0x02F8",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それに合わせて、幹が螺旋状に絡まって、天高く伸びた木が揺れて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0344",
+   "addr": "0x0344",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「最後は自分に襲いかかってくる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0371",
+   "addr": "0x0371",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……やっぱりお前も？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0393",
+   "addr": "0x0393",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「うん、まったく同じだよ……おかしいよね？　絶対おかしいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x03DC",
+   "addr": "0x03DC",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁたしかに変だよな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0400",
+   "addr": "0x0400",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「なんか、怖くなって来ちゃった……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0431",
+   "addr": "0x0431",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "気にするなって#気になるよな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L07:0x044D",
+   "addr": "0x044D",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気にするなって、気にしたって仕方ないし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x047F",
+   "addr": "0x047F",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0494",
+   "addr": "0x0494",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁ、なんで俺達が同じ夢を見るのか、説明することはできないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x04DE",
+   "addr": "0x04DE",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『別になにか変なことが起こってるわけじゃないし、あれじゃないか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0528",
+   "addr": "0x0528",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『看護師と担当患者との絆の象徴なんじゃないの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0560",
+   "addr": "0x0560",
+   "ptrs": [
+    "0x00E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「じゃあなんで最後襲いかかってくるのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0595",
+   "addr": "0x0595",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『注射が下手って意味じゃないか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x05BF",
+   "addr": "0x05BF",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バシィ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_L07:0x05CA",
+   "addr": "0x05CA",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いてっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x05DE",
+   "addr": "0x05DE",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「人が真面目に話してるのに！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0609",
+   "addr": "0x0609",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『違うって。同じ夢を見てるってのはすごいことだけど、それだけじゃないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0659",
+   "addr": "0x0659",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにか起こるかも知れないけど、起こるまではわからない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0699",
+   "addr": "0x0699",
+   "ptrs": [
+    "0x012A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とりあえずさ、気にしてもしょうがないって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x06CD",
+   "addr": "0x06CD",
+   "ptrs": [
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「そっか……たしかにそうかもね。やるね、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0705",
+   "addr": "0x0705",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『頭の中が楽園でできてますから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x072D",
+   "addr": "0x072D",
+   "ptrs": [
+    "0x0145"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あ、ワタシもそうかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0752",
+   "addr": "0x0752",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だから同じ夢見るのかもなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0778",
+   "addr": "0x0778",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ありえるね～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0797",
+   "addr": "0x0797",
+   "ptrs": [
+    "0x0160"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（同じ夢……か……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x07B3",
+   "addr": "0x07B3",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やっぱ……気にはなるよなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x07D9",
+   "addr": "0x07D9",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「やっぱりそうだよね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x07FE",
+   "addr": "0x07FE",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁな、変だもんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x081C",
+   "addr": "0x081C",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ワタシ、ちょっと訊いてくる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0847",
+   "addr": "0x0847",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰に？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x0859",
+   "addr": "0x0859",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「いいから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_L07:0x0872",
+   "addr": "0x0872",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おい……おい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_L07:0x088C",
+   "addr": "0x088C",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なーんか、イヤな感じがするな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

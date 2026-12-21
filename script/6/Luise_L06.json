@@ -1,0 +1,447 @@
+{
+ "source": "6/scr/Luise_L06.sbd",
+ "entries": [
+  {
+   "id": "6/Luise_L06:0x01FF",
+   "addr": "0x01FF",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あれ？　ルイーゼさん……とあれは禍忌院長？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0235",
+   "addr": "0x0235",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "隠れる#声をかける",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Luise_L06:0x0247",
+   "addr": "0x0247",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（って、なんで俺隠れてんだ……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0271",
+   "addr": "0x0271",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……の……生態系……個々に対して……ほど……んのうは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x02BC",
+   "addr": "0x02BC",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（聞こえづらいな……もうちょっと近づくか……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x02F2",
+   "addr": "0x02F2",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「で、君の解釈はどうなんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x031B",
+   "addr": "0x031B",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「地盤が地盤ですから、全ての生態系を連動させることが可能です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x0368",
+   "addr": "0x0368",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「増幅の方は？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x0383",
+   "addr": "0x0383",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「植物の幹や茎の中を回転しながら昇り、最終的な開放値は想定通りでしょう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x03DA",
+   "addr": "0x03DA",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「上々ということか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x03F9",
+   "addr": "0x03F9",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（研究のことかな……難しそうな話だ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0425",
+   "addr": "0x0425",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「わかった、ご苦労」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x0444",
+   "addr": "0x0444",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「あ、あの、院長」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x0465",
+   "addr": "0x0465",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「なんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x047C",
+   "addr": "0x047C",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「父のことですが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x04A1",
+   "addr": "0x04A1",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「心配することはない。では、引き続き頑張ってくれたまえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x04E4",
+   "addr": "0x04E4",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（お、院長がいなくなった！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0508",
+   "addr": "0x0508",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x051F",
+   "addr": "0x051F",
+   "ptrs": [
+    "0x00FD",
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0537",
+   "addr": "0x0537",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x054F",
+   "addr": "0x054F",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『研究の打ち合わせですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0573",
+   "addr": "0x0573",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「き、聞いてたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x0596",
+   "addr": "0x0596",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『聞いてても意味わかんなかったですよ、全然』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x05CA",
+   "addr": "0x05CA",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『研究が順調そうだってことがわかったぐらいです、よかったですね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0614",
+   "addr": "0x0614",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「うん、ありがとう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x063B",
+   "addr": "0x063B",
+   "ptrs": [
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『んじゃ、俺は寝ま～す。おやすみなさい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x066B",
+   "addr": "0x066B",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「うん、おやすみ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x068C",
+   "addr": "0x068C",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ルイーゼさんのお父さん、どうかしたのかな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x06C4",
+   "addr": "0x06C4",
+   "ptrs": [
+    "0x0191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_L06:0x06DE",
+   "addr": "0x06DE",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「君は……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x06F5",
+   "addr": "0x06F5",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『い、いや……ちょっと散歩を……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x071F",
+   "addr": "0x071F",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}禍忌{t13}{r}「ウロウロするな、病室に戻るんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "禍忌"
+  },
+  {
+   "id": "6/Luise_L06:0x074C",
+   "addr": "0x074C",
+   "ptrs": [
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はい！　すみませんでしたー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_L06:0x0774",
+   "addr": "0x0774",
+   "ptrs": [
+    "0x01DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（こえぇ……なんなんだよあの院長は……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

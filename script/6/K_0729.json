@@ -1,0 +1,848 @@
+{
+ "source": "6/scr/K_0729.sbd",
+ "entries": [
+  {
+   "id": "6/K_0729:0x03C1",
+   "addr": "0x03C1",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……昨夜もずいぶん気味の悪いものを見たな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x03F5",
+   "addr": "0x03F5",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だいたい、病院にあんな施設があること自体、おかしいんだよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x043B",
+   "addr": "0x043B",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あの木は絶対、ただの木じゃないぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0467",
+   "addr": "0x0467",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『放射能でも浴びて、ヤバイ成長をとげたとしか思えないよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x04AB",
+   "addr": "0x04AB",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……昨日ので、七不思議も６個目か』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x04D7",
+   "addr": "0x04D7",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はじめは、どうせデタラメだと思ってたけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x050F",
+   "addr": "0x050F",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『どうやら、全部が思い過ごしってわけじゃないみたいだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x054F",
+   "addr": "0x054F",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『この病院、どうなってるんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0577",
+   "addr": "0x0577",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「{giv}くん、昨日も怖かったねぇ。桃子、今でもドキドキしてるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x05BD",
+   "addr": "0x05BD",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうだな。もうひとりではバイオスフィアに行けないなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x05FD",
+   "addr": "0x05FD",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「あはは。桃子もだよー。だから、今度行くときはふたりで行こうね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x064A",
+   "addr": "0x064A",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ももちゃんがいっしょじゃ頼りないけどな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x067C",
+   "addr": "0x067C",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「もう。そんなこと言ってたら、最後の七不思議に行けないよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x06C3",
+   "addr": "0x06C3",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『最後の……今夜、７個目の七不思議を見に行くのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x06FF",
+   "addr": "0x06FF",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「そうだよ。七不思議は、７個そろわないと意味ないんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0744",
+   "addr": "0x0744",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『でも、よく言うじゃないか。全部見ると不幸になるとか、死ぬとか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x078C",
+   "addr": "0x078C",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「大丈夫だよ！　聖アストライオス病院の七不思議なら、そんなことないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x07DD",
+   "addr": "0x07DD",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにを根拠にそんなこと言えるんだか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x080B",
+   "addr": "0x080B",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「大丈夫よ。呪いがかっても、わたしにはおばあさまと黒魔術があるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/K_0729:0x0856",
+   "addr": "0x0856",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふたりとも余裕だな。まったく、他にすることがあるだろうに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x089A",
+   "addr": "0x089A",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「あなたに言われたくないし。今夜が最後なんだから、気合入れなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x08E9",
+   "addr": "0x08E9",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気合入れてニノンを守ってやったらいいのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x091F",
+   "addr": "0x091F",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「バカなこと言わないで。誰かに守られるほど、わたしは弱くなんかないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0972",
+   "addr": "0x0972",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「まぁまぁ。さ、行こ～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0997",
+   "addr": "0x0997",
+   "ptrs": [
+    "0x018F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『って、夜の礼拝堂かよ。おっかねぇなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x09C7",
+   "addr": "0x09C7",
+   "ptrs": [
+    "0x0195"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『本当にあるのか？　こんなところに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x09F3",
+   "addr": "0x09F3",
+   "ptrs": [
+    "0x01A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「本当だよ。この病院には、ヒミツの地下室に続く通路がいくつか隠されてるって話」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0A4C",
+   "addr": "0x0A4C",
+   "ptrs": [
+    "0x01AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ここにもその扉のひとつがあるって噂だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0A81",
+   "addr": "0x0A81",
+   "ptrs": [
+    "0x01B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いったい、なんの地下室だっていうんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0AB1",
+   "addr": "0x0AB1",
+   "ptrs": [
+    "0x01BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「それはわからないけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0AD8",
+   "addr": "0x0AD8",
+   "ptrs": [
+    "0x01DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「とにかく探しなさい。この人数で探せば、見つかるはずだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0B1F",
+   "addr": "0x0B1F",
+   "ptrs": [
+    "0x01FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「でも、なんだかドロボウみたいでいい気分がしないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/K_0729:0x0B5C",
+   "addr": "0x0B5C",
+   "ptrs": [
+    "0x0201"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「ミニョンも、探しものは苦手です～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/K_0729:0x0B8F",
+   "addr": "0x0B8F",
+   "ptrs": [
+    "0x0207"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁ、どうせデマだし、適当にやるだけやってみよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0BCB",
+   "addr": "0x0BCB",
+   "ptrs": [
+    "0x0225"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「みつかるまで帰れないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0BF2",
+   "addr": "0x0BF2",
+   "ptrs": [
+    "0x022B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わかった、わかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0C10",
+   "addr": "0x0C10",
+   "ptrs": [
+    "0x0237"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（秘密の地下室なんて、作り話もいいとこだよな。さすがにそんなデカイ七不思議はないだろ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0C6E",
+   "addr": "0x0C6E",
+   "ptrs": [
+    "0x023D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……でも、いろいろあやしい現象を見てきたんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0CA6",
+   "addr": "0x0CA6",
+   "ptrs": [
+    "0x0243"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（まったくないとも言い切れない自分が、ちょっと怖い）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0CE2",
+   "addr": "0x0CE2",
+   "ptrs": [
+    "0x0249"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ボコッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/K_0729:0x0CEF",
+   "addr": "0x0CEF",
+   "ptrs": [
+    "0x024F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　なんだ、ここ。動くぞ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0D19",
+   "addr": "0x0D19",
+   "ptrs": [
+    "0x0255"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラガラッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/K_0729:0x0D26",
+   "addr": "0x0D26",
+   "ptrs": [
+    "0x0261"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わぁ！　か、壁に穴が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0D4A",
+   "addr": "0x0D4A",
+   "ptrs": [
+    "0x0279"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「あなたも役に立つじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0D73",
+   "addr": "0x0D73",
+   "ptrs": [
+    "0x027F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「すごい、{giv}くん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0D91",
+   "addr": "0x0D91",
+   "ptrs": [
+    "0x028E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『これが地下に続く道？　……は、入るのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0DC5",
+   "addr": "0x0DC5",
+   "ptrs": [
+    "0x02A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「もちろん。降りないと意味ないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0DF4",
+   "addr": "0x0DF4",
+   "ptrs": [
+    "0x02AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃ……行くぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0E0E",
+   "addr": "0x0E0E",
+   "ptrs": [
+    "0x02C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……明かりがないから、どうなってるのかわからないな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0E4C",
+   "addr": "0x0E4C",
+   "ptrs": [
+    "0x02CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おい、みんないるか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0E6C",
+   "addr": "0x0E6C",
+   "ptrs": [
+    "0x02E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「こっちは平気よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0E8B",
+   "addr": "0x0E8B",
+   "ptrs": [
+    "0x02EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「あぅぅ。{giv}くん、手を離さない{r}で～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0EBA",
+   "addr": "0x0EBA",
+   "ptrs": [
+    "0x0309"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「桃子ちゃん、私は車イスだから、とても降りるのは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/K_0729:0x0EF9",
+   "addr": "0x0EF9",
+   "ptrs": [
+    "0x030F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「うわーん。真っ暗怖いですーっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/K_0729:0x0F2A",
+   "addr": "0x0F2A",
+   "ptrs": [
+    "0x0315"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『たしかに、これ以上進むのは危険だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0F58",
+   "addr": "0x0F58",
+   "ptrs": [
+    "0x031B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……いけないネズミさんたちですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/K_0729:0x0F85",
+   "addr": "0x0F85",
+   "ptrs": [
+    "0x0321"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？　今の、誰だ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x0FA3",
+   "addr": "0x0FA3",
+   "ptrs": [
+    "0x0336"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「きゃっ！　{giv}……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/K_0729:0x0FC3",
+   "addr": "0x0FC3",
+   "ptrs": [
+    "0x0348",
+    "0x0369",
+    "0x03B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/K_0729:0x0FCC",
+   "addr": "0x0FCC",
+   "ptrs": [
+    "0x0357"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「{giv}く……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/K_0729:0x0FE2",
+   "addr": "0x0FE2",
+   "ptrs": [
+    "0x036F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ニノン？　ももちゃん？　なにが……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x1010",
+   "addr": "0x1010",
+   "ptrs": [
+    "0x038D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/K_0729:0x1019",
+   "addr": "0x1019",
+   "ptrs": [
+    "0x0393"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐわっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x102D",
+   "addr": "0x102D",
+   "ptrs": [
+    "0x0399"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんだよ、これ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/K_0729:0x104F",
+   "addr": "0x104F",
+   "ptrs": [
+    "0x03BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……夜遊びはいけませんよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "source": "6/scr/Elisa_S02.sbd",
+ "entries": [
+  {
+   "id": "6/Elisa_S02:0x0085",
+   "addr": "0x0085",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いやぁ！　気持ちいいなぁ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x00AB",
+   "addr": "0x00AB",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「騒音禁止。大声でなにを言っているの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Elisa_S02:0x00DC",
+   "addr": "0x00DC",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『のわっ！　先生！　いたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x0108",
+   "addr": "0x0108",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「なにか不都合でも？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S02:0x0131",
+   "addr": "0x0131",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いやいや、すみません、お恥ずかしい……休憩ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x016F",
+   "addr": "0x016F",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「えぇ。確かにあなたの言うとおり、気持ちが良いわね、空」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S02:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんか、無意味に大声出したくなりません？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x01EE",
+   "addr": "0x01EE",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「なりません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S02:0x020F",
+   "addr": "0x020F",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なりません……ですか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「しかしあなたほどの年齢なら、それぐらいが健全なのかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Elisa_S02:0x027C",
+   "addr": "0x027C",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『褒めてもらってるんですよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Elisa_S02:0x02A4",
+   "addr": "0x02A4",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「どのように解釈してもらっても結構よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "source": "4/scr/Terry_L05.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L05:0x0173",
+   "addr": "0x0173",
+   "ptrs": [
+    "0x003B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、テリー先生？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x0191",
+   "addr": "0x0191",
+   "ptrs": [
+    "0x0041"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x01A3",
+   "addr": "0x01A3",
+   "ptrs": [
+    "0x0047"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ぼんやりベンチに座って、どうしたんだろう。……手に持ってるのは、帽子？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x01F5",
+   "addr": "0x01F5",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おや、{giv}じゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0214",
+   "addr": "0x0214",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「地面にキラキラ光るものがあるから、何かと思ったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0252",
+   "addr": "0x0252",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……今日もつけてたんだった。これ、カオリからもらったアンクレットなんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x02A8",
+   "addr": "0x02A8",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そうか、いい贈りものなんだな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x02D6",
+   "addr": "0x02D6",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの……誰の帽子なんですか、それ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x0302",
+   "addr": "0x0302",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、これは、昔ロックにあげたものでな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0336",
+   "addr": "0x0336",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生からの贈りもの……テリー先生とロック君って、いったい、どういう関係なんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x039A",
+   "addr": "0x039A",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「俺とロック？　そうだなあ、{giv}にはどう見える？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x03D3",
+   "addr": "0x03D3",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっと、両親のいないロック君の面倒をテリー先生がみてるとは聞いたけ{r}ど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x0428",
+   "addr": "0x0428",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "実は歳の離れた兄弟#実は隠し子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L05:0x0446",
+   "addr": "0x0446",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『歳の離れた兄弟かな……似てるようで似てないような』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x0482",
+   "addr": "0x0482",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ハハッ、兄弟か。まあ、そんなもんかもしれないな。叱られるのは、俺の方が多いけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x04E0",
+   "addr": "0x04E0",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『実は隠し子とか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x04FC",
+   "addr": "0x04FC",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そんな風に見られてるのか、参った{r}な……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0531",
+   "addr": "0x0531",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「実は、俺も孤児だったんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0559",
+   "addr": "0x0559",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生も、ロック君と同じように両親を？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x058F",
+   "addr": "0x058F",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「でも、ある人が養父になってくれてな、弟といっしょに育ててくれたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x05DF",
+   "addr": "0x05DF",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックには昔、父親も母親もいたんだ。だけど母親を病気で亡くして、父親も死んで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x063D",
+   "addr": "0x063D",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックの父親の死には俺も関わっている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x066F",
+   "addr": "0x066F",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「俺はあいつを放っておけなかったんだ。昔の自分を見ているみたいでな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x06C1",
+   "addr": "0x06C1",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……もう、10年も前の話だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x06E7",
+   "addr": "0x06E7",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x06F7",
+   "addr": "0x06F7",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「悪い、しめっぽい話をしちまったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x0725",
+   "addr": "0x0725",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないです！　話してくれて、うれしいです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L05:0x0761",
+   "addr": "0x0761",
+   "ptrs": [
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックにこのことは言うなよ。あいつ、照れ屋だからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L05:0x07A1",
+   "addr": "0x07A1",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ふたりには、そんな過去が……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,1131 @@
+{
+ "source": "5/scr/kasumi_X05.sbd",
+ "entries": [
+  {
+   "id": "5/kasumi_X05:0x0494",
+   "addr": "0x0494",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さてと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x04AA",
+   "addr": "0x04AA",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「本当に……大丈夫ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x04CE",
+   "addr": "0x04CE",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わからない。けど……香澄さんのためにも、ちゃんとしなくちゃね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0516",
+   "addr": "0x0516",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「――私は、これからも、{giv}さんと一緒にいたいです……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0553",
+   "addr": "0x0553",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『香澄さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x056B",
+   "addr": "0x056B",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "本当のことを話す#香澄を元気づける",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あのさ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x05A3",
+   "addr": "0x05A3",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「なんでしょう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x05BD",
+   "addr": "0x05BD",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『実はあれ、プロポーズじゃなかったんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x05EF",
+   "addr": "0x05EF",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「――ええっ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0607",
+   "addr": "0x0607",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お父さんがあまりにもひどいから、つい、何か言ってあげたくなっちゃってさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0659",
+   "addr": "0x0659",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『その後なんども神社に行ったのも、実際は神社の写真を撮りたかっただけだし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x06AF",
+   "addr": "0x06AF",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「そんな……すべて……すべて、私の思い込みだというのですか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x06F7",
+   "addr": "0x06F7",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは違うよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x070F",
+   "addr": "0x070F",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0723",
+   "addr": "0x0723",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『たった３日間だけだったけど、香澄さんとずっと一緒で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0765",
+   "addr": "0x0765",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは俺にとって、本当に楽しい時間だったんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x079D",
+   "addr": "0x079D",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……本当、ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x07BB",
+   "addr": "0x07BB",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ。だから俺は、これからもずっと香澄さんと一緒にいたい。今日はそのことを伝えるつもりだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0821",
+   "addr": "0x0821",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0836",
+   "addr": "0x0836",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『大丈夫だって。お父さんだってちゃんと話せばわかってくれるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x087C",
+   "addr": "0x087C",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「だと、いいのですが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x089E",
+   "addr": "0x089E",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いざとなったら、お父さんが許してくれるまで、ずっとここにいてくれたって構わないしさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x08FC",
+   "addr": "0x08FC",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「いえ、いくらなんでも、そこまでは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x092C",
+   "addr": "0x092C",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とにかく……お父さんと話をしなくちゃ何も始まらないわけだしさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0974",
+   "addr": "0x0974",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一緒に行こう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x098C",
+   "addr": "0x098C",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……はいっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x09A2",
+   "addr": "0x09A2",
+   "ptrs": [
+    "0x0140",
+    "0x031B",
+    "0x045D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x09AB",
+   "addr": "0x09AB",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さて、いよいよか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x09CB",
+   "addr": "0x09CB",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x09DB",
+   "addr": "0x09DB",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「ぬけぬけと現れおったか小僧！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0A05",
+   "addr": "0x0A05",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『香澄さんのお父さん！　話を聞いてくださいっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0A3D",
+   "addr": "0x0A3D",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「おのれ……おのれ！　また父と呼びおったな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0A73",
+   "addr": "0x0A73",
+   "ptrs": [
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（だから、香澄さんのって言ったじゃないか～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0AA7",
+   "addr": "0x0AA7",
+   "ptrs": [
+    "0x01C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――とにかく、まずは話を聞いて下さいっ！　お願いします！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0AED",
+   "addr": "0x0AED",
+   "ptrs": [
+    "0x01D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「……ふぅむ。これまでは逃げるばかりだったくせに、今日は気概が違うようだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0B41",
+   "addr": "0x0B41",
+   "ptrs": [
+    "0x01D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「よかろう。申せ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0B5B",
+   "addr": "0x0B5B",
+   "ptrs": [
+    "0x01E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「父さま……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0B71",
+   "addr": "0x0B71",
+   "ptrs": [
+    "0x01EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『では――お父さん、香澄さんをもっと自由にさせてあげて下さい！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0BBB",
+   "addr": "0x0BBB",
+   "ptrs": [
+    "0x01FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「ぬぬ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0BCD",
+   "addr": "0x0BCD",
+   "ptrs": [
+    "0x0200"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ずっと言いつけを守って、お父さんがいない間も健気に神社を守ってきたのに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0C23",
+   "addr": "0x0C23",
+   "ptrs": [
+    "0x0206"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『戻ってきた途端、また彼女の行動をがんじがらめに縛るなんて、ひどすぎます！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0C79",
+   "addr": "0x0C79",
+   "ptrs": [
+    "0x020C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「他人のおぬしには、関係のないことだろうっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0CAF",
+   "addr": "0x0CAF",
+   "ptrs": [
+    "0x0212"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありますっ。なぜなら……なぜなら俺は、ずっと香澄さんと一緒にいるって約束したから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0D0D",
+   "addr": "0x0D0D",
+   "ptrs": [
+    "0x0221"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さん……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0D24",
+   "addr": "0x0D24",
+   "ptrs": [
+    "0x0227"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「なんだとおおおっ！　許さん！　そんなことは絶対に許さんぞっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0D6C",
+   "addr": "0x0D6C",
+   "ptrs": [
+    "0x0236"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「父さまっ！　私の気持ちも{giv}さんと同じですっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0DA5",
+   "addr": "0x0DA5",
+   "ptrs": [
+    "0x023C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「ぐぬうううう！？　な、ならばおぬしたちの気持ち、その拳でわしにみせてみよ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0DFD",
+   "addr": "0x0DFD",
+   "ptrs": [
+    "0x0242"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「もしもおぬしが勝ったら、好きにするがいい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0E33",
+   "addr": "0x0E33",
+   "ptrs": [
+    "0x0248"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0E49",
+   "addr": "0x0E49",
+   "ptrs": [
+    "0x0261"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "志津子{r}「いい加減になさいませ、あなた！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "志津子"
+  },
+  {
+   "id": "5/kasumi_X05:0x0E75",
+   "addr": "0x0E75",
+   "ptrs": [
+    "0x0270"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「母さま！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x0E89",
+   "addr": "0x0E89",
+   "ptrs": [
+    "0x0276"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "志津子{r}「あなたはそうやっていつも自分の勝手ばかりを……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "志津子"
+  },
+  {
+   "id": "5/kasumi_X05:0x0EC5",
+   "addr": "0x0EC5",
+   "ptrs": [
+    "0x027C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「むむむ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0ED7",
+   "addr": "0x0ED7",
+   "ptrs": [
+    "0x0282"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "志津子{r}「せめて勝負の方法ぐらい、{giv}さんに選ばせてあげたらどうなのです！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "志津子"
+  },
+  {
+   "id": "5/kasumi_X05:0x0F22",
+   "addr": "0x0F22",
+   "ptrs": [
+    "0x0288"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お母さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0F3A",
+   "addr": "0x0F3A",
+   "ptrs": [
+    "0x028E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「よ、よかろう。小僧！　勝負の方法はいかに！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0F70",
+   "addr": "0x0F70",
+   "ptrs": [
+    "0x0294"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なら――俺の……俺の武器はこのカメラです！　これで香澄さんの写真を撮らせて下さい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x0FCE",
+   "addr": "0x0FCE",
+   "ptrs": [
+    "0x029A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「む。して、勝負の決着は！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x0FF4",
+   "addr": "0x0FF4",
+   "ptrs": [
+    "0x02A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今度のコンクールで大賞を取ってみせます。そうしたら俺の――俺たちの気持ちを認めてもらえませんか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x1060",
+   "addr": "0x1060",
+   "ptrs": [
+    "0x02A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「むう、そのようなことで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x1086",
+   "addr": "0x1086",
+   "ptrs": [
+    "0x02AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "志津子{r}「はいはい――それでいいわよね、あなた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "志津子"
+  },
+  {
+   "id": "5/kasumi_X05:0x10B8",
+   "addr": "0x10B8",
+   "ptrs": [
+    "0x02BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「う…………わかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x10D6",
+   "addr": "0x10D6",
+   "ptrs": [
+    "0x02DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x10E9",
+   "addr": "0x10E9",
+   "ptrs": [
+    "0x02E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よしっ、香澄さん、モデルよろしく頼むよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x111D",
+   "addr": "0x111D",
+   "ptrs": [
+    "0x02E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい、務めさせて頂きます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x1143",
+   "addr": "0x1143",
+   "ptrs": [
+    "0x0315"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "そして……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x1152",
+   "addr": "0x1152",
+   "ptrs": [
+    "0x0330"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "結果は――大賞こそ逃したものの、なんとか入賞。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x1183",
+   "addr": "0x1183",
+   "ptrs": [
+    "0x0336"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "娘の晴れ姿に喜んだ竜白さんも、俺たちの交際を認めてくれた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x11C0",
+   "addr": "0x11C0",
+   "ptrs": [
+    "0x033C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……かと思ったんだが。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x11D9",
+   "addr": "0x11D9",
+   "ptrs": [
+    "0x034B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「待てい！　ふたりともそんな近づいてはいかーん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x1213",
+   "addr": "0x1213",
+   "ptrs": [
+    "0x0351"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "大賞を取れなかったことを理由に、いつも怒鳴り込んでくるんだよな……とほほ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kasumi_X05:0x1260",
+   "addr": "0x1260",
+   "ptrs": [
+    "0x036F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「結局、災いって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x127E",
+   "addr": "0x127E",
+   "ptrs": [
+    "0x0375"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、すっかり忘れてた』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x12A0",
+   "addr": "0x12A0",
+   "ptrs": [
+    "0x037B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「それで、よかったんだと思います。だって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x12D6",
+   "addr": "0x12D6",
+   "ptrs": [
+    "0x0381"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だって？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x12EA",
+   "addr": "0x12EA",
+   "ptrs": [
+    "0x0390"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「私たち、今こんなに幸せなのですから。ふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x131E",
+   "addr": "0x131E",
+   "ptrs": [
+    "0x03E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さんは私が守りますっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x1341",
+   "addr": "0x1341",
+   "ptrs": [
+    "0x03E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいんだ、香澄さん。これは俺が決着をつけるべきことだから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x1387",
+   "addr": "0x1387",
+   "ptrs": [
+    "0x03EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「逃げぬのか、小僧？　その根性だけは認めてやろう――いくぞっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x13D1",
+   "addr": "0x13D1",
+   "ptrs": [
+    "0x03F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おおおっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x13E7",
+   "addr": "0x13E7",
+   "ptrs": [
+    "0x03FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「重ね当て！　飛び重ね当て！　仰ぎ重ね当て！　超重ね当てっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x142D",
+   "addr": "0x142D",
+   "ptrs": [
+    "0x0415"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐはっ…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_X05:0x1447",
+   "addr": "0x1447",
+   "ptrs": [
+    "0x0445"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さんっ！　{giv}さんっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x1469",
+   "addr": "0x1469",
+   "ptrs": [
+    "0x044B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "竜白{r}「うははは。口ほどにもない！　約束通り、二度と我が社の門はまたがせんぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "竜白"
+  },
+  {
+   "id": "5/kasumi_X05:0x14BB",
+   "addr": "0x14BB",
+   "ptrs": [
+    "0x0451"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{giv}さーんっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_X05:0x14D4",
+   "addr": "0x14D4",
+   "ptrs": [
+    "0x0457"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（くっそ……これが、香澄さんの占った、災いってやつなのかな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

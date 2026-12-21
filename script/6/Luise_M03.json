@@ -1,0 +1,472 @@
+{
+ "source": "6/scr/Luise_M03.sbd",
+ "entries": [
+  {
+   "id": "6/Luise_M03:0x01C2",
+   "addr": "0x01C2",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「なんだってこんなところに来たがる{r}の～？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x01FA",
+   "addr": "0x01FA",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な～んか、居心地がいいんだよなぁ、ここ。それに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0238",
+   "addr": "0x0238",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「あら、{fam}くん、それにアリスじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Luise_M03:0x0266",
+   "addr": "0x0266",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あ、ルイーゼ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「アリス、ご苦労様」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x02A6",
+   "addr": "0x02A6",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、知り合いなんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x02CA",
+   "addr": "0x02CA",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「イエ～ス！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x02E5",
+   "addr": "0x02E5",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「毎日のように来させてもらってるから、自然と仲良くなったの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x0330",
+   "addr": "0x0330",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『こいつ、なれなれしいですもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x035A",
+   "addr": "0x035A",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「誰がよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x0373",
+   "addr": "0x0373",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「それで、今日はどうしたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x03A0",
+   "addr": "0x03A0",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「なんかね、{giv}がバイオスフィアにやたら行きたがるの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「それはまた、どうして？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x0409",
+   "addr": "0x0409",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんていうか……居心地がいいんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0439",
+   "addr": "0x0439",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それと、なんかどこかで……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x045F",
+   "addr": "0x045F",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あぁ、そっか、夢か……夢に出てくるんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0491",
+   "addr": "0x0491",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「夢に導かれてるのね？　それは楽しい夢？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x04CA",
+   "addr": "0x04CA",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "不思議な夢#悲しい夢",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Luise_M03:0x04DE",
+   "addr": "0x04DE",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う～ん、不思議な夢です』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0500",
+   "addr": "0x0500",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「夢ってだいたい不思議じゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x052F",
+   "addr": "0x052F",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だよなぁ……へ、へ、へっくしょい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x055D",
+   "addr": "0x055D",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あれ、風邪引いたかな……鼻水が……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x058B",
+   "addr": "0x058B",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あぁ！　これは一大事！　さ、早く病室戻って熱測るよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x05D0",
+   "addr": "0x05D0",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、そんな大げさな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x05F0",
+   "addr": "0x05F0",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんか……悲しい夢です』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0612",
+   "addr": "0x0612",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「悲しい……夢？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x0633",
+   "addr": "0x0633",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『別に怖いわけじゃないですけど、なんかあんまり楽しくない……かな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x067D",
+   "addr": "0x067D",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『どっちかっていうと悲しい気持ちになる夢ですかね。よくわかんないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x06C9",
+   "addr": "0x06C9",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x06E4",
+   "addr": "0x06E4",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　どうしたんです？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x0706",
+   "addr": "0x0706",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「ううん、なんでもない。じゃあわたしは行くわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/Luise_M03:0x0745",
+   "addr": "0x0745",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　なんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x075F",
+   "addr": "0x075F",
+   "ptrs": [
+    "0x01A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ささ、ワタシたちも病室戻って熱測るよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x0796",
+   "addr": "0x0796",
+   "ptrs": [
+    "0x01AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺は骨折で入院してんだぞ。病人扱いすんなよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Luise_M03:0x07CE",
+   "addr": "0x07CE",
+   "ptrs": [
+    "0x01B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はいはい、患者はナースの言うことに絶対服従よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Luise_M03:0x080B",
+   "addr": "0x080B",
+   "ptrs": [
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（刑務所か、ここは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

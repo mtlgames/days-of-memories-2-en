@@ -1,0 +1,1710 @@
+{
+ "source": "4/scr/Alba_X04.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_X04:0x080C",
+   "addr": "0x080C",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ううっ、もう朝か。なかなか寝付けなかったや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0846",
+   "addr": "0x0846",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんな話聞いたら、仕方ないよね。わたし、どうしたらいいのかな。まだ、頭の中がぐるぐるしてるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x08AE",
+   "addr": "0x08AE",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだ、アルバさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x08CE",
+   "addr": "0x08CE",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガタッ　ダダダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x08E1",
+   "addr": "0x08E1",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「まぁ、何なの？　朝から騒々しい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Alba_X04:0x090C",
+   "addr": "0x090C",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさんは？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0926",
+   "addr": "0x0926",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「アルバさんなら早朝のうちに出かけたわよ。偉い人は大変ねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Alba_X04:0x096B",
+   "addr": "0x096B",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それ、お仕事？　パパはまだ家にいるじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x09A1",
+   "addr": "0x09A1",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "父{r}「んん？　今日は会議があるだけのはずだがなぁ。何か用事があったんじゃないか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "父"
+  },
+  {
+   "id": "4/Alba_X04:0x09F5",
+   "addr": "0x09F5",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アルバさん、昨日の場所に……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0A1F",
+   "addr": "0x0A1F",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わたしに邪魔されないためだ。でも、このまま家でおとなしくなんてできないよ……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0A79",
+   "addr": "0x0A79",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタッ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x0A8C",
+   "addr": "0x0A8C",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ、はぁ。ダメだ。昨日の場所にはいない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0AC4",
+   "addr": "0x0AC4",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どこに行ったんだろう。こうなったら街中を探し回らないと……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0B0C",
+   "addr": "0x0B0C",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ロック君！　アルバさん知らな{r}い！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0B3F",
+   "addr": "0x0B3F",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「え？　誰だよ、それ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Alba_X04:0x0B5F",
+   "addr": "0x0B5F",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『赤い髪で、サングラスの人。どこかで見なかった？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0B99",
+   "addr": "0x0B99",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「そんな奴、見たら覚えてると思うけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Alba_X04:0x0BC9",
+   "addr": "0x0BC9",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（学校なんかに来てないよね……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0BF1",
+   "addr": "0x0BF1",
+   "ptrs": [
+    "0x018E",
+    "0x020B",
+    "0x030B",
+    "0x03FC",
+    "0x0461",
+    "0x04C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっぱりいないよね…』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0C11",
+   "addr": "0x0C11",
+   "ptrs": [
+    "0x01C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x0C2A",
+   "addr": "0x0C2A",
+   "ptrs": [
+    "0x01D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キョロキョロ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x0C39",
+   "addr": "0x0C39",
+   "ptrs": [
+    "0x01DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……やっぱり来てない。悠長にお茶飲んだりしないよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0C77",
+   "addr": "0x0C77",
+   "ptrs": [
+    "0x01E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさん、すいません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0C9B",
+   "addr": "0x0C9B",
+   "ptrs": [
+    "0x01E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「どうした、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "4/Alba_X04:0x0CB4",
+   "addr": "0x0CB4",
+   "ptrs": [
+    "0x01ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もし、赤毛でサングラスの男の人が来たら、わたしに教えてもらえませんか？　お願いします』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0D14",
+   "addr": "0x0D14",
+   "ptrs": [
+    "0x01F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「あの堅そうな男か。わかった、連絡するよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "4/Alba_X04:0x0D48",
+   "addr": "0x0D48",
+   "ptrs": [
+    "0x01F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとうございます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0D6A",
+   "addr": "0x0D6A",
+   "ptrs": [
+    "0x0239"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、けーくん！　アルバさん、知らない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0D9E",
+   "addr": "0x0D9E",
+   "ptrs": [
+    "0x0251"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ。うざいのが来たぜ。何の話だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Alba_X04:0x0DCA",
+   "addr": "0x0DCA",
+   "ptrs": [
+    "0x0257"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『赤毛でサングラスの人だよ。……こんなとこに来るはずないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0E0E",
+   "addr": "0x0E0E",
+   "ptrs": [
+    "0x0266"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「赤毛にサングラス？　……白メッシュか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Alba_X04:0x0E40",
+   "addr": "0x0E40",
+   "ptrs": [
+    "0x026C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう！　そうだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0E5E",
+   "addr": "0x0E5E",
+   "ptrs": [
+    "0x0272"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そいつなら何度か見たことあるぜ。なぜか、俺の行く先々でうろついててな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Alba_X04:0x0EAE",
+   "addr": "0x0EAE",
+   "ptrs": [
+    "0x0278"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほんと！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0EC4",
+   "addr": "0x0EC4",
+   "ptrs": [
+    "0x027E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「探してるんなら、北の工場跡に行ってみろ。いるかもしれねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Alba_X04:0x0F08",
+   "addr": "0x0F08",
+   "ptrs": [
+    "0x0284"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとう、けーくん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0F2A",
+   "addr": "0x0F2A",
+   "ptrs": [
+    "0x028A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……フンッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Alba_X04:0x0F40",
+   "addr": "0x0F40",
+   "ptrs": [
+    "0x02E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「みっともなく息を切らして、どうしたのさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Alba_X04:0x0F76",
+   "addr": "0x0F76",
+   "ptrs": [
+    "0x02E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君、赤毛でサングラスの男の人、見なかった？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x0FB4",
+   "addr": "0x0FB4",
+   "ptrs": [
+    "0x02ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「赤いサングラス？　爺やのこと？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Alba_X04:0x0FE2",
+   "addr": "0x0FE2",
+   "ptrs": [
+    "0x02F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "爺や{r}「私に何の用でしょうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "爺や"
+  },
+  {
+   "id": "4/Alba_X04:0x1002",
+   "addr": "0x1002",
+   "ptrs": [
+    "0x02F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう、いいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x101C",
+   "addr": "0x101C",
+   "ptrs": [
+    "0x034B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「赤毛でサングラスの男？　それが悪い奴なのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Alba_X04:0x1056",
+   "addr": "0x1056",
+   "ptrs": [
+    "0x0351"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃなくて！　探してるんです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1080",
+   "addr": "0x1080",
+   "ptrs": [
+    "0x0360"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「そういえば、朝の走りこみで見たような……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Alba_X04:0x10B6",
+   "addr": "0x10B6",
+   "ptrs": [
+    "0x0366"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほんとですか！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x10D2",
+   "addr": "0x10D2",
+   "ptrs": [
+    "0x0375"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、北の工場跡に、それらしい人がいたぞ。誰かといっしょみたいだったが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Alba_X04:0x1126",
+   "addr": "0x1126",
+   "ptrs": [
+    "0x037B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかりました！　ありがとうございます、リョウ師範！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1164",
+   "addr": "0x1164",
+   "ptrs": [
+    "0x03C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}スタッフ{r}{t13}「え、赤毛でサングラス？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "スタッフ"
+  },
+  {
+   "id": "4/Alba_X04:0x118D",
+   "addr": "0x118D",
+   "ptrs": [
+    "0x03C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、探しているんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x11AF",
+   "addr": "0x11AF",
+   "ptrs": [
+    "0x03CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}スタッフ{r}{t13}「ちょっと庵さん、ファンの子が呼んでるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "スタッフ"
+  },
+  {
+   "id": "4/Alba_X04:0x11E8",
+   "addr": "0x11E8",
+   "ptrs": [
+    "0x03E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「貴様……そんなに俺の拳がほしいか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Alba_X04:0x1215",
+   "addr": "0x1215",
+   "ptrs": [
+    "0x03EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひええ、違います～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1233",
+   "addr": "0x1233",
+   "ptrs": [
+    "0x043D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「なんだい。恋人を探してるって？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Alba_X04:0x125F",
+   "addr": "0x125F",
+   "ptrs": [
+    "0x0443"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言ってません！　同居人を探してるんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x129B",
+   "addr": "0x129B",
+   "ptrs": [
+    "0x0449"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「よし、わかった。見つけたら、{giv}の気持ちは伝えておくよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Alba_X04:0x12DC",
+   "addr": "0x12DC",
+   "ptrs": [
+    "0x044F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だから、そうじゃないですって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1306",
+   "addr": "0x1306",
+   "ptrs": [
+    "0x0490"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1311",
+   "addr": "0x1311",
+   "ptrs": [
+    "0x0496"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「あら、とつぜん出かけたと思ったら、もう帰ってきたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Alba_X04:0x1352",
+   "addr": "0x1352",
+   "ptrs": [
+    "0x049C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっぱりいない……。もう、どこなのよ、アルバさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1390",
+   "addr": "0x1390",
+   "ptrs": [
+    "0x04AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バタンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x139B",
+   "addr": "0x139B",
+   "ptrs": [
+    "0x04B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「まぁ、ふたりの間に何かあったのかしら？　{giv}もああ見えて、ちゃんと大人の階段のぼってるのね♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Alba_X04:0x1401",
+   "addr": "0x1401",
+   "ptrs": [
+    "0x0514"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x140A",
+   "addr": "0x140A",
+   "ptrs": [
+    "0x051A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ、はぁ。ここにアルバさんが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1438",
+   "addr": "0x1438",
+   "ptrs": [
+    "0x0532"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1441",
+   "addr": "0x1441",
+   "ptrs": [
+    "0x0538"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x144F",
+   "addr": "0x144F",
+   "ptrs": [
+    "0x0550"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ふ……。どうした。あの男の仇を取りにきたのではないのか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x1492",
+   "addr": "0x1492",
+   "ptrs": [
+    "0x0556"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x14AA",
+   "addr": "0x14AA",
+   "ptrs": [
+    "0x0577"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「貴様らだけは許さない……。私のこの手で、必ず討つ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x14E8",
+   "addr": "0x14E8",
+   "ptrs": [
+    "0x057D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「なら、早くここまで来たらどうだ。私を倒さねば黒幕には会えない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x1531",
+   "addr": "0x1531",
+   "ptrs": [
+    "0x0583"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「部下たちにばかりかまわれては、私もさみしいぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x156A",
+   "addr": "0x156A",
+   "ptrs": [
+    "0x0589"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下１{r}「おい、まだ終わりじゃねーぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下１"
+  },
+  {
+   "id": "4/Alba_X04:0x1592",
+   "addr": "0x1592",
+   "ptrs": [
+    "0x058F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下２{r}「ひとりで乗り込んできやがって、バカか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下２"
+  },
+  {
+   "id": "4/Alba_X04:0x15C6",
+   "addr": "0x15C6",
+   "ptrs": [
+    "0x059B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ　バキッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x15D7",
+   "addr": "0x15D7",
+   "ptrs": [
+    "0x05A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんな大勢に囲まれて！{r}アルバさん！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1608",
+   "addr": "0x1608",
+   "ptrs": [
+    "0x05A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}！？　来るんじゃない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x162D",
+   "addr": "0x162D",
+   "ptrs": [
+    "0x05AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『イヤ！　こんなの、だまって見てられない！　わたしだって、アルバさんといっしょに！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1689",
+   "addr": "0x1689",
+   "ptrs": [
+    "0x05C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1690",
+   "addr": "0x1690",
+   "ptrs": [
+    "0x05CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下３{r}「お？　ずいぶん、かわいい助っ人の参上だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下３"
+  },
+  {
+   "id": "4/Alba_X04:0x16C6",
+   "addr": "0x16C6",
+   "ptrs": [
+    "0x05D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下４{r}「ガキが、邪魔すんじゃねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下４"
+  },
+  {
+   "id": "4/Alba_X04:0x16EE",
+   "addr": "0x16EE",
+   "ptrs": [
+    "0x05E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x16F7",
+   "addr": "0x16F7",
+   "ptrs": [
+    "0x05E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『フンッ！　これでも極限流の使い手なんだから！　おまえらなんかに負けるか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x174B",
+   "addr": "0x174B",
+   "ptrs": [
+    "0x05EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下３{r}「面白れぇ、痛い目見せてやろうぜ。オラァッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下３"
+  },
+  {
+   "id": "4/Alba_X04:0x1781",
+   "addr": "0x1781",
+   "ptrs": [
+    "0x05F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下４{r}「泣けよッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下４"
+  },
+  {
+   "id": "4/Alba_X04:0x1797",
+   "addr": "0x1797",
+   "ptrs": [
+    "0x060D",
+    "0x06E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカァッ！　{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x17A6",
+   "addr": "0x17A6",
+   "ptrs": [
+    "0x0613"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃああ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x17BC",
+   "addr": "0x17BC",
+   "ptrs": [
+    "0x0619"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x17CD",
+   "addr": "0x17CD",
+   "ptrs": [
+    "0x0631"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x17D8",
+   "addr": "0x17D8",
+   "ptrs": [
+    "0x0649"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ……何も見えない）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x17F6",
+   "addr": "0x17F6",
+   "ptrs": [
+    "0x064F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（これじゃ、アルバさんの足手まといになっただけだよ。やっぱり、わたしは無力なんだな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1856",
+   "addr": "0x1856",
+   "ptrs": [
+    "0x0655"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アルバさん、ごめんなさい……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x187E",
+   "addr": "0x187E",
+   "ptrs": [
+    "0x065B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_X04:0x1890",
+   "addr": "0x1890",
+   "ptrs": [
+    "0x0661"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』　{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x18A2",
+   "addr": "0x18A2",
+   "ptrs": [
+    "0x0676"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……アルバ、さん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x18C2",
+   "addr": "0x18C2",
+   "ptrs": [
+    "0x067C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「私のせいで……すまない。こうなることを恐れていたのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x1904",
+   "addr": "0x1904",
+   "ptrs": [
+    "0x0682"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「だから、{giv}には話したくなかった……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x1933",
+   "addr": "0x1933",
+   "ptrs": [
+    "0x0688"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ううん、わたしが悪いんです。勝手なまねして、ごめんなさい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x197B",
+   "addr": "0x197B",
+   "ptrs": [
+    "0x068E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「貴様ら……。もう、全員生きては帰さんぞ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x19B3",
+   "addr": "0x19B3",
+   "ptrs": [
+    "0x0694"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「フッ、それは楽しみだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x19D4",
+   "addr": "0x19D4",
+   "ptrs": [
+    "0x069A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アルバさん……。こんな、悲しい色をしてたんだ。はじめて見たよ、瞳……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1A24",
+   "addr": "0x1A24",
+   "ptrs": [
+    "0x06CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ！　バキッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1A39",
+   "addr": "0x1A39",
+   "ptrs": [
+    "0x06D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下１{r}「くそ、こいつ、いきなり人が変わったみたいになりやがって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下１"
+  },
+  {
+   "id": "4/Alba_X04:0x1A81",
+   "addr": "0x1A81",
+   "ptrs": [
+    "0x06EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部下１{r}「グハァッ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部下１"
+  },
+  {
+   "id": "4/Alba_X04:0x1A99",
+   "addr": "0x1A99",
+   "ptrs": [
+    "0x06F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドサァッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1AA4",
+   "addr": "0x1AA4",
+   "ptrs": [
+    "0x0703"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ほう。この人数を全て倒すとは、頼もしいじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x1AE1",
+   "addr": "0x1AE1",
+   "ptrs": [
+    "0x0724"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「次は貴様だ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x1AFD",
+   "addr": "0x1AFD",
+   "ptrs": [
+    "0x072A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「フッ、しかし、簡単に滅ぶ私たちではない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_X04:0x1B30",
+   "addr": "0x1B30",
+   "ptrs": [
+    "0x0739",
+    "0x0757"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ザッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1B37",
+   "addr": "0x1B37",
+   "ptrs": [
+    "0x073F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「逃がさん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_X04:0x1B4F",
+   "addr": "0x1B4F",
+   "ptrs": [
+    "0x075D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、アルバさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1B6D",
+   "addr": "0x1B6D",
+   "ptrs": [
+    "0x0763"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いてて……わたしも後を追わないと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1B99",
+   "addr": "0x1B99",
+   "ptrs": [
+    "0x0769"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それにしても、これだけの人数をひとりで倒すなんて、なんて強いの、アルバさん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1BF3",
+   "addr": "0x1BF3",
+   "ptrs": [
+    "0x077E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "フラッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1BFC",
+   "addr": "0x1BFC",
+   "ptrs": [
+    "0x0784"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『たしか、こっちに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1C1C",
+   "addr": "0x1C1C",
+   "ptrs": [
+    "0x078A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "フラ、フラ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_X04:0x1C29",
+   "addr": "0x1C29",
+   "ptrs": [
+    "0x0790"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}、やっと見つけたぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Alba_X04:0x1C49",
+   "addr": "0x1C49",
+   "ptrs": [
+    "0x07A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『京にぃ！？　どうしてここに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1C71",
+   "addr": "0x1C71",
+   "ptrs": [
+    "0x07AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「電話がかかってきたんだよ。おまえの同居人ってやつから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1CB2",
+   "addr": "0x1CB2",
+   "ptrs": [
+    "0x07B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「{giv}をすぐに家に連れて帰ってくれって頼まれちまってな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1CF0",
+   "addr": "0x1CF0",
+   "ptrs": [
+    "0x07BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさんが！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1D0C",
+   "addr": "0x1D0C",
+   "ptrs": [
+    "0x07C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「妙な騒ぎに巻き込まれたらしいじゃねぇか。すっ飛んで来てやったぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1D57",
+   "addr": "0x1D57",
+   "ptrs": [
+    "0x07C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ホラ、バイクの後ろに乗れよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1D7E",
+   "addr": "0x1D7E",
+   "ptrs": [
+    "0x07CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、アルバさんがまだ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1DA4",
+   "addr": "0x1DA4",
+   "ptrs": [
+    "0x07D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「だから、これ以上おまえを巻き込みたくないから俺を呼んだんだろ。それぐらい、わかれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1E03",
+   "addr": "0x1E03",
+   "ptrs": [
+    "0x07D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『イヤだよ！　このまま置いて帰るなんてできない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1E3D",
+   "addr": "0x1E3D",
+   "ptrs": [
+    "0x07DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「バカ野郎！　あいつの気持ちもわかってやれよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1E76",
+   "addr": "0x1E76",
+   "ptrs": [
+    "0x07E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「大事な人の仇、討ちに来たんだろ。女、子どもがジャマできる問題じゃねぇんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1ECD",
+   "addr": "0x1ECD",
+   "ptrs": [
+    "0x07EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うっ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1EE1",
+   "addr": "0x1EE1",
+   "ptrs": [
+    "0x07F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「思う存分やらせてやれよ。おまえができるのは、奴が無事に帰ってくるのを待つだけだ。それをあいつも望んでる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Alba_X04:0x1F54",
+   "addr": "0x1F54",
+   "ptrs": [
+    "0x07FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アルバさん……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_X04:0x1F6E",
+   "addr": "0x1F6E",
+   "ptrs": [
+    "0x0805"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（待つことが、アルバさんのためにできる唯一のことなの？　そんな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

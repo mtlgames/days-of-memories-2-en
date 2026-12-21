@@ -1,0 +1,344 @@
+{
+ "source": "5/scr/king_L01.sbd",
+ "entries": [
+  {
+   "id": "5/king_L01:0x018D",
+   "addr": "0x018D",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、来てくれたんだ、キングさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x01B7",
+   "addr": "0x01B7",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「なんだい、いきなり呼び出して？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x01E3",
+   "addr": "0x01E3",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日は新人アイドルさんとの撮影なんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0217",
+   "addr": "0x0217",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「麻宮アテナで～す。よろしくお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x024D",
+   "addr": "0x024D",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『で、キングさんが相手役ってわけ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「はあ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x028B",
+   "addr": "0x028B",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お願い、キングさん！　男のモデルさんに急にキャンセルされちゃって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x02D7",
+   "addr": "0x02D7",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「……はいはい、わかったよ。さっさと終わらせよう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x0313",
+   "addr": "0x0313",
+   "ptrs": [
+    "0x00A5",
+    "0x00B7",
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "――パシャ、パシャ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/king_L01:0x032A",
+   "addr": "0x032A",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アテナさん、いいね～！　んじゃ、今度は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『かわいいねー、アテナさん。え～、次は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0394",
+   "addr": "0x0394",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「アテナ、頑張りまーす」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x03B6",
+   "addr": "0x03B6",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「……いつまで続くんだ、これ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ最後に水着いきま～す』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0408",
+   "addr": "0x0408",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「じゃあ、着替えてきますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x042E",
+   "addr": "0x042E",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ちょっと！　水着って何だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x0456",
+   "addr": "0x0456",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやほら、グラビア撮影だし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x0480",
+   "addr": "0x0480",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「お待たせ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x0498",
+   "addr": "0x0498",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさんの水着も用意してあるから、着替えてきてよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「いや、私はやるなんて一言も……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x0502",
+   "addr": "0x0502",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「なんでですかー？　一緒に撮ってもらいましょうよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x0540",
+   "addr": "0x0540",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほらほら、キングさん。急いで！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_L01:0x056A",
+   "addr": "0x056A",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「いや、水着はちょっと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x0590",
+   "addr": "0x0590",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「……あ、そうだ。店の仕込みがあるんで、ここで失礼するよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_L01:0x05D6",
+   "addr": "0x05D6",
+   "ptrs": [
+    "0x0177"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「え～～～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/king_L01:0x05EE",
+   "addr": "0x05EE",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ちょっと待ってよ、ねえ！　キングさ～ん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "source": "4/scr/Train_11.sbd",
+ "entries": [
+  {
+   "id": "4/Train_11:0x002B",
+   "addr": "0x002B",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ～、今日もクタクタ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_11:0x004F",
+   "addr": "0x004F",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、疲れてる場合じゃない！　明日は江坂体育祭だよ！　うう～、心配だなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

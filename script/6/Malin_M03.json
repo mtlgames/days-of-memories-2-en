@@ -1,0 +1,443 @@
+{
+ "source": "6/scr/Malin_M03.sbd",
+ "entries": [
+  {
+   "id": "6/Malin_M03:0x018A",
+   "addr": "0x018A",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ノドかわいたな。ちょっとコワイが、自販機まで行くか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x01CC",
+   "addr": "0x01CC",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ガタ、ガタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_M03:0x01DD",
+   "addr": "0x01DD",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……なんの音だ？　風が強いのかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0209",
+   "addr": "0x0209",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ヒタ、ヒタヒタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_M03:0x021A",
+   "addr": "0x021A",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x022A",
+   "addr": "0x022A",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……おいおい。ここが病院だからって、そんなわかりやすい現象は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0276",
+   "addr": "0x0276",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気のせいだ、気のせい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0296",
+   "addr": "0x0296",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺は霊感なんて持ち合わせてないんだ、ありえないって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x02D4",
+   "addr": "0x02D4",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガタン、バタバタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_M03:0x02E7",
+   "addr": "0x02E7",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ははは。ずいぶん騒がしい幽霊じゃないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0319",
+   "addr": "0x0319",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いったい、どんなマヌケなやつだか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0349",
+   "addr": "0x0349",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『って、まりん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0363",
+   "addr": "0x0363",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あ……見つかったか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにやってんだよ！　何時だと思ってんだ、おまえ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x03C0",
+   "addr": "0x03C0",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あはは。キミのことがちょっと心配になってね。顔、見に来ちゃった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x040F",
+   "addr": "0x040F",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あきれたな。昼間、いくらでも会えるだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0445",
+   "addr": "0x0445",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「いーじゃんか。キミはアタシに会いたいと思ったりしないのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x0492",
+   "addr": "0x0492",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "思う#思わない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_M03:0x04A0",
+   "addr": "0x04A0",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『えぇ？　……そ、それは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x04C2",
+   "addr": "0x04C2",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「なによー。はっきりいいなってば」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x04F1",
+   "addr": "0x04F1",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おも、思う……ことも、あったりなかったりするけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0531",
+   "addr": "0x0531",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x0546",
+   "addr": "0x0546",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おまえ、聞いといて、なにだまってんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x057A",
+   "addr": "0x057A",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「にゃはは。いざいわれると、リアクションに困るもんだなーなんて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x05C7",
+   "addr": "0x05C7",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「じゃ、今夜はいっしょに寝よっか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x05F6",
+   "addr": "0x05F6",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふざけるなー！　さっさと、帰れっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0624",
+   "addr": "0x0624",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『バカ、そんなこと思うわけないだろ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0652",
+   "addr": "0x0652",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……乙女がここまでいってるのに、そんなこという？　ふつー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x069B",
+   "addr": "0x069B",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『こんなときにそんなこといってるのが非常識だろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x06D3",
+   "addr": "0x06D3",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「せっかく、添い寝しよーと思ってたのに。このイクジなし、コンジョーなし！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x072A",
+   "addr": "0x072A",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「じゃー帰っちゃいますよーだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_M03:0x0757",
+   "addr": "0x0757",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うぐ。わかった、ちょっといい過ぎたよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x0787",
+   "addr": "0x0787",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……会いにきてくれたのに。悪かったな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_M03:0x07B7",
+   "addr": "0x07B7",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……わかればイーの。じゃーねっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "source": "6/scr/Malin_S06.sbd",
+ "entries": [
+  {
+   "id": "6/Malin_S06:0x00EE",
+   "addr": "0x00EE",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「……ふむ。容態は良好なようね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x0121",
+   "addr": "0x0121",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そのわりには、ずいぶん長いこと入院してる気がしますが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x0161",
+   "addr": "0x0161",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「あなたを入院させたのは私ですからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x019A",
+   "addr": "0x019A",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「元の体より健康な状態にして家に送り届けるつもりです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x01E3",
+   "addr": "0x01E3",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そこまでしなくても……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x0205",
+   "addr": "0x0205",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「とにかく、脱ぎなさい。まだ診察は終わっていない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x024A",
+   "addr": "0x024A",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x025E",
+   "addr": "0x025E",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「やらしーんだ、{fam}ってば」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Malin_S06:0x0280",
+   "addr": "0x0280",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん！？　おまえ、どっから出てきてんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x02B4",
+   "addr": "0x02B4",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「部外者は出て行きなさい。診察の邪魔よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x02EF",
+   "addr": "0x02EF",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アンタがケガ負わせたくせに。ずいぶん、エラソーじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_S06:0x0336",
+   "addr": "0x0336",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x034C",
+   "addr": "0x034C",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「私が負わせたから、私が診察しているんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x038B",
+   "addr": "0x038B",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「あなたに責められる問題ではないが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/Malin_S06:0x03C2",
+   "addr": "0x03C2",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「うるさい！　{fam}の体に少しでもキズ残したら、許さないからねっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/Malin_S06:0x040C",
+   "addr": "0x040C",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Malin_S06:0x0415",
+   "addr": "0x0415",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……あれは、俺のことを心配してくれてんのか？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Malin_S06:0x044D",
+   "addr": "0x044D",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（まりんのせいでケガしたようなもんなんだが……よく、わからん）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

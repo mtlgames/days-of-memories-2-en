@@ -1,0 +1,559 @@
+{
+ "source": "4/scr/Iori_L04.sbd",
+ "entries": [
+  {
+   "id": "4/Iori_L04:0x01FB",
+   "addr": "0x01FB",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あのー、なんでわたしがここにいるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x022B",
+   "addr": "0x022B",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あらあら、{giv}ちゃんは記憶喪失なの？　確か同じ衝撃を与えれば戻るんだったわよね。ヨシ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_L04:0x028C",
+   "addr": "0x028C",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、じゃないよ。なんでこぶしを握ってるのよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x02C4",
+   "addr": "0x02C4",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「うんうん、どうやら正気みたいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_L04:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『正気じゃないのはカオリのほうでしょ。また八神さんの出待ちするなんて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x033E",
+   "addr": "0x033E",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まー、まー、よいではないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_L04:0x0366",
+   "addr": "0x0366",
+   "ptrs": [
+    "0x005E",
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キャー！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x0371",
+   "addr": "0x0371",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「来たわ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_L04:0x0387",
+   "addr": "0x0387",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "い・お・りーん！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x039A",
+   "addr": "0x039A",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ケッ、八神庵がなんぼのもんだってんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Iori_L04:0x03CD",
+   "addr": "0x03CD",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うっわ～怖そうな人が八神さんにからんでる……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0405",
+   "addr": "0x0405",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「おいコラ八神！　あんまりデケェ面してんじゃねぇぞ！！　俺様はケンカも強い上に……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Iori_L04:0x0462",
+   "addr": "0x0462",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x046D",
+   "addr": "0x046D",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「……邪魔だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x0498",
+   "addr": "0x0498",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キャー！　い・お・りーん！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x04B5",
+   "addr": "0x04B5",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一発でのしちゃった……。見たこともない型だけど……強い』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x04F7",
+   "addr": "0x04F7",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、そんなことに感心してる場合じゃなかった。あの、大丈夫ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0545",
+   "addr": "0x0545",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「く……くそ、覚えてやがれ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Iori_L04:0x056C",
+   "addr": "0x056C",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「フン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x057D",
+   "addr": "0x057D",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「なんだ女。何か言いたいことがあるのか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x05BE",
+   "addr": "0x05BE",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うぅ、怖い……どうしよう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x05E2",
+   "addr": "0x05E2",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "暴力を注意する#何も言わない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x05FE",
+   "addr": "0x05FE",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぼ、暴力はいけないと思います』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0626",
+   "addr": "0x0626",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「……くだらん。幼稚な説教を頼んだ覚えはない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x065D",
+   "addr": "0x065D",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、やっぱり暴力はいけません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0689",
+   "addr": "0x0689",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「貴様……まだ俺に意見する気か！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x06B4",
+   "addr": "0x06B4",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キャッ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x06C8",
+   "addr": "0x06C8",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x06D1",
+   "addr": "0x06D1",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「俺に命令するな！　雑魚を相手にする気などない。降りかかる火の粉を払ったまでだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x072C",
+   "addr": "0x072C",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、でも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0746",
+   "addr": "0x0746",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「また、そのような戯言で、俺の前に立ちはだかるつもりか？　次こそ命はないぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x079D",
+   "addr": "0x079D",
+   "ptrs": [
+    "0x0161"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うっ、うっ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x07B7",
+   "addr": "0x07B7",
+   "ptrs": [
+    "0x0167"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（こ……怖くて言葉も出ない。ダメだ、ここで泣いちゃ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x07F7",
+   "addr": "0x07F7",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「……フン、おびえるぐらいなら、はじめから黙っていればいい。女子供が出しゃばるな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x0852",
+   "addr": "0x0852",
+   "ptrs": [
+    "0x0173"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「貴様が何を言おうと、京の息の根は俺が止める……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x088D",
+   "addr": "0x088D",
+   "ptrs": [
+    "0x017C",
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_L04:0x0894",
+   "addr": "0x0894",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……あんな、あんなに深い色で燃える瞳、はじめて見た……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x08D6",
+   "addr": "0x08D6",
+   "ptrs": [
+    "0x01A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ダ、ダメだ……怖くて何も言えない）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_L04:0x0902",
+   "addr": "0x0902",
+   "ptrs": [
+    "0x01AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「……フン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_L04:0x0917",
+   "addr": "0x0917",
+   "ptrs": [
+    "0x01D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ハァ～、やっぱり庵様……ス・テ・キ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_L04:0x0947",
+   "addr": "0x0947",
+   "ptrs": [
+    "0x01D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ついていけない……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

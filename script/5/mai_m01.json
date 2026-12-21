@@ -1,0 +1,442 @@
+{
+ "source": "5/scr/mai_m01.sbd",
+ "entries": [
+  {
+   "id": "5/mai_m01:0x0181",
+   "addr": "0x0181",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はー、やれやれ……。すっかり遅くなっちゃったなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x01BD",
+   "addr": "0x01BD",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『師匠もひどいよなぁ、届け物忘れてたなんて。今になって思い出すから、こっちが苦労するんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0233",
+   "addr": "0x0233",
+   "ptrs": [
+    "0x0042",
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x023C",
+   "addr": "0x023C",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー、いい月だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0258",
+   "addr": "0x0258",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そびえたつ高層ビルと、月か。結構いい構図だな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0290",
+   "addr": "0x0290",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x02A0",
+   "addr": "0x02A0",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと撮っていこう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カシャ、カシャ、カシャ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x02DB",
+   "addr": "0x02DB",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん～今持ってる機材じゃ、こんなもんかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x030F",
+   "addr": "0x030F",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もうちょっと、月をハッキリさせたい気もするけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x034D",
+   "addr": "0x034D",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファンファンファンファン……！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x036E",
+   "addr": "0x036E",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0380",
+   "addr": "0x0380",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『サイレンの音……？　何かあったのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x03B2",
+   "addr": "0x03B2",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガシャーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x03C1",
+   "addr": "0x03C1",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x03D7",
+   "addr": "0x03D7",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……カッコイイな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x03F3",
+   "addr": "0x03F3",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "月とその人影があんまりいい構図だったので、俺は思わずシャッターを切っていた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x0442",
+   "addr": "0x0442",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カシャ、カシャッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_m01:0x0457",
+   "addr": "0x0457",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/mai_m01:0x0469",
+   "addr": "0x0469",
+   "ptrs": [
+    "0x00F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あ、行っちゃったな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x048B",
+   "addr": "0x048B",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだったんだろう、あれは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x04B1",
+   "addr": "0x04B1",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「逮捕ーっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x04C9",
+   "addr": "0x04C9",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわっ、アイ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}！　こっちへ、誰か逃げてこなかった！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x0518",
+   "addr": "0x0518",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、あ……人影が向こうへ行くのは見たけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x054C",
+   "addr": "0x054C",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ありがとっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、なぁ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x057A",
+   "addr": "0x057A",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「なんだよーっ！　私、急いでるんだ{r}よっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x05AF",
+   "addr": "0x05AF",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴ、ゴメン。犯人を追ってるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x05D9",
+   "addr": "0x05D9",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうだよ、怪盗SHIRANUI！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x05FD",
+   "addr": "0x05FD",
+   "ptrs": [
+    "0x0156"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_m01:0x0613",
+   "addr": "0x0613",
+   "ptrs": [
+    "0x015C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「じゃねっ！　――待てー！{r}SHIRANUIー！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_m01:0x0646",
+   "addr": "0x0646",
+   "ptrs": [
+    "0x016B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれが……SHIRANUIなのか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

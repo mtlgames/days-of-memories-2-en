@@ -1,0 +1,564 @@
+{
+ "source": "5/scr/kasumi_L07.sbd",
+ "entries": [
+  {
+   "id": "5/kasumi_L07:0x01A8",
+   "addr": "0x01A8",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかし、こう暑いとのどが渇いて仕方ないな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x01E0",
+   "addr": "0x01E0",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ホントだよね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x01FC",
+   "addr": "0x01FC",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やぁ。キサラさんも涼みに来てたんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x022C",
+   "addr": "0x022C",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「うん。ところが香澄ちゃんがさぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x0258",
+   "addr": "0x0258",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「キサラさん、何か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0276",
+   "addr": "0x0276",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ううん、なんでもっ！　あ、そうだ、{giv}さんも一緒にやろうよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x02BD",
+   "addr": "0x02BD",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……そうですね。{fam}さんも少々落ち着きのない方ですし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x02FA",
+   "addr": "0x02FA",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「だよねー、決まりっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x031C",
+   "addr": "0x031C",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　え？　何を？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x033A",
+   "addr": "0x033A",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「神社における、最低限の作法を身に付けて頂きます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0374",
+   "addr": "0x0374",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「まずは手水の作法から」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x03A6",
+   "addr": "0x03A6",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょ、ちょっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x03C0",
+   "addr": "0x03C0",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「諦めなよ{giv}さん。香澄ちゃん、こうと決めたら動かないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……で、手水って？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x0423",
+   "addr": "0x0423",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「そんなことも知らないのですか？　どこの神社でも、水と柄杓が置いてありませんか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x047B",
+   "addr": "0x047B",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー、これ？　水を汲んで、飲めばいいんでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x04B5",
+   "addr": "0x04B5",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「違うよ、{giv}さん。まずはこうして手を洗うんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x04EE",
+   "addr": "0x04EE",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……はぁ。おふたりとも、全然おわかりではないですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x052C",
+   "addr": "0x052C",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「まずは、柄杓を右手で持ってみて下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x055C",
+   "addr": "0x055C",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「こう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「そうです。柄杓は必ず右手で持ち、それから左手を洗います」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x05B2",
+   "addr": "0x05B2",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『で、次は水を飲む、と』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x05D2",
+   "addr": "0x05D2",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「本当に落ち着きのない方ですね、{fam}さんは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0607",
+   "addr": "0x0607",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そんなに怒らなくても』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x062B",
+   "addr": "0x062B",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「柄杓を左手に持ち替えて、右手を洗ったら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0661",
+   "addr": "0x0661",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかった、水を飲むんだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x0685",
+   "addr": "0x0685",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「まだです！　そんなに水が飲みたいのですか、{fam}さんは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x06C2",
+   "addr": "0x06C2",
+   "ptrs": [
+    "0x0129"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやあ、暑い中歩いてきたら、のどが渇いちゃってさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x06FE",
+   "addr": "0x06FE",
+   "ptrs": [
+    "0x012F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「だったらまずはきちんと作法を学んでください」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0734",
+   "addr": "0x0734",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ね、厳しいでしょ、香澄ちゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x075E",
+   "addr": "0x075E",
+   "ptrs": [
+    "0x013B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『仕方ない。真面目にやるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x0782",
+   "addr": "0x0782",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「……それでは改めて。また右手に柄杓を持ち替えたら、左の手の平に水を受けて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x07DA",
+   "addr": "0x07DA",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……やっと飲めるのかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x07FC",
+   "addr": "0x07FC",
+   "ptrs": [
+    "0x0156"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「口をすすいだら、左手を水で流し、両手で柄杓を立てて残りの水で柄杓を洗い、柄杓を元の位置に戻して下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x086C",
+   "addr": "0x086C",
+   "ptrs": [
+    "0x015C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ飲めないよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x088E",
+   "addr": "0x088E",
+   "ptrs": [
+    "0x0162"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「作法ですから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x08A6",
+   "addr": "0x08A6",
+   "ptrs": [
+    "0x0171"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あははは、{giv}さん、諦めなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x08CD",
+   "addr": "0x08CD",
+   "ptrs": [
+    "0x0177"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「それでは――次の作法に参りましょうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x08FD",
+   "addr": "0x08FD",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まだやるの！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kasumi_L07:0x0917",
+   "addr": "0x0917",
+   "ptrs": [
+    "0x0183"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「拝礼、玉串拝礼、直会……憶えることは、まだまだたくさんありますよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/kasumi_L07:0x0963",
+   "addr": "0x0963",
+   "ptrs": [
+    "0x0192"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ひゃ～。それはさすがにちょっとキツイかも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kasumi_L07:0x099D",
+   "addr": "0x099D",
+   "ptrs": [
+    "0x0198"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うー……今日は来なきゃよかったかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

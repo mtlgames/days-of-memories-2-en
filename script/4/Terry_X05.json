@@ -1,0 +1,2291 @@
+{
+ "source": "4/scr/Terry_X05.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_X05:0x081A",
+   "addr": "0x081A",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……はぁ、もう、クタクタァ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0840",
+   "addr": "0x0840",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君が帰ってきたのは良かったけど、カオリにはあんなこと言われるし）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0890",
+   "addr": "0x0890",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生は本当にわたしのことを{r}……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x08C3",
+   "addr": "0x08C3",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（もう、いろんなことがありすぎて、わけわかんないよぉ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0903",
+   "addr": "0x0903",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……こうなったら、本人に聞くしかないよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0937",
+   "addr": "0x0937",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "PLLL……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x0942",
+   "addr": "0x0942",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x094D",
+   "addr": "0x094D",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの、テリー先生ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0975",
+   "addr": "0x0975",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おう、{giv}か？　昨日は悪かったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x09A0",
+   "addr": "0x09A0",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いえ、そんなこと、いいんです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x09CA",
+   "addr": "0x09CA",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それより、その、テリー先生はわたしのこと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0A02",
+   "addr": "0x0A02",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ちゃんと言え、{giv}！　だまる{r}な！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0A2C",
+   "addr": "0x0A2C",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「それで、ロックともよく話し合ったんだが、決めたよ。急だが、今日旅立つことにしたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0A8C",
+   "addr": "0x0A8C",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！！　そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0AAE",
+   "addr": "0x0AAE",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "気をつけて#もう一度会いたい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x0ACA",
+   "addr": "0x0ACA",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですか……。どうか、お気をつけて。わたし、テリー先生のこと、忘れません』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0B20",
+   "addr": "0x0B20",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0B33",
+   "addr": "0x0B33",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0B43",
+   "addr": "0x0B43",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……もう一度、{giv}に会って話したいことがあるんだ。今から公園に来てくれないか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0B9C",
+   "addr": "0x0B9C",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　は、はい！　行きます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0BC4",
+   "addr": "0x0BC4",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（よかった！　もう一度テリー先生に会える！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0BF8",
+   "addr": "0x0BF8",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生、わたし、もう一度会って、話したいことがあるんです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0C40",
+   "addr": "0x0C40",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……そうか。俺も、{giv}に会って話したいことがあったんだ。今から公園に来てくれないか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0C9F",
+   "addr": "0x0C9F",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい！　すぐ行きます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0CC1",
+   "addr": "0x0CC1",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ちゃんと会って、わたしの気持ちを伝えないと！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0CF9",
+   "addr": "0x0CF9",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}。来てくれてうれしいよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0D20",
+   "addr": "0x0D20",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしも、テリー先生にまた会えてよかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0D54",
+   "addr": "0x0D54",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}には、いろいろと迷惑をかけてしまったな。悪かったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0D95",
+   "addr": "0x0D95",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いえ、そんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0DAD",
+   "addr": "0x0DAD",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックとも一晩中、話し合った。あいつは、俺が思っていたよりもずっと成長していたよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0E0B",
+   "addr": "0x0E0B",
+   "ptrs": [
+    "0x012D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックはちゃんと自分で考えて、その上で俺といっしょにいる道を選んでいたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0E63",
+   "addr": "0x0E63",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃあ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0E7D",
+   "addr": "0x0E7D",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、ロックは俺といっしょに日本を発つ。俺たちが離れる時期は、まだ先だったらしい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0EDB",
+   "addr": "0x0EDB",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……よかった、テリー先生とロック君が仲直りできて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x0F17",
+   "addr": "0x0F17",
+   "ptrs": [
+    "0x0160"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「反対に説教されちまったよ。人のことばかり考えてないで、自分のことを考えろ。素直になれ、ってな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0F81",
+   "addr": "0x0F81",
+   "ptrs": [
+    "0x016F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックに教えられたよ。要は理屈じゃない、ハートなんだな。俺は大事なことを忘れてたようだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x0FE5",
+   "addr": "0x0FE5",
+   "ptrs": [
+    "0x0175"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1001",
+   "addr": "0x1001",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「生徒と仲がよろしいようだな！{r}テリー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_X05:0x1033",
+   "addr": "0x1033",
+   "ptrs": [
+    "0x01A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの人！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1047",
+   "addr": "0x1047",
+   "ptrs": [
+    "0x01AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ビリー！？　まったく、いいところで邪魔してくれるぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1089",
+   "addr": "0x1089",
+   "ptrs": [
+    "0x01BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だが、そろそろ現れるころだと思ってたよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x10BD",
+   "addr": "0x10BD",
+   "ptrs": [
+    "0x01C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「なんだぁ？　ずいぶん昨日と態度が違うじゃねぇか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x10F9",
+   "addr": "0x10F9",
+   "ptrs": [
+    "0x01C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}、悪いが話は後だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1118",
+   "addr": "0x1118",
+   "ptrs": [
+    "0x01CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「待たせて悪かったな、ビリー。俺もおまえも、サウスタウンで育った……{r}牙むく餓狼だ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1177",
+   "addr": "0x1177",
+   "ptrs": [
+    "0x01D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おまえと話すにはこれしかない、そうだろう！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x11B1",
+   "addr": "0x11B1",
+   "ptrs": [
+    "0x01DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x11B8",
+   "addr": "0x11B8",
+   "ptrs": [
+    "0x01E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ええっ、それって殴りあうってこと？　そんな、ダメだよ、テリー先生！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1206",
+   "addr": "0x1206",
+   "ptrs": [
+    "0x01E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「ヘッ、やっとやる気になったってことか。だが本気になったところで、今のてめぇには負けねぇぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x126C",
+   "addr": "0x126C",
+   "ptrs": [
+    "0x01ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1275",
+   "addr": "0x1275",
+   "ptrs": [
+    "0x01FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、来な！　おまえの想い、受け止めてやるぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x12B1",
+   "addr": "0x12B1",
+   "ptrs": [
+    "0x0202"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（と、止めなきゃ……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x12D1",
+   "addr": "0x12D1",
+   "ptrs": [
+    "0x021A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「アーォオ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x12E9",
+   "addr": "0x12E9",
+   "ptrs": [
+    "0x0220"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「バーンナックル！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1307",
+   "addr": "0x1307",
+   "ptrs": [
+    "0x0238"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バシッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1314",
+   "addr": "0x1314",
+   "ptrs": [
+    "0x0244"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1321",
+   "addr": "0x1321",
+   "ptrs": [
+    "0x024A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（すごい、ふたりとも……。こんなの、わたしじゃ止められない！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1367",
+   "addr": "0x1367",
+   "ptrs": [
+    "0x0250"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「イーヤァ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x137F",
+   "addr": "0x137F",
+   "ptrs": [
+    "0x0256"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックユー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1399",
+   "addr": "0x1399",
+   "ptrs": [
+    "0x026E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダンッ！！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x13A8",
+   "addr": "0x13A8",
+   "ptrs": [
+    "0x0274"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生も、ビリーって人もすごく強い！　それに、この感じ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x13F2",
+   "addr": "0x13F2",
+   "ptrs": [
+    "0x027A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「どうした、ビリー！？　もう技は出し尽くしたか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1430",
+   "addr": "0x1430",
+   "ptrs": [
+    "0x0280"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「まだだ！　これでも食らいやがれ！　ティィィ、ファイアー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1476",
+   "addr": "0x1476",
+   "ptrs": [
+    "0x0298"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ゴオォッ！！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1487",
+   "addr": "0x1487",
+   "ptrs": [
+    "0x029E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（なぜだろう？　殴り合っているのに、まるで想いをぶつけ合っているような）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x14D7",
+   "addr": "0x14D7",
+   "ptrs": [
+    "0x02A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そのスキが命取りだぜ、ビリー！{r}{eol}　　　アー・ユー・オーケー？{r}{eol}　　　　　　　　バスターウルフ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1545",
+   "addr": "0x1545",
+   "ptrs": [
+    "0x02BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "グォォォ！！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1556",
+   "addr": "0x1556",
+   "ptrs": [
+    "0x02C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「ウワァァァ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1570",
+   "addr": "0x1570",
+   "ptrs": [
+    "0x02DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＯＫ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1584",
+   "addr": "0x1584",
+   "ptrs": [
+    "0x02FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「くっ……まだだ、まだ俺は闘える！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x15B2",
+   "addr": "0x15B2",
+   "ptrs": [
+    "0x030A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「悪いが、今日はここまでだ。レディを待たせてるんでな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x15F2",
+   "addr": "0x15F2",
+   "ptrs": [
+    "0x0310"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「ふざけるな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x160C",
+   "addr": "0x160C",
+   "ptrs": [
+    "0x031F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「再戦ならいつでも受けて立つぜ。もっとも、憎しみにおぼれた拳じゃ、俺は倒せないけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x166C",
+   "addr": "0x166C",
+   "ptrs": [
+    "0x0325"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「クソッ！　絶対、てめぇをギース様のいるあの世に送ってやるからな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Terry_X05:0x16BA",
+   "addr": "0x16BA",
+   "ptrs": [
+    "0x0334"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スッ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x16C5",
+   "addr": "0x16C5",
+   "ptrs": [
+    "0x037C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}、怖い思いをさせてしまったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x16F0",
+   "addr": "0x16F0",
+   "ptrs": [
+    "0x0382"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいえ。ちょっと、驚きましたけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x171C",
+   "addr": "0x171C",
+   "ptrs": [
+    "0x0391"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……日本の学校は、暴力は禁止だ体罰はダメだの、制限が多くてやりにくいと思ったが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x177C",
+   "addr": "0x177C",
+   "ptrs": [
+    "0x03A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「いつのまにか、それに慣れさせられていたのは俺の方だったみたいだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x17CA",
+   "addr": "0x17CA",
+   "ptrs": [
+    "0x03A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「やっぱり、俺が語るには、この拳しかない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x17FE",
+   "addr": "0x17FE",
+   "ptrs": [
+    "0x03AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1818",
+   "addr": "0x1818",
+   "ptrs": [
+    "0x03BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「もう先生は辞めだ。{giv}、おまえと過ごした時間は、本当に楽しかったよ。俺はおまえを忘れない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x187B",
+   "addr": "0x187B",
+   "ptrs": [
+    "0x03C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生……わたし、先生とお別れなんてイヤです！　会えないなんて、耐えられない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x18D9",
+   "addr": "0x18D9",
+   "ptrs": [
+    "0x03D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「おいおい、さっきのを見てわかっただろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x190B",
+   "addr": "0x190B",
+   "ptrs": [
+    "0x03DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「この街で育った{giv}と俺じゃ、世界が違いすぎる。俺は闘いからは離れられない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x195E",
+   "addr": "0x195E",
+   "ptrs": [
+    "0x03E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「俺はまだ、世界から生きることを学びたい。旅の暮らしに戻る」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x19A4",
+   "addr": "0x19A4",
+   "ptrs": [
+    "0x03EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……お互いが忘れなければ、またいつか会うこともあるさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x19E6",
+   "addr": "0x19E6",
+   "ptrs": [
+    "0x03F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いつかなんて、イヤです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1A0A",
+   "addr": "0x1A0A",
+   "ptrs": [
+    "0x03F7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "行かないでください#わたしも連れて行って",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x1A32",
+   "addr": "0x1A32",
+   "ptrs": [
+    "0x0407"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしはテリー先生のそばにいたい。お願いです、行かないでください！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1A80",
+   "addr": "0x1A80",
+   "ptrs": [
+    "0x0416"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「すまない、{giv}。俺だって別れはつらい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1AAF",
+   "addr": "0x1AAF",
+   "ptrs": [
+    "0x041C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だけど、今行かなくても、きっといつか、俺はここを離れたくなるだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1AFF",
+   "addr": "0x1AFF",
+   "ptrs": [
+    "0x0422"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そういう性分なんだ。わかってくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1B2D",
+   "addr": "0x1B2D",
+   "ptrs": [
+    "0x0428"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だったらわたしが、テリー先生について行きます。わたしはテリー先生と別れるなんて、考えられません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1B99",
+   "addr": "0x1B99",
+   "ptrs": [
+    "0x042E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……本気か？　{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1BB6",
+   "addr": "0x1BB6",
+   "ptrs": [
+    "0x0434"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もちろんです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1BD0",
+   "addr": "0x1BD0",
+   "ptrs": [
+    "0x0443"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……ＯＫ、そこまでの決意なら、俺は何も言わない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1C0C",
+   "addr": "0x1C0C",
+   "ptrs": [
+    "0x0455"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生と世界が違うと言うのなら、わたしがテリー先生の世界についていきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1C66",
+   "addr": "0x1C66",
+   "ptrs": [
+    "0x045B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしにはテリー先生のいない世界なんて考えられないんです。連れて行ってください！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1CC2",
+   "addr": "0x1CC2",
+   "ptrs": [
+    "0x046A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}、そこまで俺のことを……？　ありがとう、うれしいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1D03",
+   "addr": "0x1D03",
+   "ptrs": [
+    "0x0470"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1D19",
+   "addr": "0x1D19",
+   "ptrs": [
+    "0x047F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だけど、優しく純粋な{giv}にはつらすぎる。おまえはロックとは違うんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1D66",
+   "addr": "0x1D66",
+   "ptrs": [
+    "0x0485"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1D7C",
+   "addr": "0x1D7C",
+   "ptrs": [
+    "0x048B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「いつか俺はもう一度ここに来る。それまで、{giv}の決意が変わらなけれ{r}ば……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1DCE",
+   "addr": "0x1DCE",
+   "ptrs": [
+    "0x049A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そのときは、いっしょに行こう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1DFA",
+   "addr": "0x1DFA",
+   "ptrs": [
+    "0x04A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本当ですか！？　うっ、うれしいです{r}……テリー先生！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1E39",
+   "addr": "0x1E39",
+   "ptrs": [
+    "0x04A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたし、待ってます。また先生に会える日を……。だから必ず、迎えに来てくださいね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1E93",
+   "addr": "0x1E93",
+   "ptrs": [
+    "0x04BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ありがとう……。おまえの気持ちに気づいてやれなくてすまなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1EDF",
+   "addr": "0x1EDF",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まさか、こんなおじさんを相手にしてくれるとは思わなくてな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1F25",
+   "addr": "0x1F25",
+   "ptrs": [
+    "0x04CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だから、ロック君とわたしを？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x1F4D",
+   "addr": "0x1F4D",
+   "ptrs": [
+    "0x04D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、てっきりロックを好きで、俺にも話しかけてくるのかと……それが早とちりだったんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1FB1",
+   "addr": "0x1FB1",
+   "ptrs": [
+    "0x04D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「はじめはただ、元気がよくてイイ子だと思ってた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x1FEB",
+   "addr": "0x1FEB",
+   "ptrs": [
+    "0x04DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「だけど、いつの間にか、それだけじゃないって気づいたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x202F",
+   "addr": "0x202F",
+   "ptrs": [
+    "0x04E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしもです……。同じ気持ちでうれしい、テリー先生』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x206D",
+   "addr": "0x206D",
+   "ptrs": [
+    "0x04F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅう{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x2076",
+   "addr": "0x2076",
+   "ptrs": [
+    "0x04FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生……体が熱い。わたし、この温度も空気も、ぜったいに忘れないよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x20C8",
+   "addr": "0x20C8",
+   "ptrs": [
+    "0x0503"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ガサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x20D5",
+   "addr": "0x20D5",
+   "ptrs": [
+    "0x0509"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x20E5",
+   "addr": "0x20E5",
+   "ptrs": [
+    "0x0527"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x20FB",
+   "addr": "0x20FB",
+   "ptrs": [
+    "0x052D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロック！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2113",
+   "addr": "0x2113",
+   "ptrs": [
+    "0x0533"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「えへへ、ゴメン！　のぞくつもりじゃなかったんだけど、声かけられなくてさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2167",
+   "addr": "0x2167",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリーが遅いから迎えに来たんだけど、まだ早かったかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_X05:0x21AB",
+   "addr": "0x21AB",
+   "ptrs": [
+    "0x053F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ま、そういうわけで、テリー先生、そして{giv}、おめでとう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x21EE",
+   "addr": "0x21EE",
+   "ptrs": [
+    "0x0545"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ったく、恥ずかしいふたりだぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_X05:0x2218",
+   "addr": "0x2218",
+   "ptrs": [
+    "0x054B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ひぇぇ、人のいる前でなんて大胆なことを……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2250",
+   "addr": "0x2250",
+   "ptrs": [
+    "0x056C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「サンキュー、ふたりとも。カオリにも迷惑かけたな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x228C",
+   "addr": "0x228C",
+   "ptrs": [
+    "0x058D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いえいえ。{giv}を女に目覚めさせるなんて、さすがはテリー先生！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x22D3",
+   "addr": "0x22D3",
+   "ptrs": [
+    "0x0593"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリってば！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x22ED",
+   "addr": "0x22ED",
+   "ptrs": [
+    "0x05A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「じゃあ、そろそろ行こうか、ロック」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x231B",
+   "addr": "0x231B",
+   "ptrs": [
+    "0x05BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ああ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_X05:0x232D",
+   "addr": "0x232D",
+   "ptrs": [
+    "0x05D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「テリー先生、お元気で。ロック君も」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x235B",
+   "addr": "0x235B",
+   "ptrs": [
+    "0x05D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、ふたりも元気でな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x237F",
+   "addr": "0x237F",
+   "ptrs": [
+    "0x05DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2399",
+   "addr": "0x2399",
+   "ptrs": [
+    "0x0626"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……あ～あ、行っちゃったね、ふたりとも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x23CD",
+   "addr": "0x23CD",
+   "ptrs": [
+    "0x062C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x23E1",
+   "addr": "0x23E1",
+   "ptrs": [
+    "0x063B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「本当によかったの？　これで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2409",
+   "addr": "0x2409",
+   "ptrs": [
+    "0x0641"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、大丈夫。ちゃんとテリー先生と約束したから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2443",
+   "addr": "0x2443",
+   "ptrs": [
+    "0x0647"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「約束たって、いつ迎えに来るかわからないんでしょ？　５年先か、10年先か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2495",
+   "addr": "0x2495",
+   "ptrs": [
+    "0x064D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それでもわたしは待つよ。絶対に迎えに来てくれるって、テリー先生を信じているから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x24EF",
+   "addr": "0x24EF",
+   "ptrs": [
+    "0x0653"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「幸せそうな顔して……。{giv}が信じてるなら、私はもう何も言わないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x253A",
+   "addr": "0x253A",
+   "ptrs": [
+    "0x0659"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生、わたし、待ってるからね……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x256E",
+   "addr": "0x256E",
+   "ptrs": [
+    "0x06A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ざわざわ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_X05:0x257D",
+   "addr": "0x257D",
+   "ptrs": [
+    "0x06A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ううっ、本当にこの時間で合ってるのかな？　場所も、空港の中なんてわかんないよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x25DB",
+   "addr": "0x25DB",
+   "ptrs": [
+    "0x06AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、この手紙に書いてあるのはたしかに……うんうん、ウソじゃないよね。夢じゃないよね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x263D",
+   "addr": "0x263D",
+   "ptrs": [
+    "0x06B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}ーーー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_X05:0x2653",
+   "addr": "0x2653",
+   "ptrs": [
+    "0x06BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁ……テリー先生っ！　おかえりなさい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2687",
+   "addr": "0x2687",
+   "ptrs": [
+    "0x06CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、ただいま、かな？　久しぶりだな。１年半か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x26C3",
+   "addr": "0x26C3",
+   "ptrs": [
+    "0x06D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本当に来てくれたんですね！　本当に、本当のテリー先生ですね！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x270D",
+   "addr": "0x270D",
+   "ptrs": [
+    "0x06DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「あたりまえだろ？　ちゃんと約束したじゃないか。手紙だって出したぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x275B",
+   "addr": "0x275B",
+   "ptrs": [
+    "0x06E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、なんだかまだ信じられなくて……ずっと、ずっと会いたかったから、ううっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x27B1",
+   "addr": "0x27B1",
+   "ptrs": [
+    "0x06E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ハハハ、{giv}は子どもっぽいこと言うなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x27E2",
+   "addr": "0x27E2",
+   "ptrs": [
+    "0x06ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だって、しょうがないじゃないですか！　テリー先生は違うんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x282E",
+   "addr": "0x282E",
+   "ptrs": [
+    "0x06F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「うん……実を言うと、俺も会いたくてたまらなくてな。本当はまだ旅を続けるつもりだったが、来てしまったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x28A0",
+   "addr": "0x28A0",
+   "ptrs": [
+    "0x06F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生……、うれしいです、わたし。それに、元気そうでよかった！　ウッキーも！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x28FC",
+   "addr": "0x28FC",
+   "ptrs": [
+    "0x06FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウッキー{r}「キー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウッキー"
+  },
+  {
+   "id": "4/Terry_X05:0x2912",
+   "addr": "0x2912",
+   "ptrs": [
+    "0x0705"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……{giv}、ちょっと見ない間に、キレイになったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x294B",
+   "addr": "0x294B",
+   "ptrs": [
+    "0x070B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ、ヤダ！　……テリー先生はあまり変わりませんね。あれ、ロック君は？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x299D",
+   "addr": "0x299D",
+   "ptrs": [
+    "0x0711"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「あいつはまだ旅の最中だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x29C1",
+   "addr": "0x29C1",
+   "ptrs": [
+    "0x0717"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『途中で別れちゃったんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x29E9",
+   "addr": "0x29E9",
+   "ptrs": [
+    "0x071D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、あいつももう大人だ。俺が見ている必要もないだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2A2D",
+   "addr": "0x2A2D",
+   "ptrs": [
+    "0x0723"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……って、本当は、俺があまりにも『{giv}{giv}』ってうるさいから、」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2A73",
+   "addr": "0x2A73",
+   "ptrs": [
+    "0x0729"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「さっさと日本に迎えに行けって、背中を蹴飛ばされちまったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2ABB",
+   "addr": "0x2ABB",
+   "ptrs": [
+    "0x072F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アハハ！　ロック君、たくましくなったんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2AEF",
+   "addr": "0x2AEF",
+   "ptrs": [
+    "0x0735"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}の方はどうなんだ？　その大きな荷物……想いはあの日と変わってないと取っていいんだな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2B52",
+   "addr": "0x2B52",
+   "ptrs": [
+    "0x073B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハイ！　雷門学園も卒業したし、両親とカオリにもちゃんと言ってきました！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2BA4",
+   "addr": "0x2BA4",
+   "ptrs": [
+    "0x0741"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしはテリー先生といっしょに旅立ちます！　どこまでもいっしょに！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2BF2",
+   "addr": "0x2BF2",
+   "ptrs": [
+    "0x0747"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「サンキュー！　じゃあ行こうか、俺たちの旅へ。{eol}　Are　you　ready？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_X05:0x2C40",
+   "addr": "0x2C40",
+   "ptrs": [
+    "0x074D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ＯＫ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2C52",
+   "addr": "0x2C52",
+   "ptrs": [
+    "0x0798"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キャーーー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2C6A",
+   "addr": "0x2C6A",
+   "ptrs": [
+    "0x07B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「どうしたのよ、{giv}。顔面蒼白で学校に来て」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2C9D",
+   "addr": "0x2C9D",
+   "ptrs": [
+    "0x07BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、これ見て！　なかなかテリー先生から返事が来ないから、もう一度、手紙を出したの。そしたら……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2D0D",
+   "addr": "0x2D0D",
+   "ptrs": [
+    "0x07CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ありゃ、宛先不明で戻ってきたんだね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2D3D",
+   "addr": "0x2D3D",
+   "ptrs": [
+    "0x07D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしてぇ！？　テリー先生は世界中を旅してるんだよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2D7D",
+   "addr": "0x2D7D",
+   "ptrs": [
+    "0x07D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これじゃ、どこにいるのか、わからないじゃない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2DB7",
+   "addr": "0x2DB7",
+   "ptrs": [
+    "0x07DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まあ、もともと根無し草っぽい人だったからねぇ。お世辞にも筆まめなタイプには見えなかったし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2E1D",
+   "addr": "0x2E1D",
+   "ptrs": [
+    "0x07E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな、ひどいよ。約束したのに～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_X05:0x2E49",
+   "addr": "0x2E49",
+   "ptrs": [
+    "0x07E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そのうちひょっこり来るんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_X05:0x2E7B",
+   "addr": "0x2E7B",
+   "ptrs": [
+    "0x07EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そのうちだなんて、うわぁ～ん、テリー先生！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

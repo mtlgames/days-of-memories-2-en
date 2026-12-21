@@ -1,0 +1,82 @@
+{
+ "source": "4/scr/Train_02.sbd",
+ "entries": [
+  {
+   "id": "4/Train_02:0x012A",
+   "addr": "0x012A",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふわぁ。よく寝たなーっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_02:0x014E",
+   "addr": "0x014E",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……カオリからもらった香水。これ、どんなのだろ。今日は日曜だし、ちょっとつけてみよっかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_02:0x01B6",
+   "addr": "0x01B6",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『たくさんもらったから、どれがイイのかわかんないよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_02:0x01F4",
+   "addr": "0x01F4",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "フローラル系#ナチュラル系",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_02:0x020E",
+   "addr": "0x020E",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よしっ、この甘～い香りの香水にしよ！　おいしそうだしねっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_02:0x0252",
+   "addr": "0x0252",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしには、さっぱりしてる香水のが似合ってるよね。涼しい感じがするし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

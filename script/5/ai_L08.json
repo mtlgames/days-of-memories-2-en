@@ -1,0 +1,264 @@
+{
+ "source": "5/scr/ai_L08.sbd",
+ "entries": [
+  {
+   "id": "5/ai_L08:0x0108",
+   "addr": "0x0108",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――と、アイ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x0120",
+   "addr": "0x0120",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「こらぁっ！　なんで私の顔を見るなり、回れ右するのかなぁ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L08:0x0164",
+   "addr": "0x0164",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやまた、逮捕ーっとか言われそうな気がして』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x019A",
+   "addr": "0x019A",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「悪いことしてないなら、逮捕しないよ。やましいことがあるから、そんな風に思うんだよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L08:0x01F8",
+   "addr": "0x01F8",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くん、何かやましいことがあるのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/ai_L08:0x022B",
+   "addr": "0x022B",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ないです、まったく！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ならいいじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/ai_L08:0x026B",
+   "addr": "0x026B",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そうですけど……#いややっぱり",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/ai_L08:0x0289",
+   "addr": "0x0289",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『まぁ確かにそうですけど……。キングさんこそ気にならないんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x02D5",
+   "addr": "0x02D5",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「何が？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/ai_L08:0x02E9",
+   "addr": "0x02E9",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんとなく、こういうお店に警察関係者が出入りするのって、歓迎されないんじゃないかなぁって思って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x0353",
+   "addr": "0x0353",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ウチの店だって、やましいことは何もないからね。気にならないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/ai_L08:0x039D",
+   "addr": "0x039D",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、それもそうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x03B9",
+   "addr": "0x03B9",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「それに彼女は、地域の平和と安全を守る、立派な婦警さんだ。歓迎こそすれ、嫌がる理由はないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/ai_L08:0x041F",
+   "addr": "0x041F",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x0433",
+   "addr": "0x0433",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「えへへ、ブイ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L08:0x044D",
+   "addr": "0x044D",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いややっぱり今日はやめときます。なんとなく落ち着かないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x0491",
+   "addr": "0x0491",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ちょっとぉ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L08:0x04A9",
+   "addr": "0x04A9",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L08:0x04BF",
+   "addr": "0x04BF",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おやおや」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  }
+ ]
+}

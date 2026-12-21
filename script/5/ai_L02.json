@@ -1,0 +1,459 @@
+{
+ "source": "5/scr/ai_L02.sbd",
+ "entries": [
+  {
+   "id": "5/ai_L02:0x01B0",
+   "addr": "0x01B0",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あ、{giv}だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x01C3",
+   "addr": "0x01C3",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、アイだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x01D9",
+   "addr": "0x01D9",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「どこへ行こうとしてたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x01FD",
+   "addr": "0x01FD",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやあてもなくブラブラと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「怪しい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0237",
+   "addr": "0x0237",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『怪しくない、怪しくない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x025B",
+   "addr": "0x025B",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ちょっと監視が必要だね。一緒に来てもらうよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0291",
+   "addr": "0x0291",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、職務質問に任意連行？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x02B7",
+   "addr": "0x02B7",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうそう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x02CB",
+   "addr": "0x02CB",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうそうじゃないよ、私服ってことは今、勤務中じゃないんだろ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x0315",
+   "addr": "0x0315",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「いいからいいから♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0333",
+   "addr": "0x0333",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいからじゃないーっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x0355",
+   "addr": "0x0355",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「さぁさぁ、スイカ割りだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x037B",
+   "addr": "0x037B",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、どこへ連行されるのかと思えば……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x03AD",
+   "addr": "0x03AD",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「勤務中じゃないんだから、夏だし海だし遊ばなくちゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x03EB",
+   "addr": "0x03EB",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ま、そういうことなら』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x040B",
+   "addr": "0x040B",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "一緒に遊ぶ#撮ってもいい？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/ai_L02:0x0425",
+   "addr": "0x0425",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一緒に遊ぶよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x043D",
+   "addr": "0x043D",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうこなくっちゃ！　さぁ、目隠し目隠し！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0471",
+   "addr": "0x0471",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ、俺から！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x048D",
+   "addr": "0x048D",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「はーい、回って回って♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x04C1",
+   "addr": "0x04C1",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「いーち」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x04D3",
+   "addr": "0x04D3",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「にーい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「さーん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううう……目が回る～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x051B",
+   "addr": "0x051B",
+   "ptrs": [
+    "0x0163"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「さぁいけぇ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0533",
+   "addr": "0x0533",
+   "ptrs": [
+    "0x0169"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐるぐるぐる～～～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x0551",
+   "addr": "0x0551",
+   "ptrs": [
+    "0x016F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あははっ、{giv}酔っ払いみたい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x0578",
+   "addr": "0x0578",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『撮ってもいい？　アイの水着姿』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x05A0",
+   "addr": "0x05A0",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x05B0",
+   "addr": "0x05B0",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「……やっぱり盗撮犯だね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x05D2",
+   "addr": "0x05D2",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、そんなつもりじゃっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L02:0x05F8",
+   "addr": "0x05F8",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「かーえる！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L02:0x060E",
+   "addr": "0x060E",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょ、ちょっと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

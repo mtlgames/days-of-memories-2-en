@@ -1,0 +1,459 @@
+{
+ "source": "5/scr/kisara_L06.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_L06:0x0198",
+   "addr": "0x0198",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「こーんにちはっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x01B6",
+   "addr": "0x01B6",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あら、いらっしゃい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x01D6",
+   "addr": "0x01D6",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「何してるんですかー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x01F8",
+   "addr": "0x01F8",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}が撮った写真を、推敲中なの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「推敲？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x0235",
+   "addr": "0x0235",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「早い話、どれを誌面に使おうか、選んでる最中ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x026F",
+   "addr": "0x026F",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、これとかどう？　俺としては気に入ってるんだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x02B1",
+   "addr": "0x02B1",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うーん……芸術写真としてはいいと思うけど、アタシが欲しいのはこの人が活き活き働いてる姿なのよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x031D",
+   "addr": "0x031D",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタのセンスを否定するわけじゃないけど、これは記事のコンセプトに合わないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x0377",
+   "addr": "0x0377",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか……うーん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x0393",
+   "addr": "0x0393",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ふたりとも、真剣ですね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x03B9",
+   "addr": "0x03B9",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、ゴメン。せっかく来てくれたのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x03E9",
+   "addr": "0x03E9",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "意見聞かせて#また今度ね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_L06:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだ。せっかくだからキサラさんの意見も聞かせてよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x043F",
+   "addr": "0x043F",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「え？　ボク？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x0459",
+   "addr": "0x0459",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいだろカレン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x0473",
+   "addr": "0x0473",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうね。キサラちゃんも働く女性のひとりだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x04AB",
+   "addr": "0x04AB",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「キサラちゃん、この記事のテーマがそうだから、そのつもりで見てくれるかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x0501",
+   "addr": "0x0501",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「なるほど～。じゃあちょっと見せてもらいまーす」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x053B",
+   "addr": "0x053B",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「……ふんふん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x0555",
+   "addr": "0x0555",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あっこれ！　これなんかいいんじゃないですか！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x058F",
+   "addr": "0x058F",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どれどれ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x05A3",
+   "addr": "0x05A3",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「へぇ～、うんそうね、これなら文句ないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x05D7",
+   "addr": "0x05D7",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ決まりかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x05F5",
+   "addr": "0x05F5",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ええ。{giv}、早速これを編集部へ送ってちょうだい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x062E",
+   "addr": "0x062E",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはいっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x0646",
+   "addr": "0x0646",
+   "ptrs": [
+    "0x0130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「お役に立ちました？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x0666",
+   "addr": "0x0666",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「もうバッチリよ。それにしても、よく見つけたわね、こんなショット。こんな枚数に埋もれてたのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x06CE",
+   "addr": "0x06CE",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「なんだか、写ってる人が、一番輝いてる気がしたんですよ。それに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x071C",
+   "addr": "0x071C",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それが一番、{giv}さんの写真らしい{r}な、って……別に理由はないんですけど、なんとなく」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x0778",
+   "addr": "0x0778",
+   "ptrs": [
+    "0x015A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「へぇ～……。よかったわね～{giv}、アンタの写真を理解してくれる子がいて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/kisara_L06:0x07C7",
+   "addr": "0x07C7",
+   "ptrs": [
+    "0x0160"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだよ、その言い方～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x07E9",
+   "addr": "0x07E9",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えへへ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L06:0x07FD",
+   "addr": "0x07FD",
+   "ptrs": [
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『仕事中なんだ、また今度ね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L06:0x0821",
+   "addr": "0x0821",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「はい、お邪魔しました。またジムで待ってますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  }
+ ]
+}

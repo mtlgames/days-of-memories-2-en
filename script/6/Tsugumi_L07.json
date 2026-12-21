@@ -1,0 +1,302 @@
+{
+ "source": "6/scr/Tsugumi_L07.sbd",
+ "entries": [
+  {
+   "id": "6/Tsugumi_L07:0x0123",
+   "addr": "0x0123",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ん？　中から声がする』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0147",
+   "addr": "0x0147",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさんが誰かと話してるのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0173",
+   "addr": "0x0173",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……そうよ。ここはなにも変わっていない。あの時のままよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x01B6",
+   "addr": "0x01B6",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「あやめは……変わったのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x01DD",
+   "addr": "0x01DD",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「私は……そうね、ずいぶん変わってしまったのかもしれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0220",
+   "addr": "0x0220",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あやめさんと壱塚つぐみだ……つぐみ、仮面を取ってる！？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0262",
+   "addr": "0x0262",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……普段はぜんぜん似てないのに、こうして見ると本当に双子だな。そっくりだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめのこと、ちゃんと思い出したい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x02ED",
+   "addr": "0x02ED",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「もう、ひとりぼっちはイヤだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0318",
+   "addr": "0x0318",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「思い出せなくてもいいの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x033F",
+   "addr": "0x033F",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私はずっと、つぐみといっしょよ。ひとりになんかさせないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0388",
+   "addr": "0x0388",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（どうにも入り込めない雰囲気だな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x03B2",
+   "addr": "0x03B2",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "病室に帰る#つぐみの顔を見る",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x03CE",
+   "addr": "0x03CE",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ふたりの時間をジャマしちゃいけないな。おとなしく部屋に戻ろう……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x041A",
+   "addr": "0x041A",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（でも、この角度じゃ、つぐみの顔が見えないぃ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0450",
+   "addr": "0x0450",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんとしても見たいところだぜ{r}……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x047F",
+   "addr": "0x047F",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（って……ああっ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x049B",
+   "addr": "0x049B",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x04A4",
+   "addr": "0x04A4",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x04B7",
+   "addr": "0x04B7",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「そんなところでなにをしてるんですか、{giv}さん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x04F3",
+   "addr": "0x04F3",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『すいません……。その、のぞくつもりでは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0525",
+   "addr": "0x0525",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}……最低なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/Tsugumi_L07:0x0546",
+   "addr": "0x0546",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ああっ、もう仮面を……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

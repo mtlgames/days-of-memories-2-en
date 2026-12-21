@@ -1,0 +1,189 @@
+{
+ "source": "6/scr/Ninon_S01.sbd",
+ "entries": [
+  {
+   "id": "6/Ninon_S01:0x00AF",
+   "addr": "0x00AF",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あぁ～、退屈だ。マンガでも読もうかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x00DF",
+   "addr": "0x00DF",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……ニノンも本を読んでる）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x0103",
+   "addr": "0x0103",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（入院、長いのかな。なんか堂々としているな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x0137",
+   "addr": "0x0137",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……えーっと、ニノン。なに読んでるんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x016B",
+   "addr": "0x016B",
+   "ptrs": [
+    "0x0054",
+    "0x0066",
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S01:0x0180",
+   "addr": "0x0180",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ずいぶん分厚い本だな。ひょっとして、勉強中か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『学校に行けないから自習してるのか。エライな～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x01F2",
+   "addr": "0x01F2",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　ずいぶん難しそうな本だけど、これ何語で書いてるんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x0238",
+   "addr": "0x0238",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「ウザイし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S01:0x0251",
+   "addr": "0x0251",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『えっ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「呪文を覚えてる最中なの。これ以上ジャマしたら、呪うから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_S01:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『のろうぅ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（え……魔術書？　ほんとに呪文を覚えてるのかよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_S01:0x02F8",
+   "addr": "0x02F8",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（あぶなっかしい……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

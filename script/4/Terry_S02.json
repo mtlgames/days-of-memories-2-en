@@ -1,0 +1,185 @@
+{
+ "source": "4/scr/Terry_S02.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_S02:0x0116",
+   "addr": "0x0116",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_S02:0x0128",
+   "addr": "0x0128",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ、テリー先生。何を見つめて……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_S02:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、ロック君だ。また女子に囲まれてる）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_S02:0x0186",
+   "addr": "0x0186",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「あ、テリー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_S02:0x01A0",
+   "addr": "0x01A0",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_S02:0x01AB",
+   "addr": "0x01AB",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリー、ランチにしようぜ。探してたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_S02:0x01DF",
+   "addr": "0x01DF",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「でも、あの娘たちはいいのかい？　友達だろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_S02:0x0217",
+   "addr": "0x0217",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「友達なんかじゃねぇよ。見てたなら助けてくれてもいいのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_S02:0x025B",
+   "addr": "0x025B",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「助ける？　俺はせっかく友達ができたのに邪魔しちゃ悪いかと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_S02:0x02A5",
+   "addr": "0x02A5",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「おっと、父親面の説教は抜きにして、さっさと食べようぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_S02:0x02E7",
+   "addr": "0x02E7",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「オレがいないと、ろくなもん食わないだろ？　テリーは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_S02:0x0327",
+   "addr": "0x0327",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、それもそうだな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_S02:0x034B",
+   "addr": "0x034B",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ザッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_S02:0x0352",
+   "addr": "0x0352",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生とロック君、いつもお互いのことを心配してるんだぁ。すごいな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

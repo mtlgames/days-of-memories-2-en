@@ -1,0 +1,110 @@
+{
+ "source": "6/scr/end_14.sbd",
+ "entries": [
+  {
+   "id": "6/end_14:0x00C1",
+   "addr": "0x00C1",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くそっ、俺も男だ。ここは、あやめさんを止めさせないと……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_14:0x0107",
+   "addr": "0x0107",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『落ち着いてくれ、あやめさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_14:0x012F",
+   "addr": "0x012F",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……あなたの鎮魂を一生かけて祈ります。死んでください」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/end_14:0x0174",
+   "addr": "0x0174",
+   "ptrs": [
+    "0x0069",
+    "0x008D",
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "グサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_14:0x017D",
+   "addr": "0x017D",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ……そ、ん、な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_14:0x019D",
+   "addr": "0x019D",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐふっ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_14:0x01B3",
+   "addr": "0x01B3",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_14:0x01C7",
+   "addr": "0x01C7",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「アーメン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  }
+ ]
+}

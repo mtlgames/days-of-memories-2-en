@@ -1,0 +1,354 @@
+{
+ "source": "4/scr/Iori_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Iori_M02:0x0180",
+   "addr": "0x0180",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}、ちょっとネオジオランド寄って行こうよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x01B5",
+   "addr": "0x01B5",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん……でもこれから稽古があるしなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x01E7",
+   "addr": "0x01E7",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いいからいいから、ちょっとだけだって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x0219",
+   "addr": "0x0219",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「オイ、ひと言あってもいいんじゃねぇのか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Iori_M02:0x024C",
+   "addr": "0x024C",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「貴様と交わす言葉などない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Iori_M02:0x0271",
+   "addr": "0x0271",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x0287",
+   "addr": "0x0287",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「庵様！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくんと怖い人だ……なんか雲行きが怪しいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x02D5",
+   "addr": "0x02D5",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「テメェからぶつかったんだ。詫びのひとつも入れたらどうなんだ、オッサン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Iori_M02:0x0325",
+   "addr": "0x0325",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「フン。弱者が道を譲るのがこの世の道理だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_M02:0x0358",
+   "addr": "0x0358",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「ンだと。なら、テメェが道を譲る立場だってことを教えてやるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Iori_M02:0x039E",
+   "addr": "0x039E",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「面白い。やってみせろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_M02:0x03BF",
+   "addr": "0x03BF",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「やっちゃえ～お兄ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/Iori_M02:0x03E5",
+   "addr": "0x03E5",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「う～ゾクゾクする。{giv}、あんたはどっちを応援するの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x0424",
+   "addr": "0x0424",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x0436",
+   "addr": "0x0436",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "庵#Ｋ´",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_M02:0x043E",
+   "addr": "0x043E",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっと……じゃあ、カオリと同じで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x046A",
+   "addr": "0x046A",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「よし、よく言った！　お姉さん嬉しいよ。じゃ、しっかり応援するわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x04BA",
+   "addr": "0x04BA",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「せーの、い・お・りーん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x04E0",
+   "addr": "0x04E0",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うぅ、恥ずかしい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x0500",
+   "addr": "0x0500",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっと……じゃあ、幼馴染だしけーくんで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Iori_M02:0x0532",
+   "addr": "0x0532",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「私と対立するわけね。いいわ、親友と闘うのも燃えるかも！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Iori_M02:0x0576",
+   "addr": "0x0576",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「お兄ちゃん、がんばれ～！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/Iori_M02:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ、なんだか妙な展開になってきちまったな。オイ、この勝負預けるぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Iori_M02:0x05EC",
+   "addr": "0x05EC",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「フン、逃げたか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Iori_M02:0x060B",
+   "addr": "0x060B",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Iori_M02:0x0612",
+   "addr": "0x0612",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あらら、ふたりとも行っちゃった）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

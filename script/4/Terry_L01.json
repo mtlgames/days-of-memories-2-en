@@ -1,0 +1,356 @@
+{
+ "source": "4/scr/Terry_L01.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L01:0x01A8",
+   "addr": "0x01A8",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（昨日からバスケ部のマネージャーになったんだよな、わたし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x01EE",
+   "addr": "0x01EE",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ、何かもめてる？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x020E",
+   "addr": "0x020E",
+   "ptrs": [
+    "0x0034"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部員１{r}「俺たちは俺たちのやり方で練習してきたんですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部員１"
+  },
+  {
+   "id": "4/Terry_L01:0x024A",
+   "addr": "0x024A",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部員２{r}「いきなりやってきた顧問に変えられても、困るんスけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部員２"
+  },
+  {
+   "id": "4/Terry_L01:0x028A",
+   "addr": "0x028A",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「なんだ、何が言いたいんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L01:0x02B2",
+   "addr": "0x02B2",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部員１{r}「つまりセンセーの実力を見せてもらいたいんですよ。俺たちを指導する力があるかどうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部員１"
+  },
+  {
+   "id": "4/Terry_L01:0x0310",
+   "addr": "0x0310",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「勝負しろってことだな。ＯＫ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L01:0x033A",
+   "addr": "0x033A",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええ～、１対３なんて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x007F",
+    "0x00CB",
+    "0x0171"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L01:0x0367",
+   "addr": "0x0367",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「キャー！　テリー先生！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Terry_L01:0x038D",
+   "addr": "0x038D",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わっ、いつの間にか見物の女子がいっぱい！　わたし……どうしよう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x03D9",
+   "addr": "0x03D9",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "テリー先生かっこいい！#負けるなバスケ部",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L01:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生、かっこいい！　がんばって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x0433",
+   "addr": "0x0433",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「サンキュー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L01:0x044D",
+   "addr": "0x044D",
+   "ptrs": [
+    "0x00D1",
+    "0x0177"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「キャー！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Terry_L01:0x0467",
+   "addr": "0x0467",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「余裕だねぇ、先生」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L01:0x0485",
+   "addr": "0x0485",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ、いつの間に！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x04A5",
+   "addr": "0x04A5",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部員１{r}「俺たちの負けだ……。生意気なこと言ってすいませんでした！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部員１"
+  },
+  {
+   "id": "4/Terry_L01:0x04EB",
+   "addr": "0x04EB",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "部員２{r}「先生。いや、コーチ！　俺たち一生ついていきます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "部員２"
+  },
+  {
+   "id": "4/Terry_L01:0x0529",
+   "addr": "0x0529",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ま、仲良くやろうぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L01:0x0549",
+   "addr": "0x0549",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生、すごい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x0569",
+   "addr": "0x0569",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「なんだ、いい香りがすると思ったら、応援してくれたのか。サンキュー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L01:0x05B9",
+   "addr": "0x05B9",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポーンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L01:0x05C4",
+   "addr": "0x05C4",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃっ！　ボール』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x05E0",
+   "addr": "0x05E0",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「わ、ステキ。よかったわね、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L01:0x060B",
+   "addr": "0x060B",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『負けるな、バスケ部！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L01:0x062B",
+   "addr": "0x062B",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ……やっぱり、テリー先生にはかなわなそう。こりゃ、みんなもさからえないなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

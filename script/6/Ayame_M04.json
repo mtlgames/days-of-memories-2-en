@@ -1,0 +1,522 @@
+{
+ "source": "6/scr/Ayame_M04.sbd",
+ "entries": [
+  {
+   "id": "6/Ayame_M04:0x0219",
+   "addr": "0x0219",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ふぁあ。散歩してたら眠くなったな。病室に戻って寝るか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x025D",
+   "addr": "0x025D",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くぁぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0273",
+   "addr": "0x0273",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ayame_M04:0x027C",
+   "addr": "0x027C",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いてっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0290",
+   "addr": "0x0290",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……え？　なんだ、ここ……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x02B8",
+   "addr": "0x02B8",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『寝ぼけて変な階段下りちゃったかな……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x02EA",
+   "addr": "0x02EA",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『この病院にこんな階があったんだ。ぜんぜん様子が違うな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x032A",
+   "addr": "0x032A",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ちょっと、見てみるか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x034E",
+   "addr": "0x034E",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ayame_M04:0x035B",
+   "addr": "0x035B",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐわぁ！　あ……頭が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x037F",
+   "addr": "0x037F",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「そんな……{giv}さん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Ayame_M04:0x039D",
+   "addr": "0x039D",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん！？　その棒……イテテッ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x03CB",
+   "addr": "0x03CB",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いま、後ろから殴ったの、あやめさんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ごめんなさい！　ドロボーだと思って……。どうして、ここへ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x044C",
+   "addr": "0x044C",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『寝ぼけて歩いてたら、いつの間にか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x047C",
+   "addr": "0x047C",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんなんですか？　ここは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x04A0",
+   "addr": "0x04A0",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……昔使われていた、聖アストライオス病院のフロアです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x0105"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「閉鎖されていて、普通、たどり着くはずがないんですけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x052E",
+   "addr": "0x052E",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『寝ぼけてたからかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x054E",
+   "addr": "0x054E",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『にしても、地下があったんですか。気づかなかったな～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x058C",
+   "addr": "0x058C",
+   "ptrs": [
+    "0x0117"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『外観はあんなにキレイなのに、実はずいぶん古い病院だったんですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x05D6",
+   "addr": "0x05D6",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……ここにはなにもありません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x0603",
+   "addr": "0x0603",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「病室に戻りましょう。ごいっしょしますわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x063A",
+   "addr": "0x063A",
+   "ptrs": [
+    "0x0129"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x064E",
+   "addr": "0x064E",
+   "ptrs": [
+    "0x0156"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もう大丈夫ですね。あのエレベーターは院長に点検をお願いしておきます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x06A1",
+   "addr": "0x06A1",
+   "ptrs": [
+    "0x015C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もう迷子になってはダメですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x06CE",
+   "addr": "0x06CE",
+   "ptrs": [
+    "0x0162"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "地下室のことを訊く#おとなしく寝る",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ayame_M04:0x06F0",
+   "addr": "0x06F0",
+   "ptrs": [
+    "0x017B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あの、ひとついいですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0714",
+   "addr": "0x0714",
+   "ptrs": [
+    "0x0181"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「なんでしょう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x0731",
+   "addr": "0x0731",
+   "ptrs": [
+    "0x0187"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あやめさんはどうしてあの地下室にいたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x076F",
+   "addr": "0x076F",
+   "ptrs": [
+    "0x018D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もう閉鎖されている、古い場所なんですよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x07A5",
+   "addr": "0x07A5",
+   "ptrs": [
+    "0x019C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「病院内の見回りも私の仕事です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x07D2",
+   "addr": "0x07D2",
+   "ptrs": [
+    "0x01A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「閉鎖したとはいえ、掃除はしないと不衛生ですしね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x0811",
+   "addr": "0x0811",
+   "ptrs": [
+    "0x01A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「わかりましたか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x0832",
+   "addr": "0x0832",
+   "ptrs": [
+    "0x01AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0846",
+   "addr": "0x0846",
+   "ptrs": [
+    "0x01BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「では、おやすみなさい。頭に湿布も貼りましたし、ゆっくり休んでください」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x089B",
+   "addr": "0x089B",
+   "ptrs": [
+    "0x01D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……あまり掃除してるようには見えなかったけどなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x08D7",
+   "addr": "0x08D7",
+   "ptrs": [
+    "0x01EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わかりました。じゃ、おやすみなさい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ayame_M04:0x0905",
+   "addr": "0x0905",
+   "ptrs": [
+    "0x01FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「はい。ゆっくりおやすみなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/Ayame_M04:0x0932",
+   "addr": "0x0932",
+   "ptrs": [
+    "0x0212"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（はぁ。とんでもない目にあったな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

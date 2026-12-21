@@ -1,0 +1,224 @@
+{
+ "source": "4/scr/Terry_M03.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_M03:0x00ED",
+   "addr": "0x00ED",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あそこにいるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x0111",
+   "addr": "0x0111",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ストップ！　補導はされたくないだろう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x0145",
+   "addr": "0x0145",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「未成年がタバコはダメだぜ、ボーイ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x0173",
+   "addr": "0x0173",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……何なんだよ、てめぇは。うざってぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Terry_M03:0x01A3",
+   "addr": "0x01A3",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ブロロロ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_M03:0x01B2",
+   "addr": "0x01B2",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x01C6",
+   "addr": "0x01C6",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}、いたのか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x01DF",
+   "addr": "0x01DF",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "わたしからも注意します#捕まえちゃえば良かったのに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_M03:0x0211",
+   "addr": "0x0211",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしからも、けーくんに注意しておきます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x0245",
+   "addr": "0x0245",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そうか。じゃあよろしく頼む。学校にも来るように伝えてくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x028B",
+   "addr": "0x028B",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}は優しいな。あのボーイに気があるのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何を言ってるんですか！　ただの幼馴染ですよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x02F8",
+   "addr": "0x02F8",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＨＡＨＡＨＡ。まぁ、そういうことにしといてやろう。頼もしい風紀委員長みたいだな、{giv}は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x0359",
+   "addr": "0x0359",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（テリー先生ってば、簡単にドキッとすること言うんだから……もう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x03A3",
+   "addr": "0x03A3",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくんってば、ほんとに不良なんだから！　一度先生に捕まって、反省するべきですね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M03:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ん？　ずいぶん親しそうな言い方だな。彼の口うるさい妹ってとこか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M03:0x044F",
+   "addr": "0x044F",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『く、口うるさい！？　ガーン！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "source": "4/scr/Train_15.sbd",
+ "entries": [
+  {
+   "id": "4/Train_15:0x0117",
+   "addr": "0x0117",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パン！　パン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_15:0x0128",
+   "addr": "0x0128",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "父{r}「{giv}、おめでとう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "父"
+  },
+  {
+   "id": "4/Train_15:0x0141",
+   "addr": "0x0141",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「やっと17歳ね。まだまだ大人の女とは言えないけどっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/Train_15:0x017E",
+   "addr": "0x017E",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うう～、ついに誕生日が来ちゃったよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_15:0x01AE",
+   "addr": "0x01AE",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "父{r}「なんだ、祝ってるのに、その不満な顔は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "父"
+  },
+  {
+   "id": "4/Train_15:0x01DC",
+   "addr": "0x01DC",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うれしいけど、とくに予定もないなんて……。なんだかむなしいや。ちょっと出かけようかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

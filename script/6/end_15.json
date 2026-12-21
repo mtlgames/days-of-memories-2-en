@@ -1,0 +1,200 @@
+{
+ "source": "6/scr/end_15.sbd",
+ "entries": [
+  {
+   "id": "6/end_15:0x010A",
+   "addr": "0x010A",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……いや、ここは逃げてる場合じゃない！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_15:0x013C",
+   "addr": "0x013C",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（とにかく、こいつを倒さないと俺達は助からないんだ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_15:0x017A",
+   "addr": "0x017A",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ち、ちくしょう……。うあああああ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_15:0x01A8",
+   "addr": "0x01A8",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_15:0x01AF",
+   "addr": "0x01AF",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「“知彼知己者、百戦不殆”　まず己の力を知れよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/end_15:0x01EA",
+   "addr": "0x01EA",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「身の程ってヤツをな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/end_15:0x020D",
+   "addr": "0x020D",
+   "ptrs": [
+    "0x007F",
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_15:0x021A",
+   "addr": "0x021A",
+   "ptrs": [
+    "0x0085",
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐ……あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_15:0x0232",
+   "addr": "0x0232",
+   "ptrs": [
+    "0x008B",
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さぁん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/end_15:0x024C",
+   "addr": "0x024C",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なにか、なにかすきを見つけない　と……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/end_15:0x0280",
+   "addr": "0x0280",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「どうした。来ないのなら、こっちから行くぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/end_15:0x02B7",
+   "addr": "0x02B7",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「テメェは、そうだな……車裂きにしてやるぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/end_15:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/end_15:0x0304",
+   "addr": "0x0304",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "グサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/end_15:0x030D",
+   "addr": "0x030D",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ……そ、ん、な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

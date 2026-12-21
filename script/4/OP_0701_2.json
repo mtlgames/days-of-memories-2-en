@@ -1,0 +1,637 @@
+{
+ "source": "4/scr/OP_0701_2.sbd",
+ "entries": [
+  {
+   "id": "4/OP_0701_2:0x0223",
+   "addr": "0x0223",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キーンコーンカーンコーン……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_2:0x0242",
+   "addr": "0x0242",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっとお昼だぁ。朝から走ったから、おなかペコペコ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x027E",
+   "addr": "0x027E",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほら、早く売店に行くわよ。さぁて、何をおごってもらおうかしら～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x02CA",
+   "addr": "0x02CA",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　わたし、カオリにお昼おごるなんて約束したっけ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「何言ってんの。誰のおかげで、遅刻にならずにすんだと思ってるのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0358",
+   "addr": "0x0358",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「私は、受けた恩をアダで返すような子に、{giv}を育てた覚えはないわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x03A5",
+   "addr": "0x03A5",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしだって、同い年に育てられた覚えなんてないよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x03E5",
+   "addr": "0x03E5",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それに、代返なんて頼んでないのに。いけないんだよ、ズルなんかしちゃ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0433",
+   "addr": "0x0433",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「バカ正直ねぇ。そんなマジメだから、彼氏のひとりもできないのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x047D",
+   "addr": "0x047D",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なな何それ！　関係ナイでしょ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x04A7",
+   "addr": "0x04A7",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「もっと遊ばないとダメよ、{giv}は。もうすぐ夏休みなのに、どうすんの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x04F4",
+   "addr": "0x04F4",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなの、勉強と道場の稽古で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0520",
+   "addr": "0x0520",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「それが乙女の真っ当な夏！？　17の夏は一度しかないのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「アンタは遅れてるんだから、せめて夏休みデビューぐらいしなきゃ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x05B2",
+   "addr": "0x05B2",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なつやすみでびゅー？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x05D2",
+   "addr": "0x05D2",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ま、そんな天然なトコが{giv}のカワイイとこだけど！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x060D",
+   "addr": "0x060D",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほらほら、お姉さんが教育してあげるから、早くパン食べに行くわよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x065B",
+   "addr": "0x065B",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、テキトーなこと言ってぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0683",
+   "addr": "0x0683",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラガラ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_2:0x068E",
+   "addr": "0x068E",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「フゥ～、あいかわらず小汚い教室。{r}ボクのオートクチュールの制服にほこりがついちゃうじゃないカ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_2:0x06F6",
+   "addr": "0x06F6",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0708",
+   "addr": "0x0708",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「アッシュ、アンタ今頃登校？　もう昼休みだっての！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0746",
+   "addr": "0x0746",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ボンジュール、子猫ちゃんたち♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0774",
+   "addr": "0x0774",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ボクがいなくて、さみしくしてたかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x07A8",
+   "addr": "0x07A8",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……ナニ言ってんの？　コイツ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x07D2",
+   "addr": "0x07D2",
+   "ptrs": [
+    "0x012F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「わるいけど、ボクは時間にしばられない自由人なのサ。つかまえようとしたって、ダメだからね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x083A",
+   "addr": "0x083A",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x084C",
+   "addr": "0x084C",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ア、アッシュ君もパン食べに行く？　お昼ごはんは食べないとダメだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0898",
+   "addr": "0x0898",
+   "ptrs": [
+    "0x0153"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「悪いけど、キミたちの食べるモノは、ボクの口に合わなくてね。遠慮させてもらうよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x08F4",
+   "addr": "0x08F4",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、おなか空いちゃうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0918",
+   "addr": "0x0918",
+   "ptrs": [
+    "0x0168"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「爺や」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x092C",
+   "addr": "0x092C",
+   "ptrs": [
+    "0x016E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パチンッ☆{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_2:0x0939",
+   "addr": "0x0939",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "爺や{r}「はっ、ただいま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "爺や"
+  },
+  {
+   "id": "4/OP_0701_2:0x0953",
+   "addr": "0x0953",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カチャ、カチャ、カチャ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_2:0x0970",
+   "addr": "0x0970",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……うわ、すごいお弁当』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0992",
+   "addr": "0x0992",
+   "ptrs": [
+    "0x018F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「コレ、どこの国の王宮料理？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x09BA",
+   "addr": "0x09BA",
+   "ptrs": [
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「アハ♪　これが本日のささやかなランチってワケさ。キミたちにも、わけてあげていいけど？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0A1E",
+   "addr": "0x0A1E",
+   "ptrs": [
+    "0x01A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴクリッ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0A32",
+   "addr": "0x0A32",
+   "ptrs": [
+    "0x01AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ふざけんじゃないわよ！　行くわよ、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0A65",
+   "addr": "0x0A65",
+   "ptrs": [
+    "0x01B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0A79",
+   "addr": "0x0A79",
+   "ptrs": [
+    "0x01B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「キミたちにはもったいなさすぎたかな？　じゃ、行ってらっしゃ～い」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0AC7",
+   "addr": "0x0AC7",
+   "ptrs": [
+    "0x01CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_2:0x0ACE",
+   "addr": "0x0ACE",
+   "ptrs": [
+    "0x01E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……アッシュ君、いつも豪華だねぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0AFA",
+   "addr": "0x0AFA",
+   "ptrs": [
+    "0x01EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いつ話してもムカつくヤツ！　アイツ、金持ちだからっていばりすぎ！　学校に執事なんて連れてくるしさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0B68",
+   "addr": "0x0B68",
+   "ptrs": [
+    "0x01F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、面白い人だよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0B88",
+   "addr": "0x0B88",
+   "ptrs": [
+    "0x0201"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ったく、{giv}はノンキなんだから……。そんなスキだらけじゃ、いつかつけこまれるわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0BE5",
+   "addr": "0x0BE5",
+   "ptrs": [
+    "0x0207"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『つけこまれるって？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_2:0x0C03",
+   "addr": "0x0C03",
+   "ptrs": [
+    "0x0216"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まぁ、いいわ。それより、たっぷりおごってもらうからね。ムカついたらますますおなか空いちゃったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_2:0x0C6F",
+   "addr": "0x0C6F",
+   "ptrs": [
+    "0x021C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなぁ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "source": "4/scr/K_L07.sbd",
+ "entries": [
+  {
+   "id": "4/K_L07:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、けーくんだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x0174",
+   "addr": "0x0174",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……と、横にいるゴスロリの子は、妹さん？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x01A8",
+   "addr": "0x01A8",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「ちょっと、そこのおばさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x01CE",
+   "addr": "0x01CE",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、おば！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x01E4",
+   "addr": "0x01E4",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「お兄ちゃんに近づかないで。お兄ちゃんは、クーラだけのものなんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x0234",
+   "addr": "0x0234",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x0244",
+   "addr": "0x0244",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "じゃあ、３人で遊ぼ#うん……わかった",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L07:0x0268",
+   "addr": "0x0268",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっと、じゃあ、３人で遊ぼ。それならいい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x029E",
+   "addr": "0x029E",
+   "ptrs": [
+    "0x008F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「エー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x02B0",
+   "addr": "0x02B0",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゲーム、苦手なのかな？　わたし、こう見えてもけっこー強いんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x02FC",
+   "addr": "0x02FC",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「クーラだって負けないもん！　コテンパンにしちゃうんだから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x0344",
+   "addr": "0x0344",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よーし、じゃあ、勝負ね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x0366",
+   "addr": "0x0366",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「クーラ、何さわいでんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/K_L07:0x0389",
+   "addr": "0x0389",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「あ、お兄ちゃん！　クーラ、さわいでなんてないよ。おとなしくしてたもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x03DB",
+   "addr": "0x03DB",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「ね、おねーさん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x03F9",
+   "addr": "0x03F9",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おねーさん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x0411",
+   "addr": "0x0411",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そうか。だったらいーけどよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L07:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「……ベー、だっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x0453",
+   "addr": "0x0453",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x0463",
+   "addr": "0x0463",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「なんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L07:0x0477",
+   "addr": "0x0477",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「なんでもないよ。ゲーム、楽しいねってお話してたのッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x04B7",
+   "addr": "0x04B7",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そうかよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L07:0x04CB",
+   "addr": "0x04CB",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『け、けーくん……かわいらしい妹さんを、お持ち、ね……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x050B",
+   "addr": "0x050B",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「関係ねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L07:0x0521",
+   "addr": "0x0521",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「クーラがかわいいのなんて、あたりまえでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x055B",
+   "addr": "0x055B",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうねぇ、フフフ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x057F",
+   "addr": "0x057F",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ああっ！　なんて子なの、もぅ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x05A9",
+   "addr": "0x05A9",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん……わかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x05C9",
+   "addr": "0x05C9",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「ヤクソクだよ。バイバイッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_L07:0x05EF",
+   "addr": "0x05EF",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L07:0x05FE",
+   "addr": "0x05FE",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『行っちゃった……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L07:0x061A",
+   "addr": "0x061A",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（けーくんのこと、大好きなんだなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

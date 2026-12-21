@@ -1,0 +1,69 @@
+{
+ "source": "4/scr/Train_13.sbd",
+ "entries": [
+  {
+   "id": "4/Train_13:0x005C",
+   "addr": "0x005C",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『フ～、朝からシャワー浴びるとスッキリするな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_13:0x0092",
+   "addr": "0x0092",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『スッキリついでに、またカオリからもらった香水つけてみよっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_13:0x00D8",
+   "addr": "0x00D8",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "シプレ系#フゼア系",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_13:0x00EA",
+   "addr": "0x00EA",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わぁ、なんだかすっごくリラックスする。あたたかい香りだな。これにしようっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_13:0x0140",
+   "addr": "0x0140",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これって、ラベンダーの香り？　すごく大人っぽい……ちょっとだけなら、いっかぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

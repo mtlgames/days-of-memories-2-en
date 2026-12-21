@@ -1,0 +1,404 @@
+{
+ "source": "4/scr/Ryo_S01.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_S01:0x01B2",
+   "addr": "0x01B2",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんにちはー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x01CC",
+   "addr": "0x01CC",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「おう、{fam}よく来たな。もう稽古を始めるぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x01FF",
+   "addr": "0x01FF",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、すぐに着替えてきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x0227",
+   "addr": "0x0227",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "たっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_S01:0x022E",
+   "addr": "0x022E",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（今日はお休みの人いないみたいだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x025A",
+   "addr": "0x025A",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ごそごそ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_S01:0x0265",
+   "addr": "0x0265",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『着替えました！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x027F",
+   "addr": "0x027F",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「じゃあ、今日の稽古を始める」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x02A7",
+   "addr": "0x02A7",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「お願いしますっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x02C9",
+   "addr": "0x02C9",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「まずはいつもどおり、正拳突き500から、１、２、３……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「ハッ！　ハッ！　ハッ！　……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x0338",
+   "addr": "0x0338",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}！　拳はもっと高く！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x035B",
+   "addr": "0x035B",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅうっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_S01:0x0366",
+   "addr": "0x0366",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『は、はい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x037C",
+   "addr": "0x037C",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ハッ、ハッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_S01:0x0389",
+   "addr": "0x0389",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よし、いい突きだ。そのまま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『押忍！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x03C3",
+   "addr": "0x03C3",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（リョウ師範にほめられた！　誰よりもがんばって、リョウ師範に一歩でも近付くぞ。オー！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x0421",
+   "addr": "0x0421",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日もよろしくお願いしますっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x044B",
+   "addr": "0x044B",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よし、これで全員そろったな。では、今日は大会も近いことだし、少しきつめの練習を行う」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x04AB",
+   "addr": "0x04AB",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「えー！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x04C5",
+   "addr": "0x04C5",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「返事は？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x04DB",
+   "addr": "0x04DB",
+   "ptrs": [
+    "0x012A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「お、押忍っ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「ヒィヒィ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x0517",
+   "addr": "0x0517",
+   "ptrs": [
+    "0x016C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よ～し、これまで！　みんなよくがんばってるじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x0559",
+   "addr": "0x0559",
+   "ptrs": [
+    "0x017B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「これなら大丈夫だ。明日から大会までは、ずっとこのメニューでいくぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_S01:0x05A9",
+   "addr": "0x05A9",
+   "ptrs": [
+    "0x0181"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生一同{r}「ヒエ～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生一同"
+  },
+  {
+   "id": "4/Ryo_S01:0x05C3",
+   "addr": "0x05C3",
+   "ptrs": [
+    "0x0187"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生１{r}「リョウ先生って限度を知らなすぎ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生１"
+  },
+  {
+   "id": "4/Ryo_S01:0x05F5",
+   "addr": "0x05F5",
+   "ptrs": [
+    "0x018D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "門下生２{r}「自分の体と俺たちのをいっしょにしないでくれよな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "門下生２"
+  },
+  {
+   "id": "4/Ryo_S01:0x0633",
+   "addr": "0x0633",
+   "ptrs": [
+    "0x0193"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ううっ、みんな文句たらたら……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_S01:0x065D",
+   "addr": "0x065D",
+   "ptrs": [
+    "0x0199"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（たしかにツライけど、強くなるためだ。わたしは弱音なんてはかないぞ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "source": "6/scr/ENC_T2_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "6/ENC_T2_Afternoon:0x0129",
+   "addr": "0x0129",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『バイオスフィアの説明プレートがあるぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0159",
+   "addr": "0x0159",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ふーん、アリゾナ州の実験場がモデルになっているのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x019B",
+   "addr": "0x019B",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『退院したら、ちょっと調べてみよっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x01C9",
+   "addr": "0x01C9",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あら、ベッドで寝ているなんて珍しいわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0204",
+   "addr": "0x0204",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いちおう患者なんですけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x022C",
+   "addr": "0x022C",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「ふふ。そうね、忘れてたわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0259",
+   "addr": "0x0259",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『葬儀のあとみたいだ。そうか、ここ病院だもんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0291",
+   "addr": "0x0291",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x02A1",
+   "addr": "0x02A1",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういや、うちの家ってどこの宗派だっけ……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x02D9",
+   "addr": "0x02D9",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガコン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x02E2",
+   "addr": "0x02E2",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おっ……当たりが出た。ジュースもう１本か』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ど・れ・に・し・よ・う・か・な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0344",
+   "addr": "0x0344",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『“スッパイおしるこ”にしよう。これ、クセになる味だなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T2_Afternoon:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "エラーイベントです。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

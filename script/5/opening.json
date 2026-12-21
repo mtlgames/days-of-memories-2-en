@@ -1,0 +1,3298 @@
+{
+ "source": "5/scr/opening.sbd",
+ "entries": [
+  {
+   "id": "5/opening:0x0A24",
+   "addr": "0x0A24",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「{giv}♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x0A38",
+   "addr": "0x0A38",
+   "ptrs": [
+    "0x002D",
+    "0x01E3",
+    "0x03C8",
+    "0x06F7",
+    "0x0948",
+    "0x0A11"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/opening:0x0A45",
+   "addr": "0x0A45",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「{giv}ってばぁ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x0A61",
+   "addr": "0x0A61",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、うぅん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0A7B",
+   "addr": "0x0A7B",
+   "ptrs": [
+    "0x004B",
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「{giv}ちゃん♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x0A95",
+   "addr": "0x0A95",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『んぅ……むにゃむにゃ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0AB5",
+   "addr": "0x0AB5",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「――いい加減起きなさいよ、この{r}バカッ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x0AEF",
+   "addr": "0x0AEF",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おわあっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0B07",
+   "addr": "0x0B07",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタねぇ、このアタシが、優しく起こしてあげてるっていうのに、いつまで寝てるのよ、いつまで！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0B71",
+   "addr": "0x0B71",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まったく、居候の分際で、いい気なもんね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0BA5",
+   "addr": "0x0BA5",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだカレンか……おはよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0BCB",
+   "addr": "0x0BCB",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「おはよう。さっさと支度なさい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0BF7",
+   "addr": "0x0BF7",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ、なんの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0C11",
+   "addr": "0x0C11",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「取材よ取材！　アンタにはカメラマンとして付き合ってもらうからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0C5D",
+   "addr": "0x0C5D",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？　聞いてないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0C81",
+   "addr": "0x0C81",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今、言ったわ。アタシが決めたことに、なんか文句ある？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0CC3",
+   "addr": "0x0CC3",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシが仕事振ってあげなきゃ、アンタ今日もまた父さんの雑用係よ。それでいいの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0D1F",
+   "addr": "0x0D1F",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0D2F",
+   "addr": "0x0D2F",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「わかったらさっさと起きる！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0D59",
+   "addr": "0x0D59",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0D6D",
+   "addr": "0x0D6D",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それじゃ父さん、{giv}借りるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0D96",
+   "addr": "0x0D96",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すみません、師匠』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0DB2",
+   "addr": "0x0DB2",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「おー行って来い行って来い」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x0DD6",
+   "addr": "0x0DD6",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（桜華院（おうかいん）敏蔵といえば業界では、少しは名の知られたカメラマンだ。その人が俺の師匠にあたる）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0E44",
+   "addr": "0x0E44",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（で、こいつがその娘で、今はフリージャーナリストをやっている、桜華院カレン。俺の幼なじみでもある）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x0EAE",
+   "addr": "0x0EAE",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「{giv}、そのお転婆の手綱、しっかり握っといてくれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x0EE7",
+   "addr": "0x0EE7",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「父さん。アタシの方が、{giv}の面倒をみてあげてるの。勘違いしないでよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0F36",
+   "addr": "0x0F36",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「はいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x0F48",
+   "addr": "0x0F48",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「もう――あれ？　父さん何、暇なの？　いやらしい目で、グラビア雑誌なんか眺めちゃって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x0FA8",
+   "addr": "0x0FA8",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「バカヤロー、仕事だ仕事。今度、この子を撮るかもしれなくてな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x0FEE",
+   "addr": "0x0FEE",
+   "ptrs": [
+    "0x016E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「へぇ、麻宮アテナじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1014",
+   "addr": "0x1014",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、知ってるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1034",
+   "addr": "0x1034",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……アンタこそ、知らないの？　まったく、ホントにカメラ以外興味ないんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x108C",
+   "addr": "0x108C",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『悪かったね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x10A2",
+   "addr": "0x10A2",
+   "ptrs": [
+    "0x0186"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今売り出し中の新人アイドル。ファンを大事にする子らしくって、人気あるのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x10F8",
+   "addr": "0x10F8",
+   "ptrs": [
+    "0x018C",
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x110A",
+   "addr": "0x110A",
+   "ptrs": [
+    "0x0192"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「この辺りでグラビア撮影をやりたいんだってよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x1140",
+   "addr": "0x1140",
+   "ptrs": [
+    "0x0198"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「確かこの子、この街出身だったはずよ。だからじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1180",
+   "addr": "0x1180",
+   "ptrs": [
+    "0x01BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「そんときゃ、{giv}も連れてくからな。カレン、今日みたいにいきなり連れ出すんじゃないぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/opening:0x11DB",
+   "addr": "0x11DB",
+   "ptrs": [
+    "0x01C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「しょうがないわね～。あ、でもその撮影、アタシもついてくかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1223",
+   "addr": "0x1223",
+   "ptrs": [
+    "0x01C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんで？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1237",
+   "addr": "0x1237",
+   "ptrs": [
+    "0x01D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「どこにネタが転がってるか、わからないじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1271",
+   "addr": "0x1271",
+   "ptrs": [
+    "0x01DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やれやれ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1285",
+   "addr": "0x1285",
+   "ptrs": [
+    "0x020A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ほらほら、ちゃっちゃと歩く！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x12AF",
+   "addr": "0x12AF",
+   "ptrs": [
+    "0x0210"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『待てって。まだ取材先も聞いてないんだぞ――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x12E5",
+   "addr": "0x12E5",
+   "ptrs": [
+    "0x0243"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「キャッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x12FC",
+   "addr": "0x12FC",
+   "ptrs": [
+    "0x0249"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、すみません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x131A",
+   "addr": "0x131A",
+   "ptrs": [
+    "0x024F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「い、いえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x1333",
+   "addr": "0x1333",
+   "ptrs": [
+    "0x025E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ゴメンなさい！　――ちょっと{giv}、アンタただでさえ荷物デカイんだから、気をつけなさいよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1396",
+   "addr": "0x1396",
+   "ptrs": [
+    "0x0264"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴ、ゴメン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x13AC",
+   "addr": "0x13AC",
+   "ptrs": [
+    "0x026A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「本当に大丈夫ですから、気にしないで下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x13E5",
+   "addr": "0x13E5",
+   "ptrs": [
+    "0x0279"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――あら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x13FD",
+   "addr": "0x13FD",
+   "ptrs": [
+    "0x027F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「何か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x1414",
+   "addr": "0x1414",
+   "ptrs": [
+    "0x0285"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「どこかで見たような……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1438",
+   "addr": "0x1438",
+   "ptrs": [
+    "0x028B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x144D",
+   "addr": "0x144D",
+   "ptrs": [
+    "0x0291"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「き、気のせいですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x1470",
+   "addr": "0x1470",
+   "ptrs": [
+    "0x0297"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「！　わかった！　アイドルの麻宮アテナちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x14AA",
+   "addr": "0x14AA",
+   "ptrs": [
+    "0x02A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x14BF",
+   "addr": "0x14BF",
+   "ptrs": [
+    "0x02AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――に、よく似てるわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x14E3",
+   "addr": "0x14E3",
+   "ptrs": [
+    "0x02B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「そんなこと、ないですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x150A",
+   "addr": "0x150A",
+   "ptrs": [
+    "0x02B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「あ、あの、じゃあ私そろそろ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x1539",
+   "addr": "0x1539",
+   "ptrs": [
+    "0x02BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ああ、ゴメンなさいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x155B",
+   "addr": "0x155B",
+   "ptrs": [
+    "0x02C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「それじゃあ、失礼します」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x1582",
+   "addr": "0x1582",
+   "ptrs": [
+    "0x02D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――ねぇ、アテナちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x15A8",
+   "addr": "0x15A8",
+   "ptrs": [
+    "0x02EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女の子{r}{t13}「はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女の子"
+  },
+  {
+   "id": "5/opening:0x15BF",
+   "addr": "0x15BF",
+   "ptrs": [
+    "0x02F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x15CD",
+   "addr": "0x15CD",
+   "ptrs": [
+    "0x0300"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ふふん♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x15E3",
+   "addr": "0x15E3",
+   "ptrs": [
+    "0x0306"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「――あぁっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x15FF",
+   "addr": "0x15FF",
+   "ptrs": [
+    "0x030C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ま～さか、こんなところで本物に会えるなんてね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x163B",
+   "addr": "0x163B",
+   "ptrs": [
+    "0x031B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あのすみません、今はプライベートなので、その――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x1679",
+   "addr": "0x1679",
+   "ptrs": [
+    "0x032A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ああ、別にどうこうするつもりないから、安心して。――はい、アタシの名刺。こういう者です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x16DD",
+   "addr": "0x16DD",
+   "ptrs": [
+    "0x0330"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「フリージャーナリスト……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x1703",
+   "addr": "0x1703",
+   "ptrs": [
+    "0x0336"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「といっても、芸能ネタは管轄外なんだけどね。何かあった時には、よろし{r}く～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1758",
+   "addr": "0x1758",
+   "ptrs": [
+    "0x0345"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「でも……あの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x1772",
+   "addr": "0x1772",
+   "ptrs": [
+    "0x034B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "俺も名刺渡すか#ここは黙っていよう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/opening:0x1794",
+   "addr": "0x1794",
+   "ptrs": [
+    "0x035B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの！　俺もこういう者で』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x17BC",
+   "addr": "0x17BC",
+   "ptrs": [
+    "0x0361"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「カメラマン、さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x17DA",
+   "addr": "0x17DA",
+   "ptrs": [
+    "0x0367"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今度、師匠がグラビア撮影させて頂くかもしれないってことで。そうなったら、お世話になります！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1840",
+   "addr": "0x1840",
+   "ptrs": [
+    "0x037A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタ、何黙ってるのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1864",
+   "addr": "0x1864",
+   "ptrs": [
+    "0x0380"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1872",
+   "addr": "0x1872",
+   "ptrs": [
+    "0x0386"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あのねアテナちゃん、こいつ、今度アテナちゃんのグラビア撮影をする、カメラマンの弟子なの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x18D6",
+   "addr": "0x18D6",
+   "ptrs": [
+    "0x038C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そう、なんですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x18F6",
+   "addr": "0x18F6",
+   "ptrs": [
+    "0x0392"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そしてアタシは、そのカメラマンの娘。だから、全然関係ないってわけじゃないのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1950",
+   "addr": "0x1950",
+   "ptrs": [
+    "0x0398"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そういうことだったんですか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x1978",
+   "addr": "0x1978",
+   "ptrs": [
+    "0x039E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「だから、アナタがこの辺りにいたことは、アタシたちも口外しないから、安心して」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x19D0",
+   "addr": "0x19D0",
+   "ptrs": [
+    "0x03A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そう言って頂けると、助かります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x19FC",
+   "addr": "0x19FC",
+   "ptrs": [
+    "0x03AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――と、いけない！　アポの時間になっちゃう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1A36",
+   "addr": "0x1A36",
+   "ptrs": [
+    "0x03B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}、ほら行くわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1A55",
+   "addr": "0x1A55",
+   "ptrs": [
+    "0x03B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ああ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1A69",
+   "addr": "0x1A69",
+   "ptrs": [
+    "0x03BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それじゃね、アテナちゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1A8F",
+   "addr": "0x1A8F",
+   "ptrs": [
+    "0x03C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あ、はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/opening:0x1AA5",
+   "addr": "0x1AA5",
+   "ptrs": [
+    "0x041F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ビックリした。芸能人が普通に歩いてるなんて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1ADB",
+   "addr": "0x1ADB",
+   "ptrs": [
+    "0x0425"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そりゃあ、アイドルだって家へ帰るでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1B0F",
+   "addr": "0x1B0F",
+   "ptrs": [
+    "0x042B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『家？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1B1F",
+   "addr": "0x1B1F",
+   "ptrs": [
+    "0x0431"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あの子、この街出身で、今でも実家から仕事に通ってるらしいから。あの辺りに住んでるんでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1B85",
+   "addr": "0x1B85",
+   "ptrs": [
+    "0x0437"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ。だからバレたら困るのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1BAD",
+   "addr": "0x1BAD",
+   "ptrs": [
+    "0x0446"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そ。間違っても言いふらすんじゃないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1BE1",
+   "addr": "0x1BE1",
+   "ptrs": [
+    "0x044C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかってるって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1BFB",
+   "addr": "0x1BFB",
+   "ptrs": [
+    "0x0452"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それより、これから行くのは、なんの取材かいい加減教えて欲しいんだけどな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1C4D",
+   "addr": "0x1C4D",
+   "ptrs": [
+    "0x0461"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ああ、地元のお店紹介よ。飲み屋さんだからね、昼間ならお客がいないから取材ＯＫってことで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1CB1",
+   "addr": "0x1CB1",
+   "ptrs": [
+    "0x0467"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふーん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1CC3",
+   "addr": "0x1CC3",
+   "ptrs": [
+    "0x046D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「気のない返事ねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1CE1",
+   "addr": "0x1CE1",
+   "ptrs": [
+    "0x0473"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないけどさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1D01",
+   "addr": "0x1D01",
+   "ptrs": [
+    "0x0479"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「スタジオで父さんのレフ板持ちやってるより、張り合いあるでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1D4B",
+   "addr": "0x1D4B",
+   "ptrs": [
+    "0x047F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だからって、こき使わないでくれよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1D77",
+   "addr": "0x1D77",
+   "ptrs": [
+    "0x0485"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何言ってるの。幼なじみが住み込みで弟子入りしてるんだもの、使わない方が損じゃない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1DD7",
+   "addr": "0x1DD7",
+   "ptrs": [
+    "0x048B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1DEF",
+   "addr": "0x1DEF",
+   "ptrs": [
+    "0x04A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ここよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1E03",
+   "addr": "0x1E03",
+   "ptrs": [
+    "0x04A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『げっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1E17",
+   "addr": "0x1E17",
+   "ptrs": [
+    "0x04AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よ、『げっ』って？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1E39",
+   "addr": "0x1E39",
+   "ptrs": [
+    "0x04B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺、パス』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1E4D",
+   "addr": "0x1E4D",
+   "ptrs": [
+    "0x04B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はぁ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1E61",
+   "addr": "0x1E61",
+   "ptrs": [
+    "0x04BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『この店はダメ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1E79",
+   "addr": "0x1E79",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「どうしてよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1E93",
+   "addr": "0x1E93",
+   "ptrs": [
+    "0x04CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってここは――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1EAF",
+   "addr": "0x1EAF",
+   "ptrs": [
+    "0x04EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「カレンさ～ん♪　いらっしゃい、お待ちしていましたよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x1EED",
+   "addr": "0x1EED",
+   "ptrs": [
+    "0x04F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（こいつがいるからなんだよな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1F17",
+   "addr": "0x1F17",
+   "ptrs": [
+    "0x04F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あぁヒデ、今日はよろしくね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x1F3F",
+   "addr": "0x1F3F",
+   "ptrs": [
+    "0x04FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「任せて下さい♪　誠心誠意、全身全霊をあげて、おもてなしさせて頂きますとも！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x1F95",
+   "addr": "0x1F95",
+   "ptrs": [
+    "0x0503"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『相変わらず、調子いいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x1FB9",
+   "addr": "0x1FB9",
+   "ptrs": [
+    "0x0509"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「あれ？　{giv}じゃないか、どうしてここにいるんだい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x1FF4",
+   "addr": "0x1FF4",
+   "ptrs": [
+    "0x050F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシが呼んだの。いいでしょ、気心の知れたカメラマンの方が」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x203C",
+   "addr": "0x203C",
+   "ptrs": [
+    "0x0515"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ヤダなぁカレンさん。{giv}とは永遠のライバルであって、気心が知れてるなんて仲じゃないですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x209D",
+   "addr": "0x209D",
+   "ptrs": [
+    "0x051B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それはお互い様』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x20B7",
+   "addr": "0x20B7",
+   "ptrs": [
+    "0x0521"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何言ってるの。子供の頃からつるんでるくせに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x20EF",
+   "addr": "0x20EF",
+   "ptrs": [
+    "0x0527"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『腐れ縁だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2105",
+   "addr": "0x2105",
+   "ptrs": [
+    "0x052D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そうですとも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x211D",
+   "addr": "0x211D",
+   "ptrs": [
+    "0x0533"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ったく、来るんじゃなかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2143",
+   "addr": "0x2143",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よ、ヒデのおかげで、ここ話が通しやすかったんだから。ね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x218B",
+   "addr": "0x218B",
+   "ptrs": [
+    "0x053F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そうですとも！　さぁさぁ、店長もお待ちかねですよ、どーぞどーぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x21D5",
+   "addr": "0x21D5",
+   "ptrs": [
+    "0x0545",
+    "0x0605"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ったく』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x21E7",
+   "addr": "0x21E7",
+   "ptrs": [
+    "0x055D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「賑やかだね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x21FF",
+   "addr": "0x21FF",
+   "ptrs": [
+    "0x0563"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あ、キングさん、今日はよろしくお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2239",
+   "addr": "0x2239",
+   "ptrs": [
+    "0x0569"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「こちらこそ。あれ？　なんで{giv}くんがいるんだい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2274",
+   "addr": "0x2274",
+   "ptrs": [
+    "0x056F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンに連れて来られたんですよ。まさかここの取材だとは思わなくて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x22C0",
+   "addr": "0x22C0",
+   "ptrs": [
+    "0x0575"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「キングさん、{giv}のこと、知ってるんですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x22F5",
+   "addr": "0x22F5",
+   "ptrs": [
+    "0x057B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ、秀紀の幼なじみだろ？　カレンさんこそ、{giv}くんとは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2338",
+   "addr": "0x2338",
+   "ptrs": [
+    "0x0581"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシも幼なじみなんです。で、今は雇い主みたいなもので」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x237C",
+   "addr": "0x237C",
+   "ptrs": [
+    "0x0587"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『みたいなもの、じゃなくて、ギャラは払ってよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x23B2",
+   "addr": "0x23B2",
+   "ptrs": [
+    "0x058D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ちゃんと考えてあるってば」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x23D8",
+   "addr": "0x23D8",
+   "ptrs": [
+    "0x059C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「やれやれ、{giv}はいつまで経っても、カレンさんに面倒をみてもらっているんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x242B",
+   "addr": "0x242B",
+   "ptrs": [
+    "0x05A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2441",
+   "addr": "0x2441",
+   "ptrs": [
+    "0x05A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「子供の頃から、カレンさんがいなくちゃなんにもできないじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x248B",
+   "addr": "0x248B",
+   "ptrs": [
+    "0x05B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ボクみたいに、早く自分でしっかり仕事を見つけて、自活しないとね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x24D5",
+   "addr": "0x24D5",
+   "ptrs": [
+    "0x05BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うるさい。俺だって、ちゃんと師匠のところに就職してる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2515",
+   "addr": "0x2515",
+   "ptrs": [
+    "0x05C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「でもやってることは、しょせんレフ板持ちだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x254D",
+   "addr": "0x254D",
+   "ptrs": [
+    "0x05C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『くっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x255D",
+   "addr": "0x255D",
+   "ptrs": [
+    "0x05CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「大体そこだって、カレンさんの口利きじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x2595",
+   "addr": "0x2595",
+   "ptrs": [
+    "0x05D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x25AB",
+   "addr": "0x25AB",
+   "ptrs": [
+    "0x05E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まぁ{giv}の腕前は、子供の頃から知ってたからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x25E2",
+   "addr": "0x25E2",
+   "ptrs": [
+    "0x05EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ダメですよカレンさん、いつまでもこいつを甘やかしちゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x2622",
+   "addr": "0x2622",
+   "ptrs": [
+    "0x05F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「こいつなんかさっさと見限って、ボクとめくるめく桃源郷に――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x2668",
+   "addr": "0x2668",
+   "ptrs": [
+    "0x05FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あはは。考えとく」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2686",
+   "addr": "0x2686",
+   "ptrs": [
+    "0x0614"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「コラコラ、秀紀。取材で来てくれた方を口説かないように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x26C8",
+   "addr": "0x26C8",
+   "ptrs": [
+    "0x061A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「あ、すみません。いつもの癖で」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x26F0",
+   "addr": "0x26F0",
+   "ptrs": [
+    "0x0620"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くんも、気を悪くしないで。仕事が終わったら、また今晩にでも飲みにきなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2745",
+   "addr": "0x2745",
+   "ptrs": [
+    "0x0626"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "あ、はい#ヒデがいなければ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/opening:0x275F",
+   "addr": "0x275F",
+   "ptrs": [
+    "0x0636"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2773",
+   "addr": "0x2773",
+   "ptrs": [
+    "0x063C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「素直な返事でうれしいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2797",
+   "addr": "0x2797",
+   "ptrs": [
+    "0x0642"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（さすがの秀紀も、オーナーでもあるキングさんに言われちゃ、おとなしくなるだろうしな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x27F3",
+   "addr": "0x27F3",
+   "ptrs": [
+    "0x0648"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「常連さんがひとり減っちゃ、売上に響くからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x282B",
+   "addr": "0x282B",
+   "ptrs": [
+    "0x064E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな理由ですか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2849",
+   "addr": "0x2849",
+   "ptrs": [
+    "0x065D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ははは、冗談だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2867",
+   "addr": "0x2867",
+   "ptrs": [
+    "0x0670"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ヒデがいなければ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2883",
+   "addr": "0x2883",
+   "ptrs": [
+    "0x0676"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「うーん、それは難しい相談だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x28AD",
+   "addr": "0x28AD",
+   "ptrs": [
+    "0x067C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんでコイツみたいなの雇ってるんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x28E1",
+   "addr": "0x28E1",
+   "ptrs": [
+    "0x068B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「コイツ呼ばわりかよ、おい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x2905",
+   "addr": "0x2905",
+   "ptrs": [
+    "0x0691"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「女性客受けはいいからね、彼がいてくれるととても助かる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2947",
+   "addr": "0x2947",
+   "ptrs": [
+    "0x0697"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それはまぁ、昔からそれだけが取り得ですからね、コイツ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2987",
+   "addr": "0x2987",
+   "ptrs": [
+    "0x06A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「フッ、バレンタインにカレンさんからの義理チョコひとつしか、ロクな戦果がなかった奴に言われてもね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/opening:0x29F1",
+   "addr": "0x29F1",
+   "ptrs": [
+    "0x06AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、悪かったな！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2A0D",
+   "addr": "0x2A0D",
+   "ptrs": [
+    "0x06BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ははは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2A21",
+   "addr": "0x2A21",
+   "ptrs": [
+    "0x06CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はいはいはい！　そろそろ取材始めていいかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2A5D",
+   "addr": "0x2A5D",
+   "ptrs": [
+    "0x06D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ゴメン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2A73",
+   "addr": "0x2A73",
+   "ptrs": [
+    "0x06D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まずはキングさんにインタビュー、お願いしたいんですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2AB7",
+   "addr": "0x2AB7",
+   "ptrs": [
+    "0x06E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ、いいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/opening:0x2AD1",
+   "addr": "0x2AD1",
+   "ptrs": [
+    "0x06EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}、その間に店内の撮影、よろしくね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2B00",
+   "addr": "0x2B00",
+   "ptrs": [
+    "0x06F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかったよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2B16",
+   "addr": "0x2B16",
+   "ptrs": [
+    "0x0742"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まったくもう！　取材先でもめないでよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2B4A",
+   "addr": "0x2B4A",
+   "ptrs": [
+    "0x0748"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もめたわけじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2B68",
+   "addr": "0x2B68",
+   "ptrs": [
+    "0x0757"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ったく、アンタとヒデって、ホント仲がいいんだか悪いんだか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2BAE",
+   "addr": "0x2BAE",
+   "ptrs": [
+    "0x075D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よくはないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2BC6",
+   "addr": "0x2BC6",
+   "ptrs": [
+    "0x0763"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「でもあの店、何度か飲みに行ってるんでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2BFE",
+   "addr": "0x2BFE",
+   "ptrs": [
+    "0x0769"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさんがいるからね。話しやすいし、いい兄貴分だからさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2C42",
+   "addr": "0x2C42",
+   "ptrs": [
+    "0x076F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ふーん……兄貴分、ねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2C66",
+   "addr": "0x2C66",
+   "ptrs": [
+    "0x0775"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まぁいいけど。そのキングさんも怒ってなかったみたいだし、これから気をつけてよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2CC2",
+   "addr": "0x2CC2",
+   "ptrs": [
+    "0x077B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これから？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2CD8",
+   "addr": "0x2CD8",
+   "ptrs": [
+    "0x0781"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あの店もそうだけど、他にもいくつか別件で、取材の予定入ってるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2D26",
+   "addr": "0x2D26",
+   "ptrs": [
+    "0x0787"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今日だけでなく、しばらく付きあってもらうわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2D62",
+   "addr": "0x2D62",
+   "ptrs": [
+    "0x078D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはい。テーマとか、内容は？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2D8C",
+   "addr": "0x2D8C",
+   "ptrs": [
+    "0x0793"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「まずは、働く女性たち、かな。ペット美容室を女性ひとりで切り盛りしてる人がいるから、今度そこと――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2DFA",
+   "addr": "0x2DFA",
+   "ptrs": [
+    "0x0799"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あっほら、例えばああいう女性」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2E24",
+   "addr": "0x2E24",
+   "ptrs": [
+    "0x079F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2E34",
+   "addr": "0x2E34",
+   "ptrs": [
+    "0x07C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ＯＬさんかな。にしては結構スタイルいいし、写真映えしそうだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2E7A",
+   "addr": "0x2E7A",
+   "ptrs": [
+    "0x07CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「美人よね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2E90",
+   "addr": "0x2E90",
+   "ptrs": [
+    "0x07D5"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そうだね#そうかな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/opening:0x2EA2",
+   "addr": "0x2EA2",
+   "ptrs": [
+    "0x07E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだね。ちょっとモデルになってもらいたいかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2EDC",
+   "addr": "0x2EDC",
+   "ptrs": [
+    "0x07F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうかな？　どこがどう、ってわけじゃないけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2F18",
+   "addr": "0x2F18",
+   "ptrs": [
+    "0x07FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よ、ハッキリしなさいハッキリ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2F44",
+   "addr": "0x2F44",
+   "ptrs": [
+    "0x0804"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、いや。なんかもっと、似合いそうな服装があると思って。ＯＬ姿が板に付いてないっていうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x2FA8",
+   "addr": "0x2FA8",
+   "ptrs": [
+    "0x080A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ふーん。カメラマンらしい視点ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x2FD4",
+   "addr": "0x2FD4",
+   "ptrs": [
+    "0x0810"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「とにかく、ああいう女性に日頃の苦労や、将来の夢なんかを語ってもらおうって企画もあるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3036",
+   "addr": "0x3036",
+   "ptrs": [
+    "0x0816"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3046",
+   "addr": "0x3046",
+   "ptrs": [
+    "0x081C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……本当にあの人に、声かけてみようかしら。なんかよさそうだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3090",
+   "addr": "0x3090",
+   "ptrs": [
+    "0x0822"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「よし。すみませーん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x30B2",
+   "addr": "0x30B2",
+   "ptrs": [
+    "0x0828"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（やれやれ、相変わらず思いついたら即行動だなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x30EA",
+   "addr": "0x30EA",
+   "ptrs": [
+    "0x082E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（案の定、いきなり名刺を差し出されて、向こうはビックリしてるぞ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3132",
+   "addr": "0x3132",
+   "ptrs": [
+    "0x0834"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシ、こういう者なんですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x315E",
+   "addr": "0x315E",
+   "ptrs": [
+    "0x083A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「フリージャーナリスト？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x3180",
+   "addr": "0x3180",
+   "ptrs": [
+    "0x0840"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ええ。ちょっとインタビューさせて欲しいんですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x31BE",
+   "addr": "0x31BE",
+   "ptrs": [
+    "0x0846"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「えー、どんなことかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x31E2",
+   "addr": "0x31E2",
+   "ptrs": [
+    "0x084C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「働く女性ならではの、愚痴や苦労、夢なんかを聞かせて欲しいんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x322E",
+   "addr": "0x322E",
+   "ptrs": [
+    "0x0864"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「うーん、そうねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x324A",
+   "addr": "0x324A",
+   "ptrs": [
+    "0x086A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「別に構わないんだけど、今は得意先へ書類を届けに行く途中だから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x3292",
+   "addr": "0x3292",
+   "ptrs": [
+    "0x0870"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうですかぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x32AC",
+   "addr": "0x32AC",
+   "ptrs": [
+    "0x0876"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あ、でも、こっちは急ぎじゃないんで、よければ時間の空いた時にでも連絡下さい！　謝礼も出しますし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3318",
+   "addr": "0x3318",
+   "ptrs": [
+    "0x088E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「あら嬉しい。でも、それは会社には内緒にしなくちゃね、バイト禁止だから。ふふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x3370",
+   "addr": "0x3370",
+   "ptrs": [
+    "0x0894"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「その辺りは抜かりないですよ。それに、顔や会社名を出すのがＮＧってことであれば、ちゃんと考えますし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x33DE",
+   "addr": "0x33DE",
+   "ptrs": [
+    "0x089A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「あら、顔出しアリなの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x3400",
+   "addr": "0x3400",
+   "ptrs": [
+    "0x08A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ええ。よければですけど、こいつに写真撮らせますので」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3440",
+   "addr": "0x3440",
+   "ptrs": [
+    "0x08A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ど、どうも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3456",
+   "addr": "0x3456",
+   "ptrs": [
+    "0x08BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「ふーん。考えておくわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x3476",
+   "addr": "0x3476",
+   "ptrs": [
+    "0x08CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「よろしく♪　あ、お名前とか、お伺いしてもいいですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x34B8",
+   "addr": "0x34B8",
+   "ptrs": [
+    "0x08D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性{r}「舞よ、不知火舞。これが名刺」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性"
+  },
+  {
+   "id": "5/opening:0x34DE",
+   "addr": "0x34DE",
+   "ptrs": [
+    "0x08D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はい、ありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3508",
+   "addr": "0x3508",
+   "ptrs": [
+    "0x08DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「そちらの彼も、名刺戴けるかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/opening:0x3530",
+   "addr": "0x3530",
+   "ptrs": [
+    "0x08E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい。{fam}{giv}といいます。よろしくお願いします』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3568",
+   "addr": "0x3568",
+   "ptrs": [
+    "0x08EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「桜華院カレンさんに、{fam}{giv}くんね。わかったわ、それじゃ今度連絡するから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/opening:0x35B4",
+   "addr": "0x35B4",
+   "ptrs": [
+    "0x08F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「よろしくお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x35D8",
+   "addr": "0x35D8",
+   "ptrs": [
+    "0x08F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「それじゃね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/opening:0x35EC",
+   "addr": "0x35EC",
+   "ptrs": [
+    "0x0918"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（舞さんか。なんか颯爽としてて、できるＯＬって感じだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x362A",
+   "addr": "0x362A",
+   "ptrs": [
+    "0x091E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「なぁ～に見惚れてるのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3650",
+   "addr": "0x3650",
+   "ptrs": [
+    "0x0936"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『イテッ！　殴るようなことじゃないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3680",
+   "addr": "0x3680",
+   "ptrs": [
+    "0x093C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「取材の時まで鼻の下伸ばしてたら、承知しないからね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x36C0",
+   "addr": "0x36C0",
+   "ptrs": [
+    "0x0942"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかってるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x36D8",
+   "addr": "0x36D8",
+   "ptrs": [
+    "0x098A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー、疲れた！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x36F2",
+   "addr": "0x36F2",
+   "ptrs": [
+    "0x0990"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『結局カレンのやつ、キングさんのところ以外にもいいように連れ回してくれてさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3746",
+   "addr": "0x3746",
+   "ptrs": [
+    "0x099F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシが何よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3760",
+   "addr": "0x3760",
+   "ptrs": [
+    "0x09A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ！？　なんだよいきなり入ってくんなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3796",
+   "addr": "0x3796",
+   "ptrs": [
+    "0x09AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「独り言はドアを閉めてやりなさいよね。廊下に筒抜けだったわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x37DE",
+   "addr": "0x37DE",
+   "ptrs": [
+    "0x09B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x37EE",
+   "addr": "0x37EE",
+   "ptrs": [
+    "0x09B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「か弱い乙女とひとつ屋根の下に暮らしてるんだから、もう少し気を遣って欲しいわぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x3848",
+   "addr": "0x3848",
+   "ptrs": [
+    "0x09BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『誰がか弱いんだよ、誰が！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x386C",
+   "addr": "0x386C",
+   "ptrs": [
+    "0x09CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あはは、お休み～♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/opening:0x388C",
+   "addr": "0x388C",
+   "ptrs": [
+    "0x09DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『チェッ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x389E",
+   "addr": "0x389E",
+   "ptrs": [
+    "0x09E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（…………）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x38B2",
+   "addr": "0x38B2",
+   "ptrs": [
+    "0x09E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（俺がここへ転がり込んだのは、写真家として身を立てたかったからで、雑用をこなすためじゃない）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3916",
+   "addr": "0x3916",
+   "ptrs": [
+    "0x09ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（師匠は、元々キャリアもあるから、アイドルの写真撮影なんて仕事も舞い込んでくる）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x396E",
+   "addr": "0x396E",
+   "ptrs": [
+    "0x09F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（俺は今のところ、カレンが振ってくれる雑誌の記事用写真がせいぜいで）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x39BA",
+   "addr": "0x39BA",
+   "ptrs": [
+    "0x09F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いやそれだって、駆け出しとしては恵まれてる方か）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x39F4",
+   "addr": "0x39F4",
+   "ptrs": [
+    "0x09FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（だけど、もうちょっと何か……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3A1C",
+   "addr": "0x3A1C",
+   "ptrs": [
+    "0x0A05"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（観た人を感動させたり、うならせるような、何か一点でいい、光るものがある写真を撮りたいよな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/opening:0x3A84",
+   "addr": "0x3A84",
+   "ptrs": [
+    "0x0A0B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……グゥ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

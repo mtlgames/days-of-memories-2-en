@@ -1,0 +1,290 @@
+{
+ "source": "4/scr/Rock_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_M02:0x0102",
+   "addr": "0x0102",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ちょっと聞いた！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x0122",
+   "addr": "0x0122",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『朝から何よ、カオリ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x0140",
+   "addr": "0x0140",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ついに、ロック君のファンクラブができたんだって！　雷門学園限定、本人非公認！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x019A",
+   "addr": "0x019A",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へー、そうなんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x01B6",
+   "addr": "0x01B6",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「反応薄いわね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x01D2",
+   "addr": "0x01D2",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まあいいわ。で、{giv}はどうする？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x01FD",
+   "addr": "0x01FD",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうするって？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x0217",
+   "addr": "0x0217",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「だから、入るのかってこと！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x023F",
+   "addr": "0x023F",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そんな怒らなくても……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x0265",
+   "addr": "0x0265",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "入る#入らない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M02:0x0273",
+   "addr": "0x0273",
+   "ptrs": [
+    "0x0092"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、入ろっかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x0295",
+   "addr": "0x0295",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「エー！　本気なの、{giv}！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x02BA",
+   "addr": "0x02BA",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリは入らないの？　ロック君かわいいって言ってたじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x0300",
+   "addr": "0x0300",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「それとこれとは別！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x0320",
+   "addr": "0x0320",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そんなの入ったら、ただの会員止まりの関係になっちゃうじゃない！　もっと高みを目指さなきゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x0388",
+   "addr": "0x0388",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、なんかよくわからないけど、じゃあ入るのやめるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x03C6",
+   "addr": "0x03C6",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、わたしはいいよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x03E6",
+   "addr": "0x03E6",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「エライ！　よく言った、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x040D",
+   "addr": "0x040D",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ？　てっきり怒るかと思ったのに）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M02:0x043B",
+   "addr": "0x043B",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ファンクラブに入ったりしても、行き着くところは大勢の中の一人。目指すならオンリーワン！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「がんばろうね、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_M02:0x04BE",
+   "addr": "0x04BE",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だからがんばるって何……。よくわからないけど、カオリの情熱はわかったよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

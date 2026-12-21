@@ -1,0 +1,31 @@
+{
+ "source": "5/scr/ENC_T1_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "5/ENC_T1_Afternoon:0x002B",
+   "addr": "0x002B",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『機材の調整も済ませたし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ENC_T1_Afternoon:0x004D",
+   "addr": "0x004D",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さて、これからどうしようかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

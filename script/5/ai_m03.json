@@ -1,0 +1,316 @@
+{
+ "source": "5/scr/ai_m03.sbd",
+ "entries": [
+  {
+   "id": "5/ai_m03:0x0129",
+   "addr": "0x0129",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「出動ーっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x013F",
+   "addr": "0x013F",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（おっ、アイが張り切って出てきたぞ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x016B",
+   "addr": "0x016B",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかしまた、ずいぶん大勢引き連れてるなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x019F",
+   "addr": "0x019F",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x01B0",
+   "addr": "0x01B0",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やあ、事件？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x01C8",
+   "addr": "0x01C8",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うん。――まだ秘密なんだけど、怪盗SHIRANUIがまた予告状を出してきたから、その現場に行くところなんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x0236",
+   "addr": "0x0236",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇ。それにしても大人数な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x0260",
+   "addr": "0x0260",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうかな？　鑑識のみなさんとか、みんな必要な人手だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x02A0",
+   "addr": "0x02A0",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、鑑識ってドラマでよく指紋を取ったりしてるあの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x02E0",
+   "addr": "0x02E0",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうそう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x02F4",
+   "addr": "0x02F4",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あ、それに、カメラで現場をいっぱい撮って、状況を保存しておくことも大切なお仕事なんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x0356",
+   "addr": "0x0356",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x0368",
+   "addr": "0x0368",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}もやってみる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x0383",
+   "addr": "0x0383",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "やるやる#やめとく",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/ai_m03:0x0395",
+   "addr": "0x0395",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やるやる、ぜひ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あはは、冗談だよー。いくらなんでも、警察の人以外は現場に入れられないもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x0405",
+   "addr": "0x0405",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだ、残念』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x041D",
+   "addr": "0x041D",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「でもやる気があるなら、何かの時にはお手伝い頼もうかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x045D",
+   "addr": "0x045D",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、遠慮なく声かけてよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うん、考えとく」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x049B",
+   "addr": "0x049B",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、やめとくよ。素人が現場に首つっこんじゃまずいだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x04DF",
+   "addr": "0x04DF",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「そうだけどぉ……{giv}だって、カメラマンとしてはプロでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_m03:0x0520",
+   "addr": "0x0520",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あー、まぁ、ね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_m03:0x053A",
+   "addr": "0x053A",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「――っと、もう行かなくちゃ。じゃあね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  }
+ ]
+}

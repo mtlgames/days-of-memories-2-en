@@ -1,0 +1,197 @@
+{
+ "source": "4/scr/Train_05.sbd",
+ "entries": [
+  {
+   "id": "4/Train_05:0x00D4",
+   "addr": "0x00D4",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『マンガ読んでたら遅くなっちゃった。そろそろ寝ようっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x0114",
+   "addr": "0x0114",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "PLLL{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_05:0x011B",
+   "addr": "0x011B",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、カオリから電話だ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x013D",
+   "addr": "0x013D",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_05:0x0144",
+   "addr": "0x0144",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「よっ。いい子にしてたか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_05:0x016A",
+   "addr": "0x016A",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんな時間に何よー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x0188",
+   "addr": "0x0188",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ふふっ。寝れない夜でも過ごしてないかな～と思ってさ。明日は誰かとデートの予定でもあんの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_05:0x01EE",
+   "addr": "0x01EE",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ヘンなこと言わないでよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x0212",
+   "addr": "0x0212",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いっしょに歩きたい男ぐらいいるで{r}しょ。どんなカッコのヤツと歩きたいわけ？　{giv}は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_05:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "オシャレなひと#どんなカッコでもいい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_05:0x0292",
+   "addr": "0x0292",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『オシャレだと、服の話とかも楽しいかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x02C4",
+   "addr": "0x02C4",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『服装なんて、なんでもいいよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x02EC",
+   "addr": "0x02EC",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そう。じゃ、お姉さんがそんな人と歩けるように祈ってアゲル」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_05:0x0332",
+   "addr": "0x0332",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何それぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_05:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「じゃあね、おやすみ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  }
+ ]
+}

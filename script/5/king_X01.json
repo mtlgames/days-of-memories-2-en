@@ -1,0 +1,695 @@
+{
+ "source": "5/scr/king_X01.sbd",
+ "entries": [
+  {
+   "id": "5/king_X01:0x0269",
+   "addr": "0x0269",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「お客さん、すみません。今日はもう閉めちゃうんで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x02A9",
+   "addr": "0x02A9",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、俺ですってば』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x02C5",
+   "addr": "0x02C5",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「なんだ、{giv}くんか。さっきも来たんだって？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x02FA",
+   "addr": "0x02FA",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なかなか男同士でゆっくり話せる場所ってないんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0338",
+   "addr": "0x0338",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「とてもホストクラブに来たとは思えない会話をするよね、君は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x037E",
+   "addr": "0x037E",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "……そういえば、そうだった#つい楽しいから……",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/king_X01:0x03AC",
+   "addr": "0x03AC",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あははは。ホストクラブでしたよね、ここ。すいません』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x03EA",
+   "addr": "0x03EA",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「まあ、私も困ってるわけじゃないからいいけどね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0424",
+   "addr": "0x0424",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ、お言葉に甘えて毎日顔出します』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0454",
+   "addr": "0x0454",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「おいおい。ほどほどにしておいてくれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0486",
+   "addr": "0x0486",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか楽しいんですよね、ここ。居心地いいっていうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x04C4",
+   "addr": "0x04C4",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「だからいつも言ってるじゃないか。いっそ働かないか、って」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0508",
+   "addr": "0x0508",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやー、それはちょっと困っちゃうんですけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x053E",
+   "addr": "0x053E",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ふふふ。きっとその内、働くことになるんじゃないのかな、君は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0586",
+   "addr": "0x0586",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「うおい、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x059D",
+   "addr": "0x059D",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ……。なんかヒデ、すごく酔っ払ってません？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x05D7",
+   "addr": "0x05D7",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ああ。ちょっと今日は悪いお客さんに捕まっちゃってね、彼」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x061B",
+   "addr": "0x061B",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「あにいってるんですかぁ、キングさん。酔ってなんてませんよ、ぼかあ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0667",
+   "addr": "0x0667",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……うっとうしいな、こいつ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x068D",
+   "addr": "0x068D",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ほら、水。ちょっと顔でも洗ってこいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x06BF",
+   "addr": "0x06BF",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「うぅ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x06D3",
+   "addr": "0x06D3",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんなんで仕事になるんですか、ヒデのやつ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0707",
+   "addr": "0x0707",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「よくやってくれてるよ、彼は。今日のお客さんは、彼氏に振られたらばかりらしくてさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0763",
+   "addr": "0x0763",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「八つ当たりで、秀紀がさんざんイッキさせられてたんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x07A5",
+   "addr": "0x07A5",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……そういうこともあるんだ。大変なんですね、ホストって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x07EB",
+   "addr": "0x07EB",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「……そうだよ。大変なんだって、本当に」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x081B",
+   "addr": "0x081B",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、もう大丈夫なのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x083D",
+   "addr": "0x083D",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「だいじょーぶなのです。それでな、この大変さをどーーーーしてもお前にも味わって欲しい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x089D",
+   "addr": "0x089D",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぜんぜん大丈夫じゃねえよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x08C5",
+   "addr": "0x08C5",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そ～こ～で～！　勝負だ、{giv}！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x08EE",
+   "addr": "0x08EE",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はあ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0900",
+   "addr": "0x0900",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「飲み比べ！　ボクが勝ったら{giv}にはお店でバイトしてもらう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0941",
+   "addr": "0x0941",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺が勝ったら？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x095B",
+   "addr": "0x095B",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「何もなし！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0973",
+   "addr": "0x0973",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……この酔っ払いめ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0991",
+   "addr": "0x0991",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ははは。じゃあ私が審判をしてあげるよ。ただし、危ないから一杯だけだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x09E3",
+   "addr": "0x09E3",
+   "ptrs": [
+    "0x019D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……というと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x09FD",
+   "addr": "0x09FD",
+   "ptrs": [
+    "0x01AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「この大ジョッキを先に飲み干した方が勝ちさ。やるかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0A3F",
+   "addr": "0x0A3F",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いいですよ、やりましょう#まあ、相手も酔っ払いだし……",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/king_X01:0x0A75",
+   "addr": "0x0A75",
+   "ptrs": [
+    "0x01CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかりました。受けて立ちますよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0A9F",
+   "addr": "0x0A9F",
+   "ptrs": [
+    "0x01DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ははは。男の子だな、やっぱり。用意はいいかい、秀紀」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0ADF",
+   "addr": "0x0ADF",
+   "ptrs": [
+    "0x01E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ふぁ～い」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0AF3",
+   "addr": "0x0AF3",
+   "ptrs": [
+    "0x01EF",
+    "0x021A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「それじゃ、レディ……ゴーッ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0B1D",
+   "addr": "0x0B1D",
+   "ptrs": [
+    "0x01F5",
+    "0x0220"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴクッゴクッ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0B39",
+   "addr": "0x0B39",
+   "ptrs": [
+    "0x01FB",
+    "0x0226"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ングング……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0B51",
+   "addr": "0x0B51",
+   "ptrs": [
+    "0x0201",
+    "0x022C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドンッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/king_X01:0x0B5C",
+   "addr": "0x0B5C",
+   "ptrs": [
+    "0x0214"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しょうがないな。さっさと済ませちゃうか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0B8E",
+   "addr": "0x0B8E",
+   "ptrs": [
+    "0x023B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「はははは。ホストをなめてもらったら困るなあ。ボクたちは飲むのが商売なんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0BE6",
+   "addr": "0x0BE6",
+   "ptrs": [
+    "0x0241"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっ……というか、お前……酔って……ない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0C1E",
+   "addr": "0x0C1E",
+   "ptrs": [
+    "0x0247"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「だましのテクニックだって仕事の内だよねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/king_X01:0x0C52",
+   "addr": "0x0C52",
+   "ptrs": [
+    "0x0256"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさん……まさか知ってて？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_X01:0x0C7C",
+   "addr": "0x0C7C",
+   "ptrs": [
+    "0x025C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ふふふ。さあ、どうだろうね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_X01:0x0CA4",
+   "addr": "0x0CA4",
+   "ptrs": [
+    "0x0262"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……は、はめられた』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

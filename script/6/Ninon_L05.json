@@ -1,0 +1,496 @@
+{
+ "source": "6/scr/Ninon_L05.sbd",
+ "entries": [
+  {
+   "id": "6/Ninon_L05:0x01D8",
+   "addr": "0x01D8",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『今日もおいしいカップめんを食べるか。入院食だけじゃ足りないからな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0224",
+   "addr": "0x0224",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……もう３分たったな。箸を割ってと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0256",
+   "addr": "0x0256",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『イタッ！　……なんだ？　いきなり小指に激痛が』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まだ骨がくっついてないのかよ。イテテテ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x02C4",
+   "addr": "0x02C4",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「痛むの？　わたしが痛みを取り除いてあげる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Ninon_L05:0x02F9",
+   "addr": "0x02F9",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、誰？　……って、ニノン？　なんで着物姿に？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0333",
+   "addr": "0x0333",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「似合うでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0350",
+   "addr": "0x0350",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『似合うけど、その髪の色……カツラ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x037E",
+   "addr": "0x037E",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それに、痛みを取り除くって……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x03AA",
+   "addr": "0x03AA",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「いいから、じっとして」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x03CF",
+   "addr": "0x03CF",
+   "ptrs": [
+    "0x0093",
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……ザーザース ザーザース ナースタナーダー ザーザース」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0415",
+   "addr": "0x0415",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なにをいって……イタタ！　折れた指を握るな！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0451",
+   "addr": "0x0451",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「まだ痛むの？　……やっぱり、お札が必要ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x048A",
+   "addr": "0x048A",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『って、なんだその紙は？　わーっ、俺は悪霊かぁ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x04C4",
+   "addr": "0x04C4",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「これで成功するわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「どう？　痛みは引いたでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0512",
+   "addr": "0x0512",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……こ、これは本気で俺のことを心配してやってくれてるのかなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x055A",
+   "addr": "0x055A",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（痛くなくなったっていわないと、悪いかな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0590",
+   "addr": "0x0590",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "痛みは引いた#まったく効かない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_L05:0x05AE",
+   "addr": "0x05AE",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ああ、ありがとう。もう、ぜんぜん痛くないよ。ニノンのおかげだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x05F6",
+   "addr": "0x05F6",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「本当？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x060D",
+   "addr": "0x060D",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「よかった。やっぱり、あの本は間違ってなかったのね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x064E",
+   "addr": "0x064E",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_L05:0x0657",
+   "addr": "0x0657",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『イデデデデ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x066F",
+   "addr": "0x066F",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……もう指、痛くないんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x06A2",
+   "addr": "0x06A2",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いやその、握られたら……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x06C6",
+   "addr": "0x06C6",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x06DB",
+   "addr": "0x06DB",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぷいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_L05:0x06E4",
+   "addr": "0x06E4",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あっ……。だって、あんな呪文、効くわけないじゃないか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0724",
+   "addr": "0x0724",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……いや、相変わらず痛いけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x074C",
+   "addr": "0x074C",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「おかしいわね。呪文も間違ってないはず」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0781",
+   "addr": "0x0781",
+   "ptrs": [
+    "0x0173"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『でも、さっきよりはずいぶん楽だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x07AD",
+   "addr": "0x07AD",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x07C2",
+   "addr": "0x07C2",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ニノンが心配してくれたから、もう平気だ。ありがとうな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_L05:0x0802",
+   "addr": "0x0802",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0819",
+   "addr": "0x0819",
+   "ptrs": [
+    "0x019D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……別に、心配なんてしてないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/Ninon_L05:0x0848",
+   "addr": "0x0848",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_L05:0x084F",
+   "addr": "0x084F",
+   "ptrs": [
+    "0x01B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……いろいろ問題はあるけど、いい子なんじゃないのかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

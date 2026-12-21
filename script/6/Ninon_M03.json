@@ -1,0 +1,446 @@
+{
+ "source": "6/scr/Ninon_M03.sbd",
+ "entries": [
+  {
+   "id": "6/Ninon_M03:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「ふわわ～！　お水こぼしちゃった～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Ninon_M03:0x0183",
+   "addr": "0x0183",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『こんなところでお洗濯か？　ミニョンお姉ちゃんは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x01BD",
+   "addr": "0x01BD",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「あう、{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x01DF",
+   "addr": "0x01DF",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「そうなのです。ニノンの着替えを洗濯中なので……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0220",
+   "addr": "0x0220",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん。年頃の妹はこんなところに下着を干してほしくないと思うけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x026C",
+   "addr": "0x026C",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「ひぇぇ～。そんなぁ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0293",
+   "addr": "0x0293",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いつも妹の看病して、エライよなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x02BF",
+   "addr": "0x02BF",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あんなにイジメられてるのに、イヤにならないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x02FB",
+   "addr": "0x02FB",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「たしかにニノンは生意気でワガママで自分勝手だけど、その妹をしつけるのが姉の役目なのです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0364",
+   "addr": "0x0364",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「これが姉の宿命。家庭平和のためなのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x039B",
+   "addr": "0x039B",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふーん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x03B1",
+   "addr": "0x03B1",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あの妹なら、ほっといてもさっさと退院しそうな気がするけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x03F5",
+   "addr": "0x03F5",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「……ううう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0412",
+   "addr": "0x0412",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あれ。ニノンって、そんなに重い病気なの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x044A",
+   "addr": "0x044A",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いつもすました顔で余裕そうだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x0476",
+   "addr": "0x0476",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「ちゃんと薬を飲んで手術すれば、ぜったい治る病気なのに、薬も手術も拒否してるのです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x04D9",
+   "addr": "0x04D9",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「魔法で治すなんていって、本ばかり読んで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0512",
+   "addr": "0x0512",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「だから、どんどん進行しちゃってぇ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0549",
+   "addr": "0x0549",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そうだったのか。それは困った妹だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x057B",
+   "addr": "0x057B",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『姉として、がんばって説得したらどうだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x05AB",
+   "addr": "0x05AB",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「もちろん、説得してます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x05D6",
+   "addr": "0x05D6",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「でも、いうことぜんぜん聞いてくれないのです～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0615",
+   "addr": "0x0615",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『完全に見下されているからな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x063B",
+   "addr": "0x063B",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「あうう～。{giv}さんからも病気を治すように説得してくださいよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x0687",
+   "addr": "0x0687",
+   "ptrs": [
+    "0x00F0"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "説得する#本人の意思に任す",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Ninon_M03:0x06A1",
+   "addr": "0x06A1",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん、そうだな。……機会があれば、それとなく言ってみるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x06E7",
+   "addr": "0x06E7",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「あうう。頼りない～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x070C",
+   "addr": "0x070C",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だって、あのニノンだぞ。俺が言ったってどうなるか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x0748",
+   "addr": "0x0748",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とにかく、言うには言ってみるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x0772",
+   "addr": "0x0772",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「はい。お願いしますです～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x079D",
+   "addr": "0x079D",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん。でも、治療は本人の意思を尊重するのが一番だと思うしなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x07E7",
+   "addr": "0x07E7",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『大丈夫だよ。そのうち、ニノンも自分の体の大切さに気づくって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Ninon_M03:0x082D",
+   "addr": "0x082D",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「うううー。本当ですかぁー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/Ninon_M03:0x085A",
+   "addr": "0x085A",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あのニノンは誰にも説得できないよ。鉄みたいに意固地だからな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

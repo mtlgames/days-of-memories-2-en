@@ -1,0 +1,444 @@
+{
+ "source": "4/scr/Ash_M04.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_M04:0x0195",
+   "addr": "0x0195",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女{r}{t13}「……ああ、困ったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女"
+  },
+  {
+   "id": "4/Ash_M04:0x01B4",
+   "addr": "0x01B4",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、女の人が地面を見てる。落し物かな。髪の長い人だなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x01F8",
+   "addr": "0x01F8",
+   "ptrs": [
+    "0x0034"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、どうかされたんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x0220",
+   "addr": "0x0220",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女{r}{t13}「ええ……鏡を落としてしまったみたいなんです。とても大事なものなのに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女"
+  },
+  {
+   "id": "4/Ash_M04:0x0273",
+   "addr": "0x0273",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは大変ですね。わたし、こっちの方探してみますね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x02B1",
+   "addr": "0x02B1",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女{r}{t13}「まぁ、ありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女"
+  },
+  {
+   "id": "4/Ash_M04:0x02DA",
+   "addr": "0x02DA",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、ここらへんに落としたなら、すぐに見つかりそうだけどなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x0324",
+   "addr": "0x0324",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キョロ、キョロ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M04:0x0335",
+   "addr": "0x0335",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クス、クス……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M04:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　何か声が聞こえたような……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x0372",
+   "addr": "0x0372",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「アハハ♪　迷える子羊が２匹に増え　ちゃったね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_M04:0x03AD",
+   "addr": "0x03AD",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　ヤダ、そんなとこでのぞいてたの？　趣味が悪いよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x03F5",
+   "addr": "0x03F5",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "アッシュ君のしわざ？#アッシュ君もさがして",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M04:0x041F",
+   "addr": "0x041F",
+   "ptrs": [
+    "0x0092"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……まさかコレ、アッシュ君のしわざ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x044F",
+   "addr": "0x044F",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「どういうコト？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x046D",
+   "addr": "0x046D",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君が隠したんでしょう！　このお姉さんの鏡！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x04AB",
+   "addr": "0x04AB",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「……証拠もないのに決めつけ？　ボクのこと、盗人の目で見てたワケ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……ゴメン。そういうわけじゃなくて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x052B",
+   "addr": "0x052B",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ナンテネ♪　キミ、ムカつくけどイイ勘してるネッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x0569",
+   "addr": "0x0569",
+   "ptrs": [
+    "0x00C8",
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キランッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M04:0x0574",
+   "addr": "0x0574",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ！　鏡！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x058A",
+   "addr": "0x058A",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女{r}{t13}「まぁ、返して！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女"
+  },
+  {
+   "id": "4/Ash_M04:0x05A5",
+   "addr": "0x05A5",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ふたりとも、またボクとた～っぷり遊んでネ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x05DF",
+   "addr": "0x05DF",
+   "ptrs": [
+    "0x00FB",
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M04:0x05E8",
+   "addr": "0x05E8",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君、ヒドイ……。どうしてこんなコトするんだろう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x062A",
+   "addr": "0x062A",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君もボーっとしてないで、探してよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x0660",
+   "addr": "0x0660",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ボクが？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x0678",
+   "addr": "0x0678",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『困ってる人がいたら、助けるのが当然でしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x06AE",
+   "addr": "0x06AE",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「アハハ♪　キミのそういうまっすぐなトコは、すごくカワイイと思うヨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x0700",
+   "addr": "0x0700",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「でも、もっと人を疑った方が身のためだね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x0736",
+   "addr": "0x0736",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、鏡！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M04:0x074A",
+   "addr": "0x074A",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「これは返してあげるヨ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M04:0x0770",
+   "addr": "0x0770",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}女{r}{t13}「ああっ！　……無事で良かった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女"
+  },
+  {
+   "id": "4/Ash_M04:0x0799",
+   "addr": "0x0799",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君の人をからかう癖、なんとかしないとダメだよ……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

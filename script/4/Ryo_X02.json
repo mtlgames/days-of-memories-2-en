@@ -1,0 +1,1452 @@
+{
+ "source": "4/scr/Ryo_X02.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_X02:0x0561",
+   "addr": "0x0561",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ゴソゴソ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おはようございます、リョウ師範』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x059A",
+   "addr": "0x059A",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「わっ！　{fam}！？　今日はえらく早いな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x05C9",
+   "addr": "0x05C9",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、はりきって来ましたので！　ん？　今、何か隠しませんでした？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0615",
+   "addr": "0x0615",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「い、いや、なんでもない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x063B",
+   "addr": "0x063B",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え～、確かに何かを隠したように見えたんですけど。見られたら困るものなんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0695",
+   "addr": "0x0695",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「これは極限流の師範になる者だけに関わりあるものだから、駄目だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x06DF",
+   "addr": "0x06DF",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですか……。わかりました』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0707",
+   "addr": "0x0707",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、そうだ、それよりも、ユリが『武道天覧会はよろしくね』と言っていたぞ。『{fam}なら大丈夫だ』とも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0774",
+   "addr": "0x0774",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとうございます。ユリ師範、お元気なんですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x07B0",
+   "addr": "0x07B0",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ。そういうわけだから、早く着替えてきなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x07EC",
+   "addr": "0x07EC",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x07FE",
+   "addr": "0x07FE",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よしっ。それではまず、{fam}が今まで身に付けた力を見せてもらおう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0847",
+   "addr": "0x0847",
+   "ptrs": [
+    "0x00C9",
+    "0x0129"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0857",
+   "addr": "0x0857",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「少し準備をするから待ってくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0881",
+   "addr": "0x0881",
+   "ptrs": [
+    "0x00DE",
+    "0x02DE",
+    "0x0311"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガタガタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x088E",
+   "addr": "0x088E",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……え、これって、氷の板？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x08B4",
+   "addr": "0x08B4",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「そうだ。派手なほうがいいだろうと思ってな、{fam}には極限流名物・氷柱割りをやってもらう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0913",
+   "addr": "0x0913",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『１、２、３……、そんな、いきなり５段も割れません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0951",
+   "addr": "0x0951",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「すべて割らないと不合格と言うんじゃない。ただ、今までの成果を見るだけだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x09A5",
+   "addr": "0x09A5",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「すべてをぶつけてくれれば、それでいい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x09D7",
+   "addr": "0x09D7",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ホッ。安心しました』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x09F5",
+   "addr": "0x09F5",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「準備はいいぞ。あとは{fam}の心の準備ができ次第、はじめてくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0A3A",
+   "addr": "0x0A3A",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（すべて割れなくてもいい。落ち着いて、わたしの今までを全力でぶつけよう……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0A8E",
+   "addr": "0x0A8E",
+   "ptrs": [
+    "0x0141"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スーッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0A97",
+   "addr": "0x0A97",
+   "ptrs": [
+    "0x0147"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "基礎中の基本、正拳突き#威力重視、かかと落とし",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0AC5",
+   "addr": "0x0AC5",
+   "ptrs": [
+    "0x0160"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（やはり、ここは基本に忠実に！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0AED",
+   "addr": "0x0AED",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハァッ！！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0B05",
+   "addr": "0x0B05",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0B12",
+   "addr": "0x0B12",
+   "ptrs": [
+    "0x0196"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「……うむ、いい拳だったぞ、{fam}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0B3B",
+   "addr": "0x0B3B",
+   "ptrs": [
+    "0x019C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、３枚しか割れなかった……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0B65",
+   "addr": "0x0B65",
+   "ptrs": [
+    "0x01A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「いや、それでいい。もともと枚数を見るものじゃないと言ったはずだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0BB1",
+   "addr": "0x0BB1",
+   "ptrs": [
+    "0x01A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「パワーも型も、スピードも申し分なかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0BE5",
+   "addr": "0x0BE5",
+   "ptrs": [
+    "0x01AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「なによりも、{fam}の気迫、しかと見せてもらった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0C1C",
+   "addr": "0x0C1C",
+   "ptrs": [
+    "0x01B4",
+    "0x021A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じ、じゃあ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0C36",
+   "addr": "0x0C36",
+   "ptrs": [
+    "0x01C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、合格だ。よくここまで成長したな、{fam}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0C6B",
+   "addr": "0x0C6B",
+   "ptrs": [
+    "0x01C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！　ありがとうございます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0C97",
+   "addr": "0x0C97",
+   "ptrs": [
+    "0x01D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わたしの実力を見せるには、勢いを乗せて、威力のあるかかと落としだ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0CE5",
+   "addr": "0x0CE5",
+   "ptrs": [
+    "0x01D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テヤァ！！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0CFD",
+   "addr": "0x0CFD",
+   "ptrs": [
+    "0x01F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0D08",
+   "addr": "0x0D08",
+   "ptrs": [
+    "0x0208"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「かかと落としか。意外だったな。そんな型を教えたかな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0D4C",
+   "addr": "0x0D4C",
+   "ptrs": [
+    "0x020E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0D64",
+   "addr": "0x0D64",
+   "ptrs": [
+    "0x0214"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「基礎の応用もできる、と判断すべきか。氷柱も割れているし、結果オーライということで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0DC2",
+   "addr": "0x0DC2",
+   "ptrs": [
+    "0x0229"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、合格だ。今までよくがんばったな、{fam}。ただ、基礎を大切にする気持ちを忘れてはいけないぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0E29",
+   "addr": "0x0E29",
+   "ptrs": [
+    "0x022F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい！　ありがとうございます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0E53",
+   "addr": "0x0E53",
+   "ptrs": [
+    "0x0265"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よし、休憩だ。お茶でも淹れてくるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x0E83",
+   "addr": "0x0E83",
+   "ptrs": [
+    "0x027D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふぅ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0E97",
+   "addr": "0x0E97",
+   "ptrs": [
+    "0x0283"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（武道天覧会まであと３日しかないのに、本当に、こんなのん気に構えてていいのかなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0EF1",
+   "addr": "0x0EF1",
+   "ptrs": [
+    "0x0289"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……。リョウ師範、遅いなぁ。そういえば、朝にチラッと見た物って何だったんだろう？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0F4D",
+   "addr": "0x0F4D",
+   "ptrs": [
+    "0x028F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "探す#探さない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0F5B",
+   "addr": "0x0F5B",
+   "ptrs": [
+    "0x02BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『たしかこの辺だったと思うんだけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0F8B",
+   "addr": "0x0F8B",
+   "ptrs": [
+    "0x02C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あった！　立派そうな箱だ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x0FAF",
+   "addr": "0x0FAF",
+   "ptrs": [
+    "0x02C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カパッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x0FB8",
+   "addr": "0x0FB8",
+   "ptrs": [
+    "0x02CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へっ？　何これ。天狗のお面……だよね？　どうしてこんな物を大切そうに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x100A",
+   "addr": "0x100A",
+   "ptrs": [
+    "0x02D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャガチャ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1019",
+   "addr": "0x1019",
+   "ptrs": [
+    "0x02D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、大変！　リョウ師範が帰ってくる！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1049",
+   "addr": "0x1049",
+   "ptrs": [
+    "0x02F6",
+    "0x0329"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「待たせたな。センベイもあったから持ってきたぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1083",
+   "addr": "0x1083",
+   "ptrs": [
+    "0x02FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、ありがとうございます。いただきます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x10B7",
+   "addr": "0x10B7",
+   "ptrs": [
+    "0x0302"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（天狗の面が気になるけど、とても聞けないよね……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x10F1",
+   "addr": "0x10F1",
+   "ptrs": [
+    "0x030B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやいや、気にはなるけど、リョウ師範が駄目と言った物を、勝手に見てはいけないよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x114D",
+   "addr": "0x114D",
+   "ptrs": [
+    "0x032F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとうございます。いただきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x117D",
+   "addr": "0x117D",
+   "ptrs": [
+    "0x0365"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「では、極限流の技の伝授に入る」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x11A7",
+   "addr": "0x11A7",
+   "ptrs": [
+    "0x036B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい。お願いします！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x11C7",
+   "addr": "0x11C7",
+   "ptrs": [
+    "0x0371"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「まずは、ユリも使っている虎煌拳だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x11F5",
+   "addr": "0x11F5",
+   "ptrs": [
+    "0x0377"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「本来ならば、気の使い方の習得に長い時間を掛けてから覚えるべき技だが、」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1247",
+   "addr": "0x1247",
+   "ptrs": [
+    "0x037D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「やれるだけのことをすべて試す勇気も、武道家には必要だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1289",
+   "addr": "0x1289",
+   "ptrs": [
+    "0x0383"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x129D",
+   "addr": "0x129D",
+   "ptrs": [
+    "0x0392"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「元より、３日などという短い期間で使いこなせるようになるとは思っていない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x12F1",
+   "addr": "0x12F1",
+   "ptrs": [
+    "0x03A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「だが、たとえ未完成でも{fam}の戦力になるだろうし、」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x132C",
+   "addr": "0x132C",
+   "ptrs": [
+    "0x03A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}ならば身に付けた技を正しく使ってくれると信じている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x136D",
+   "addr": "0x136D",
+   "ptrs": [
+    "0x03AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範、そこまでわたしを信じて……。リョウ師範のその期待に応えるためにも、がんばります！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x13D5",
+   "addr": "0x13D5",
+   "ptrs": [
+    "0x03B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「うむ、その意気だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x13F3",
+   "addr": "0x13F3",
+   "ptrs": [
+    "0x03B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「型自体はそう難しくない。問題は、気を使えるかどうかだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1435",
+   "addr": "0x1435",
+   "ptrs": [
+    "0x03BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『気……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1447",
+   "addr": "0x1447",
+   "ptrs": [
+    "0x03C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「まずは心を落ち着け、静かに保ち、体に流れる気を感じる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1489",
+   "addr": "0x1489",
+   "ptrs": [
+    "0x03CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「そして後ろに引いた腕の拳にその気を溜め……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x14C1",
+   "addr": "0x14C1",
+   "ptrs": [
+    "0x03D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（リョウ師範の拳が光っている……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x14ED",
+   "addr": "0x14ED",
+   "ptrs": [
+    "0x03E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「一気に撃ち出す！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x150B",
+   "addr": "0x150B",
+   "ptrs": [
+    "0x03F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バァン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1516",
+   "addr": "0x1516",
+   "ptrs": [
+    "0x03FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（す、すごい。普通のパンチとはぜんぜん比べ物にならない破壊力。これが気の力……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1570",
+   "addr": "0x1570",
+   "ptrs": [
+    "0x040D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「……ということだ。やってみろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x159A",
+   "addr": "0x159A",
+   "ptrs": [
+    "0x0413"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『は、はいっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x15B2",
+   "addr": "0x15B2",
+   "ptrs": [
+    "0x0422"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっと、まず、心を落ち着け、静かに保ち、体に流れる気の力を感じる……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1606",
+   "addr": "0x1606",
+   "ptrs": [
+    "0x0428"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そして後ろに引いた腕の拳に、その気を溜め……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x163E",
+   "addr": "0x163E",
+   "ptrs": [
+    "0x042E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『一気に撃ち出すっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x165C",
+   "addr": "0x165C",
+   "ptrs": [
+    "0x0437"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シーン……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1669",
+   "addr": "0x1669",
+   "ptrs": [
+    "0x043D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x167F",
+   "addr": "0x167F",
+   "ptrs": [
+    "0x0455"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「もともと一日でできる技じゃない。型はあっているし、気の使い方がわかるまで、練習あるのみだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x16E5",
+   "addr": "0x16E5",
+   "ptrs": [
+    "0x045B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x16F9",
+   "addr": "0x16F9",
+   "ptrs": [
+    "0x046A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「心配するな。ユリだって覚え始めたのは遅かったのに、あそこまでの実力になった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1751",
+   "addr": "0x1751",
+   "ptrs": [
+    "0x0470"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}もきっと、ぐんぐん伸びる力を秘めているはずだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x178C",
+   "addr": "0x178C",
+   "ptrs": [
+    "0x0476"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか、遅くても女でも、関係ないんですね！　わたし、がんばります！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x17DA",
+   "addr": "0x17DA",
+   "ptrs": [
+    "0x0485"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ま、まあ、伸びすぎても、俺の立場がなくなるけどな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x181C",
+   "addr": "0x181C",
+   "ptrs": [
+    "0x04BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……考えたら、もうずっとリョウ師範と１日中、ふたりっきりで過ごしてるんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1872",
+   "addr": "0x1872",
+   "ptrs": [
+    "0x04C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そう考えたら、ちょっとドキドキしちゃうよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x18A6",
+   "addr": "0x18A6",
+   "ptrs": [
+    "0x04C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ユリ師範がケガしてくれてよかった……なんて、不謹慎なこと言ってる場合じゃない！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1900",
+   "addr": "0x1900",
+   "ptrs": [
+    "0x04CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ハッ！　ハッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1911",
+   "addr": "0x1911",
+   "ptrs": [
+    "0x04DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よし、今日はここまでだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x1935",
+   "addr": "0x1935",
+   "ptrs": [
+    "0x04E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい！　ありがとうございました！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1961",
+   "addr": "0x1961",
+   "ptrs": [
+    "0x04E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「お疲れ様！　気をつけて帰るんだぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x198F",
+   "addr": "0x198F",
+   "ptrs": [
+    "0x04EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、リョウ師範、たまには食事でも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x19C1",
+   "addr": "0x19C1",
+   "ptrs": [
+    "0x04F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ん？　なんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_X02:0x19DD",
+   "addr": "0x19DD",
+   "ptrs": [
+    "0x04FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いえ、なんでもありません！　失礼します』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1A0F",
+   "addr": "0x1A0F",
+   "ptrs": [
+    "0x0509"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラガラッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1A1C",
+   "addr": "0x1A1C",
+   "ptrs": [
+    "0x0527"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ～あ、やっぱりわたしとリョウ師範は門下生と師範でしかないのかなー）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1A6A",
+   "addr": "0x1A6A",
+   "ptrs": [
+    "0x052D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（って、だからそんなこと考えてる場合じゃないでしょ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1AA8",
+   "addr": "0x1AA8",
+   "ptrs": [
+    "0x0533"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そんなことだから、何度やっても気が出せなかったんだよ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1AEA",
+   "addr": "0x1AEA",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（試合は３日後なのに……ううん！　あせっちゃダメだよね。邪心を捨てて、真剣に……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1B44",
+   "addr": "0x1B44",
+   "ptrs": [
+    "0x053F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1B54",
+   "addr": "0x1B54",
+   "ptrs": [
+    "0x0545"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_X02:0x1B5F",
+   "addr": "0x1B5F",
+   "ptrs": [
+    "0x054B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……今、走っていった人、もしかして道場を覗いていた？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_X02:0x1B9F",
+   "addr": "0x1B9F",
+   "ptrs": [
+    "0x0551"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『知らない人のようだったけど……。ユリ師範を襲った奴とも違うみたいだし、気にしすぎかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

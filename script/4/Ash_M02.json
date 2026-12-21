@@ -1,0 +1,248 @@
+{
+ "source": "4/scr/Ash_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_M02:0x0114",
+   "addr": "0x0114",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}『{giv}ー。みんなで屋上に行くぜぃ。おやつ食べよー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_M02:0x014D",
+   "addr": "0x014D",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「うん――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x0161",
+   "addr": "0x0161",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パタパタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M02:0x016C",
+   "addr": "0x016C",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……あ、アッシュ君。今日もひとりだな。誘ったらいっしょに来るかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ひとりが好きなんだ#アッシュ君も誘おう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M02:0x01E0",
+   "addr": "0x01E0",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ううん、アッシュ君はひとりでいるのが好きなんだよね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x021E",
+   "addr": "0x021E",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（誘ってもどうせ、「キミたちとは付き合えないヨ」とか言うに決まってるし）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（早く屋上に行こーっと）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタタ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M02:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x007D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　屋上でお菓子パーティーするけど、いっしょに来ない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x02E7",
+   "addr": "0x02E7",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「どうしてボクが？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M02:0x0307",
+   "addr": "0x0307",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『大勢で食べた方が楽しいでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x0331",
+   "addr": "0x0331",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「悪いけど、キミたちの食べる物じゃ口には……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M02:0x036B",
+   "addr": "0x036B",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言って……アッシュ君、今すごくさみしそうな顔してたよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x03B7",
+   "addr": "0x03B7",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M02:0x03C9",
+   "addr": "0x03C9",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本当は、あまりひとりが好きじゃないんでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_M02:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ハン、笑わせないでよ！　ふざけたこと言ってないで、さっさと行けば？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_M02:0x0453",
+   "addr": "0x0453",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピシャンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_M02:0x0460",
+   "addr": "0x0460",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そんなに怒らなくてもいいのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

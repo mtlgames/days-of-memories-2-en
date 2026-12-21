@@ -1,0 +1,538 @@
+{
+ "source": "5/scr/atena_L04.sbd",
+ "entries": [
+  {
+   "id": "5/atena_L04:0x01C0",
+   "addr": "0x01C0",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、今日も海がキレイだな。いい感じに写りそうだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x01FE",
+   "addr": "0x01FE",
+   "ptrs": [
+    "0x003C",
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カシャッ、カシャッ、カシャッ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L04:0x021F",
+   "addr": "0x021F",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「じぃー……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x0237",
+   "addr": "0x0237",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x025B",
+   "addr": "0x025B",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……気のせいかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x0279",
+   "addr": "0x0279",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「じぃぃぃー……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x0295",
+   "addr": "0x0295",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………んん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x02AF",
+   "addr": "0x02AF",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x02C1",
+   "addr": "0x02C1",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x02D5",
+   "addr": "0x02D5",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……だーるーまーさーんが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x02F9",
+   "addr": "0x02F9",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こーろーんー……だっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x031B",
+   "addr": "0x031B",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「ひゃっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x0333",
+   "addr": "0x0333",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか、視線を感じると思ったら、やっぱり。君、誰？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x0371",
+   "addr": "0x0371",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「え、えっと、あのぉ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L04:0x0395",
+   "addr": "0x0395",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「――薫ちゃん？　{giv}さんも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x03BA",
+   "addr": "0x03BA",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x03CE",
+   "addr": "0x03CE",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「アテナさーん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x03E4",
+   "addr": "0x03E4",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　知り合い？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x0402",
+   "addr": "0x0402",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はい、渡部薫ちゃんといって、私の親友です！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x043A",
+   "addr": "0x043A",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「は、初めまして。すみません、アテナちゃんから、カメラマンさんとここでお友達になったって聞いて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x04A4",
+   "addr": "0x04A4",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「もしかしたら、その話に出てきた人かな？　って思ったものですから、つい見てしまって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x0502",
+   "addr": "0x0502",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、そういうことなんだ。うん、{fam}{giv}です。よろしく』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x053E",
+   "addr": "0x053E",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「はい、よろしくお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「もう、薫ちゃんってば、言ってくれればちゃんと紹介したのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x05AA",
+   "addr": "0x05AA",
+   "ptrs": [
+    "0x013B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「たまたま会ったんですよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x05CC",
+   "addr": "0x05CC",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「確かに、アテナちゃんが最近やけに{fam}さんのことをうれしそうに話すから、気にはなってましたけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x062F",
+   "addr": "0x062F",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x063F",
+   "addr": "0x063F",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そ、そんなことないよ～。もうっ、薫ちゃんってば！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x067D",
+   "addr": "0x067D",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x068D",
+   "addr": "0x068D",
+   "ptrs": [
+    "0x016B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あはは。ふたりは仲いいんだね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x06B5",
+   "addr": "0x06B5",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あ、はい。もう大親友です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x06DB",
+   "addr": "0x06DB",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「私、アテナちゃんのファンだったんですよ。彼女がテレビに出ている姿を見て、すっごくはげまされて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x0741",
+   "addr": "0x0741",
+   "ptrs": [
+    "0x0186"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「その頃……実は病気だったんですけど、おかげでがんばろうって思えて、それで元気になれたんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x07A5",
+   "addr": "0x07A5",
+   "ptrs": [
+    "0x018C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「その話を聞いて、逆に私もはげまされたんですよ。自分の仕事が人の役に立ったんだって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x0803",
+   "addr": "0x0803",
+   "ptrs": [
+    "0x0192"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そういうのって、すごくやる気になるじゃないですか！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x0843",
+   "addr": "0x0843",
+   "ptrs": [
+    "0x0198"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか……なるほど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L04:0x0861",
+   "addr": "0x0861",
+   "ptrs": [
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「だから薫ちゃんは、私にとって、とっても大切な存在なんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x08A7",
+   "addr": "0x08A7",
+   "ptrs": [
+    "0x01A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「私もアテナちゃんが大切です！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_L04:0x08CD",
+   "addr": "0x08CD",
+   "ptrs": [
+    "0x01AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ふふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L04:0x08E1",
+   "addr": "0x08E1",
+   "ptrs": [
+    "0x01B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「ふふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  }
+ ]
+}

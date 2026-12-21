@@ -1,0 +1,134 @@
+{
+ "source": "6/scr/ENC_T1_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "6/ENC_T1_Afternoon:0x0108",
+   "addr": "0x0108",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ここは来るたびに表情が違うなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x0132",
+   "addr": "0x0132",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『怖いときもあるし、優しく感じられるときもある……これが生きてるってことなのかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x018C",
+   "addr": "0x018C",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おっと、俺らしくない。賢そうなことを言っちゃったよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『失礼しまーす……って、あれ、誰もいないな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x01FE",
+   "addr": "0x01FE",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（回診にでも行っちゃったのかな……残念！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x0230",
+   "addr": "0x0230",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……早くこの病院を出られるように、お願いしますよ～神様』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x0272",
+   "addr": "0x0272",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（神社ならお賽銭がいるけど、礼拝堂って祈るだけでいいのかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『疲れた……なんで病院で疲れるんだろうな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x02E8",
+   "addr": "0x02E8",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とりあえず、寝よう……ぐう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/ENC_T1_Afternoon:0x030E",
+   "addr": "0x030E",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "エラーイベントです。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "source": "4/scr/HZR_T2_Kyo.sbd",
+ "entries": [
+  {
+   "id": "4/HZR_T2_Kyo:0x00B1",
+   "addr": "0x00B1",
+   "ptrs": [
+    "0x0022"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「なんだ、{giv}か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x00C9",
+   "addr": "0x00C9",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだとは何よー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x00E5",
+   "addr": "0x00E5",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ガキと違って、俺は忙しいんだよ。じゃあな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x011A",
+   "addr": "0x011A",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ！　もう、自分だって子どもっぽいくせに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x0150",
+   "addr": "0x0150",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「よぉ！　宿題はもう終わったか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x017B",
+   "addr": "0x017B",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う……イヤなことを』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x0199",
+   "addr": "0x0199",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「手伝ってほしかったら、いつでも言えよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『京にぃにだけは頼まないと思うよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x01F4",
+   "addr": "0x01F4",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「{giv}はずいぶんヒマそうだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x0218",
+   "addr": "0x0218",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないよ。京にぃよりは忙しいもん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x024C",
+   "addr": "0x024C",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ヒトをヒマ人みたいに言ってんなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/HZR_T2_Kyo:0x0279",
+   "addr": "0x0279",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（だって、何もしてないじゃん……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

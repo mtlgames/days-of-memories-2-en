@@ -1,0 +1,187 @@
+{
+ "source": "4/scr/HZR_T4_ALBA.sbd",
+ "entries": [
+  {
+   "id": "4/HZR_T4_ALBA:0x00BD",
+   "addr": "0x00BD",
+   "ptrs": [
+    "0x002B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}、いつも世話をかけるな。ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x00EE",
+   "addr": "0x00EE",
+   "ptrs": [
+    "0x0031"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『改まって何を言ってるんですか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0116",
+   "addr": "0x0116",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ただで世話になるのは心苦しい。食器洗いや洗濯、なんでも言いつけてくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0168",
+   "addr": "0x0168",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと頼めません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x018A",
+   "addr": "0x018A",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、わたしの家は過ごしやすいですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x01C2",
+   "addr": "0x01C2",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「どうしたのだ、突然。わかりきったことを聞いて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x01FC",
+   "addr": "0x01FC",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『過ごしやすいなら、１ヶ月だけじゃなくて、もっといたらいいのに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0248",
+   "addr": "0x0248",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ん？　今なんと言ったんだい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0272",
+   "addr": "0x0272",
+   "ptrs": [
+    "0x007A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんでもないです……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0292",
+   "addr": "0x0292",
+   "ptrs": [
+    "0x0083"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う～ん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x02A4",
+   "addr": "0x02A4",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「何を悩んでいるんだ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x02C7",
+   "addr": "0x02C7",
+   "ptrs": [
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『実は勉強のことで……簡単に賢くなるコツってありませんか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x030B",
+   "addr": "0x030B",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「そんな心構えでは、身につくものも身につかないだろう。{giv}にはパパからのおしおきが必要なようだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/HZR_T4_ALBA:0x0374",
+   "addr": "0x0374",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひええええ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

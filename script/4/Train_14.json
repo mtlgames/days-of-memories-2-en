@@ -1,0 +1,94 @@
+{
+ "source": "4/scr/Train_14.sbd",
+ "entries": [
+  {
+   "id": "4/Train_14:0x0068",
+   "addr": "0x0068",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "パラパラパラ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_14:0x007B",
+   "addr": "0x007B",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わぁ、かわいいブレスレット。いいなぁ、この雑誌に載ってるアクセサリほしいな～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_14:0x00D3",
+   "addr": "0x00D3",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだ。パパから進学祝いに買ってもらったのがあったな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_14:0x0113",
+   "addr": "0x0113",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと子どもっぽいけど、今日はそれつけようっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_14:0x014F",
+   "addr": "0x014F",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "リング#ブレスレット",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_14:0x0163",
+   "addr": "0x0163",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『空手習ってるからぜんぜんつけなかったけど、たまにはいいか。ふふ、シルバーでカッコイイし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_14:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『この革のブレスレットにしよ。ジャラジャラしたのは苦手だけど、これはシンプルだしね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

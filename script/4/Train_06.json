@@ -1,0 +1,69 @@
+{
+ "source": "4/scr/Train_06.sbd",
+ "entries": [
+  {
+   "id": "4/Train_06:0x0124",
+   "addr": "0x0124",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やだな、カオリがヘンなこと言うから、いつもより早く目が覚めちゃった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_06:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そういえば、カオリとバーゲンで買ったスカート、まだ着てないや。今日、着ちゃおっかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_06:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "スカート#いつものパンツ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_06:0x01EC",
+   "addr": "0x01EC",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいや。着ちゃお！　ちょっとハデで遠慮してたけど。はかないともったいないもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_06:0x0246",
+   "addr": "0x0246",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……いっかぁ、いつものパンツで。慣れない服着ちゃうと、歩きにくいし。わたしにはまだ早いやぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

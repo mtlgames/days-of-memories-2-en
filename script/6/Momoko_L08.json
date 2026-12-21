@@ -1,0 +1,524 @@
+{
+ "source": "6/scr/Momoko_L08.sbd",
+ "entries": [
+  {
+   "id": "6/Momoko_L08:0x01E7",
+   "addr": "0x01E7",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？　ももちゃんが薫ちゃんの車椅子を押してるぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『薫ちゃんも、いい友達を持ったもんだ……ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0257",
+   "addr": "0x0257",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「もう、私にはムリなの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Momoko_L08:0x027A",
+   "addr": "0x027A",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「そんなことないよ！　絶対、歩けるよ。勇気を出せば大丈夫だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x02C3",
+   "addr": "0x02C3",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「ムリよ！　そういって、前もがんばったの！　でも、ダメなの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/Momoko_L08:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「今度は歩けるよ。桃子も応援してるから、薫ちゃん、がんばって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0357",
+   "addr": "0x0357",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「もう……こんな私にかまわないで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/Momoko_L08:0x0382",
+   "addr": "0x0382",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「元気な桃子ちゃん見てると……つらいの。自分が嫌になるの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/Momoko_L08:0x03C5",
+   "addr": "0x03C5",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「薫ちゃん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}{r}「お願い、私のことはほっといて！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "6/Momoko_L08:0x040B",
+   "addr": "0x040B",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「薫ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0424",
+   "addr": "0x0424",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お、おい。どうなってんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x044A",
+   "addr": "0x044A",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……{giv}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0462",
+   "addr": "0x0462",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そうか。薫ちゃん、前にムチャなリハビリで……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x049E",
+   "addr": "0x049E",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「うん。良くなりかけてた足が、また悪くなっちゃって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x04E1",
+   "addr": "0x04E1",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「薫ちゃん、あのときはすごくがんばってたんだ。早く退院したい一心で」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0530",
+   "addr": "0x0530",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それが裏目に出ちゃったのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0556",
+   "addr": "0x0556",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「薫ちゃん、すごい落ち込んで……リハビリしなくなっちゃったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それでずっと入院してたんだな。……気が滅入るのもわかる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x05E3",
+   "addr": "0x05E3",
+   "ptrs": [
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子、薫ちゃんに早く退院してほしくて毎日来てたけど……余計なことだったのかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x063E",
+   "addr": "0x063E",
+   "ptrs": [
+    "0x0105"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子が薫ちゃんの気持ちを暗くさせてたんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0675",
+   "addr": "0x0675",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子……いないほーがいーのかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x06A2",
+   "addr": "0x06A2",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『バカ。ヘンなこと考えるな。薫ちゃんのいったことは本心じゃないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x06EC",
+   "addr": "0x06EC",
+   "ptrs": [
+    "0x0117"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それぐらい、友達ならわかるだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0716",
+   "addr": "0x0716",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0729",
+   "addr": "0x0729",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "{t14}{t12}薫{t13}を探す#桃子のそばにいる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L08:0x0746",
+   "addr": "0x0746",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『薫ちゃんと話し合った方がいい。病室にいるだろ。行こう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0786",
+   "addr": "0x0786",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……桃子、今日は帰る。薫ちゃんをこれ以上怒らせたくないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x07CD",
+   "addr": "0x07CD",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ももちゃん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x07E3",
+   "addr": "0x07E3",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「{giv}くん……{giv}くんは、薫ちゃんのこと見てて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x0818",
+   "addr": "0x0818",
+   "ptrs": [
+    "0x0154"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子は……大丈夫だから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x083D",
+   "addr": "0x083D",
+   "ptrs": [
+    "0x0169"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あっ……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0853",
+   "addr": "0x0853",
+   "ptrs": [
+    "0x016F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ああ、女の子同志って複雑だなぁ。俺にどうしろっていうんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x0899",
+   "addr": "0x0899",
+   "ptrs": [
+    "0x018B",
+    "0x01B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぽんぽん{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L08:0x08A4",
+   "addr": "0x08A4",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ちょっと！　なんで頭たたくの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x08D1",
+   "addr": "0x08D1",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ももちゃんが薫ちゃんのためにやってきたことは、まちがってないぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x091B",
+   "addr": "0x091B",
+   "ptrs": [
+    "0x01A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それは俺が知ってるから。保証してやるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x094D",
+   "addr": "0x094D",
+   "ptrs": [
+    "0x01AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「そんなの……{giv}くんにいわれても……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L08:0x097D",
+   "addr": "0x097D",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺がわかるんだから、薫ちゃんもわかってるよ。安心しろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L08:0x09BD",
+   "addr": "0x09BD",
+   "ptrs": [
+    "0x01C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……うう、桃子……子どもじゃないもん。そんなことされても、うれしくないもん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  }
+ ]
+}

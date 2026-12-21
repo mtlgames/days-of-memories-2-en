@@ -1,0 +1,508 @@
+{
+ "source": "6/scr/Momoko_L04.sbd",
+ "entries": [
+  {
+   "id": "6/Momoko_L04:0x0189",
+   "addr": "0x0189",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ～、今日も腹へって死にそう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x01B1",
+   "addr": "0x01B1",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺、毎日寝てるだけなのに、なんでこんな腹へってんだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x01F3",
+   "addr": "0x01F3",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐい、ぐいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L04:0x0202",
+   "addr": "0x0202",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだ？　なにかがうしろを……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x022C",
+   "addr": "0x022C",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x023F",
+   "addr": "0x023F",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ももちゃん。どうしたんだ？　トイレならここを出て右に……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ちがーう！　これ！　つくってきた{r}のー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x02B9",
+   "addr": "0x02B9",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『へ？　作ってきたって……お弁当？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x02E5",
+   "addr": "0x02E5",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……昨日、桃子のつくったお弁当、食べてくれたでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0328",
+   "addr": "0x0328",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「だから、そんなにいつもおなかすいてるなら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0363",
+   "addr": "0x0363",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわ、ありがとう！　助かるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x038B",
+   "addr": "0x038B",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「わーい。じゃあ、いっしょに食べよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x03BC",
+   "addr": "0x03BC",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、今日もふたつ作ってきたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x03E6",
+   "addr": "0x03E6",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「うんっ！　いっしょに食べた方がおいしいでしょー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0425",
+   "addr": "0x0425",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まあ、そうだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x0441",
+   "addr": "0x0441",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "病室で食べよう#ふたりで食べよう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L04:0x0461",
+   "addr": "0x0461",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『病室でもらうよ。ここは人いっぱいだしさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x0493",
+   "addr": "0x0493",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「あー、桃子とふたりで食べるの、もうヤなの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x04CC",
+   "addr": "0x04CC",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういうわけじゃないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x04EE",
+   "addr": "0x04EE",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子、もうすぐ帰らないといけないから、お弁当、{giv}くんにあげる！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x053A",
+   "addr": "0x053A",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ちゃんと食べないと、怒るからね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0569",
+   "addr": "0x0569",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぷいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L04:0x0572",
+   "addr": "0x0572",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだ？　俺とふたりがよかったのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x05A2",
+   "addr": "0x05A2",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よし、じゃあさっそく食べよう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x05CA",
+   "addr": "0x05CA",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「うんっ！　開けるね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x05EB",
+   "addr": "0x05EB",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「はい、あーん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0606",
+   "addr": "0x0606",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x061C",
+   "addr": "0x061C",
+   "ptrs": [
+    "0x0140"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「どしたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0635",
+   "addr": "0x0635",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだよ、そのバンソーコ。昨日までつけてなかっただろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x0677",
+   "addr": "0x0677",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「あっ……うー。なんでもないよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x06A4",
+   "addr": "0x06A4",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ももちゃん、料理、得意じゃなかったの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x06DA",
+   "addr": "0x06DA",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……だって、男の人が食べたいものって、なにかわかんないんだもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0727",
+   "addr": "0x0727",
+   "ptrs": [
+    "0x015E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「迷ってたら、緊張しちゃって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0754",
+   "addr": "0x0754",
+   "ptrs": [
+    "0x0164"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そっか。俺のこと考えて作ってくれたんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x0788",
+   "addr": "0x0788",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『でも、どうせ砂糖まみれなんだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x07B4",
+   "addr": "0x07B4",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぱくっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L04:0x07BD",
+   "addr": "0x07BD",
+   "ptrs": [
+    "0x0176"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……しょっぺぇぇ～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L04:0x07DD",
+   "addr": "0x07DD",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「お塩、いれすぎだった？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L04:0x0802",
+   "addr": "0x0802",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『調味料の加減が極端だぞ！　ったく』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

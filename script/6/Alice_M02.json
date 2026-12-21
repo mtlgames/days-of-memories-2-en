@@ -1,0 +1,394 @@
+{
+ "source": "6/scr/Alice_M02.sbd",
+ "entries": [
+  {
+   "id": "6/Alice_M02:0x01E3",
+   "addr": "0x01E3",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「行くぞぉ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Alice_M02:0x01FA",
+   "addr": "0x01FA",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『気合い入りすぎだって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x021C",
+   "addr": "0x021C",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「がんばってね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x023D",
+   "addr": "0x023D",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ＹＥＡＨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x0258",
+   "addr": "0x0258",
+   "ptrs": [
+    "0x005D",
+    "0x0087",
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プスッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_M02:0x0261",
+   "addr": "0x0261",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「まだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x027E",
+   "addr": "0x027E",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん！　ま……まだまだぁ！　アリス、もう一発がんばれ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x02BE",
+   "addr": "0x02BE",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「イエッサー、ボス！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x02E1",
+   "addr": "0x02E1",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「うーん……また失敗ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「やっぱり……ダメなのかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x0333",
+   "addr": "0x0333",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『アリス……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x0349",
+   "addr": "0x0349",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "（こ、ここは……！）{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_M02:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}に代わってもらう#さらに励ます",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Alice_M02:0x038B",
+   "addr": "0x038B",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『すまん、アリス！　ここはヴァネッサさんに交代を！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x03C7",
+   "addr": "0x03C7",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「仕方ないわね、アリス。ちゃんと見てなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x0404",
+   "addr": "0x0404",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x041D",
+   "addr": "0x041D",
+   "ptrs": [
+    "0x00FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あんまり、落ち込むなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x043F",
+   "addr": "0x043F",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「うん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x0458",
+   "addr": "0x0458",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『さっきよりはいい感じだった……気がする。まだあきらめるな！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x049E",
+   "addr": "0x049E",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「うん……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x04B9",
+   "addr": "0x04B9",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「あら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x04D4",
+   "addr": "0x04D4",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おぉ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x04E8",
+   "addr": "0x04E8",
+   "ptrs": [
+    "0x017C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ＹＥＡＨ！　成功！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x050B",
+   "addr": "0x050B",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「やったわね、アリス」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x0532",
+   "addr": "0x0532",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふぅ……次は一発で成功してくれよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x055E",
+   "addr": "0x055E",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「またやらせてくれるの！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x0587",
+   "addr": "0x0587",
+   "ptrs": [
+    "0x01A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『今度は一発で、な』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Alice_M02:0x05A3",
+   "addr": "0x05A3",
+   "ptrs": [
+    "0x01BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「{giv}……サンキュー。次はきっと一発だよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/Alice_M02:0x05D9",
+   "addr": "0x05D9",
+   "ptrs": [
+    "0x01D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「一発一発って……若いってこういうことよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/Alice_M02:0x0616",
+   "addr": "0x0616",
+   "ptrs": [
+    "0x01DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うぉーい、そこの大人！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

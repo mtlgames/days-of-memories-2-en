@@ -1,0 +1,432 @@
+{
+ "source": "5/scr/end_12.sbd",
+ "entries": [
+  {
+   "id": "5/end_12:0x01C4",
+   "addr": "0x01C4",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さすがにあれを見せられたら、ギースも何も言えませんでしたね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x020A",
+   "addr": "0x020A",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「仮にも一流企業を名乗るギース商事様だからね。表沙汰にできるはずがないさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x025E",
+   "addr": "0x025E",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかしあの時のジャックの顔ったら……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x005A",
+    "0x00DE",
+    "0x0193"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x0297",
+   "addr": "0x0297",
+   "ptrs": [
+    "0x0060",
+    "0x00D8",
+    "0x0199"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x02A4",
+   "addr": "0x02A4",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「逮捕逮捕逮捕ー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/end_12:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「な、なんだ、てめえは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/end_12:0x02E6",
+   "addr": "0x02E6",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ジャック・ターナー。暴行および強請の疑いで逮捕よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/end_12:0x0322",
+   "addr": "0x0322",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「……強請ってなんだあ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/end_12:0x0348",
+   "addr": "0x0348",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あなたがギース商事をゆすったって通報があったのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/end_12:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「……！？　お、俺はアイツに頼まれて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/end_12:0x03BC",
+   "addr": "0x03BC",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「強引に地上げした土地を高額で売りつけようなんて、とんでもない悪党だよね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/end_12:0x0410",
+   "addr": "0x0410",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「おい、待て。ちょっと話を……。{r}くそっ、ギース。おぼえていやがれ{r}えぇえぇぇ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/end_12:0x046E",
+   "addr": "0x046E",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「悪党に荷担するヤツの末路なんて、あんなものだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x04AC",
+   "addr": "0x04AC",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "あの夜の写真を使って、キングさんはギースと取引をした。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "結局ギースは何の罪にも問われることはなかったけど、ジャックは逮捕。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x052A",
+   "addr": "0x052A",
+   "ptrs": [
+    "0x0114"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ショッピングモールの開発も、中止となった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x0557",
+   "addr": "0x0557",
+   "ptrs": [
+    "0x011A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ちょっと納得がいかないところもあるけど、少なくともイリュージョンは守ることができたんだ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/end_12:0x05B2",
+   "addr": "0x05B2",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ところで、{giv}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x05CF",
+   "addr": "0x05CF",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x05E7",
+   "addr": "0x05E7",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「どうしてもイリュージョンで働く気はないのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x0623",
+   "addr": "0x0623",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええ。今回の件で、やっぱり俺にはカメラしかないなって思いましたし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x066F",
+   "addr": "0x066F",
+   "ptrs": [
+    "0x0141"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「そうか……。でも、イリュージョンはいつでも君を待っているからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x06BB",
+   "addr": "0x06BB",
+   "ptrs": [
+    "0x0147"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……だからもう働きませんってば』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x06E5",
+   "addr": "0x06E5",
+   "ptrs": [
+    "0x0157"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ふふ。……もしかしたら、ただ私が君と一緒にいたいだけなのかも知れないけどね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x0741",
+   "addr": "0x0741",
+   "ptrs": [
+    "0x015D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x0751",
+   "addr": "0x0751",
+   "ptrs": [
+    "0x016C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「今日はいい夜だな……どうだい、これから私の家で、ふたりだけで祝杯をあげないか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x07AD",
+   "addr": "0x07AD",
+   "ptrs": [
+    "0x0172"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x07C7",
+   "addr": "0x07C7",
+   "ptrs": [
+    "0x01A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「たまにはこうして、女の姿で飲むのもいいものだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x0803",
+   "addr": "0x0803",
+   "ptrs": [
+    "0x01AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（本当にきれいだな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x0823",
+   "addr": "0x0823",
+   "ptrs": [
+    "0x01B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「……これからもずっとこうして一緒に過ごしてくれるかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/end_12:0x0867",
+   "addr": "0x0867",
+   "ptrs": [
+    "0x01B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もちろんです！　あの、でも……それって……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/end_12:0x089D",
+   "addr": "0x089D",
+   "ptrs": [
+    "0x01BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ふふふ。大好きだよ、{giv}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  }
+ ]
+}

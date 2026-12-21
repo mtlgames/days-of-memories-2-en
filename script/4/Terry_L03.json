@@ -1,0 +1,340 @@
+{
+ "source": "4/scr/Terry_L03.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L03:0x014D",
+   "addr": "0x014D",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「コラ、{fam}！　学校帰りの寄り道は校則違反だぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_L03:0x0185",
+   "addr": "0x0185",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、ごめんなさい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x01A7",
+   "addr": "0x01A7",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「な～んてな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x01BF",
+   "addr": "0x01BF",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生！　驚かさないでくださいよ。先生こそ、こんなところで何やってるんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x021D",
+   "addr": "0x021D",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「何って、見回りだよ。お前さんみたいなのを注意するためにな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『見逃してくださいよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x0283",
+   "addr": "0x0283",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「{giv}はよくここに来るのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x02A8",
+   "addr": "0x02A8",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よくって程じゃないですが。あ、下校中には寄りませんよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x02E8",
+   "addr": "0x02E8",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「わかってるって。で、今はどんなのがはやってるんだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x0328",
+   "addr": "0x0328",
+   "ptrs": [
+    "0x008B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ビデオゲーム#クレーンゲーム",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L03:0x0344",
+   "addr": "0x0344",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですね、ビデオゲームなら、侍魂とかかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x037A",
+   "addr": "0x037A",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「サムライスピリッツ？{r}サウスタウンでもやったぞ。懐かしいな、どれどれ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x03CF",
+   "addr": "0x03CF",
+   "ptrs": [
+    "0x00B9",
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "チャリン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L03:0x03DA",
+   "addr": "0x03DA",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＹＥＡＨ！　燃えるぜ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x0400",
+   "addr": "0x0400",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと先生、先生がやってる場合ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x0434",
+   "addr": "0x0434",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「今は試合の最中だ。話しかけないでくれ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x0468",
+   "addr": "0x0468",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あらら。テリー先生って、意外と子供っぽいところもあるんだなー）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x04B0",
+   "addr": "0x04B0",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う～ん、クレーンゲームとか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『このネオミニっていう機種は女の子に人気ありますよ。小さくてかわいいって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x0528",
+   "addr": "0x0528",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「へ～、カプセルに景品が入ってるのか。よし、１コ取ってやるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ、いいんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L03:0x0590",
+   "addr": "0x0590",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「よ～し」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x05A4",
+   "addr": "0x05A4",
+   "ptrs": [
+    "0x0119"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪♪♪……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L03:0x05B1",
+   "addr": "0x05B1",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぼとっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L03:0x05BA",
+   "addr": "0x05BA",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ガッデム！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L03:0x05D2",
+   "addr": "0x05D2",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれれ。テリー先生、こういう細かいのは苦手なのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

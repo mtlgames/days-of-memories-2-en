@@ -1,0 +1,526 @@
+{
+ "source": "5/scr/kisara_L09.sbd",
+ "entries": [
+  {
+   "id": "5/kisara_L09:0x0267",
+   "addr": "0x0267",
+   "ptrs": [
+    "0x0039",
+    "0x0154"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x027D",
+   "addr": "0x027D",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうかしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x0297",
+   "addr": "0x0297",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えっ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x02AB",
+   "addr": "0x02AB",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか、緊張してるみたいだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x02D5",
+   "addr": "0x02D5",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、ははははっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x02F1",
+   "addr": "0x02F1",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「実はね……今から他のジムを経営してる人が、ボクのレッスンを見学に来るんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0347",
+   "addr": "0x0347",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へぇ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x0359",
+   "addr": "0x0359",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「いわばライバルってやつ？　なんだけど断るわけにもいかないし、恥ずかしいところも見せられないし……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x03C7",
+   "addr": "0x03C7",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それなのに、ボクのレッスンが指定されちゃって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なるほど、このジムの代表として推されたんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x0437",
+   "addr": "0x0437",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「そうなんだよ～っ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0455",
+   "addr": "0x0455",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ～、また緊張してきたっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x047D",
+   "addr": "0x047D",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「失礼、お嬢さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x0499",
+   "addr": "0x0499",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、はいっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x04B1",
+   "addr": "0x04B1",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「話に聞いていると思うが、今日はじっくり拝見させてもらうよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x04F7",
+   "addr": "0x04F7",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「は……はいっ！　こちらこそ、よろしくお願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0537",
+   "addr": "0x0537",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "がんばれ！#いつも通りでいいんだ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_L09:0x0557",
+   "addr": "0x0557",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キサラさん、がんばれ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x0579",
+   "addr": "0x0579",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「う、うん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0593",
+   "addr": "0x0593",
+   "ptrs": [
+    "0x00F4",
+    "0x01FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「……ふっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x05A9",
+   "addr": "0x05A9",
+   "ptrs": [
+    "0x011B",
+    "0x01C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/kisara_L09:0x05B6",
+   "addr": "0x05B6",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「……お疲れ様でした、今日は……以上です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x05EA",
+   "addr": "0x05EA",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ダメだぁ、今日のキサラさんはガチガチに緊張してて、指導どころじゃなかったな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x0644",
+   "addr": "0x0644",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「……ふっ、こんなものか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x0668",
+   "addr": "0x0668",
+   "ptrs": [
+    "0x0170"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キサラさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x067E",
+   "addr": "0x067E",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「ん……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0694",
+   "addr": "0x0694",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いつも通りやればいいんだよ。肩の力を抜いて、リラックスリラックス』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x06E0",
+   "addr": "0x06E0",
+   "ptrs": [
+    "0x018B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「で、でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x06FA",
+   "addr": "0x06FA",
+   "ptrs": [
+    "0x0191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺は、キサラさんの、いつもの飾らない態度の方が好きだな。それを見せてやればいいんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x075A",
+   "addr": "0x075A",
+   "ptrs": [
+    "0x01A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「う……うん！　わかった！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0780",
+   "addr": "0x0780",
+   "ptrs": [
+    "0x01EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「――はいっ、今日は以上です。お疲れ様でした！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x07BA",
+   "addr": "0x07BA",
+   "ptrs": [
+    "0x01F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お疲れ様！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x07D0",
+   "addr": "0x07D0",
+   "ptrs": [
+    "0x0200"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「なかなか参考になったよ。邪魔したね、お嬢さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x080A",
+   "addr": "0x080A",
+   "ptrs": [
+    "0x020F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、はい！　ありがとうございました！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x083C",
+   "addr": "0x083C",
+   "ptrs": [
+    "0x0215"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「……これから先、なかなか楽しませてくれそうだ。ふふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/kisara_L09:0x087E",
+   "addr": "0x087E",
+   "ptrs": [
+    "0x0236"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「はーっ！　緊張した！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x08A0",
+   "addr": "0x08A0",
+   "ptrs": [
+    "0x023C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、よかったよ。すごく熱の入った指導だったし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x08DA",
+   "addr": "0x08DA",
+   "ptrs": [
+    "0x024B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「えへへ。これも{giv}さんのアドバイスのおかげだよ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/kisara_L09:0x0915",
+   "addr": "0x0915",
+   "ptrs": [
+    "0x0251"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、そう？　それならよかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/kisara_L09:0x093D",
+   "addr": "0x093D",
+   "ptrs": [
+    "0x0257"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「うん♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  }
+ ]
+}

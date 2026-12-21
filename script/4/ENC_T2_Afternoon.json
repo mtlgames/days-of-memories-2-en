@@ -1,0 +1,135 @@
+{
+ "source": "4/scr/ENC_T2_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "4/ENC_T2_Afternoon:0x00CE",
+   "addr": "0x00CE",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ノドかわいちゃった。ジュースでも買おう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x0100",
+   "addr": "0x0100",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「はい！　買ってきましたよ、{giv}さん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x0130",
+   "addr": "0x0130",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『真吾くん……わたしにまでパシらなくていいから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x0168",
+   "addr": "0x0168",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あら、{giv}。そうだ、{giv}でいいわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x0190",
+   "addr": "0x0190",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何の話？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x01A4",
+   "addr": "0x01A4",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「今度、真子ちゃんの紹介で合コンするから、メンツに入れてあげる♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x01F0",
+   "addr": "0x01F0",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『い、いらないよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『平和な昼下がりだなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x022C",
+   "addr": "0x022C",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「テメェ、今度こそオレ様が優勝してやるからな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/ENC_T2_Afternoon:0x0265",
+   "addr": "0x0265",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ。あそこで怒鳴ってるの、空手部の海堂先輩だ。またケンカしてるのかなー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

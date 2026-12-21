@@ -1,0 +1,411 @@
+{
+ "source": "4/scr/Ryo_L05.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_L05:0x015C",
+   "addr": "0x015C",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、知らない外国の人がいる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0184",
+   "addr": "0x0184",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「大事な会議を切り上げて来たったけど、相変わらずしみったれた道場やな～ホンマ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x01DB",
+   "addr": "0x01DB",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（関西弁？　服もなんだかチャラチャラしてるし、誰だろう？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x021D",
+   "addr": "0x021D",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "新しい門下生？#リョウ師範の友達？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L05:0x023F",
+   "addr": "0x023F",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、新しい門下生の人ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0269",
+   "addr": "0x0269",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ああ、せやせや。先輩、よろしくたのんます～。{r}{eol}って、アホ！　何言わせるねん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x02C2",
+   "addr": "0x02C2",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひえっ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x02D6",
+   "addr": "0x02D6",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「お嬢ちゃん、こう見えてもわいは『最強の虎』と呼ばれた男やねんぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x0321",
+   "addr": "0x0321",
+   "ptrs": [
+    "0x0058",
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『最強の虎？　まさかあの……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0347",
+   "addr": "0x0347",
+   "ptrs": [
+    "0x005E",
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ロバート！　いつこっちに来てたん{r}だ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ryo_L05:0x037B",
+   "addr": "0x037B",
+   "ptrs": [
+    "0x0076",
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「おう、久しぶりやな、リョウ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x03A5",
+   "addr": "0x03A5",
+   "ptrs": [
+    "0x007C",
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範と両雄の名を分かち合ったという、ロバート・ガルシア！？　この人が！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x03FF",
+   "addr": "0x03FF",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「おい、リョウ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x041B",
+   "addr": "0x041B",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「このお嬢ちゃん、わいのこと門下生と間違えよったで。ちょっと教育がなっとらんのとちゃうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『し、失礼しました！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ハハハ！　おまえは相変わらずだな。まぁ、とにかく上がれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L05:0x04E5",
+   "addr": "0x04E5",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「なんや？　久しぶりに手合わせでもする気か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x051F",
+   "addr": "0x051F",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、もちろんだ。腕はなまってないだろうな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L05:0x0559",
+   "addr": "0x0559",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（リョウ師範、楽しそう……。拮抗できる相手がいなくて、つまんなかったんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x05AD",
+   "addr": "0x05AD",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（なんか、かっこいいな。こういう仲）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x05D9",
+   "addr": "0x05D9",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、リョウ師範のお友達ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0605",
+   "addr": "0x0605",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ん？　ここの門下生か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x0628",
+   "addr": "0x0628",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「そやな、わいは友達っちゅうよりライバルやな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x065F",
+   "addr": "0x065F",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「なにせリョウとわいは、『無敵の龍』と『最強の虎』と呼ばれた仲やからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Ryo_L05:0x06B0",
+   "addr": "0x06B0",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「ああ、そのとおりや。お嬢ちゃん、よう知っとるやないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x06F4",
+   "addr": "0x06F4",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「この子は今、我が極限流でメキメキ実力を伸ばしている期待の門下生、{fam}{giv}だ。よろしくな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L05:0x0752",
+   "addr": "0x0752",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、押忍！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0768",
+   "addr": "0x0768",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（期待の門下生だって！　うれしいっ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x0794",
+   "addr": "0x0794",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロバート{r}「活発そうな子やな。後ろから見たら、男の子かと思ったで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロバート"
+  },
+  {
+   "id": "4/Ryo_L05:0x07D8",
+   "addr": "0x07D8",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えぇ～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L05:0x07EC",
+   "addr": "0x07EC",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（リョウ師範の前でなんて失礼なことを……くぅぅっ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

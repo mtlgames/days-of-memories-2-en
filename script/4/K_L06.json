@@ -1,0 +1,430 @@
+{
+ "source": "4/scr/K_L06.sbd",
+ "entries": [
+  {
+   "id": "4/K_L06:0x015E",
+   "addr": "0x015E",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……オイ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なぁに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x0186",
+   "addr": "0x0186",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「なんで俺がリレーにエントリーされてんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x01BA",
+   "addr": "0x01BA",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「まぁまぁ、いいんじゃないか、たまにはこういう健全なスポーツってのも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いつもは、どんな不健全なスポーツしてるんだか……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x0248",
+   "addr": "0x0248",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「冗談じゃねぇ、こんな地味な大会。俺は帰るぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x027E",
+   "addr": "0x027E",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いっしょに走ろうよ#マキシマさんと走ったら？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L06:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言わないで、いっしょに走ろうよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x02E0",
+   "addr": "0x02E0",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「ふざけたこと、言ってんじゃねぇ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x030C",
+   "addr": "0x030C",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『昔はいっしょに二人三脚したじゃない。あの時はけーくん小さくて、歩幅が合わなかったよねぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x036E",
+   "addr": "0x036E",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「へぇ～、コイツが二人三脚ねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x039A",
+   "addr": "0x039A",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「くだらねぇこと思い出してんじゃねぇ！　とにかく、俺は帰るぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x03E2",
+   "addr": "0x03E2",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L06:0x03EB",
+   "addr": "0x03EB",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「あらあら、行っちまったよ。ま、そういうことだ。じゃあな、お嬢ちゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x043D",
+   "addr": "0x043D",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あーあ、せっかくいっしょに走れると思ったのに～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x0477",
+   "addr": "0x0477",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだ！　マキシマさんといっしょに走ったら？　それなら恥ずかしくないでしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x04CD",
+   "addr": "0x04CD",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「は？　何言ってんだ、お前」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x04F1",
+   "addr": "0x04F1",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「それは名案だ、お嬢ちゃん。よし、行くぞ相棒」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x052B",
+   "addr": "0x052B",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「おい、おまえまでノッてんじゃねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x0559",
+   "addr": "0x0559",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「俺たちのたくましい走りを、皆さんに披露するのも一興だろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ヒョイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L06:0x05AC",
+   "addr": "0x05AC",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キャー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x05C0",
+   "addr": "0x05C0",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「テ、テメェ！　何しやがる！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x05E6",
+   "addr": "0x05E6",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「まぁまぁ、俺の体なら心配するな。おまえたちの体重くらい、何でもない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x0638",
+   "addr": "0x0638",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そんな心配してねぇんだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x065E",
+   "addr": "0x065E",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、わたしは自分で走れます～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x0688",
+   "addr": "0x0688",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「みんなで走ったほうが楽しいだろ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x06B8",
+   "addr": "0x06B8",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「走ってんのはテメェだけだろうが！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x06E4",
+   "addr": "0x06E4",
+   "ptrs": [
+    "0x012A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッシッ　ガッシッ　ガッシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_L06:0x0703",
+   "addr": "0x0703",
+   "ptrs": [
+    "0x0130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゆ、揺れるぅぅぅ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_L06:0x071F",
+   "addr": "0x071F",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「派手に行きたかったんだろ、相棒！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/K_L06:0x074F",
+   "addr": "0x074F",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「派手すぎだ、バカ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_L06:0x076D",
+   "addr": "0x076D",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「ハッハッハ！　体育祭もいいもんだなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  }
+ ]
+}

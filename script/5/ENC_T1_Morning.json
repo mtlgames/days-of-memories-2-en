@@ -1,0 +1,44 @@
+{
+ "source": "5/scr/ENC_T1_Morning.sbd",
+ "entries": [
+  {
+   "id": "5/ENC_T1_Morning:0x0031",
+   "addr": "0x0031",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『師匠、あとはどうしましょう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ENC_T1_Morning:0x0059",
+   "addr": "0x0059",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「あー、いいぞ。適当に昼済ませてこいや」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/ENC_T1_Morning:0x0089",
+   "addr": "0x0089",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

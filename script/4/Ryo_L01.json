@@ -1,0 +1,287 @@
+{
+ "source": "4/scr/Ryo_L01.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_L01:0x0138",
+   "addr": "0x0138",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほら、OROCHiに行くわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x015E",
+   "addr": "0x015E",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『も～お、わたしはいいって言ってるのに～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x0190",
+   "addr": "0x0190",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ハッハッハッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L01:0x019F",
+   "addr": "0x019F",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラン、ゴロン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L01:0x01B0",
+   "addr": "0x01B0",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あれは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x01C6",
+   "addr": "0x01C6",
+   "ptrs": [
+    "0x007C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「オッス、{fam}。今から遊びに行くところか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L01:0x01F9",
+   "addr": "0x01F9",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい。リョウ師範はロードワークですか？　そんな腰に重しをつけて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x0243",
+   "addr": "0x0243",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「これぐらい、軽いもんさ。{fam}も稽古じゃないからって、あまり気を抜くなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L01:0x0294",
+   "addr": "0x0294",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、押忍！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラン、ゴロン、ガラン……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L01:0x02C7",
+   "addr": "0x02C7",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ちょ、ちょっと今のナニ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x02ED",
+   "addr": "0x02ED",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}、あんなむさくるしいのと知り合いなの！？　いまどき柔道着にゲタって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x0342",
+   "addr": "0x0342",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "熱血なだけだよ#けっこう男前だよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L01:0x0362",
+   "addr": "0x0362",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと熱血なだけだって。それにあれは柔道じゃなくて、空手。極限流空手の師範なんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x03C2",
+   "addr": "0x03C2",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「キョクゲンリュウだかキュウキョクリュウだかしらないけど、あんなのと付き合ってちゃダメだよ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x042B",
+   "addr": "0x042B",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『失礼なこと言わないでよ。わたしの師匠なのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x0461",
+   "addr": "0x0461",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれは柔道じゃなくて空手。極限流空手の師範なんだよ。よく見るとけっこう男前だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L01:0x04BB",
+   "addr": "0x04BB",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ええ、マジで！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x04D9",
+   "addr": "0x04D9",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「私としたことが、雰囲気にだまされて顔を見なかったよ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x051D",
+   "addr": "0x051D",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そういや今、格闘技はやりだもんね。空手家もありかも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x055D",
+   "addr": "0x055D",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「私も習ってみようかしら。今度見かけたら紹介してよ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ryo_L01:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『むー、なんか動機が不純だよ、カオリ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "source": "5/scr/mai_L09.sbd",
+ "entries": [
+  {
+   "id": "5/mai_L09:0x0165",
+   "addr": "0x0165",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0177",
+   "addr": "0x0177",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ちょっとだけでもいいから、どうです、仕事疲れを癒すためにも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x01BD",
+   "addr": "0x01BD",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「え～、今忙しいからなぁ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L09:0x01DF",
+   "addr": "0x01DF",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そんなこと言わずに、ね、ちょっとだけ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x0211",
+   "addr": "0x0211",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ヒデ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0221",
+   "addr": "0x0221",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「うわ……なんだ、{giv}か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x0240",
+   "addr": "0x0240",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだとはなんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x025C",
+   "addr": "0x025C",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ふっ、ボクは今忙しいんだ。{giv}ごときと話す暇はないんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x029D",
+   "addr": "0x029D",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「あら、私は{giv}くんと話したいな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L09:0x02C2",
+   "addr": "0x02C2",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「なんですってー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x02DE",
+   "addr": "0x02DE",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞さん、大方こいつにナンパされてたんでしょ？　どうぞ無視して、仕事に戻って下さい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x033A",
+   "addr": "0x033A",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「悪い気はしないんだけどね～、タイミングが悪かったわね。坊や」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L09:0x037E",
+   "addr": "0x037E",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「仕方ない、今日のところは引き下がりますけど、また次の機会にぜひ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x03C8",
+   "addr": "0x03C8",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「次があったらね。それじゃね～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_L09:0x03EE",
+   "addr": "0x03EE",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……。お前ねぇ、仕事中のＯＬさん捉まえて、何やってんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0436",
+   "addr": "0x0436",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「フッ……恋を育むのに、時間と場所は関係ないさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x046E",
+   "addr": "0x046E",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何が恋だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0484",
+   "addr": "0x0484",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「それにあの人の、メガネの奥に隠された憂いを帯びた瞳を見たら、声をかけずにはいられなくてさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x04E8",
+   "addr": "0x04E8",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そんなわけない#舞さん心配事でも？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_L09:0x050A",
+   "addr": "0x050A",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はっ？　お前、何言ってんの？　舞さんに限って憂いなんて、そんなわけないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0560",
+   "addr": "0x0560",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『下手な口実作って言い寄るなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0588",
+   "addr": "0x0588",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「…………ふぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x05A0",
+   "addr": "0x05A0",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「{giv}は、まだまだお子様だなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x05C5",
+   "addr": "0x05C5",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんだとぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x05DB",
+   "addr": "0x05DB",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「相手の目は、ちゃんと見た方がいいよ。特に女性相手ならさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x061D",
+   "addr": "0x061D",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0631",
+   "addr": "0x0631",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの人がそんな目を……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0655",
+   "addr": "0x0655",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ああ、間違いないね。百戦錬磨のボクが言うんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x0691",
+   "addr": "0x0691",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「あの人は、本当は心の奥に不安や悩みを抱えてるよ。それでいて、明るく振る舞ってる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x06EB",
+   "addr": "0x06EB",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「そんな女性を癒してあげるのは、男の務めだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_L09:0x0723",
+   "addr": "0x0723",
+   "ptrs": [
+    "0x014F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_L09:0x0733",
+   "addr": "0x0733",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……舞さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

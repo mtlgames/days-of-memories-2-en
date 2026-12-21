@@ -1,0 +1,458 @@
+{
+ "source": "4/scr/Ryo_L06.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_L06:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0032"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「お～い、{fam}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ryo_L06:0x01E2",
+   "addr": "0x01E2",
+   "ptrs": [
+    "0x0038"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『誰だろう？　外で大声上げてるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0212",
+   "addr": "0x0212",
+   "ptrs": [
+    "0x003E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L06:0x021B",
+   "addr": "0x021B",
+   "ptrs": [
+    "0x0056"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0233",
+   "addr": "0x0233",
+   "ptrs": [
+    "0x0065"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「その、道場のだな、お金の心配がなくなったんで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x0271",
+   "addr": "0x0271",
+   "ptrs": [
+    "0x006B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『新しい門下生、入ったんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x029B",
+   "addr": "0x029B",
+   "ptrs": [
+    "0x007A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「いや、ロバートが援助してくれてな。あいつ、ああ見えても資産家の息子なんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x02F1",
+   "addr": "0x02F1",
+   "ptrs": [
+    "0x0080"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいのかな、それ……。よ、よかったですね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0327",
+   "addr": "0x0327",
+   "ptrs": [
+    "0x008F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「で、その、{fam}には、ずいぶん心配をかけたし、おわびに海にでも行かないかと思って……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x0384",
+   "addr": "0x0384",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "強化合宿ですね？#デートですか？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L06:0x03A4",
+   "addr": "0x03A4",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それって、強化合宿ですよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x03CC",
+   "addr": "0x03CC",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、そうだ！　強化合宿だ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x03F6",
+   "addr": "0x03F6",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ、すぐに準備しますね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x041E",
+   "addr": "0x041E",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「水着も忘れるなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x043C",
+   "addr": "0x043C",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、稽古するんじゃないんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0468",
+   "addr": "0x0468",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「稽古も、する」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x0482",
+   "addr": "0x0482",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「だけど、そのなんだ、今日は息抜きというか、遊びだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x04C0",
+   "addr": "0x04C0",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やった～♪』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それって……デートですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x04FC",
+   "addr": "0x04FC",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「え、いや、その、まあそんなところだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x052C",
+   "addr": "0x052C",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、あれ？　違ったのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0552",
+   "addr": "0x0552",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「とにかく、早く用意しなさい。急いでいくぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x058A",
+   "addr": "0x058A",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ～い！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x05A0",
+   "addr": "0x05A0",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（この水着、子供っぽいかな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x05C8",
+   "addr": "0x05C8",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そういやリョウ師範の水着ってどんなんだろう？　まさかビキニじゃないよね……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x061E",
+   "addr": "0x061E",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おまたせしました～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x063E",
+   "addr": "0x063E",
+   "ptrs": [
+    "0x015C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x064E",
+   "addr": "0x064E",
+   "ptrs": [
+    "0x0162"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「どうした{fam}？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x0667",
+   "addr": "0x0667",
+   "ptrs": [
+    "0x0168"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……い、いや、鍛えぬかれた肉体があまりにまぶしくて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x06A5",
+   "addr": "0x06A5",
+   "ptrs": [
+    "0x016E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ははは。じゃあ、泳ぎに行くか！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x06D1",
+   "addr": "0x06D1",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うう、見てるこっちが恥ずかしい！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x06FD",
+   "addr": "0x06FD",
+   "ptrs": [
+    "0x0184"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「その足輪は学校ではやってるのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x072B",
+   "addr": "0x072B",
+   "ptrs": [
+    "0x018A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『足輪？　あっ、昨日つけたアンクレット、今日もつけてたんだった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L06:0x0773",
+   "addr": "0x0773",
+   "ptrs": [
+    "0x0190"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}は足が細いな。もっと鍛えないとダメだぞ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L06:0x07AA",
+   "addr": "0x07AA",
+   "ptrs": [
+    "0x0196"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ヤダ、じろじろ見ないでくださいよ、リョウ師範！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

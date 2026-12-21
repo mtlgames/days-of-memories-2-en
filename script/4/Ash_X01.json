@@ -1,0 +1,1603 @@
+{
+ "source": "4/scr/Ash_X01.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_X01:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "う、うぅ～ん……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x0577",
+   "addr": "0x0577",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あ、もうこんな時間かぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x059D",
+   "addr": "0x059D",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『昨日は遅くまでトロフィー探してたから、疲れちゃった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x05DB",
+   "addr": "0x05DB",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『結局、見つからなかったけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0605",
+   "addr": "0x0605",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "トントントン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x0614",
+   "addr": "0x0614",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「おはよう、{giv}。ずいぶん不機嫌そうな顔だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Ash_X01:0x0649",
+   "addr": "0x0649",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないですけど……おはようございます。はぁ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0689",
+   "addr": "0x0689",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「何か悩み事でもあるのか？　体にためていては良くないぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Ash_X01:0x06CB",
+   "addr": "0x06CB",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ありがとうございます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x06EB",
+   "addr": "0x06EB",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……アッシュ君のことが気になるといえば気になるけど、わたしが気にすることじゃないのかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x074D",
+   "addr": "0x074D",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（誤解を与える性格なのは、アッシュ君が好きでやってることだし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0797",
+   "addr": "0x0797",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x07B0",
+   "addr": "0x07B0",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}！　こっち、こっち！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x07D3",
+   "addr": "0x07D3",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、いきなり呼び出して、どうしたの？　お昼ごはん、ママの特製オムライスだったのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0831",
+   "addr": "0x0831",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いいじゃない。私がおごってあげるなんて、めずらしーんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0879",
+   "addr": "0x0879",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「昨日は、あんたひとり残って、遅くまで探してたからね。ご苦労様っ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x08C5",
+   "addr": "0x08C5",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、結局みつからなかったし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x08F1",
+   "addr": "0x08F1",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そんな暗い顔しないの。仕方ないわよ、なくなったもんは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0933",
+   "addr": "0x0933",
+   "ptrs": [
+    "0x0108"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「体育大会で優勝したって記憶は消えないんだから、いいじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x097B",
+   "addr": "0x097B",
+   "ptrs": [
+    "0x010E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリって、たまにはいいこと言うね。うん……そうだね！　いっただっきまーす！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x09D3",
+   "addr": "0x09D3",
+   "ptrs": [
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「で、もうすぐ８月になるわけだけど、彼氏はできた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0A11",
+   "addr": "0x0A11",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ブーッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x0A1A",
+   "addr": "0x0A1A",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ちょ、ちょっと！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0A38",
+   "addr": "0x0A38",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゲホッ、ゲホッ。と、とつぜんヘンなこと言うから！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0A74",
+   "addr": "0x0A74",
+   "ptrs": [
+    "0x0147"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「その様子はあやしいわね～。白状しなさいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0AAA",
+   "addr": "0x0AAA",
+   "ptrs": [
+    "0x014D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『できるわけないでしょ！　好きなひとだっていないのに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0AEC",
+   "addr": "0x0AEC",
+   "ptrs": [
+    "0x0153"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほんとに？　ほんとにいないの？　気になる男も？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0B28",
+   "addr": "0x0B28",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0B3A",
+   "addr": "0x0B3A",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "いるけど#ぜんぜん、いない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x0B54",
+   "addr": "0x0B54",
+   "ptrs": [
+    "0x016F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『気になる人は、いるけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0B7A",
+   "addr": "0x0B7A",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「キャー！　{giv}からそんな言葉を聞くなんて！　誰なの、誰なの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0BC1",
+   "addr": "0x0BC1",
+   "ptrs": [
+    "0x0184"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『も、もぉ！　まだそんな、言えるような人じゃないよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0BFF",
+   "addr": "0x0BFF",
+   "ptrs": [
+    "0x0193"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ああもう、じれったいわねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0C27",
+   "addr": "0x0C27",
+   "ptrs": [
+    "0x0199"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あんたはただでさえ遅れてるんだから、イイと思ったら積極的にアタックしないとダメよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0C87",
+   "addr": "0x0C87",
+   "ptrs": [
+    "0x019F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0C9F",
+   "addr": "0x0C9F",
+   "ptrs": [
+    "0x01A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも、気になるって、好きとかそういうのじゃないし……。思わず心配しちゃうっていうか……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0D01",
+   "addr": "0x0D01",
+   "ptrs": [
+    "0x01B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなの、ぜんぜんいないよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0D29",
+   "addr": "0x0D29",
+   "ptrs": [
+    "0x01C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そうなの？　つまらないわねぇ。この夏をみすみす見過ごすつもりぃ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0D77",
+   "addr": "0x0D77",
+   "ptrs": [
+    "0x01CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、カオリの頭の中って、そればっかり！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0DAB",
+   "addr": "0x0DAB",
+   "ptrs": [
+    "0x01D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（好きなんて気持ちとはぜんぜん違うし……わたしはやっぱり、そういうのとは無関係だな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0E07",
+   "addr": "0x0E07",
+   "ptrs": [
+    "0x01E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まぁ、困ったことがあったらいつでも相談しなさい。お姉さんが、優しくアドバイスしてあげるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0E6F",
+   "addr": "0x0E6F",
+   "ptrs": [
+    "0x01E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリに相談したら、よけいこんがらがりそうだよ。ま、ありがと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0EB7",
+   "addr": "0x0EB7",
+   "ptrs": [
+    "0x01F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「じゃ、お姉さんはこれからデートだから！　ふふっ。おニューの水着を披露してくるわよっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0F17",
+   "addr": "0x0F17",
+   "ptrs": [
+    "0x01FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『エーッ！　いつの間に』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0F37",
+   "addr": "0x0F37",
+   "ptrs": [
+    "0x020B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「だから、ボーっとしてたら乗り遅れちゃうわよ！　{giv}もしっかり楽しむのよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Ash_X01:0x0F8A",
+   "addr": "0x0F8A",
+   "ptrs": [
+    "0x0238"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、カオリはこれから毎週海かぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x0FB8",
+   "addr": "0x0FB8",
+   "ptrs": [
+    "0x023E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかも、いっしょに行く男が毎回違うなんて……とてもマネできないなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1006",
+   "addr": "0x1006",
+   "ptrs": [
+    "0x0244"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それに比べてわたしの予定といえば、宿題と稽古……。同じ女子高生とは思えないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x105E",
+   "addr": "0x105E",
+   "ptrs": [
+    "0x024A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　あそこにいるのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1086",
+   "addr": "0x1086",
+   "ptrs": [
+    "0x0262"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「なんだ、キミか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x10A8",
+   "addr": "0x10A8",
+   "ptrs": [
+    "0x0268"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あんなことがあった後だから、ちょっと気まずいなぁ……。ううん、気にしちゃダメだ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1104",
+   "addr": "0x1104",
+   "ptrs": [
+    "0x026E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日はいつもの執事さん、いないんだね。ひとりでどこに行くの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x114C",
+   "addr": "0x114C",
+   "ptrs": [
+    "0x0274"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「キミには関係ないだろう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1174",
+   "addr": "0x1174",
+   "ptrs": [
+    "0x027A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『またそんな言い方してぇ。ヒマなんだったら遊びに行こうよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x11B8",
+   "addr": "0x11B8",
+   "ptrs": [
+    "0x0289"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「な、なんでそんなことに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x11E2",
+   "addr": "0x11E2",
+   "ptrs": [
+    "0x028F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいから、いいから！　こっち！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x120C",
+   "addr": "0x120C",
+   "ptrs": [
+    "0x0295"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ちょっと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1228",
+   "addr": "0x1228",
+   "ptrs": [
+    "0x02A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x1231",
+   "addr": "0x1231",
+   "ptrs": [
+    "0x02AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君にもイヤな気分させちゃったし、早く打ち消さないと！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1279",
+   "addr": "0x1279",
+   "ptrs": [
+    "0x02B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あんな気分のまま、新学期を迎えたくないもんねっ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x12B3",
+   "addr": "0x12B3",
+   "ptrs": [
+    "0x02DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッガッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x12BE",
+   "addr": "0x12BE",
+   "ptrs": [
+    "0x02EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x12C9",
+   "addr": "0x12C9",
+   "ptrs": [
+    "0x02F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わーい！　わたしの勝ちだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x12EF",
+   "addr": "0x12EF",
+   "ptrs": [
+    "0x0304"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ちょっと、今の反則だよ！　ボクの勝ちだったのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x132D",
+   "addr": "0x132D",
+   "ptrs": [
+    "0x030A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないよ。ちゃんと負けを認めなよ～、アッシュ君』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x136F",
+   "addr": "0x136F",
+   "ptrs": [
+    "0x0310"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「フン！　ちょっと手加減したら図に乗るんだから。このままじゃ終われないからね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x13CB",
+   "addr": "0x13CB",
+   "ptrs": [
+    "0x0316"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『望むところだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x13E7",
+   "addr": "0x13E7",
+   "ptrs": [
+    "0x032E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＧＯ　ＦＩＧＨＴ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x13FC",
+   "addr": "0x13FC",
+   "ptrs": [
+    "0x0334"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガガッ！　ドーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x140F",
+   "addr": "0x140F",
+   "ptrs": [
+    "0x033A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ、なんだかすっごく楽しいかも）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x143B",
+   "addr": "0x143B",
+   "ptrs": [
+    "0x0340"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（アッシュ君って、カオリと遊ぶときと同じくらい自然に接することができる……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x148F",
+   "addr": "0x148F",
+   "ptrs": [
+    "0x0352"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x149C",
+   "addr": "0x149C",
+   "ptrs": [
+    "0x0361"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ヤッタ！　マ、ボクがちょっと本気を出したらこのざまサ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x14E2",
+   "addr": "0x14E2",
+   "ptrs": [
+    "0x0367"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううっ、負けちゃったー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1504",
+   "addr": "0x1504",
+   "ptrs": [
+    "0x0376"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「そんなに落ち込む必要ないよ。女にしてはなかなか健闘した方じゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1556",
+   "addr": "0x1556",
+   "ptrs": [
+    "0x037C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ムカつく言い方だな～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1576",
+   "addr": "0x1576",
+   "ptrs": [
+    "0x0382"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「次はどれで闘う？　今日はとことん付き合ってあげてもいいヨ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x15C0",
+   "addr": "0x15C0",
+   "ptrs": [
+    "0x0388"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃー、今度はクレーンゲームだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x15EC",
+   "addr": "0x15EC",
+   "ptrs": [
+    "0x038E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ヨーシ。またコテンパンにやってやるよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1622",
+   "addr": "0x1622",
+   "ptrs": [
+    "0x039D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ずっとずっと遊んでいたくなっちゃう、この楽しさ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1660",
+   "addr": "0x1660",
+   "ptrs": [
+    "0x03C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「あんな安っぽい遊具でも、それなりに楽しめるもんだね。新鮮だよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x16AC",
+   "addr": "0x16AC",
+   "ptrs": [
+    "0x03CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、白熱してノドかわいちゃった。アッシュ君、何飲む？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x16EE",
+   "addr": "0x16EE",
+   "ptrs": [
+    "0x03D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「そうだねぇ。今日は気分もいいし、スタウトでももらおうかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1736",
+   "addr": "0x1736",
+   "ptrs": [
+    "0x03D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すたうと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x174C",
+   "addr": "0x174C",
+   "ptrs": [
+    "0x03DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ないの？　黒ビール」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x176E",
+   "addr": "0x176E",
+   "ptrs": [
+    "0x03E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなの飲んだらダメだよ！　アイスティーでガマンしなさい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x17B4",
+   "addr": "0x17B4",
+   "ptrs": [
+    "0x03E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「しかたないな～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x17D2",
+   "addr": "0x17D2",
+   "ptrs": [
+    "0x03EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ほんと、とんでもないことをサラッと言うんだから……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1810",
+   "addr": "0x1810",
+   "ptrs": [
+    "0x03F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ケーキはないの？　ボク、おなかもすいちゃったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x184E",
+   "addr": "0x184E",
+   "ptrs": [
+    "0x03FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだね。おすすめケーキ、いっしょに食べよう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1888",
+   "addr": "0x1888",
+   "ptrs": [
+    "0x0400"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えーっと、今日のおすすめは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x18B2",
+   "addr": "0x18B2",
+   "ptrs": [
+    "0x0406"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "チーズケーキ#ザッハトルテ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x18CC",
+   "addr": "0x18CC",
+   "ptrs": [
+    "0x0416"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『チーズケーキがあるよ。これにしよう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x18FC",
+   "addr": "0x18FC",
+   "ptrs": [
+    "0x0425"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「チーズ？　ボクはちょっと遠慮させてもらうよ。そんなの食べたら太っちゃう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1952",
+   "addr": "0x1952",
+   "ptrs": [
+    "0x042B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、そっか。アッシュ君はやせてるもんねぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x198A",
+   "addr": "0x198A",
+   "ptrs": [
+    "0x043A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「アッ、チョコレートケーキがあるじゃない♪　ボクはこれに決～めたっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x19DA",
+   "addr": "0x19DA",
+   "ptrs": [
+    "0x0440"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ。それだって太るんじゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1A06",
+   "addr": "0x1A06",
+   "ptrs": [
+    "0x0449"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ザッハトルテがあるよ。これにしようか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1A38",
+   "addr": "0x1A38",
+   "ptrs": [
+    "0x0458"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ワォ♪　これはこれは気の利いた店だね。早く運んでもらってよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1A84",
+   "addr": "0x1A84",
+   "ptrs": [
+    "0x045E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『好きなんだ、チョコレート。そういえば、教室でも執事さんに食べさせてもらってるもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1AE2",
+   "addr": "0x1AE2",
+   "ptrs": [
+    "0x046D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「言っとくけど、ケーキにはうるさいよ？　ヘタなもの食べさせたら、こんな店つぶしちゃうんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1B4C",
+   "addr": "0x1B4C",
+   "ptrs": [
+    "0x0473"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな減らず口たたいてないで、ホラ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1B7C",
+   "addr": "0x1B7C",
+   "ptrs": [
+    "0x0479"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぱくっ　もぐもぐ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x1B8F",
+   "addr": "0x1B8F",
+   "ptrs": [
+    "0x0488"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ちょ、ちょっと！　何させるんだよっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1BC1",
+   "addr": "0x1BC1",
+   "ptrs": [
+    "0x048E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『照れることないでしょ。カオリとも食べっこするもん。おいしい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1C09",
+   "addr": "0x1C09",
+   "ptrs": [
+    "0x0494"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「……ま、まぁね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1C27",
+   "addr": "0x1C27",
+   "ptrs": [
+    "0x049A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あはは、よかった！　わたしも食べちゃおーっと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1C61",
+   "addr": "0x1C61",
+   "ptrs": [
+    "0x04A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "もぐもぐ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_X01:0x1C6C",
+   "addr": "0x1C6C",
+   "ptrs": [
+    "0x04AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……昨日は、ごめんね。なんか、アッシュ君が疑われるようなことになっ{r}ちゃって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1CC3",
+   "addr": "0x1CC3",
+   "ptrs": [
+    "0x04BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「な、なんだよ。別にキミが謝ることじゃないだろう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1D03",
+   "addr": "0x1D03",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、気まずいのはイヤなんだもん。アッシュ君だって、イヤだったでしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1D53",
+   "addr": "0x1D53",
+   "ptrs": [
+    "0x04CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「そりゃそうサ。勝手に疑われたりして、うれしいわけないヨ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1D99",
+   "addr": "0x1D99",
+   "ptrs": [
+    "0x04D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『新学期になっても、みんなと仲良くしてね？　約束だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1DD7",
+   "addr": "0x1DD7",
+   "ptrs": [
+    "0x04DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「しかたないな。愚かな大衆のすることだ。許してあげるよ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_X01:0x1E1D",
+   "addr": "0x1E1D",
+   "ptrs": [
+    "0x04E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……気になる言い方だけど、よかったぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1E4D",
+   "addr": "0x1E4D",
+   "ptrs": [
+    "0x051B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ただいまー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1E63",
+   "addr": "0x1E63",
+   "ptrs": [
+    "0x0533"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「おかえり、{giv}。ずいぶん遅かったんだな。どこまで行ってたんだい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Ash_X01:0x1EAE",
+   "addr": "0x1EAE",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いつもどおり、ネオジオランドで遊んでただけですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1EEA",
+   "addr": "0x1EEA",
+   "ptrs": [
+    "0x053F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「そうか。朝とは打って変わった明るい顔をしてるから、何があったのかと思ったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Ash_X01:0x1F42",
+   "addr": "0x1F42",
+   "ptrs": [
+    "0x0545"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、そんなに変わってますか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1F6A",
+   "addr": "0x1F6A",
+   "ptrs": [
+    "0x054B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ああ。元気が戻ったようで安心したよ。悩みは解決したんだね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Ash_X01:0x1FB2",
+   "addr": "0x1FB2",
+   "ptrs": [
+    "0x0551"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん……そうですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x1FD4",
+   "addr": "0x1FD4",
+   "ptrs": [
+    "0x0557"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そうだ。アッシュ君もああ言ってくれたんだし、もう気にすることないんだ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_X01:0x2026",
+   "addr": "0x2026",
+   "ptrs": [
+    "0x055D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（学校がはじまっても、また楽しく過ごせるよ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

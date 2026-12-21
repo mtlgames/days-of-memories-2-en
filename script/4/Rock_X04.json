@@ -1,0 +1,1500 @@
+{
+ "source": "4/scr/Rock_X04.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_X04:0x07F4",
+   "addr": "0x07F4",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え～と、ロック君のいる病院は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0820",
+   "addr": "0x0820",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「今から病院に行っても、ロック君はいないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_X04:0x0857",
+   "addr": "0x0857",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！　ロック君が病院にいないって、どういうこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0897",
+   "addr": "0x0897",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ロック君、病院を抜け出したんだって。家にも帰ってなくて、今、テリー先生が探しているわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x08F9",
+   "addr": "0x08F9",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『大変！　わたしたちも探そう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0921",
+   "addr": "0x0921",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}、忘れたの？　私たちはライバルなんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x0956",
+   "addr": "0x0956",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「誰よりも早くロック君を見つけ出すぐらいの気概がなくて、どうするの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x09A6",
+   "addr": "0x09A6",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今はそんなこと言ってる場合じゃないでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x09DC",
+   "addr": "0x09DC",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「とにかく、私は{giv}とはいっしょに探せない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x0A0F",
+   "addr": "0x0A0F",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ざっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_X04:0x0A16",
+   "addr": "0x0A16",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリってば、もぅ～。{r}わかったよ、わたしもひとりで探す{r}よぉ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0A60",
+   "addr": "0x0A60",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さて、どこを探そうかな？　ロック君の行きそうなところは……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0AA8",
+   "addr": "0x0AA8",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ただいま～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0ABE",
+   "addr": "0x0ABE",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「おや、今日はずいぶんと早いお帰りだな。ちょうど紅茶をいれたところだ、早く上がるといい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Rock_X04:0x0B20",
+   "addr": "0x0B20",
+   "ptrs": [
+    "0x014C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ～い、ありがとうございます～。』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0B4C",
+   "addr": "0x0B4C",
+   "ptrs": [
+    "0x0152"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……って、そんなことしてる場合じゃないんだ、ロック君を探さなきゃ！　いってきま～す！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0BAC",
+   "addr": "0x0BAC",
+   "ptrs": [
+    "0x0158"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「{giv}！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Rock_X04:0x0BBF",
+   "addr": "0x0BBF",
+   "ptrs": [
+    "0x0192"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、テリー先生！　ロック君は見つかりましたか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0BF9",
+   "addr": "0x0BF9",
+   "ptrs": [
+    "0x01A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「いや、それがまだなんだ。俺もここにいるかと思って来たんだが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_X04:0x0C45",
+   "addr": "0x0C45",
+   "ptrs": [
+    "0x01A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですか……。わたしも、もう少し探してみます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0C7F",
+   "addr": "0x0C7F",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、頼む……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_X04:0x0C9B",
+   "addr": "0x0C9B",
+   "ptrs": [
+    "0x01BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生にすら言わず、出るなんて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0CCD",
+   "addr": "0x0CCD",
+   "ptrs": [
+    "0x01FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君！　ロック君知らない？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0CF9",
+   "addr": "0x0CF9",
+   "ptrs": [
+    "0x0205"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ロック？　誰だい、それは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Rock_X04:0x0D21",
+   "addr": "0x0D21",
+   "ptrs": [
+    "0x020B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、学校で王子って騒がれてる子だよ！　知ってるくせに！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0D65",
+   "addr": "0x0D65",
+   "ptrs": [
+    "0x021A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「王子様なら目の前にいるだろ～？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Rock_X04:0x0D93",
+   "addr": "0x0D93",
+   "ptrs": [
+    "0x0220"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああっ！　時間のムダだよっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0DBB",
+   "addr": "0x0DBB",
+   "ptrs": [
+    "0x025A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性ボーカル{r}「ヤフ～☆　サイコー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性ボーカル"
+  },
+  {
+   "id": "4/Rock_X04:0x0DE3",
+   "addr": "0x0DE3",
+   "ptrs": [
+    "0x0260"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いつ来ても、騒がしいなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0E07",
+   "addr": "0x0E07",
+   "ptrs": [
+    "0x0266"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}！　何してるの！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_X04:0x0E27",
+   "addr": "0x0E27",
+   "ptrs": [
+    "0x0275"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ？　何って、ロック君を探してるんでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0E61",
+   "addr": "0x0E61",
+   "ptrs": [
+    "0x027B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ロック君がこんなところにいるわけないじゃない！　さ、行った行った」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x0EAF",
+   "addr": "0x0EAF",
+   "ptrs": [
+    "0x028A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そういうカオリは何を？　……って、カオリの言うのももっともだ。別の場所を探そう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0F09",
+   "addr": "0x0F09",
+   "ptrs": [
+    "0x02CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、リョウ師範、旅行バッグなんて持ってどこかへ行かれるんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0F57",
+   "addr": "0x0F57",
+   "ptrs": [
+    "0x02D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ああ、急にオヤジとサウスタウンの道場に行くことになってな。{fam}はどうした？　今日の稽古は休みだぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Rock_X04:0x0FC2",
+   "addr": "0x0FC2",
+   "ptrs": [
+    "0x02D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、わたし、人探しの途中でした。失礼します！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x0FFA",
+   "addr": "0x0FFA",
+   "ptrs": [
+    "0x02E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（こんなところにロック君がいるわけないのに……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1032",
+   "addr": "0x1032",
+   "ptrs": [
+    "0x0322"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_X04:0x104B",
+   "addr": "0x104B",
+   "ptrs": [
+    "0x0331"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、けーくん。ロック君、見なかった？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x107B",
+   "addr": "0x107B",
+   "ptrs": [
+    "0x0340"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「俺はけーくんじゃねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/Rock_X04:0x109B",
+   "addr": "0x109B",
+   "ptrs": [
+    "0x0346"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああもう！　知らないならいいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x10C7",
+   "addr": "0x10C7",
+   "ptrs": [
+    "0x0392"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「テメエの炎は何色だ……！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Rock_X04:0x10EE",
+   "addr": "0x10EE",
+   "ptrs": [
+    "0x0398"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}庵{r}{t13}「言いたいことはそれだけか！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "庵"
+  },
+  {
+   "id": "4/Rock_X04:0x1115",
+   "addr": "0x1115",
+   "ptrs": [
+    "0x039E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（げっ、えらいところに出くわしちゃった。ふたりが邪魔で中を探せないよ～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1165",
+   "addr": "0x1165",
+   "ptrs": [
+    "0x03CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君、どこに……。{r}あ、あそこにいるのは！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x119E",
+   "addr": "0x119E",
+   "ptrs": [
+    "0x03E7",
+    "0x056A",
+    "0x05AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x11B0",
+   "addr": "0x11B0",
+   "ptrs": [
+    "0x03ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（どうしてこんなとこに……ああ、あのビルのポスターを見に来ていたんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x11FE",
+   "addr": "0x11FE",
+   "ptrs": [
+    "0x03F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1216",
+   "addr": "0x1216",
+   "ptrs": [
+    "0x0402"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……アンタか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1230",
+   "addr": "0x1230",
+   "ptrs": [
+    "0x0408"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ダメじゃない、勝手に病院を抜け出しちゃ。テリー先生も心配してるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x127C",
+   "addr": "0x127C",
+   "ptrs": [
+    "0x040E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「いいんだよ、どこも悪くなかったんだから。アンタも聞いたんだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x12C6",
+   "addr": "0x12C6",
+   "ptrs": [
+    "0x0414"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん……でも、腕を押さえて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x12F0",
+   "addr": "0x12F0",
+   "ptrs": [
+    "0x0423"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……オレの父は、自分が強くなるためになら他人はどうでもいいと考える人間だった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x134A",
+   "addr": "0x134A",
+   "ptrs": [
+    "0x043B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「あいつは、オレと病気の母さんを見捨てたんだ。自分の野望のために」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1396",
+   "addr": "0x1396",
+   "ptrs": [
+    "0x0441"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君……お父さんを恨んでいるんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x13C6",
+   "addr": "0x13C6",
+   "ptrs": [
+    "0x0447"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「今さら恨んでもどうしようもない。だけど、オレの中には、その人間の血が流れている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1422",
+   "addr": "0x1422",
+   "ptrs": [
+    "0x0456"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ケンカで相手を殴っている時、試合でがむしゃらにゴールを目指す時、」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1470",
+   "addr": "0x1470",
+   "ptrs": [
+    "0x045C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「オレは自分の中に流れる血のたぎりを感じていた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x14AA",
+   "addr": "0x14AA",
+   "ptrs": [
+    "0x0462"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「争いの中に身を置いている時……オレは生きていると感じられる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x14F2",
+   "addr": "0x14F2",
+   "ptrs": [
+    "0x0468"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君……、それは、闘っている時が楽しいってことなの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1536",
+   "addr": "0x1536",
+   "ptrs": [
+    "0x046E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「わかってる。こんなのは間違っている。これじゃあ、あの父と同じだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1582",
+   "addr": "0x1582",
+   "ptrs": [
+    "0x0474"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「だけど、自分じゃどうすることもできないんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x15BA",
+   "addr": "0x15BA",
+   "ptrs": [
+    "0x047A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……ビリーさんの言ってたこと、半分は当たってたけど、半分は間違ってた）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x160A",
+   "addr": "0x160A",
+   "ptrs": [
+    "0x0480"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（きっと、ロック君は全力を出してしまったことに罪を感じているんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1654",
+   "addr": "0x1654",
+   "ptrs": [
+    "0x0486"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（だけど、試合で全力を出すことって悪いことなの？　ケンカはよくないと思うけど）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x16AA",
+   "addr": "0x16AA",
+   "ptrs": [
+    "0x0495"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「これで、オレがどういう人間かわかっただろ。アンタももう、オレには近づくな。そのほうがアンタのためだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x171A",
+   "addr": "0x171A",
+   "ptrs": [
+    "0x049B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1732",
+   "addr": "0x1732",
+   "ptrs": [
+    "0x04A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ほら、もう行けよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1750",
+   "addr": "0x1750",
+   "ptrs": [
+    "0x04F2",
+    "0x06A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1760",
+   "addr": "0x1760",
+   "ptrs": [
+    "0x0501"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「アンタが行かないんだったら、オレは行くぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1796",
+   "addr": "0x1796",
+   "ptrs": [
+    "0x0507"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「おっと、そんなに急ぐ必要はねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_X04:0x17C1",
+   "addr": "0x17C1",
+   "ptrs": [
+    "0x0528"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「お、おまえは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x17DF",
+   "addr": "0x17DF",
+   "ptrs": [
+    "0x052E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「迎えに来たぜ、ロック。もう体はいいのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1815",
+   "addr": "0x1815",
+   "ptrs": [
+    "0x0534"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「迎えに、だと……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1835",
+   "addr": "0x1835",
+   "ptrs": [
+    "0x053A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「ああ。俺といっしょに来れば、おまえの中に眠る力を、存分に発揮できる場所へ行ける」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1891",
+   "addr": "0x1891",
+   "ptrs": [
+    "0x0540"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「おまえの父親のいた場所だ。興味があるだろう？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x18CB",
+   "addr": "0x18CB",
+   "ptrs": [
+    "0x054F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ふざけるな！　誰がそんな場所に！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x18F9",
+   "addr": "0x18F9",
+   "ptrs": [
+    "0x0555"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「その目……。おまえがどう思ってるかは知らないが、おまえの中ではギース様の血が激しく暴れている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1963",
+   "addr": "0x1963",
+   "ptrs": [
+    "0x055B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「その怒りに燃える目が証拠だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x198B",
+   "addr": "0x198B",
+   "ptrs": [
+    "0x0570"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「おまえだって気づいているんだろ。自分がそこいらの人間とは違うことに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x19DB",
+   "addr": "0x19DB",
+   "ptrs": [
+    "0x0576"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「おまえが本気を出せば、かなう人間なんていない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1A15",
+   "addr": "0x1A15",
+   "ptrs": [
+    "0x057C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「だが、凡夫たちはおまえの才能に嫉妬し、おまえの力を異端視する」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1A5F",
+   "addr": "0x1A5F",
+   "ptrs": [
+    "0x058B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（それって、学校で孤立していたことを言ってるの？　どうしてこの人がそれを……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1AB5",
+   "addr": "0x1AB5",
+   "ptrs": [
+    "0x0591"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「俺といっしょに来い。もう窮屈な思いはしない。ギース様の息子なら、すべてを手に入れられるんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1B1D",
+   "addr": "0x1B1D",
+   "ptrs": [
+    "0x0597"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……そこに行けば、オレは自由に羽ばたける翼が手に入るのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1B65",
+   "addr": "0x1B65",
+   "ptrs": [
+    "0x059D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「ああ、それをおまえが望むならな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1B91",
+   "addr": "0x1B91",
+   "ptrs": [
+    "0x05BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……わかった。話を聞こう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1BB7",
+   "addr": "0x1BB7",
+   "ptrs": [
+    "0x05C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（え？　それって、いっしょに行くってこと？　どうしよう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1BF9",
+   "addr": "0x1BF9",
+   "ptrs": [
+    "0x05C7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "とめる#とめない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_X04:0x1C09",
+   "addr": "0x1C09",
+   "ptrs": [
+    "0x05E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君、ダメだよ、行っちゃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1C33",
+   "addr": "0x1C33",
+   "ptrs": [
+    "0x05EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……ごめん。オレの居場所はここにはないんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1C6B",
+   "addr": "0x1C6B",
+   "ptrs": [
+    "0x05F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことない！　みんな、ロック君を必要としてるよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1CAB",
+   "addr": "0x1CAB",
+   "ptrs": [
+    "0x0604"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……ありがとう、先輩」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_X04:0x1CCD",
+   "addr": "0x1CCD",
+   "ptrs": [
+    "0x061C",
+    "0x0652"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ザッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_X04:0x1CD4",
+   "addr": "0x1CD4",
+   "ptrs": [
+    "0x062B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そんな……本当に行ってしまうの？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1D00",
+   "addr": "0x1D00",
+   "ptrs": [
+    "0x0634"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（で、でもロック君が自分で決めたことだから……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1D38",
+   "addr": "0x1D38",
+   "ptrs": [
+    "0x063A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビリー{r}「じゃあ、行くか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ビリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1D54",
+   "addr": "0x1D54",
+   "ptrs": [
+    "0x0661"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（これで……いいんだよ、ね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1D78",
+   "addr": "0x1D78",
+   "ptrs": [
+    "0x06A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「{giv}！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Rock_X04:0x1D8A",
+   "addr": "0x1D8A",
+   "ptrs": [
+    "0x06B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ロック君が、あのビリーってヤツと歩いてたって言うじゃない！　どうなってるの！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1DE6",
+   "addr": "0x1DE6",
+   "ptrs": [
+    "0x06BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、それは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1E02",
+   "addr": "0x1E02",
+   "ptrs": [
+    "0x06F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……事情はわかったけど、どうしてそれをとめなかったのよ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1E4A",
+   "addr": "0x1E4A",
+   "ptrs": [
+    "0x06FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってロック君が決めたことだし、とめてもムダだったんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1E8E",
+   "addr": "0x1E8E",
+   "ptrs": [
+    "0x0703"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……わかったわ、じゃあ、テリー先生にとめてもらう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1ECE",
+   "addr": "0x1ECE",
+   "ptrs": [
+    "0x0712"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x1EE2",
+   "addr": "0x1EE2",
+   "ptrs": [
+    "0x0742"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「……というわけなんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1F06",
+   "addr": "0x1F06",
+   "ptrs": [
+    "0x0748"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ああ、さっき俺のとこにも来て、ロックがそう言ってたよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_X04:0x1F48",
+   "addr": "0x1F48",
+   "ptrs": [
+    "0x0757"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「えっ、どうして先生、とめてくれなかったんですか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1F88",
+   "addr": "0x1F88",
+   "ptrs": [
+    "0x075D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まさか先生まで、とめてもムダとか言うんじゃないでしょうね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x1FCE",
+   "addr": "0x1FCE",
+   "ptrs": [
+    "0x076C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ふたりとも、これはロックが自分で乗り越えないといけないことなんだ。俺たちがとやかく言う問題じゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_X04:0x203E",
+   "addr": "0x203E",
+   "ptrs": [
+    "0x0784"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックがそう決めたと言うなら、俺は何も言わない。俺はロックを信じている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_X04:0x2092",
+   "addr": "0x2092",
+   "ptrs": [
+    "0x078A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「でも、私はそれじゃあ納得できない！　先生がよくても、{giv}はそれでいいの？　本当に納得しているの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x20FD",
+   "addr": "0x20FD",
+   "ptrs": [
+    "0x0790"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん。しょうがないじゃない、ロック君が決めたことだもの……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_X04:0x2147",
+   "addr": "0x2147",
+   "ptrs": [
+    "0x07DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}はそれでいいの？　本当に納得しているの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_X04:0x217E",
+   "addr": "0x217E",
+   "ptrs": [
+    "0x07EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（納得はできてないけど……。{r}でも、しょうがないじゃない。わたしにはどうにもできないよ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,354 @@
+{
+ "source": "4/scr/Kyo_M01.sbd",
+ "entries": [
+  {
+   "id": "4/Kyo_M01:0x0165",
+   "addr": "0x0165",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、京にぃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x017D",
+   "addr": "0x017D",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「おう、{giv}か。ちょうどいいところに来たな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x01AF",
+   "addr": "0x01AF",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何が？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x01C1",
+   "addr": "0x01C1",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「おい、真吾。{giv}の分もパン頼むわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x01EB",
+   "addr": "0x01EB",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「了解です！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M01:0x0204",
+   "addr": "0x0204",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、ちょっと真吾くん、わたしの分はいいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x023A",
+   "addr": "0x023A",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「いいんだよ、ついでなんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん～……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "やっぱり悪いよ#それじゃお願いしようかな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_M01:0x029F",
+   "addr": "0x029F",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっぱり悪いよ。真吾くん、わたしの分はいいから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x02D9",
+   "addr": "0x02D9",
+   "ptrs": [
+    "0x009B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「いや、好きでやってることっスから！　行ってきます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M01:0x031A",
+   "addr": "0x031A",
+   "ptrs": [
+    "0x00AA",
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_M01:0x032B",
+   "addr": "0x032B",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『行っちゃった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x0343",
+   "addr": "0x0343",
+   "ptrs": [
+    "0x00C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ったく、変な遠慮してんじゃねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x0370",
+   "addr": "0x0370",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だって、悪いよ。真吾くんは同い年だし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x03A0",
+   "addr": "0x03A0",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ほんとお前は昔っからいい子ちゃんだよな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x03D3",
+   "addr": "0x03D3",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いい子ちゃんって……京にぃが人使い荒いだけじゃないの、もう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x041B",
+   "addr": "0x041B",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それじゃ……お願いしようかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x0443",
+   "addr": "0x0443",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}真吾{r}{t13}「了解っス！　それじゃ行ってきます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "真吾"
+  },
+  {
+   "id": "4/Kyo_M01:0x0472",
+   "addr": "0x0472",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん、ほんとによかったのかなぁ。同い年の人にお使いさせるなんて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x04C2",
+   "addr": "0x04C2",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「いいんだよ、あいつはあれで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x04E9",
+   "addr": "0x04E9",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "わしわし{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Kyo_M01:0x04F4",
+   "addr": "0x04F4",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと京にぃ！　年頃の女の子の頭を気軽にわしわししないでよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x053C",
+   "addr": "0x053C",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「なーに言ってんだよ。昔はこうしてやると喜んでたじゃねぇか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x0581",
+   "addr": "0x0581",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『小学校の頃でしょ、それは！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Kyo_M01:0x05A7",
+   "addr": "0x05A7",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「俺から見りゃ大して変わんねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/Kyo_M01:0x05D2",
+   "addr": "0x05D2",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう！　いつまでも子ども扱いなんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

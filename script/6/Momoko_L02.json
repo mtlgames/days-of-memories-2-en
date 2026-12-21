@@ -1,0 +1,427 @@
+{
+ "source": "6/scr/Momoko_L02.sbd",
+ "entries": [
+  {
+   "id": "6/Momoko_L02:0x018A",
+   "addr": "0x018A",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いい天気だな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x01A6",
+   "addr": "0x01A6",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「あーっ！　{giv}くんだーっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/Momoko_L02:0x01CA",
+   "addr": "0x01CA",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ももちゃん……発見されたら指をさされるほど、俺はそんなに珍しい存在か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x021C",
+   "addr": "0x021C",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「だって、すごくいいタイミングだったんだもん。ちょうど会いたかったんだ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x0271",
+   "addr": "0x0271",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだよ、プリンをねだりに屋上に来たのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x02A7",
+   "addr": "0x02A7",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「そうじゃないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x02C4",
+   "addr": "0x02C4",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……なんだ？　なにかあったのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……今日は、薫ちゃんと屋上で歩く練習をする予定だったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x0337",
+   "addr": "0x0337",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「でも、体調が悪いって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『薫ちゃん、足が悪くて入院してるのか。車椅子だったもんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x03A0",
+   "addr": "0x03A0",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「もうずっと入院してるのに、なかなか歩けなくて。桃子の応援が足りないのかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x03F7",
+   "addr": "0x03F7",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「早く薫ちゃんと、お外で遊びたいのに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x042C",
+   "addr": "0x042C",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そっか。それで毎日、病院に来てるんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x045E",
+   "addr": "0x045E",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『友達想いだな、ももちゃんは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x0484",
+   "addr": "0x0484",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぽんぽん{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x048F",
+   "addr": "0x048F",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「はぐぅっ。桃子、子どもじゃないもん！　頭ぽんぽんしないでよぉ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x04DA",
+   "addr": "0x04DA",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "なでなでする#高い高いする",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x04F4",
+   "addr": "0x04F4",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうか？　じゃ、なでなでしてやろう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x0522",
+   "addr": "0x0522",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "なでなで{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x052D",
+   "addr": "0x052D",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「もぅぅ……{giv}くん、バカにしてる{r}でしょ！　桃子、うれしくないもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x057A",
+   "addr": "0x057A",
+   "ptrs": [
+    "0x00E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ほめてやってるのに、怒ることないだろ。素直になでられなさい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x05C0",
+   "addr": "0x05C0",
+   "ptrs": [
+    "0x00E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「うぅぅ……ダメダメェ、恥ずかし{r}いぃ～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x05F6",
+   "addr": "0x05F6",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x05FD",
+   "addr": "0x05FD",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだ、ガマン弱いやつだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x0623",
+   "addr": "0x0623",
+   "ptrs": [
+    "0x0103"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子がやってあげるよ！　ほら、なでなで～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x065A",
+   "addr": "0x065A",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わわ。恥ずかしいだろ、やめろよー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x0686",
+   "addr": "0x0686",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だったら、高い高いにしよう。ほら、よっこいしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x06C0",
+   "addr": "0x06C0",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ひょいっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x06CB",
+   "addr": "0x06CB",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「わぁーーっ！　こしょばいよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/Momoko_L02:0x06F6",
+   "addr": "0x06F6",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジタバタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x0703",
+   "addr": "0x0703",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/Momoko_L02:0x070E",
+   "addr": "0x070E",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐあっ！　……そんな、なにも蹴らなくても』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/Momoko_L02:0x0742",
+   "addr": "0x0742",
+   "ptrs": [
+    "0x016A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「だっ、だって急に持ち上げるから……ゴメンナサイぃ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  }
+ ]
+}

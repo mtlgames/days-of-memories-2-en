@@ -1,0 +1,82 @@
+{
+ "source": "4/scr/Train_07.sbd",
+ "entries": [
+  {
+   "id": "4/Train_07:0x0062",
+   "addr": "0x0062",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、準備バンタン。行ってきまーす』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_07:0x0090",
+   "addr": "0x0090",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『と……そういえば、カオリからもらった香水、あれ以来つけてないなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_07:0x00DC",
+   "addr": "0x00DC",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日もためしにつけてみよっかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_07:0x0108",
+   "addr": "0x0108",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "オリエンタル系#シトラス系",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_07:0x0122",
+   "addr": "0x0122",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっとセクシーな香り……。おとなっぽくなるかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_07:0x0160",
+   "addr": "0x0160",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ライムの香りかぁ。いいな、夏って感じだし！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "source": "4/scr/ENC_T2_Morning.sbd",
+ "entries": [
+  {
+   "id": "4/ENC_T2_Morning:0x0132",
+   "addr": "0x0132",
+   "ptrs": [
+    "0x002E",
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジリリリリ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x013F",
+   "addr": "0x013F",
+   "ptrs": [
+    "0x004C",
+    "0x00A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いってきまーす』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0159",
+   "addr": "0x0159",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日はおやつをたくさん買ってきたんだ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x018B",
+   "addr": "0x018B",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「へえ、うまそうじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x01B1",
+   "addr": "0x01B1",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、テリー先生！　びっくりさせないでくださいよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x01ED",
+   "addr": "0x01ED",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うう、今日も朝日がまぶしいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0217",
+   "addr": "0x0217",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「なーに寝ぼけながら歩いてんだよ、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0247",
+   "addr": "0x0247",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0250",
+   "addr": "0x0250",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう、レディーの頭を叩かないでよ、京にぃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0286",
+   "addr": "0x0286",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もうこんな時間！　いってきまーす』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x02B2",
+   "addr": "0x02B2",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「やあ、子猫ちゃん。朝から馬鹿みたいに元気だね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x02EE",
+   "addr": "0x02EE",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハア、ハア。アッシュ君も、たまには走って登校してみるといいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T2_Morning:0x0338",
+   "addr": "0x0338",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（いつも黒塗り車でご登校だもんね……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

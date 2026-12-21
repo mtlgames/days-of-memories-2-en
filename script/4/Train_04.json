@@ -1,0 +1,121 @@
+{
+ "source": "4/scr/Train_04.sbd",
+ "entries": [
+  {
+   "id": "4/Train_04:0x0074",
+   "addr": "0x0074",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さてと、今日も元気に学校に行くか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x00A0",
+   "addr": "0x00A0",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そういえば、今、おまじないがはやってるってカオリが言ってたな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x00EC",
+   "addr": "0x00EC",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『１年生の時に巻いてたリボンをスカートのポケットに忍ばせておくと、好きな人と両想いになれるって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x0154",
+   "addr": "0x0154",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほんとかなー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x016C",
+   "addr": "0x016C",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "やってみる#しない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_04:0x017E",
+   "addr": "0x017E",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、やってみよ！　ものは試しって言うし！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x01B4",
+   "addr": "0x01B4",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（別に、両想いになりたい人がいるわけじゃないけど……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x01F2",
+   "addr": "0x01F2",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしには関係ないか。両想いになりたい人なんていないし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_04:0x0234",
+   "addr": "0x0234",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（好きな人ができても、自力でがんばりたいし……ね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

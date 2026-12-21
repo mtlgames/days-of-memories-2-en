@@ -1,0 +1,289 @@
+{
+ "source": "4/scr/Alba_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_M02:0x010C",
+   "addr": "0x010C",
+   "ptrs": [
+    "0x003B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ふぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x0122",
+   "addr": "0x0122",
+   "ptrs": [
+    "0x0041"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、こんな時間に何を……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x014E",
+   "addr": "0x014E",
+   "ptrs": [
+    "0x0047"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ、すごい数の書類。これ、ぜんぶ仕事ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x0188",
+   "addr": "0x0188",
+   "ptrs": [
+    "0x0056"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ああ、どうしても会社だけでは処理できなくてね、こうやって持ち帰ってやっているんだ。情けない話だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x01F6",
+   "addr": "0x01F6",
+   "ptrs": [
+    "0x005C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな、こんな量をひとりでこなす方がムチャですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x0232",
+   "addr": "0x0232",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「いや、これぐらいは当然だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x0258",
+   "addr": "0x0258",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「何人もの人と、たくさんのお金が動く事業を任されているんだ。休むなんて許されない立場だからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x02C0",
+   "addr": "0x02C0",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アルバさん、若いのに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x02E4",
+   "addr": "0x02E4",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "しんどそう#どうしてそんなにがんばるの？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M02:0x030C",
+   "addr": "0x030C",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、そんなのしんどそう。無理して働く必要、ないんじゃないですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x035A",
+   "addr": "0x035A",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……そうだな、{giv}は優しいパパとママがいて、今は働く必要なんてわからないだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x03B3",
+   "addr": "0x03B3",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「両親に、たくさん感謝しないといけないぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x03E7",
+   "addr": "0x03E7",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポン、ポン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M02:0x03F4",
+   "addr": "0x03F4",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな、子どもみたいに頭たたいて……。どうせ、私にはわからないですよーだっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x044A",
+   "addr": "0x044A",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうして、そんなにがんばるんですか？　大きな夢があるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x048E",
+   "addr": "0x048E",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「夢……。そうだな、自分の町の平和を保つこと、大事な人の笑顔を守ること。それができれば、他には何もいらない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x0504",
+   "addr": "0x0504",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そのために、会社のトップに？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x052C",
+   "addr": "0x052C",
+   "ptrs": [
+    "0x00C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「夢をかなえる為には、上に立った方がやりやすかったからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「さぁ、もう遅い。早く部屋に戻って寝た方がいい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M02:0x05AA",
+   "addr": "0x05AA",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかりました。アルバさん、おやすみなさい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x05DE",
+   "addr": "0x05DE",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あまり、無理しないでね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M02:0x0604",
+   "addr": "0x0604",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ありがとう、おやすみ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  }
+ ]
+}

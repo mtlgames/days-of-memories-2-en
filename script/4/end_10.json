@@ -1,0 +1,31 @@
+{
+ "source": "4/scr/end_10.sbd",
+ "entries": [
+  {
+   "id": "4/end_10:0x0046",
+   "addr": "0x0046",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ううっ、わたしにはまだまだ恋は早かったってことかな。男の人の気持ちって、むずかしい）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/end_10:0x00A4",
+   "addr": "0x00A4",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……このままじゃ終われない。何度でも立ち上がるぞ！　がんばれ{giv}、{r}オー！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "source": "4/scr/Train_08.sbd",
+ "entries": [
+  {
+   "id": "4/Train_08:0x0068",
+   "addr": "0x0068",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし、忘れ物はないな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_08:0x008A",
+   "addr": "0x008A",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだ。クラスの友達が、ソックスに隠してアンクレットつけるとイイコトが起こるって言ってたぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_08:0x00F0",
+   "addr": "0x00F0",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリからのもらいものだけど、つけてみようかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_08:0x012A",
+   "addr": "0x012A",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『右足と左足で起こることが違うって言ってたけど、何が違うんだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_08:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "右足につける#左足につける",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_08:0x018C",
+   "addr": "0x018C",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とりあえず右につけてみるか。靴下で隠れるから、大丈夫だよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_08:0x01D2",
+   "addr": "0x01D2",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『左でいっかぁ。ほんとにイイコト起こるかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

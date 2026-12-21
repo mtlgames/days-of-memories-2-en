@@ -1,0 +1,2288 @@
+{
+ "source": "5/scr/sizuku_X04.sbd",
+ "entries": [
+  {
+   "id": "5/sizuku_X04:0x08A3",
+   "addr": "0x08A3",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おはよう。今日も１日、がんばっていきましょう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x08DD",
+   "addr": "0x08DD",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ええ、おはよう。そうね……がんばらなきゃ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x0913",
+   "addr": "0x0913",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……なんだか、顔色が良くないみたいだけど……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x094D",
+   "addr": "0x094D",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ううん、大丈夫よ。……あ、{giv}くんは、その子にドライヤーかけてくれる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x099A",
+   "addr": "0x099A",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それはかまわないけど、巳沢さんの具合が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x09D0",
+   "addr": "0x09D0",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「だから、私は大丈夫だってば！　今がんばらないで、いつがんばるのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A1A",
+   "addr": "0x0A1A",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん……くれぐれも、無理しないでよ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A4C",
+   "addr": "0x0A4C",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「わかってる……ふぅ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A68",
+   "addr": "0x0A68",
+   "ptrs": [
+    "0x0093",
+    "0x00FF",
+    "0x0156",
+    "0x0209",
+    "0x023C",
+    "0x0272",
+    "0x034D",
+    "0x03AD",
+    "0x0419",
+    "0x04E8",
+    "0x05B1",
+    "0x063B",
+    "0x07D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A71",
+   "addr": "0x0A71",
+   "ptrs": [
+    "0x0099",
+    "0x0242",
+    "0x07D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A7E",
+   "addr": "0x0A7E",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドサッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0A89",
+   "addr": "0x0A89",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと！？　巳沢さん、どうした{r}のっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0ABE",
+   "addr": "0x0ABE",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「う……ん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x0AD4",
+   "addr": "0x0AD4",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "くぅ～ん、くぅ～ん。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0AEB",
+   "addr": "0x0AEB",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃー、みゃー……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0B02",
+   "addr": "0x0B02",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『雫さんっ！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0B1A",
+   "addr": "0x0B1A",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（――ダメだ、意識がない。とにかく病院へ運ばなきゃ！！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0B5A",
+   "addr": "0x0B5A",
+   "ptrs": [
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハァ……巳沢さん、過労か……当然だよなぁ。あんなにがんばってたんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0BAC",
+   "addr": "0x0BAC",
+   "ptrs": [
+    "0x013B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『むしろそれだけでよかった、と言うか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0BDE",
+   "addr": "0x0BDE",
+   "ptrs": [
+    "0x0141"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――！　あ、そうだ、お店！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0C06",
+   "addr": "0x0C06",
+   "ptrs": [
+    "0x017D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "陳秦山{r}「ふしゅ～、どういうことでしゅ！？　そっちからやらせて欲しい、と連絡があったのでしゅよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "陳秦山"
+  },
+  {
+   "id": "5/sizuku_X04:0x0C68",
+   "addr": "0x0C68",
+   "ptrs": [
+    "0x0183"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「まったくだぜ、それが今日になっていきなりできないとは……ハッ、笑わせてくれるぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/sizuku_X04:0x0CC4",
+   "addr": "0x0CC4",
+   "ptrs": [
+    "0x0189"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すみません、店長が倒れて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0CEC",
+   "addr": "0x0CEC",
+   "ptrs": [
+    "0x018F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "陳秦山{r}「もういいでしゅ！　ここにはもう来ないでしゅよ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "陳秦山"
+  },
+  {
+   "id": "5/sizuku_X04:0x0D2A",
+   "addr": "0x0D2A",
+   "ptrs": [
+    "0x019E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「俺も同感だぜ、あばよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/sizuku_X04:0x0D4C",
+   "addr": "0x0D4C",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ～あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0D62",
+   "addr": "0x0D62",
+   "ptrs": [
+    "0x01B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でもなぁ、巳沢さんがいないんじゃ仕方ないし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0D9C",
+   "addr": "0x0D9C",
+   "ptrs": [
+    "0x01B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうするかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0DB8",
+   "addr": "0x0DB8",
+   "ptrs": [
+    "0x01BF"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "俺が謝る#あとは任せる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x0DCE",
+   "addr": "0x0DCE",
+   "ptrs": [
+    "0x01D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（代わりに俺が謝っておこう。相手を怒らせるけど、何もしない方が店の信用問題に関わるし）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0E2C",
+   "addr": "0x0E2C",
+   "ptrs": [
+    "0x01EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……あとは任せちゃおうかな。巳沢さんじゃなくちゃ、わからないことばかりだし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0E82",
+   "addr": "0x0E82",
+   "ptrs": [
+    "0x01F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――ゴメン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0E98",
+   "addr": "0x0E98",
+   "ptrs": [
+    "0x0212"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうと決まれば、始めるか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0EBE",
+   "addr": "0x0EBE",
+   "ptrs": [
+    "0x0218"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お店にはとりあえず「臨時休業」の札を出して、直接来てくれた人にはひたすら頭を下げるとして……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0F26",
+   "addr": "0x0F26",
+   "ptrs": [
+    "0x021E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『予約が入ってるはずだよな……ひとまず今日のリストはっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0F68",
+   "addr": "0x0F68",
+   "ptrs": [
+    "0x0224"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゲッ！　いつの間にこんな予約ビッシリ入れたんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x0FA4",
+   "addr": "0x0FA4",
+   "ptrs": [
+    "0x022A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……って、よく見たら全部、こっちから営業をかけたことになってるな。サービスとか割引って……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x100A",
+   "addr": "0x100A",
+   "ptrs": [
+    "0x0230"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『巳沢さん、俺の知らないところでも営業をやってたんだ――そりゃ倒れもするよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x105E",
+   "addr": "0x105E",
+   "ptrs": [
+    "0x0236"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とはいえ、申し訳ないけど、片っ端から事情を話してお断りするしかないな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x10B2",
+   "addr": "0x10B2",
+   "ptrs": [
+    "0x0248"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――はい、はいっ、すみません。また今度どうか――あっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x10F2",
+   "addr": "0x10F2",
+   "ptrs": [
+    "0x024E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（電話切られちゃったよ……そりゃそうだよな、こっちからやらせてくれって言ったのに、今度は断るって）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x115C",
+   "addr": "0x115C",
+   "ptrs": [
+    "0x0254"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うぅ……でも、やらないよりは、誠心誠意謝る方が絶対いいはずだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x11A6",
+   "addr": "0x11A6",
+   "ptrs": [
+    "0x025A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よし次――！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x11BE",
+   "addr": "0x11BE",
+   "ptrs": [
+    "0x02A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃ～、ふみゃ～。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x11D3",
+   "addr": "0x11D3",
+   "ptrs": [
+    "0x02AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、なんだか１匹、やけに騒いでるな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1205",
+   "addr": "0x1205",
+   "ptrs": [
+    "0x02B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃ～みゃ～ふみゃ～。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x121E",
+   "addr": "0x121E",
+   "ptrs": [
+    "0x02BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よしよし、どうした？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x123E",
+   "addr": "0x123E",
+   "ptrs": [
+    "0x02C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "がじがじがじ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x124F",
+   "addr": "0x124F",
+   "ptrs": [
+    "0x02C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ、そんな檻を噛んで……出たいのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1281",
+   "addr": "0x1281",
+   "ptrs": [
+    "0x02CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃ～みゃ～。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1292",
+   "addr": "0x1292",
+   "ptrs": [
+    "0x02D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……ちょっとぐらいなら、いいか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x12BC",
+   "addr": "0x12BC",
+   "ptrs": [
+    "0x02D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほら、よ――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x12D4",
+   "addr": "0x12D4",
+   "ptrs": [
+    "0x02DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カチャ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x12DF",
+   "addr": "0x12DF",
+   "ptrs": [
+    "0x02E4",
+    "0x02FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃー！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x12EC",
+   "addr": "0x12EC",
+   "ptrs": [
+    "0x02EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、お前どこへ行くんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1316",
+   "addr": "0x1316",
+   "ptrs": [
+    "0x02F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「あのー、この前のお礼に――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x133A",
+   "addr": "0x133A",
+   "ptrs": [
+    "0x0305"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「キャッ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x134E",
+   "addr": "0x134E",
+   "ptrs": [
+    "0x030B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1364",
+   "addr": "0x1364",
+   "ptrs": [
+    "0x0311"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「……今、何かが足元を……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1386",
+   "addr": "0x1386",
+   "ptrs": [
+    "0x0317"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……うん。ドアの隙間から、外へネコが……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x13BA",
+   "addr": "0x13BA",
+   "ptrs": [
+    "0x0326"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「ええっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x13CE",
+   "addr": "0x13CE",
+   "ptrs": [
+    "0x032C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『逃げちゃったよ、どうしよう！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x13F8",
+   "addr": "0x13F8",
+   "ptrs": [
+    "0x0395"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「……どうして{giv}くんがここに？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x1421",
+   "addr": "0x1421",
+   "ptrs": [
+    "0x039B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさん！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x143B",
+   "addr": "0x143B",
+   "ptrs": [
+    "0x03A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「マロンのことで相談があったんだけど、雫さんは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x1477",
+   "addr": "0x1477",
+   "ptrs": [
+    "0x03A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それが、実は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1493",
+   "addr": "0x1493",
+   "ptrs": [
+    "0x03B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「――なるほど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x14AD",
+   "addr": "0x14AD",
+   "ptrs": [
+    "0x03B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「うう……ごめんなさいっ！　私のせいです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x14DD",
+   "addr": "0x14DD",
+   "ptrs": [
+    "0x03BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、俺が悪いんだよ。勝手に出したりしたから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1515",
+   "addr": "0x1515",
+   "ptrs": [
+    "0x03C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「私、すぐあの子を捜しに――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1539",
+   "addr": "0x1539",
+   "ptrs": [
+    "0x03CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、わからないでしょ？　どのネコがあの子か』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1571",
+   "addr": "0x1571",
+   "ptrs": [
+    "0x03D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「……はい。逃げ出す時に、ちょっとしか見なかったから……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x15B1",
+   "addr": "0x15B1",
+   "ptrs": [
+    "0x03D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺はまだここを離れられないし、どうしたものかって……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x15F1",
+   "addr": "0x15F1",
+   "ptrs": [
+    "0x03DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「そういうことなら、私がうってつけの助っ人を紹介するよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x1633",
+   "addr": "0x1633",
+   "ptrs": [
+    "0x03E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ホントですか！　助かります！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x165B",
+   "addr": "0x165B",
+   "ptrs": [
+    "0x03E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ただし、高くつくよ？　いろんな意味でね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x168F",
+   "addr": "0x168F",
+   "ptrs": [
+    "0x03EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……へ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x16A3",
+   "addr": "0x16A3",
+   "ptrs": [
+    "0x0440"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「――と、そういうワケなんですよ、奥様。いやぁもう、本当に申し訳ありません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x16F7",
+   "addr": "0x16F7",
+   "ptrs": [
+    "0x0446"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「お詫びに今度、極上のシャンパンでもひとつ。はい、はい、失礼します」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x1743",
+   "addr": "0x1743",
+   "ptrs": [
+    "0x0455"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ふぅ……いきなり呼ばれて、何事かと来てみれば……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x177F",
+   "addr": "0x177F",
+   "ptrs": [
+    "0x0476"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「いい集客と、女性に対する応対の練習になるだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x17BB",
+   "addr": "0x17BB",
+   "ptrs": [
+    "0x0485"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「キングさんにそう言われちゃ、断れないですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x17F1",
+   "addr": "0x17F1",
+   "ptrs": [
+    "0x048B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「{giv}、貸しひとつだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x180E",
+   "addr": "0x180E",
+   "ptrs": [
+    "0x0491"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさんが高くつくって言ったのは、そういう意味かぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x184E",
+   "addr": "0x184E",
+   "ptrs": [
+    "0x0497"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（とはいえ、ここは素直に感謝だ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1876",
+   "addr": "0x1876",
+   "ptrs": [
+    "0x04A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「はいっ、お世話になっております。実はですね、大変申し訳ないのですが――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/sizuku_X04:0x18C8",
+   "addr": "0x18C8",
+   "ptrs": [
+    "0x04AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『じゃあ俺、ネコ捜してきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x18F0",
+   "addr": "0x18F0",
+   "ptrs": [
+    "0x04BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「私もお手伝いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x190E",
+   "addr": "0x190E",
+   "ptrs": [
+    "0x04C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「うん、がんばって。私もここで、秀紀を手伝っていくよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/sizuku_X04:0x194E",
+   "addr": "0x194E",
+   "ptrs": [
+    "0x04FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どこ行ったかな、あのネコは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1974",
+   "addr": "0x1974",
+   "ptrs": [
+    "0x050C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「あ、あそこ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x198A",
+   "addr": "0x198A",
+   "ptrs": [
+    "0x0512"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x199A",
+   "addr": "0x199A",
+   "ptrs": [
+    "0x0533"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウィップ{r}「みゃーみゃー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウィップ"
+  },
+  {
+   "id": "5/sizuku_X04:0x19B6",
+   "addr": "0x19B6",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃぁぁ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x19C3",
+   "addr": "0x19C3",
+   "ptrs": [
+    "0x0548"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェルミー{r}「私のフェロモンで、ネコもおびき寄せられないかしら～♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェルミー"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A09",
+   "addr": "0x1A09",
+   "ptrs": [
+    "0x054E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "うみゃああぁ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A1A",
+   "addr": "0x1A1A",
+   "ptrs": [
+    "0x055D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ユリ{r}「マタタビでイチコロッチ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ユリ"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A3E",
+   "addr": "0x1A3E",
+   "ptrs": [
+    "0x0563"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃあご。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A4B",
+   "addr": "0x1A4B",
+   "ptrs": [
+    "0x0569"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すみませーん、ちょっと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A73",
+   "addr": "0x1A73",
+   "ptrs": [
+    "0x056F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ユリ{r}「ん？　なんですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ユリ"
+  },
+  {
+   "id": "5/sizuku_X04:0x1A91",
+   "addr": "0x1A91",
+   "ptrs": [
+    "0x0575"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そのネコ、ウチで預かってるネコなんですよ、だから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1AD1",
+   "addr": "0x1AD1",
+   "ptrs": [
+    "0x0584"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェルミー{r}「ああ、そうなの♪　可愛いから連れていこうと思ったんだけど、警戒され　ちゃって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェルミー"
+  },
+  {
+   "id": "5/sizuku_X04:0x1B2F",
+   "addr": "0x1B2F",
+   "ptrs": [
+    "0x0593"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウィップ{r}「ありとあらゆる手段を用いて接触を試みたが、すべて失敗」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウィップ"
+  },
+  {
+   "id": "5/sizuku_X04:0x1B73",
+   "addr": "0x1B73",
+   "ptrs": [
+    "0x0599"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「……よしよし、もう怖くないから。こっちにおいで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1BAB",
+   "addr": "0x1BAB",
+   "ptrs": [
+    "0x059F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、キミ――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1BC3",
+   "addr": "0x1BC3",
+   "ptrs": [
+    "0x05A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「もう大丈夫だから。ゴメンね、怖い思いさせちゃって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1BFD",
+   "addr": "0x1BFD",
+   "ptrs": [
+    "0x05AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃー……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1C0C",
+   "addr": "0x1C0C",
+   "ptrs": [
+    "0x05B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おおっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1C20",
+   "addr": "0x1C20",
+   "ptrs": [
+    "0x05BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ウィップ{r}「……お見事」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ウィップ"
+  },
+  {
+   "id": "5/sizuku_X04:0x1C3A",
+   "addr": "0x1C3A",
+   "ptrs": [
+    "0x05C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「よかったぁ、よしよし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1C58",
+   "addr": "0x1C58",
+   "ptrs": [
+    "0x05C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "みゃぁ……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1C67",
+   "addr": "0x1C67",
+   "ptrs": [
+    "0x05D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェルミー{r}「あはっ♪　すごいわね、文字通り手懐けちゃったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェルミー"
+  },
+  {
+   "id": "5/sizuku_X04:0x1CA7",
+   "addr": "0x1CA7",
+   "ptrs": [
+    "0x05DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「素直な気持ちで接すれば、動物だって人間だってわかり合えるって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1CF1",
+   "addr": "0x1CF1",
+   "ptrs": [
+    "0x05E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「私の、尊敬するお友達が言ってたんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1D1F",
+   "addr": "0x1D1F",
+   "ptrs": [
+    "0x05F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ユリ{r}「それじゃあ、あたしたちは行くね。あとはよろしくッチ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ユリ"
+  },
+  {
+   "id": "5/sizuku_X04:0x1D5F",
+   "addr": "0x1D5F",
+   "ptrs": [
+    "0x0614"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやぁ、助かったよ。すぐ見つかってよかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1D95",
+   "addr": "0x1D95",
+   "ptrs": [
+    "0x061A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「はいっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1DA5",
+   "addr": "0x1DA5",
+   "ptrs": [
+    "0x0677"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "トルルル……トルルル……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x1DC2",
+   "addr": "0x1DC2",
+   "ptrs": [
+    "0x067D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい、もしもし？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1DE2",
+   "addr": "0x1DE2",
+   "ptrs": [
+    "0x0683"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「あ、あの……{giv}くん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/sizuku_X04:0x1E03",
+   "addr": "0x1E03",
+   "ptrs": [
+    "0x0689"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――巳沢さん！　もう大丈夫なんですか、電話なんかしてっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1E45",
+   "addr": "0x1E45",
+   "ptrs": [
+    "0x0698"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん……。気づいたら病院のベッドにいた時は、びっくりしちゃったけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1E95",
+   "addr": "0x1E95",
+   "ptrs": [
+    "0x069E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「もう大丈夫よ。ただ、先生が一晩休んでいきなさいって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1ED1",
+   "addr": "0x1ED1",
+   "ptrs": [
+    "0x06A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか。じゃあ、明日には戻ってこれるんだ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1F09",
+   "addr": "0x1F09",
+   "ptrs": [
+    "0x06AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ええ。ところで、あの……お店、大丈夫だった？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x1F3F",
+   "addr": "0x1F3F",
+   "ptrs": [
+    "0x06B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『大丈夫！　……と、いいたいところなんだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1F75",
+   "addr": "0x1F75",
+   "ptrs": [
+    "0x06B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴメン、俺ひとりじゃどうにもできなくて……予約は、全部キャンセルに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x1FC7",
+   "addr": "0x1FC7",
+   "ptrs": [
+    "0x06BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふぅ……そうよね。お客さまにも{giv}くんにも、迷惑かけちゃったなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x200E",
+   "addr": "0x200E",
+   "ptrs": [
+    "0x06C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺はいいよ。お客さんにも、ちゃんと謝っておいたから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2050",
+   "addr": "0x2050",
+   "ptrs": [
+    "0x06C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ほとんどのお客さんは、また来てくれるって。巳沢さんの体調を本気で心配してくれてる人もいた』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x20B4",
+   "addr": "0x20B4",
+   "ptrs": [
+    "0x06CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ほんと？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x20C6",
+   "addr": "0x20C6",
+   "ptrs": [
+    "0x06D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ。――でも何人かは、やっぱりその……。ゴメンよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2104",
+   "addr": "0x2104",
+   "ptrs": [
+    "0x06DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「いいの。{giv}くんが一生懸命お店のことを考えてくれただけでも、本当に嬉しい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2157",
+   "addr": "0x2157",
+   "ptrs": [
+    "0x06E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、全部フォローできなかったから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2189",
+   "addr": "0x2189",
+   "ptrs": [
+    "0x06E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そんなこと関係ない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x21A7",
+   "addr": "0x21A7",
+   "ptrs": [
+    "0x06EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「私が大変な時に、あなたがそこにいて、私の大切な場所を守ってくれた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x21F1",
+   "addr": "0x21F1",
+   "ptrs": [
+    "0x06F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「それで……充分よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x220B",
+   "addr": "0x220B",
+   "ptrs": [
+    "0x06F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは……たぶん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2227",
+   "addr": "0x2227",
+   "ptrs": [
+    "0x06FE"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "俺にとっても大切だから#成り行きだよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x224B",
+   "addr": "0x224B",
+   "ptrs": [
+    "0x0717"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺にとってもこの店が、そして――巳沢さんが大切だから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x228B",
+   "addr": "0x228B",
+   "ptrs": [
+    "0x071D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「あ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x229B",
+   "addr": "0x229B",
+   "ptrs": [
+    "0x0723"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だから、だよ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x22B7",
+   "addr": "0x22B7",
+   "ptrs": [
+    "0x0729"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「{giv}くん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x22CA",
+   "addr": "0x22CA",
+   "ptrs": [
+    "0x072F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x22E2",
+   "addr": "0x22E2",
+   "ptrs": [
+    "0x0742"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『成り行き、偶然だよ。たまたまね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x230C",
+   "addr": "0x230C",
+   "ptrs": [
+    "0x0748"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「もう、そんなけんそんしなくていいのに。それとも照れ隠し？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x234E",
+   "addr": "0x234E",
+   "ptrs": [
+    "0x074E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そういうことなら、私は、偶然を神さまに感謝しておくわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x238C",
+   "addr": "0x238C",
+   "ptrs": [
+    "0x0754"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……私、明日からもまたがんばれそう。……全部、あなたのおかげよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x23D4",
+   "addr": "0x23D4",
+   "ptrs": [
+    "0x075A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だけど、あんまりがんばり過ぎて、また倒れないようにね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2414",
+   "addr": "0x2414",
+   "ptrs": [
+    "0x0760"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「ふふ、気をつけます。ああ、早くお店へ帰って、{giv}くんとまた一緒に働きたいなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2467",
+   "addr": "0x2467",
+   "ptrs": [
+    "0x0766"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺も楽しみだよ。――あ、そうだ。いいこともあったんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x24A9",
+   "addr": "0x24A9",
+   "ptrs": [
+    "0x076C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「え？　なぁに？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x24C1",
+   "addr": "0x24C1",
+   "ptrs": [
+    "0x0772"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさんとヒデが、お店を手伝ってくれたんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x24F9",
+   "addr": "0x24F9",
+   "ptrs": [
+    "0x0778"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「へぇ。ふふ、{giv}くんの人徳ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x251C",
+   "addr": "0x251C",
+   "ptrs": [
+    "0x077E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『違うって。雫さんのお店が、それだけみんなから必要とされてるってことだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2570",
+   "addr": "0x2570",
+   "ptrs": [
+    "0x0784"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「……もし本当にそうなら……嬉しいなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x259E",
+   "addr": "0x259E",
+   "ptrs": [
+    "0x078A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本当だって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x25B6",
+   "addr": "0x25B6",
+   "ptrs": [
+    "0x0790"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん……私ね、ずっとひとりでがんばってたけど、今は……{giv}くんがいてくれて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2607",
+   "addr": "0x2607",
+   "ptrs": [
+    "0x0796"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「そして、他のみんなも心配してくれて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2637",
+   "addr": "0x2637",
+   "ptrs": [
+    "0x079C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「私、トリマーをやっていて、本当によかった。心からそう思うわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x267B",
+   "addr": "0x267B",
+   "ptrs": [
+    "0x07A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そのおかげで、俺も巳沢さんと出会えたんだしね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x26B3",
+   "addr": "0x26B3",
+   "ptrs": [
+    "0x07A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん。あ、いけない。看護師さんだ……そろそろ切るね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x26EF",
+   "addr": "0x26EF",
+   "ptrs": [
+    "0x07AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、また明日。お店で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2715",
+   "addr": "0x2715",
+   "ptrs": [
+    "0x07B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん。お店でね。お休みなさい、{giv}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2742",
+   "addr": "0x2742",
+   "ptrs": [
+    "0x07BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「今日は本当に――ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2766",
+   "addr": "0x2766",
+   "ptrs": [
+    "0x0800"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "それからしばらくして……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/sizuku_X04:0x2783",
+   "addr": "0x2783",
+   "ptrs": [
+    "0x0806"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、お店……やめるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x27A5",
+   "addr": "0x27A5",
+   "ptrs": [
+    "0x0815"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「うん……残念だけど、やっぱり経営が……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x27D5",
+   "addr": "0x27D5",
+   "ptrs": [
+    "0x081B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう……か……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x27EF",
+   "addr": "0x27EF",
+   "ptrs": [
+    "0x082A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「でもね、例のペットショップ、そこで働かせてもらうことになったから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x2839",
+   "addr": "0x2839",
+   "ptrs": [
+    "0x0830"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「仕事は同じよ。好きなことを続けられるんだし、感謝しなくちゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x287D",
+   "addr": "0x287D",
+   "ptrs": [
+    "0x0836"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『巳沢さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x2895",
+   "addr": "0x2895",
+   "ptrs": [
+    "0x083C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "雫{r}「よかったら、あのお店にも顔を出してね。それじゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "雫"
+  },
+  {
+   "id": "5/sizuku_X04:0x28CD",
+   "addr": "0x28CD",
+   "ptrs": [
+    "0x084B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x28DF",
+   "addr": "0x28DF",
+   "ptrs": [
+    "0x0851"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あの人、自分のお店がなくなって悲しくないはずがないのに、最後まで涙も見せずに……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/sizuku_X04:0x293B",
+   "addr": "0x293B",
+   "ptrs": [
+    "0x0857"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――くそっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

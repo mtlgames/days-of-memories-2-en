@@ -1,0 +1,4459 @@
+{
+ "source": "6/scr/KS_0725_Tsugumi.sbd",
+ "entries": [
+  {
+   "id": "6/KS_0725_Tsugumi:0x0ECA",
+   "addr": "0x0ECA",
+   "ptrs": [
+    "0x003E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「逃げても無駄ですよ、{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0EF4",
+   "addr": "0x0EF4",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……やめてくれ、あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0F1C",
+   "addr": "0x0F1C",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『きみは、そんなことをしていい人じゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0F4E",
+   "addr": "0x0F4E",
+   "ptrs": [
+    "0x0059"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もう、とめられないんです……。さようなら、{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0F92",
+   "addr": "0x0F92",
+   "ptrs": [
+    "0x005F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うあーーーっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0FAC",
+   "addr": "0x0FAC",
+   "ptrs": [
+    "0x0065"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「なにをしているのだ？　あやめ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0FD5",
+   "addr": "0x0FD5",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x0FEB",
+   "addr": "0x0FEB",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみ……どうして、ここに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x101A",
+   "addr": "0x101A",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめに、呼ばれた気がしたのだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x104D",
+   "addr": "0x104D",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「どうして{fam}{giv}に刃物を向けているのだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1080",
+   "addr": "0x1080",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「なんの遊びなのだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x10A3",
+   "addr": "0x10A3",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……あなたには関係ないの。病室に戻りなさい、つぐみ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x10E6",
+   "addr": "0x10E6",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「嘘だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x10FB",
+   "addr": "0x10FB",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめがそんなことしているのは、きっとつぐみのせいなのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1144",
+   "addr": "0x1144",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「だからもうやめるのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1169",
+   "addr": "0x1169",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみのせい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1183",
+   "addr": "0x1183",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……もう、だまりなさい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x11AC",
+   "addr": "0x11AC",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん……あなたがここに来なければ、こんなことにならなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x11F8",
+   "addr": "0x11F8",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もう、お別れです……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x121D",
+   "addr": "0x121D",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ビュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1226",
+   "addr": "0x1226",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うあああああ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1240",
+   "addr": "0x1240",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1249",
+   "addr": "0x1249",
+   "ptrs": [
+    "0x013D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぎゃああああ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1263",
+   "addr": "0x1263",
+   "ptrs": [
+    "0x0143"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あれ？　痛くない……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1287",
+   "addr": "0x1287",
+   "ptrs": [
+    "0x0149"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……メキメキメキ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x129A",
+   "addr": "0x129A",
+   "ptrs": [
+    "0x0155"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「はっ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x12B3",
+   "addr": "0x12B3",
+   "ptrs": [
+    "0x015B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x12CC",
+   "addr": "0x12CC",
+   "ptrs": [
+    "0x0161"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ！　仮面が……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x12EE",
+   "addr": "0x12EE",
+   "ptrs": [
+    "0x0167"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……{fam}{giv}、つぐみの顔が見えるのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x131F",
+   "addr": "0x131F",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ああ！　おまえがかばってくれたから……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1353",
+   "addr": "0x1353",
+   "ptrs": [
+    "0x0173"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ケガはないか？　仮面が割れただけか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1383",
+   "addr": "0x1383",
+   "ptrs": [
+    "0x0179"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……{fam}{giv}の顔が、はっきり見える」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x13B0",
+   "addr": "0x13B0",
+   "ptrs": [
+    "0x017F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふ。やっぱり、仮面ごしは見えにくいのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x13EB",
+   "addr": "0x13EB",
+   "ptrs": [
+    "0x0185"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あたりまえだ、バカ！　このやろう、心配させやがって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1429",
+   "addr": "0x1429",
+   "ptrs": [
+    "0x018B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「今はすべて見えるのだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1452",
+   "addr": "0x1452",
+   "ptrs": [
+    "0x0191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめ、あやめのことも、つぐみの過去も」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1489",
+   "addr": "0x1489",
+   "ptrs": [
+    "0x0197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「大きくなったなぁ、あやめ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x14B6",
+   "addr": "0x14B6",
+   "ptrs": [
+    "0x019D",
+    "0x08D4",
+    "0x0C85"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x14C6",
+   "addr": "0x14C6",
+   "ptrs": [
+    "0x01A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみ！　まさか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x14EB",
+   "addr": "0x14EB",
+   "ptrs": [
+    "0x01F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……思い出したのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x150E",
+   "addr": "0x150E",
+   "ptrs": [
+    "0x01F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめはつぐみの孫娘だったのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x153F",
+   "addr": "0x153F",
+   "ptrs": [
+    "0x01FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「今まで姉として頼ってしまい、悪かった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1574",
+   "addr": "0x1574",
+   "ptrs": [
+    "0x0203"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみ……おばあさま……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x159D",
+   "addr": "0x159D",
+   "ptrs": [
+    "0x0209"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はぁ？　なんだよ、なにいってんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x15CD",
+   "addr": "0x15CD",
+   "ptrs": [
+    "0x020F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……この聖アストライオスを乗っ取った禍忌は、歯向かったつぐみを眠らせたのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1628",
+   "addr": "0x1628",
+   "ptrs": [
+    "0x0215"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「そして、……数々の手術と投薬を繰り返した」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1661",
+   "addr": "0x1661",
+   "ptrs": [
+    "0x021B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみは、モルモットだったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1690",
+   "addr": "0x1690",
+   "ptrs": [
+    "0x0221",
+    "0x027B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x16A5",
+   "addr": "0x16A5",
+   "ptrs": [
+    "0x0227"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ひ、ひでぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x16BB",
+   "addr": "0x16BB",
+   "ptrs": [
+    "0x022D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「それは……若返りの実験だった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x16E8",
+   "addr": "0x16E8",
+   "ptrs": [
+    "0x0233"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「だから、今のつぐみはあやめと同じ年に見えるのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1729",
+   "addr": "0x1729",
+   "ptrs": [
+    "0x0239"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ええーーーっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1745",
+   "addr": "0x1745",
+   "ptrs": [
+    "0x023F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみは……本当は、おばあさま……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1775",
+   "addr": "0x1775",
+   "ptrs": [
+    "0x0257"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「ははは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x178C",
+   "addr": "0x178C",
+   "ptrs": [
+    "0x025D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「眠ったとき、つぐみは８歳の孫娘を持つ立派なおばあさまだった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x17D7",
+   "addr": "0x17D7",
+   "ptrs": [
+    "0x0263"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「夫にはとっくに先立たれていたけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x180A",
+   "addr": "0x180A",
+   "ptrs": [
+    "0x0269"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1820",
+   "addr": "0x1820",
+   "ptrs": [
+    "0x026F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「この体を見るかぎり、実験は成功だったようだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x185D",
+   "addr": "0x185D",
+   "ptrs": [
+    "0x0275"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「禍忌も喜んでいただろう、あやめ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x188C",
+   "addr": "0x188C",
+   "ptrs": [
+    "0x0293"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もういいのだ、あやめ。あやめは優しい子だった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x18CD",
+   "addr": "0x18CD",
+   "ptrs": [
+    "0x0299"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「私を殺さないという条件で、禍忌に従ってきたのだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1910",
+   "addr": "0x1910",
+   "ptrs": [
+    "0x029F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「そんなことは、もうしなくていいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1943",
+   "addr": "0x1943",
+   "ptrs": [
+    "0x02A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……し、信じられない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1963",
+   "addr": "0x1963",
+   "ptrs": [
+    "0x02BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「うあああああっ！　こうするしか……こうするしか、なかった！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x19AE",
+   "addr": "0x19AE",
+   "ptrs": [
+    "0x02C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「父も母も、禍忌に殺され、残ったのは私とつぐみおばあさまだけ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x19FD",
+   "addr": "0x19FD",
+   "ptrs": [
+    "0x02C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「おばあさまが目を覚ますことだけが、私の唯一の望みだった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1A44",
+   "addr": "0x1A44",
+   "ptrs": [
+    "0x02CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「それだけを、支えに……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1A6B",
+   "addr": "0x1A6B",
+   "ptrs": [
+    "0x02D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんてヒドイやつだ、あいつ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1A95",
+   "addr": "0x1A95",
+   "ptrs": [
+    "0x02D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……あやめ、ひとりで苦しい思いをさせて悪かったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1AD8",
+   "addr": "0x1AD8",
+   "ptrs": [
+    "0x02DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「もう、すべて忘れるのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1AFF",
+   "addr": "0x1AFF",
+   "ptrs": [
+    "0x02E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「あああああああっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1B22",
+   "addr": "0x1B22",
+   "ptrs": [
+    "0x0317"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……あやめさんの泣き声が、地下室に響き渡る）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1B58",
+   "addr": "0x1B58",
+   "ptrs": [
+    "0x032F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「泣き止むのだ、あやめ。ここにじっとしていられないのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1B9D",
+   "addr": "0x1B9D",
+   "ptrs": [
+    "0x0335"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「すぐに禍忌らが来る。逃げるのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1BCC",
+   "addr": "0x1BCC",
+   "ptrs": [
+    "0x033B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうだ、じっとしてられない。あやめさん、行きますよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1C0A",
+   "addr": "0x1C0A",
+   "ptrs": [
+    "0x0359"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「うっ……。もう、私のことは置いて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1C3F",
+   "addr": "0x1C3F",
+   "ptrs": [
+    "0x035F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「バカいうな！　もう誰も亡くなってはいけないのだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1C80",
+   "addr": "0x1C80",
+   "ptrs": [
+    "0x0365"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「いっしょにここから出るのだ、あやめ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1CB5",
+   "addr": "0x1CB5",
+   "ptrs": [
+    "0x036B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「あ……ぅぅっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1CD2",
+   "addr": "0x1CD2",
+   "ptrs": [
+    "0x0371"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（つぐみ……。これまでとぜんぜん違う、毅然とした態度だな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1D14",
+   "addr": "0x1D14",
+   "ptrs": [
+    "0x0377"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（そうか……俺の数倍年上なんだよ　な……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1D48",
+   "addr": "0x1D48",
+   "ptrs": [
+    "0x037D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つかまるのだ、あやめ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1D6D",
+   "addr": "0x1D6D",
+   "ptrs": [
+    "0x0383"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ああ……おばあさま……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1D94",
+   "addr": "0x1D94",
+   "ptrs": [
+    "0x0389"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぎゅっ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1DA1",
+   "addr": "0x1DA1",
+   "ptrs": [
+    "0x038F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よし、早く出口へ行こう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1DC3",
+   "addr": "0x1DC3",
+   "ptrs": [
+    "0x0395"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「そうはいかねぇぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1DE0",
+   "addr": "0x1DE0",
+   "ptrs": [
+    "0x03B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おっ、おまえは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1DFE",
+   "addr": "0x1DFE",
+   "ptrs": [
+    "0x03B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「役立たずが……。なら、俺がまとめて片付けてやるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1E3D",
+   "addr": "0x1E3D",
+   "ptrs": [
+    "0x03BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふざけるな！　こんなところでやられてたまるかよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1E79",
+   "addr": "0x1E79",
+   "ptrs": [
+    "0x03C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「フン……おまえに何ができる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1EA2",
+   "addr": "0x1EA2",
+   "ptrs": [
+    "0x03E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1EAB",
+   "addr": "0x1EAB",
+   "ptrs": [
+    "0x03F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1EB4",
+   "addr": "0x1EB4",
+   "ptrs": [
+    "0x0404"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「やめるのだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1ED1",
+   "addr": "0x1ED1",
+   "ptrs": [
+    "0x040A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ぐ……。やっぱり、俺なんかがかなう相手じゃないな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1F0D",
+   "addr": "0x1F0D",
+   "ptrs": [
+    "0x0410"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（でも、俺が守らないと、このふたりは……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1F41",
+   "addr": "0x1F41",
+   "ptrs": [
+    "0x0416"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（どうする？　どうしたらいい？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1F69",
+   "addr": "0x1F69",
+   "ptrs": [
+    "0x041C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "それでも戦う#すきをうかがう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1F85",
+   "addr": "0x1F85",
+   "ptrs": [
+    "0x042C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（って、考えてる場合じゃねぇ！　戦う以外にねぇんだよ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1FC5",
+   "addr": "0x1FC5",
+   "ptrs": [
+    "0x0432"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うおおおっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x1FDB",
+   "addr": "0x1FDB",
+   "ptrs": [
+    "0x0441"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「フン。おまえにつきあってる時間はない。死にな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2016",
+   "addr": "0x2016",
+   "ptrs": [
+    "0x0447"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{giv}！！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x202E",
+   "addr": "0x202E",
+   "ptrs": [
+    "0x0465",
+    "0x04F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "グサッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2037",
+   "addr": "0x2037",
+   "ptrs": [
+    "0x046B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うああああああ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2053",
+   "addr": "0x2053",
+   "ptrs": [
+    "0x0471"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……って、あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x206F",
+   "addr": "0x206F",
+   "ptrs": [
+    "0x0480"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「おばあさま！　いやああああ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x209C",
+   "addr": "0x209C",
+   "ptrs": [
+    "0x0486"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x20B0",
+   "addr": "0x20B0",
+   "ptrs": [
+    "0x0499"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なにか、なにかすきを見つけない　と……！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x20E4",
+   "addr": "0x20E4",
+   "ptrs": [
+    "0x04A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「どうした。来ないのなら、こっちから行くぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x211B",
+   "addr": "0x211B",
+   "ptrs": [
+    "0x04CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキィッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2128",
+   "addr": "0x2128",
+   "ptrs": [
+    "0x04D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「テメェは、そうだな……車裂きにしてやるぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2161",
+   "addr": "0x2161",
+   "ptrs": [
+    "0x04D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぐ……あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2179",
+   "addr": "0x2179",
+   "ptrs": [
+    "0x04DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さぁん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2193",
+   "addr": "0x2193",
+   "ptrs": [
+    "0x04E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x21A7",
+   "addr": "0x21A7",
+   "ptrs": [
+    "0x0508"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ……そ、ん、な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x21C7",
+   "addr": "0x21C7",
+   "ptrs": [
+    "0x0557",
+    "0x0E96"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「たくさん遊んでくれて、つぐみは嬉しいぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x21FE",
+   "addr": "0x21FE",
+   "ptrs": [
+    "0x055D",
+    "0x0E9C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……ささやかなプレゼントを、受け取ってほしいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x223F",
+   "addr": "0x223F",
+   "ptrs": [
+    "0x0569",
+    "0x0EA8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「Congratulations、なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2267",
+   "addr": "0x2267",
+   "ptrs": [
+    "0x056F",
+    "0x0EAE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x227E",
+   "addr": "0x227E",
+   "ptrs": [
+    "0x05C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ！　つぐみぃぃ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x22A0",
+   "addr": "0x22A0",
+   "ptrs": [
+    "0x05D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……くふ。……今度は、仮面がなくて防げなかったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x22E3",
+   "addr": "0x22E3",
+   "ptrs": [
+    "0x05DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「しっ、ぱ、い……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2304",
+   "addr": "0x2304",
+   "ptrs": [
+    "0x05E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『バカヤロウ！　なんで、俺をかばったり……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2338",
+   "addr": "0x2338",
+   "ptrs": [
+    "0x05E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……{fam}{giv}は、つぐみのたったひとりの友達だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x236F",
+   "addr": "0x236F",
+   "ptrs": [
+    "0x05EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「今の世界に、つぐみを知る人は誰もいないのだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x23AE",
+   "addr": "0x23AE",
+   "ptrs": [
+    "0x05F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つ、つぐみ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x23C8",
+   "addr": "0x23C8",
+   "ptrs": [
+    "0x05FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「おばあちゃぁぁん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x23EB",
+   "addr": "0x23EB",
+   "ptrs": [
+    "0x0600"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「クッ。順番が変わっただけ、３人ともすぐに会える。あの世でな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2434",
+   "addr": "0x2434",
+   "ptrs": [
+    "0x0606"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ……つぐ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2452",
+   "addr": "0x2452",
+   "ptrs": [
+    "0x060C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くそおおおっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x246C",
+   "addr": "0x246C",
+   "ptrs": [
+    "0x0612"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「次はテメェの番だ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x248D",
+   "addr": "0x248D",
+   "ptrs": [
+    "0x0618"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「いーや、次はアンタの番よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x24B2",
+   "addr": "0x24B2",
+   "ptrs": [
+    "0x061E",
+    "0x0855"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x24C6",
+   "addr": "0x24C6",
+   "ptrs": [
+    "0x0630"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「なんだと！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x24E1",
+   "addr": "0x24E1",
+   "ptrs": [
+    "0x0636"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ヒュッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x24EA",
+   "addr": "0x24EA",
+   "ptrs": [
+    "0x0654"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカァッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x24F7",
+   "addr": "0x24F7",
+   "ptrs": [
+    "0x0660"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「ぐあっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x250E",
+   "addr": "0x250E",
+   "ptrs": [
+    "0x0666"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なっ！　このヨーヨーは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2534",
+   "addr": "0x2534",
+   "ptrs": [
+    "0x067E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「お待たせ。間一髪って感じ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x255F",
+   "addr": "0x255F",
+   "ptrs": [
+    "0x0684"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まりん！　おまえ、どこから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2589",
+   "addr": "0x2589",
+   "ptrs": [
+    "0x068A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「そんなのあとあと」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x25AA",
+   "addr": "0x25AA",
+   "ptrs": [
+    "0x0690"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「とりあえず、こいつには眠っててもらわないとね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x25E9",
+   "addr": "0x25E9",
+   "ptrs": [
+    "0x06B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガシャーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x25F8",
+   "addr": "0x25F8",
+   "ptrs": [
+    "0x06C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バキバキバキン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x260B",
+   "addr": "0x260B",
+   "ptrs": [
+    "0x06CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドッシーーーン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x261E",
+   "addr": "0x261E",
+   "ptrs": [
+    "0x06D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}紫苑{t13}{r}「ぐっ……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "紫苑"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2637",
+   "addr": "0x2637",
+   "ptrs": [
+    "0x06DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……な、なんだこの武器の数。ヘンなハンマーとか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2671",
+   "addr": "0x2671",
+   "ptrs": [
+    "0x06EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「まりんちゃんの特製ウェポンをなめちゃいけないわよん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x26B4",
+   "addr": "0x26B4",
+   "ptrs": [
+    "0x06F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「じゃ、さっさとトンズラしよっか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x26E3",
+   "addr": "0x26E3",
+   "ptrs": [
+    "0x06FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「アタシが案内するから、アンタらふたりはその仮面ちゃんを丁寧に運んで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2736",
+   "addr": "0x2736",
+   "ptrs": [
+    "0x071D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……ごめんなさい。つぐみのことを、よろしくお願いします」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x277D",
+   "addr": "0x277D",
+   "ptrs": [
+    "0x0735"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はぁ？　こんなときに、なにいってんの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x27B4",
+   "addr": "0x27B4",
+   "ptrs": [
+    "0x073B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「つぐみは、ルイーゼさんがいれば助かります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x27ED",
+   "addr": "0x27ED",
+   "ptrs": [
+    "0x0741"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私は、いない方がいい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2812",
+   "addr": "0x2812",
+   "ptrs": [
+    "0x0747"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さん、まりんさん、ごめんなさい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2846",
+   "addr": "0x2846",
+   "ptrs": [
+    "0x075C",
+    "0x0A3B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x285E",
+   "addr": "0x285E",
+   "ptrs": [
+    "0x0762"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ああもう、みんな勝手なんだから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x288F",
+   "addr": "0x288F",
+   "ptrs": [
+    "0x0768"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「{fam}、テーネーに運ぶのよ、仮面ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x28C3",
+   "addr": "0x28C3",
+   "ptrs": [
+    "0x076E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『くっ……わかった！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x28E1",
+   "addr": "0x28E1",
+   "ptrs": [
+    "0x07AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……はぁ、はぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x28FB",
+   "addr": "0x28FB",
+   "ptrs": [
+    "0x07B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あの地下室は、ここにもつながっていたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2933",
+   "addr": "0x2933",
+   "ptrs": [
+    "0x07B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ、しっかりしろよ！　もうすぐだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2965",
+   "addr": "0x2965",
+   "ptrs": [
+    "0x07C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ヤバイな。血が止まらない。思ってたより深いわね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x29A8",
+   "addr": "0x29A8",
+   "ptrs": [
+    "0x07CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんな……早くエリザ先生に診てもらおう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x29DC",
+   "addr": "0x29DC",
+   "ptrs": [
+    "0x07D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「その必要はないわ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x29FD",
+   "addr": "0x29FD",
+   "ptrs": [
+    "0x07DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？　あ……あなたは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2A1D",
+   "addr": "0x2A1D",
+   "ptrs": [
+    "0x07E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……彼女の封印を解いたのはあなたね。私からも礼をいうわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2A66",
+   "addr": "0x2A66",
+   "ptrs": [
+    "0x07EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなこといってる場合じゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2A90",
+   "addr": "0x2A90",
+   "ptrs": [
+    "0x07FE",
+    "0x0D93"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪～♪～{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2A9B",
+   "addr": "0x2A9B",
+   "ptrs": [
+    "0x0804"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……？　どうして歌を……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2ABF",
+   "addr": "0x2ABF",
+   "ptrs": [
+    "0x0813"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「え……ウソ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2ADE",
+   "addr": "0x2ADE",
+   "ptrs": [
+    "0x0819"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「血が……とまっていく」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2B03",
+   "addr": "0x2B03",
+   "ptrs": [
+    "0x081F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ど、どういうことだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2B23",
+   "addr": "0x2B23",
+   "ptrs": [
+    "0x082E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「今、ゆっくり説明している余裕はないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2B5A",
+   "addr": "0x2B5A",
+   "ptrs": [
+    "0x0834"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「私の歌は彼女の傷を癒すことができる。それで十分でしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2BA3",
+   "addr": "0x2BA3",
+   "ptrs": [
+    "0x083A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさんの歌で？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2BC3",
+   "addr": "0x2BC3",
+   "ptrs": [
+    "0x0840"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なら……つぐみがどんなケガをしても、ルイーゼさんがいれば治せるんですね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2C17",
+   "addr": "0x2C17",
+   "ptrs": [
+    "0x084F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「残念だけど、そういうわけにはいかないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2C50",
+   "addr": "0x2C50",
+   "ptrs": [
+    "0x085B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「彼女は突然眠らされ、何度も無茶な手術と投薬を繰り返されたの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2C9D",
+   "addr": "0x2C9D",
+   "ptrs": [
+    "0x0861"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「容姿は若返っているけれど、彼女の体が命を保てる時間は、もう長くない……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2CF6",
+   "addr": "0x2CF6",
+   "ptrs": [
+    "0x0867"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんな！　やっと仮面も取れたのに！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2D26",
+   "addr": "0x2D26",
+   "ptrs": [
+    "0x086D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃあ、どうしたらいいんだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2D50",
+   "addr": "0x2D50",
+   "ptrs": [
+    "0x0873"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やっと素顔で生活できる日が来たっていうのに……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2D8C",
+   "addr": "0x2D8C",
+   "ptrs": [
+    "0x0879"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「悲しんでいる時間はないの。それより今は……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2DC9",
+   "addr": "0x2DC9",
+   "ptrs": [
+    "0x087F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、そうだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2DDF",
+   "addr": "0x2DDF",
+   "ptrs": [
+    "0x0885"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}を見守る#あやめを迎えに行く",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2E04",
+   "addr": "0x2E04",
+   "ptrs": [
+    "0x0895"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『しっかりしろ、つぐみ。もうすぐ全部終わるんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2E3C",
+   "addr": "0x2E3C",
+   "ptrs": [
+    "0x089B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2E53",
+   "addr": "0x2E53",
+   "ptrs": [
+    "0x08A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『せっかくおまえの素顔が見れたんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2E7F",
+   "addr": "0x2E7F",
+   "ptrs": [
+    "0x08A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もっとおまえの顔を見ていたいんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2EAB",
+   "addr": "0x2EAB",
+   "ptrs": [
+    "0x08AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だから……頼む。死ぬなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2ECF",
+   "addr": "0x2ECF",
+   "ptrs": [
+    "0x08B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……ぅ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2EEA",
+   "addr": "0x2EEA",
+   "ptrs": [
+    "0x08C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「なんとかなりそうね。危ないところだったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2F25",
+   "addr": "0x2F25",
+   "ptrs": [
+    "0x08C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……よかった！　ありがとうございます、ルイーゼさん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2F65",
+   "addr": "0x2F65",
+   "ptrs": [
+    "0x08CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「いいの。私にはこれくらいしか、償う術はないんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2FAA",
+   "addr": "0x2FAA",
+   "ptrs": [
+    "0x08DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「それじゃお先に失礼するわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x2FD7",
+   "addr": "0x2FD7",
+   "ptrs": [
+    "0x08E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「……あの子たちのところにいかなきゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x300C",
+   "addr": "0x300C",
+   "ptrs": [
+    "0x08EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ルイーゼさん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3028",
+   "addr": "0x3028",
+   "ptrs": [
+    "0x08FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺、あやめさんを迎えに行ってきます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3058",
+   "addr": "0x3058",
+   "ptrs": [
+    "0x0905"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そんな……。地下は危険よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3083",
+   "addr": "0x3083",
+   "ptrs": [
+    "0x090B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だったら、なおさらほっとけませんよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x30B3",
+   "addr": "0x30B3",
+   "ptrs": [
+    "0x0911"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「あっ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x30CE",
+   "addr": "0x30CE",
+   "ptrs": [
+    "0x0938",
+    "0x095C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ゴオオオオオオ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x30E3",
+   "addr": "0x30E3",
+   "ptrs": [
+    "0x093E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわっ！　なんだ、これ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3105",
+   "addr": "0x3105",
+   "ptrs": [
+    "0x0944"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『火の海じゃないか……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3125",
+   "addr": "0x3125",
+   "ptrs": [
+    "0x094A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰か火を放ったのか？　禍忌が？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x314F",
+   "addr": "0x314F",
+   "ptrs": [
+    "0x0950"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……違う。こんなことするのは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x317B",
+   "addr": "0x317B",
+   "ptrs": [
+    "0x0956"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさーん！　どこですかー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x31A5",
+   "addr": "0x31A5",
+   "ptrs": [
+    "0x0962"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まずい……どんどん煙が増えている』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x31D1",
+   "addr": "0x31D1",
+   "ptrs": [
+    "0x0968"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ゴホッ。熱い……本気でまずいな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x31FF",
+   "addr": "0x31FF",
+   "ptrs": [
+    "0x096E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさーん！　ゴホッ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3223",
+   "addr": "0x3223",
+   "ptrs": [
+    "0x0974"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ゴホッ、ゴホッ！　うう……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3249",
+   "addr": "0x3249",
+   "ptrs": [
+    "0x097A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3252",
+   "addr": "0x3252",
+   "ptrs": [
+    "0x0980"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3266",
+   "addr": "0x3266",
+   "ptrs": [
+    "0x0986",
+    "0x09D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3276",
+   "addr": "0x3276",
+   "ptrs": [
+    "0x099E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「よく、ここまでがんばったわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x329F",
+   "addr": "0x329F",
+   "ptrs": [
+    "0x09A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（誰だろう……温かい……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x32C1",
+   "addr": "0x32C1",
+   "ptrs": [
+    "0x09AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「なにかと厳しい世の中だけど、後はまかせてちょうだいね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3302",
+   "addr": "0x3302",
+   "ptrs": [
+    "0x09B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（この声は……ヴァネッサ、さん{r}……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3331",
+   "addr": "0x3331",
+   "ptrs": [
+    "0x09B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「生存者発見。セス、救護班をこっちに寄越して」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3370",
+   "addr": "0x3370",
+   "ptrs": [
+    "0x09BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ヴァネッサさん……あやめ……さん……を……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x33A6",
+   "addr": "0x33A6",
+   "ptrs": [
+    "0x09C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「……彼女のことは忘れなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x33D5",
+   "addr": "0x33D5",
+   "ptrs": [
+    "0x09C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「ここであったことは、全部ね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3408",
+   "addr": "0x3408",
+   "ptrs": [
+    "0x09CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんな……俺は、結局……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x342C",
+   "addr": "0x342C",
+   "ptrs": [
+    "0x0A0E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ゴオオオ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x343B",
+   "addr": "0x343B",
+   "ptrs": [
+    "0x0A1D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「……煙くさい。……燃えてる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3468",
+   "addr": "0x3468",
+   "ptrs": [
+    "0x0A23"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「すべて、燃やしてきました……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3491",
+   "addr": "0x3491",
+   "ptrs": [
+    "0x0A41"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「みなさん、つぐみを助けてくれてありがとうございます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x34D4",
+   "addr": "0x34D4",
+   "ptrs": [
+    "0x0A47"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「地下室とバイオスフィアは、閉鎖しました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x350B",
+   "addr": "0x350B",
+   "ptrs": [
+    "0x0A4D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「やがて、すべて、灰になるでしょう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3540",
+   "addr": "0x3540",
+   "ptrs": [
+    "0x0A53"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……あやめさんは、これからどうするんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3578",
+   "addr": "0x3578",
+   "ptrs": [
+    "0x0A59"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私が行くところは決まっています」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x35A7",
+   "addr": "0x35A7",
+   "ptrs": [
+    "0x0A5F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私は、罪を償わなければなりません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x35D8",
+   "addr": "0x35D8",
+   "ptrs": [
+    "0x0A65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……警察、ですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x35F6",
+   "addr": "0x35F6",
+   "ptrs": [
+    "0x0A6B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私は、彼らの計画に加担した犯罪者です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x362B",
+   "addr": "0x362B",
+   "ptrs": [
+    "0x0A71"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「あなたのことも、殺そうともしました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x365E",
+   "addr": "0x365E",
+   "ptrs": [
+    "0x0A77"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「もうここにはいられません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3687",
+   "addr": "0x3687",
+   "ptrs": [
+    "0x0A7D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「やめるのだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x36A2",
+   "addr": "0x36A2",
+   "ptrs": [
+    "0x0AA4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ！　ムリをするな！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x36C6",
+   "addr": "0x36C6",
+   "ptrs": [
+    "0x0AAA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……あやめは悪くないのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x36EF",
+   "addr": "0x36EF",
+   "ptrs": [
+    "0x0AB0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみがいるから、あやめは彼らに従うしかなかったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3734",
+   "addr": "0x3734",
+   "ptrs": [
+    "0x0AB6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみのせいだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3753",
+   "addr": "0x3753",
+   "ptrs": [
+    "0x0ACE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「違います！　私が弱いから、彼らをとめられなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3794",
+   "addr": "0x3794",
+   "ptrs": [
+    "0x0AD4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「神に仕えながら、罪をおかしてきたんです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x37CB",
+   "addr": "0x37CB",
+   "ptrs": [
+    "0x0ADA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もういいのだ、あやめ。おまえは昔から優しい子だった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3812",
+   "addr": "0x3812",
+   "ptrs": [
+    "0x0AE0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「もう、強がる必要はない。子どもに戻るのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x384B",
+   "addr": "0x384B",
+   "ptrs": [
+    "0x0AE6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「お、おばあちゃ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x386E",
+   "addr": "0x386E",
+   "ptrs": [
+    "0x0AFB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「うあああああああ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3891",
+   "addr": "0x3891",
+   "ptrs": [
+    "0x0B2F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……ウー、ウー{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x38A2",
+   "addr": "0x38A2",
+   "ptrs": [
+    "0x0B35"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……すべて燃えたのか、地下は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x38CE",
+   "addr": "0x38CE",
+   "ptrs": [
+    "0x0B3B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『地上からは、煙しか見えないな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x38F6",
+   "addr": "0x38F6",
+   "ptrs": [
+    "0x0B53"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「悪者はやっつけたみたいだし、それ　じゃーまりんちゃんは帰りますか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3947",
+   "addr": "0x3947",
+   "ptrs": [
+    "0x0B59"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「上司にいろいろ報告しないといけないしね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x397E",
+   "addr": "0x397E",
+   "ptrs": [
+    "0x0B5F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おまえって、ただのバカな女子高生じゃなかったんだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x39BC",
+   "addr": "0x39BC",
+   "ptrs": [
+    "0x0B65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『10年以上つきあってきたのに、気づかなかったぜ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x39F8",
+   "addr": "0x39F8",
+   "ptrs": [
+    "0x0B74"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「それはキミが抜けてるからだよん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3A27",
+   "addr": "0x3A27",
+   "ptrs": [
+    "0x0B7A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「まりんちゃんは無敵なんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3A54",
+   "addr": "0x3A54",
+   "ptrs": [
+    "0x0B80"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「じゃ、後のことは{fam}に任せたよ。ヨロシク～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3A8C",
+   "addr": "0x3A8C",
+   "ptrs": [
+    "0x0B8C",
+    "0x0DF9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3AA2",
+   "addr": "0x3AA2",
+   "ptrs": [
+    "0x0BA4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……迷惑かけたのだ、{fam}{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3AC9",
+   "addr": "0x3AC9",
+   "ptrs": [
+    "0x0BAA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『もう大丈夫なのか？　傷は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3AED",
+   "addr": "0x3AED",
+   "ptrs": [
+    "0x0BB0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「大丈夫なのだ。ルイーゼのおかげで、ピンピンなのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3B2E",
+   "addr": "0x3B2E",
+   "ptrs": [
+    "0x0BB6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「もう、入院する必要もない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3B57",
+   "addr": "0x3B57",
+   "ptrs": [
+    "0x0BBC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……病院を出るのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3B77",
+   "addr": "0x3B77",
+   "ptrs": [
+    "0x0BC2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみの体で実験していたヤツも、どこかに消えてしまったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3BC2",
+   "addr": "0x3BC2",
+   "ptrs": [
+    "0x0BC8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「もう、用済みだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3BE1",
+   "addr": "0x3BE1",
+   "ptrs": [
+    "0x0BCE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「地上の病院は、つぐみの体を理解する術を持っていない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3C24",
+   "addr": "0x3C24",
+   "ptrs": [
+    "0x0BD4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『でも、つぐみの体は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3C46",
+   "addr": "0x3C46",
+   "ptrs": [
+    "0x0BDA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「ここにいてもいなくても、残された時間が短いことは変わらない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3C91",
+   "addr": "0x3C91",
+   "ptrs": [
+    "0x0BE0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「なら、自由な外をつぐみは選ぶ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3CC2",
+   "addr": "0x3CC2",
+   "ptrs": [
+    "0x0BE6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そうだな。それが、一番いいな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3CEE",
+   "addr": "0x3CEE",
+   "ptrs": [
+    "0x0BEC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「どうして仮面をしていたのか、今ならわかる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3D27",
+   "addr": "0x3D27",
+   "ptrs": [
+    "0x0BF2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「そうすることで、自分の過去を封印していたのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3D66",
+   "addr": "0x3D66",
+   "ptrs": [
+    "0x0BF8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「10年も眠らされ、体をもてあそばれた事実から逃げるために」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3DAD",
+   "addr": "0x3DAD",
+   "ptrs": [
+    "0x0BFE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみは弱かったのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3DD2",
+   "addr": "0x3DD2",
+   "ptrs": [
+    "0x0C04"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなの……そんな目にあったら、誰だって受け入れられないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3E18",
+   "addr": "0x3E18",
+   "ptrs": [
+    "0x0C0A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺だって逃げ出すさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3E36",
+   "addr": "0x3E36",
+   "ptrs": [
+    "0x0C10"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「どうして、そんな苦しそうな顔をするのだ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3E6F",
+   "addr": "0x3E6F",
+   "ptrs": [
+    "0x0C16"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『許せない……。つぐみを、そんな目にあわせたあいつらが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3EAF",
+   "addr": "0x3EAF",
+   "ptrs": [
+    "0x0C25"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もう、いいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3ED2",
+   "addr": "0x3ED2",
+   "ptrs": [
+    "0x0C2B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}がそういってくれるだけで、つぐみは救われる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3F0F",
+   "addr": "0x3F0F",
+   "ptrs": [
+    "0x0C31"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『よくない！　俺はなにもできないのか？　つぐみのために……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3F53",
+   "addr": "0x3F53",
+   "ptrs": [
+    "0x0C37"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうだ。病院を出るなら、俺と暮らさないか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3F89",
+   "addr": "0x3F89",
+   "ptrs": [
+    "0x0C3D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『秋になったら家を出て、ひとり暮らししようと思ってたんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x3FCB",
+   "addr": "0x3FCB",
+   "ptrs": [
+    "0x0C43"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『わずらわしいこともないし、どこにでも遊びに連れていけるぞ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4011",
+   "addr": "0x4011",
+   "ptrs": [
+    "0x0C52"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふふ。{fam}{giv}はつぐみと暮らしたいのか？　おかしなやつだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4056",
+   "addr": "0x4056",
+   "ptrs": [
+    "0x0C58"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「見た目はあやめとそっくりでも、中身はおばあさまなんだぞ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x409F",
+   "addr": "0x409F",
+   "ptrs": [
+    "0x0C5E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「孫までいた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x40BA",
+   "addr": "0x40BA",
+   "ptrs": [
+    "0x0C64"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「それに、この命はきっと１年ももたない……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x40F3",
+   "addr": "0x40F3",
+   "ptrs": [
+    "0x0C6A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなこと関係ない！　俺はつぐみといっしょにいたいんだ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4137",
+   "addr": "0x4137",
+   "ptrs": [
+    "0x0C70"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『年齢なんて関係ねぇよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4159",
+   "addr": "0x4159",
+   "ptrs": [
+    "0x0C7F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「そんなことしたら……つらいのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4188",
+   "addr": "0x4188",
+   "ptrs": [
+    "0x0C8B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……いっしょにいればいるほど、別れのときがつらくなる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x41CD",
+   "addr": "0x41CD",
+   "ptrs": [
+    "0x0C91"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}にそんな思いをさせたくない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x41FA",
+   "addr": "0x41FA",
+   "ptrs": [
+    "0x0C97"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみはひとりで十分なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4225",
+   "addr": "0x4225",
+   "ptrs": [
+    "0x0C9D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺は耐えられないよ、こんなところで別れるのは！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x425F",
+   "addr": "0x425F",
+   "ptrs": [
+    "0x0CA3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみが生きている時間すべて、いっしょにいたい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4299",
+   "addr": "0x4299",
+   "ptrs": [
+    "0x0CA9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『今までつぐみが見れなかったもの、世界、すべていっしょに見たい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x42E1",
+   "addr": "0x42E1",
+   "ptrs": [
+    "0x0CAF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『最期のときだって、ひとりじゃない。俺が隣にいるんだ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4323",
+   "addr": "0x4323",
+   "ptrs": [
+    "0x0CB5",
+    "0x0E11"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4339",
+   "addr": "0x4339",
+   "ptrs": [
+    "0x0CBB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「私からもお願いします……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x435E",
+   "addr": "0x435E",
+   "ptrs": [
+    "0x0CD9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4374",
+   "addr": "0x4374",
+   "ptrs": [
+    "0x0CDF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「おばあさまは、{giv}さんといるときが一番生き生きしています」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x43BA",
+   "addr": "0x43BA",
+   "ptrs": [
+    "0x0CE5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「私が小さい頃の、元気なおばあさまのまま」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x43F1",
+   "addr": "0x43F1",
+   "ptrs": [
+    "0x0CEB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「{giv}さんとともに生きるのが、一番のしあわせなのです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4431",
+   "addr": "0x4431",
+   "ptrs": [
+    "0x0CF1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……{giv}さん、つぐみおばあさまをお願いしますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x446D",
+   "addr": "0x446D",
+   "ptrs": [
+    "0x0CF7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『も、もちろん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4487",
+   "addr": "0x4487",
+   "ptrs": [
+    "0x0CFD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x44A2",
+   "addr": "0x44A2",
+   "ptrs": [
+    "0x0D03"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ、孫娘の頼みを拒むのは大人気ないぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x44D6",
+   "addr": "0x44D6",
+   "ptrs": [
+    "0x0D09"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……ふたりとも、バカなのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4501",
+   "addr": "0x4501",
+   "ptrs": [
+    "0x0D18"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……もう、別れられなくなってしまったではないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4540",
+   "addr": "0x4540",
+   "ptrs": [
+    "0x0D1E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}と……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4559",
+   "addr": "0x4559",
+   "ptrs": [
+    "0x0D54"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみ、今日はどこに遊びに行こうか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4589",
+   "addr": "0x4589",
+   "ptrs": [
+    "0x0D5A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『10年の間に世間はずいぶん変わったんだぞ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x45BB",
+   "addr": "0x45BB",
+   "ptrs": [
+    "0x0D60"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『遊ぶところがいっぱい増えた』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x45E1",
+   "addr": "0x45E1",
+   "ptrs": [
+    "0x0D66"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『行きたいところに連れてってやる！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x460D",
+   "addr": "0x460D",
+   "ptrs": [
+    "0x0D6C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……回る木馬に乗りたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4634",
+   "addr": "0x4634",
+   "ptrs": [
+    "0x0D72"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「あやめが小さい頃、いっしょに乗ったのだ。楽しかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4677",
+   "addr": "0x4677",
+   "ptrs": [
+    "0x0D78"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……わかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x468F",
+   "addr": "0x468F",
+   "ptrs": [
+    "0x0D7E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『とびっきり豪華な遊園地に連れていってやるから、覚悟しとけよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x46D7",
+   "addr": "0x46D7",
+   "ptrs": [
+    "0x0D99"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『どうだ、つぐみ。楽しいか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x46FD",
+   "addr": "0x46FD",
+   "ptrs": [
+    "0x0D9F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うむ。とても楽しい。あの頃と、なにも変わらないのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4740",
+   "addr": "0x4740",
+   "ptrs": [
+    "0x0DA5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺といっしょに乗ってるんだから、10年前より数倍楽しいだろう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4788",
+   "addr": "0x4788",
+   "ptrs": [
+    "0x0DAB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……うふ、うふ。そういうことにしておこう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x47C1",
+   "addr": "0x47C1",
+   "ptrs": [
+    "0x0DB1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いっとくけど、俺はつぐみの孫じゃないぞ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x47F5",
+   "addr": "0x47F5",
+   "ptrs": [
+    "0x0DB7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「でも、あやめと同じ年だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x481C",
+   "addr": "0x481C",
+   "ptrs": [
+    "0x0DBD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ガクッ。たしかに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4838",
+   "addr": "0x4838",
+   "ptrs": [
+    "0x0DC3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『つぐみから見たら、俺はガキにしか見えないかもしれないけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4880",
+   "addr": "0x4880",
+   "ptrs": [
+    "0x0DC9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「うふ。冗談なのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x48A1",
+   "addr": "0x48A1",
+   "ptrs": [
+    "0x0DCF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{giv}は、誰よりも頼もしく見えるぞ。大好きなのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x48DD",
+   "addr": "0x48DD",
+   "ptrs": [
+    "0x0DD5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『本当か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x48F1",
+   "addr": "0x48F1",
+   "ptrs": [
+    "0x0DDB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……こんな風に、また青春を謳歌できるとは思わなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4936",
+   "addr": "0x4936",
+   "ptrs": [
+    "0x0DE1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「禍忌の実験も、それほど悪くはなかったのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4971",
+   "addr": "0x4971",
+   "ptrs": [
+    "0x0DE7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、それはないけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4995",
+   "addr": "0x4995",
+   "ptrs": [
+    "0x0DED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「{fam}{giv}と出会えただけでも、つぐみは感謝している」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x49D0",
+   "addr": "0x49D0",
+   "ptrs": [
+    "0x0DF3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「こんな気持ち、もう何年も何十年も、忘れていた……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4A11",
+   "addr": "0x4A11",
+   "ptrs": [
+    "0x0E17"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4A21",
+   "addr": "0x4A21",
+   "ptrs": [
+    "0x0E1D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「この木馬が止まらず、永遠に回り続ければいいのにな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4A62",
+   "addr": "0x4A62",
+   "ptrs": [
+    "0x0E23"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「つぐみは一生このままでいたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4A8F",
+   "addr": "0x4A8F",
+   "ptrs": [
+    "0x0E29"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「それができないなら、自分を今ここで止めてしまいたい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4AD6",
+   "addr": "0x4AD6",
+   "ptrs": [
+    "0x0E2F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『止まらないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4AEE",
+   "addr": "0x4AEE",
+   "ptrs": [
+    "0x0E35"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『この瞬間は永遠だ。それだけはたしかだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4B1E",
+   "addr": "0x4B1E",
+   "ptrs": [
+    "0x0E3B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……そうだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/KS_0725_Tsugumi:0x4B3B",
+   "addr": "0x4B3B",
+   "ptrs": [
+    "0x0E41"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「この瞬間はきっと、つぐみの中で永遠に回り続けるのだ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  }
+ ]
+}

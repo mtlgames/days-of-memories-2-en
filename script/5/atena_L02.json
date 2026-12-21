@@ -1,0 +1,615 @@
+{
+ "source": "5/scr/atena_L02.sbd",
+ "entries": [
+  {
+   "id": "5/atena_L02:0x025B",
+   "addr": "0x025B",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ルルルルル。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L02:0x026A",
+   "addr": "0x026A",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……非通知着信？　誰だろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0290",
+   "addr": "0x0290",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "電話に出る#電話に出ない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L02:0x02A8",
+   "addr": "0x02A8",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もしもし？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x02BE",
+   "addr": "0x02BE",
+   "ptrs": [
+    "0x006D",
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L02:0x02CB",
+   "addr": "0x02CB",
+   "ptrs": [
+    "0x0082"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ、はぁ、はぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x02E7",
+   "addr": "0x02E7",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あ、{giv}さん！　よかった、来てくれて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ、はぁ、はぁ……ビ、ビックリしたよ。いきなり、麻宮さんからの電話だとは、思わなくて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0378",
+   "addr": "0x0378",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ごめんなさい、でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x039C",
+   "addr": "0x039C",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あのウサギのティーセットが、どうしても欲しくって！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x03DC",
+   "addr": "0x03DC",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『クレーンゲームね……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x03FC",
+   "addr": "0x03FC",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「自分でやってみたんですけど、どうしてもうまくいかなくて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0444",
+   "addr": "0x0444",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ズルはしたくないし……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0468",
+   "addr": "0x0468",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0476",
+   "addr": "0x0476",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「他に頼れる人もいなくて。きっとマネージャーとかには、遊んでるんじゃないって、怒られちゃいますし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x04E2",
+   "addr": "0x04E2",
+   "ptrs": [
+    "0x00D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ま、そういうことなら……俺もそんな得意ってわけじゃないから、期待はしないでね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x053A",
+   "addr": "0x053A",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「すみません、お願いします！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0562",
+   "addr": "0x0562",
+   "ptrs": [
+    "0x00F4",
+    "0x0160",
+    "0x01A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L02:0x056B",
+   "addr": "0x056B",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『くそっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x057F",
+   "addr": "0x057F",
+   "ptrs": [
+    "0x0109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「{giv}さん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0596",
+   "addr": "0x0596",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今度こそっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x05AE",
+   "addr": "0x05AE",
+   "ptrs": [
+    "0x0115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「も、もういいですよ、無理しないで下さい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x05E2",
+   "addr": "0x05E2",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でもさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x05F4",
+   "addr": "0x05F4",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「何やってるのー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x0610",
+   "addr": "0x0610",
+   "ptrs": [
+    "0x0142"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アイ！　ちょうどいいところに！　こういうゲームも得意だったりしないか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0662",
+   "addr": "0x0662",
+   "ptrs": [
+    "0x0148"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ん？　得意だけど、なんで？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x0688",
+   "addr": "0x0688",
+   "ptrs": [
+    "0x0178"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「――っていうのがコツだけど。私が取ろうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x06BE",
+   "addr": "0x06BE",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、俺が自分でやらないと気がすまない。頼まれたのは俺だし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0704",
+   "addr": "0x0704",
+   "ptrs": [
+    "0x0184"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「そんな、本当に、気にしないで下さい。私のわがままなんですから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x074E",
+   "addr": "0x074E",
+   "ptrs": [
+    "0x018A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「それならそれでいいけど。がんばってね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x0780",
+   "addr": "0x0780",
+   "ptrs": [
+    "0x0190"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おうっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0794",
+   "addr": "0x0794",
+   "ptrs": [
+    "0x01AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もうちょっと、もうちょっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x07BA",
+   "addr": "0x07BA",
+   "ptrs": [
+    "0x01B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ああ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x07D0",
+   "addr": "0x07D0",
+   "ptrs": [
+    "0x01BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「いいよいいよ、その調子！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x07F4",
+   "addr": "0x07F4",
+   "ptrs": [
+    "0x01E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――よし、ゲット！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0814",
+   "addr": "0x0814",
+   "ptrs": [
+    "0x01EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「すごい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x082A",
+   "addr": "0x082A",
+   "ptrs": [
+    "0x01F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「おめでとー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L02:0x0842",
+   "addr": "0x0842",
+   "ptrs": [
+    "0x01F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、麻宮さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x085C",
+   "addr": "0x085C",
+   "ptrs": [
+    "0x0205"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……ありがとうございます。ごめんなさい、本当に」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0898",
+   "addr": "0x0898",
+   "ptrs": [
+    "0x020B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいって。気にしないで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x08BA",
+   "addr": "0x08BA",
+   "ptrs": [
+    "0x021A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ふふっ、ファンの人たちにもらったプレゼントもそうですけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0900",
+   "addr": "0x0900",
+   "ptrs": [
+    "0x0220"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「なんだか、{giv}さんの気持ちがこもった物をもらったみたいです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x0945",
+   "addr": "0x0945",
+   "ptrs": [
+    "0x0226"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな大した物じゃないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0969",
+   "addr": "0x0969",
+   "ptrs": [
+    "0x022C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……でも、うれしいです、本当に。ここまでしてもらえるなんて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x09B5",
+   "addr": "0x09B5",
+   "ptrs": [
+    "0x0232"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ありがとうございました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L02:0x09D9",
+   "addr": "0x09D9",
+   "ptrs": [
+    "0x0245"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うーん、非通知って怪しいよな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L02:0x0A01",
+   "addr": "0x0A01",
+   "ptrs": [
+    "0x024B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『無視するか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

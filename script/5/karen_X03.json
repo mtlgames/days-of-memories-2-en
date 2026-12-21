@@ -1,0 +1,1251 @@
+{
+ "source": "5/scr/karen_X03.sbd",
+ "entries": [
+  {
+   "id": "5/karen_X03:0x03C5",
+   "addr": "0x03C5",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『んー……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x03D9",
+   "addr": "0x03D9",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……イマイチ、アングルが決まらないな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0409",
+   "addr": "0x0409",
+   "ptrs": [
+    "0x0042",
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カシャ、カシャ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_X03:0x041C",
+   "addr": "0x041C",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ふぅ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0430",
+   "addr": "0x0430",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（カレンの奴……今朝もいつの間にか出勤してたみたいだけど）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0472",
+   "addr": "0x0472",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ほとんど寝てないんじゃないか？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x049C",
+   "addr": "0x049C",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ハァ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x04B0",
+   "addr": "0x04B0",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「身が入っていらっしゃいませんね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x04DA",
+   "addr": "0x04DA",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『香澄さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x04EE",
+   "addr": "0x04EE",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「心の乱れは挙動に出ます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0510",
+   "addr": "0x0510",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「{fam}さんの場合は、シャッター音に覇気が感じられません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x054D",
+   "addr": "0x054D",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「何か、気がかりなことでも？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0573",
+   "addr": "0x0573",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0583",
+   "addr": "0x0583",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "別に何もないよ#……実は",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_X03:0x059B",
+   "addr": "0x059B",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……別に、何もないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x05BB",
+   "addr": "0x05BB",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「本当ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x05D3",
+   "addr": "0x05D3",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x05E7",
+   "addr": "0x05E7",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ご無理、なさいませんように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x060D",
+   "addr": "0x060D",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『実は……その』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0625",
+   "addr": "0x0625",
+   "ptrs": [
+    "0x00E6",
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0635",
+   "addr": "0x0635",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンのことなんだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0657",
+   "addr": "0x0657",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか……ヤバイ仕事を受けたみたいで、ちょっと……その……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x069D",
+   "addr": "0x069D",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「ご心配なのですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x06B9",
+   "addr": "0x06B9",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『べ、別にそんなことはないよっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x06E1",
+   "addr": "0x06E1",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「でしたらよろしいのですが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0705",
+   "addr": "0x0705",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「{fam}さんも、カレンさんも、なかなかご自分のお気持ちに、素直ではないように見受けられますから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0768",
+   "addr": "0x0768",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『んなっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x077E",
+   "addr": "0x077E",
+   "ptrs": [
+    "0x011C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「時には正直になられても、罰は当たらないかと。……と、罰なんて、私が言うことではありませんね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x07E4",
+   "addr": "0x07E4",
+   "ptrs": [
+    "0x0122"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『は、はは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x07F8",
+   "addr": "0x07F8",
+   "ptrs": [
+    "0x0128"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「とにかく、迷って立ち止まられるよりは、先へ進まれた方がよろしいかと存じます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x084E",
+   "addr": "0x084E",
+   "ptrs": [
+    "0x012E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「特に、あなた方おふたりの場合は」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x0878",
+   "addr": "0x0878",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「って、どうしても俺とカレンとセットにしたいの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x08B2",
+   "addr": "0x08B2",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "香澄{r}「違う、と言い切れますか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "香澄"
+  },
+  {
+   "id": "5/karen_X03:0x08D6",
+   "addr": "0x08D6",
+   "ptrs": [
+    "0x0140"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x08EA",
+   "addr": "0x08EA",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_X03:0x08F3",
+   "addr": "0x08F3",
+   "ptrs": [
+    "0x0188"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うーん……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0909",
+   "addr": "0x0909",
+   "ptrs": [
+    "0x018E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（認めたくないけど、やっぱりカレンのことが心配なのかな、俺）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x094D",
+   "addr": "0x094D",
+   "ptrs": [
+    "0x0194"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ついここへ足が向いてしまった）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0975",
+   "addr": "0x0975",
+   "ptrs": [
+    "0x019A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『会えるとは限らないんだけどなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x099F",
+   "addr": "0x099F",
+   "ptrs": [
+    "0x01BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――って、いたよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x09BB",
+   "addr": "0x09BB",
+   "ptrs": [
+    "0x01C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「本日の夕食は市長と」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x09DB",
+   "addr": "0x09DB",
+   "ptrs": [
+    "0x01C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「クラウザー議員との会食は、明日２０時からということで、アポイントメントを取りました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0A3B",
+   "addr": "0x0A3B",
+   "ptrs": [
+    "0x01CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ふむ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/karen_X03:0x0A4D",
+   "addr": "0x0A4D",
+   "ptrs": [
+    "0x01D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「臨時で入ったにしては、お前はなかなか優秀なようだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/karen_X03:0x0A8D",
+   "addr": "0x0A8D",
+   "ptrs": [
+    "0x01D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ありがとうございます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0AAF",
+   "addr": "0x0AAF",
+   "ptrs": [
+    "0x01DF",
+    "0x0321"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0AC3",
+   "addr": "0x0AC3",
+   "ptrs": [
+    "0x01E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ところで、彼は君の知り合いか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/karen_X03:0x0AED",
+   "addr": "0x0AED",
+   "ptrs": [
+    "0x01EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0AFB",
+   "addr": "0x0AFB",
+   "ptrs": [
+    "0x01FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「えっ――あ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0B17",
+   "addr": "0x0B17",
+   "ptrs": [
+    "0x0200"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「――いえ、知りません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0B39",
+   "addr": "0x0B39",
+   "ptrs": [
+    "0x0206"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0B49",
+   "addr": "0x0B49",
+   "ptrs": [
+    "0x020C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「そうか。こちらを見ていたようだったが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/karen_X03:0x0B7B",
+   "addr": "0x0B7B",
+   "ptrs": [
+    "0x021B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「人違いではないでしょうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0BA1",
+   "addr": "0x0BA1",
+   "ptrs": [
+    "0x0221"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（カレン……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0BB7",
+   "addr": "0x0BB7",
+   "ptrs": [
+    "0x0230"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ふっ、そうか。では私の気のせいだろう。行くとしようか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/karen_X03:0x0BF9",
+   "addr": "0x0BF9",
+   "ptrs": [
+    "0x0236"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0C0B",
+   "addr": "0x0C0B",
+   "ptrs": [
+    "0x0257"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ったく、なんなんだよ、あれ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0C35",
+   "addr": "0x0C35",
+   "ptrs": [
+    "0x0287"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐー……すー……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0C51",
+   "addr": "0x0C51",
+   "ptrs": [
+    "0x029F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0C64",
+   "addr": "0x0C64",
+   "ptrs": [
+    "0x02A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0C7A",
+   "addr": "0x0C7A",
+   "ptrs": [
+    "0x02AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ちょっとアンタ何考えてるのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0CA6",
+   "addr": "0x0CA6",
+   "ptrs": [
+    "0x02B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……って、カレンこそなんだよこんな時間に……って、今帰ったのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0CF2",
+   "addr": "0x0CF2",
+   "ptrs": [
+    "0x02B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そんなことはどうでもいいのよ！　昼間、なんであんな場所をウロウロしてたのよ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0D4E",
+   "addr": "0x0D4E",
+   "ptrs": [
+    "0x02BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんな場所って……オフィス街？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0D78",
+   "addr": "0x0D78",
+   "ptrs": [
+    "0x02C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そーよ！　マズイでしょ、あんな風に顔を合わしちゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0DB8",
+   "addr": "0x0DB8",
+   "ptrs": [
+    "0x02C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんで？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0DCC",
+   "addr": "0x0DCC",
+   "ptrs": [
+    "0x02CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「なんで……って。アンタ、アタシが今やってる仕事、わかってるでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0E1A",
+   "addr": "0x0E1A",
+   "ptrs": [
+    "0x02D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『潜入取材』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0E2E",
+   "addr": "0x0E2E",
+   "ptrs": [
+    "0x02DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そーよ。だから身元も偽ってるの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0E5A",
+   "addr": "0x0E5A",
+   "ptrs": [
+    "0x02E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そこまでしてたんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0E78",
+   "addr": "0x0E78",
+   "ptrs": [
+    "0x02E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「当然！　だから、下手に知り合いなんかと会って話してちゃ、ボロが出かねないの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0ED2",
+   "addr": "0x0ED2",
+   "ptrs": [
+    "0x02ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それでなくたって、アタシは仕事中なの。フラフラ歩き回ってるだけのアンタとは違うんだからね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0F3A",
+   "addr": "0x0F3A",
+   "ptrs": [
+    "0x02F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、俺だって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0F52",
+   "addr": "0x0F52",
+   "ptrs": [
+    "0x02F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「俺だって何よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0F6C",
+   "addr": "0x0F6C",
+   "ptrs": [
+    "0x02FF"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "……なんでもない#カレンのことが心配で",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/karen_X03:0x0F92",
+   "addr": "0x0F92",
+   "ptrs": [
+    "0x030F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……なんでもない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x0FAE",
+   "addr": "0x0FAE",
+   "ptrs": [
+    "0x0315"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ハァ？　何よそれ、文句があったらハッキリいいなさい、ハッキリ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x0FFA",
+   "addr": "0x0FFA",
+   "ptrs": [
+    "0x031B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシがそういう態度一番嫌いなの、知ってるでしょ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x103C",
+   "addr": "0x103C",
+   "ptrs": [
+    "0x033D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンのことが心配だったんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x1066",
+   "addr": "0x1066",
+   "ptrs": [
+    "0x0343"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ハァ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x107A",
+   "addr": "0x107A",
+   "ptrs": [
+    "0x0349"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よそれ、別にアンタなんかに心配してもらわなくても、平気よっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x10C4",
+   "addr": "0x10C4",
+   "ptrs": [
+    "0x034F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってなんか、危ない橋を渡ってるように思えて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x10FC",
+   "addr": "0x10FC",
+   "ptrs": [
+    "0x0355"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うまくやるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x1118",
+   "addr": "0x1118",
+   "ptrs": [
+    "0x035B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うーん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x112A",
+   "addr": "0x112A",
+   "ptrs": [
+    "0x0361"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシが信用できないわけ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x1152",
+   "addr": "0x1152",
+   "ptrs": [
+    "0x0367"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いやそうじゃないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x1172",
+   "addr": "0x1172",
+   "ptrs": [
+    "0x0376"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あーもう！　ここへ帰ってくるのもアレね。身元バレる危険があるわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x11C0",
+   "addr": "0x11C0",
+   "ptrs": [
+    "0x037C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「しばらくウィークリーマンションでも借りようかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x11FE",
+   "addr": "0x11FE",
+   "ptrs": [
+    "0x0382"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『って、そこまでするの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x1220",
+   "addr": "0x1220",
+   "ptrs": [
+    "0x0388"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「仕事に専念するためにも、その方がいい気がするし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x125C",
+   "addr": "0x125C",
+   "ptrs": [
+    "0x0397"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「うん、そうと決まれば善は急げね。さっそく荷物まとめるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x12A0",
+   "addr": "0x12A0",
+   "ptrs": [
+    "0x039D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、カレン！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x12BE",
+   "addr": "0x12BE",
+   "ptrs": [
+    "0x03A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「バイバイ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/karen_X03:0x12D4",
+   "addr": "0x12D4",
+   "ptrs": [
+    "0x03B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――ったく！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x12EC",
+   "addr": "0x12EC",
+   "ptrs": [
+    "0x03B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（どーなっても知らないぞ、もう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/karen_X03:0x1316",
+   "addr": "0x1316",
+   "ptrs": [
+    "0x03BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

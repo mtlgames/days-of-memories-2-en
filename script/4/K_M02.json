@@ -1,0 +1,314 @@
+{
+ "source": "4/scr/K_M02.sbd",
+ "entries": [
+  {
+   "id": "4/K_M02:0x0129",
+   "addr": "0x0129",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_M02:0x0142",
+   "addr": "0x0142",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「……チッ、めんどくせぇヤツが来やがったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/K_M02:0x0177",
+   "addr": "0x0177",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……けーくん、と妹さん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x019B",
+   "addr": "0x019B",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「誰？　お兄ちゃんのトモダチ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x005B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「バカ言ってんじゃねぇよ。そんなわけねぇだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x01FB",
+   "addr": "0x01FB",
+   "ptrs": [
+    "0x0061"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う……ヒドイ。あれ、けーくん何食べてるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「てめぇに関係ねえだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x0251",
+   "addr": "0x0251",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「ビーフジャーキーも知らないの？　おっくれってる～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x028F",
+   "addr": "0x028F",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ムカ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x02A3",
+   "addr": "0x02A3",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "昔から好きだったもんね#そんなことしちゃダメだよ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_M02:0x02D3",
+   "addr": "0x02D3",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁ、そういえばけーくんって昔から好きだったもんねー。よく持ち歩いてたね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x0329",
+   "addr": "0x0329",
+   "ptrs": [
+    "0x008F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「むぅ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x033D",
+   "addr": "0x033D",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「うるせぇんだよ！　もうお前は、どっか消えろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x0373",
+   "addr": "0x0373",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アハハ、けーくん照れてるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x039B",
+   "addr": "0x039B",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「クーラのほうがお兄ちゃんのこといっぱい知ってるもん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x03DD",
+   "addr": "0x03DD",
+   "ptrs": [
+    "0x00B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「お前まで、つまんねぇこと言い出すんじゃねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x0413",
+   "addr": "0x0413",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「だって、お兄ちゃんのこと１番知ってるの、クーラだもん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x0457",
+   "addr": "0x0457",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「わかったわかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x0473",
+   "addr": "0x0473",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（な、なんか対抗意識燃やされちゃってる？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x04A5",
+   "addr": "0x04A5",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくん、そんなことしちゃダメだよ。ちゃんとお店にあるものを注文しないと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_M02:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……うっとうしいんだよ、お前」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_M02:0x0521",
+   "addr": "0x0521",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_M02:0x052A",
+   "addr": "0x052A",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「あっ、待ってよお兄ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_M02:0x0552",
+   "addr": "0x0552",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……好きなものは変わらなくても、性格は変わっちゃうんだね、人間。うぅぅ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

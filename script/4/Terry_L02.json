@@ -1,0 +1,306 @@
+{
+ "source": "4/scr/Terry_L02.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L02:0x01EE",
+   "addr": "0x01EE",
+   "ptrs": [
+    "0x001E",
+    "0x0127",
+    "0x01B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L02:0x0207",
+   "addr": "0x0207",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「デリシャス！　部活の後のコーラは、最高だな！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x0241",
+   "addr": "0x0241",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、テリー先生ってば』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「この時期はイリュージョンでアイスティーがないと、生きていけないわ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L02:0x02B3",
+   "addr": "0x02B3",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう、カオリまで～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x02D1",
+   "addr": "0x02D1",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「テリー、そろそろ帰ろうよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_L02:0x02F6",
+   "addr": "0x02F6",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まだいいじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x0316",
+   "addr": "0x0316",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「でも、買い物もしないといけないだろ。今日はテリーが当番だぜ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L02:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}（もう帰っちゃうんだ、残念～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Terry_L02:0x0388",
+   "addr": "0x0388",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}（いつもいっしょなんだ～、仲良しさん♪）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/Terry_L02:0x03BA",
+   "addr": "0x03BA",
+   "ptrs": [
+    "0x00AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}（ほら{giv}、先生帰っちゃうよ。何か言いなよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L02:0x03ED",
+   "addr": "0x03ED",
+   "ptrs": [
+    "0x00B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x0401",
+   "addr": "0x0401",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ふたりで帰るんですか？#いっしょに帰りたい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L02:0x042B",
+   "addr": "0x042B",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生、ロック君とふたりで帰るんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x0463",
+   "addr": "0x0463",
+   "ptrs": [
+    "0x00DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まあ、いっしょに住んでるからな。何か変か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x049B",
+   "addr": "0x049B",
+   "ptrs": [
+    "0x0100",
+    "0x0187"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリー、行くよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L02:0x04B9",
+   "addr": "0x04B9",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「あ、待ってくれよロック。じゃ、また明日な、みんな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x04F7",
+   "addr": "0x04F7",
+   "ptrs": [
+    "0x0136",
+    "0x01C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x0509",
+   "addr": "0x0509",
+   "ptrs": [
+    "0x0145"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「う～ん、絵にはなるけど、ふたりの間には割り込めそうもないわねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_L02:0x0555",
+   "addr": "0x0555",
+   "ptrs": [
+    "0x014E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あの、わたしもいっしょに帰りたい、な……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L02:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「えっ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x019F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「あ、待ってくれよロック。ゴメン{giv}、また今度な」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L02:0x05DA",
+   "addr": "0x05DA",
+   "ptrs": [
+    "0x01D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「フフ、{giv}もけっこう、大胆なこと言うじゃない。見直したぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  }
+ ]
+}

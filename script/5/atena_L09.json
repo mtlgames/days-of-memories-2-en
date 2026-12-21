@@ -1,0 +1,626 @@
+{
+ "source": "5/scr/atena_L09.sbd",
+ "entries": [
+  {
+   "id": "5/atena_L09:0x024A",
+   "addr": "0x024A",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「強空砂塵！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_L09:0x0264",
+   "addr": "0x0264",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガシャーンッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L09:0x0275",
+   "addr": "0x0275",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、なんだ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0293",
+   "addr": "0x0293",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「どしたい？　いってぇ、なんの騒ぎでぇ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_L09:0x02C5",
+   "addr": "0x02C5",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ガラスがいきなり』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x02E5",
+   "addr": "0x02E5",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「あーあ、ひでぇな。鳥でもぶつかったかぁ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_L09:0x0319",
+   "addr": "0x0319",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『さぁ……とにかく、業者を呼ばないとダメですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0351",
+   "addr": "0x0351",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "師匠{r}「おう、仕方ねぇな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "師匠"
+  },
+  {
+   "id": "5/atena_L09:0x036D",
+   "addr": "0x036D",
+   "ptrs": [
+    "0x0072",
+    "0x00FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L09:0x0376",
+   "addr": "0x0376",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（はー、いきなりガラスが割れたりするから、出るのが遅れたよ……。急がなくっちゃな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x03D0",
+   "addr": "0x03D0",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドンッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L09:0x03DB",
+   "addr": "0x03DB",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え――わあっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x03F7",
+   "addr": "0x03F7",
+   "ptrs": [
+    "0x00BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キキィィィッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L09:0x040A",
+   "addr": "0x040A",
+   "ptrs": [
+    "0x00C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L09:0x0417",
+   "addr": "0x0417",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}っ！　危ないでしょ、車道に飛び出しちゃ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L09:0x044C",
+   "addr": "0x044C",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴ、ゴメン……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0466",
+   "addr": "0x0466",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「まったく、私だからうまくよけられたけどさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L09:0x049A",
+   "addr": "0x049A",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ミニパトが交通事故なんて、洒落にならないよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L09:0x04D2",
+   "addr": "0x04D2",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ホントゴメン……気をつけるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x04FA",
+   "addr": "0x04FA",
+   "ptrs": [
+    "0x00F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うん、約束だよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_L09:0x0516",
+   "addr": "0x0516",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――というようなことがあってさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0540",
+   "addr": "0x0540",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「それで、ケガとか大丈夫ですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x056C",
+   "addr": "0x056C",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、それはね。でも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0590",
+   "addr": "0x0590",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「でも？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x05A4",
+   "addr": "0x05A4",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『パトカーにひかれそうになった時、誰かに突き飛ばされたような気がするんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x05F6",
+   "addr": "0x05F6",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ええっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x060E",
+   "addr": "0x060E",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『急いでたから、確信はないんだけど……なんか、そんな感じが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0652",
+   "addr": "0x0652",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……そういうの、許せないです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x067C",
+   "addr": "0x067C",
+   "ptrs": [
+    "0x0156"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x068C",
+   "addr": "0x068C",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「もし本当に、{giv}さんを突き飛ばした人がいたのなら、そんなことをする人、私は絶対許せないです！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x06F3",
+   "addr": "0x06F3",
+   "ptrs": [
+    "0x016B",
+    "0x01D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x070B",
+   "addr": "0x070B",
+   "ptrs": [
+    "0x018C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「これは心外だな。全部君のためなんだよ、アテナさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x0751",
+   "addr": "0x0751",
+   "ptrs": [
+    "0x019B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あなたは！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x076B",
+   "addr": "0x076B",
+   "ptrs": [
+    "0x01A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『誰？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x077B",
+   "addr": "0x077B",
+   "ptrs": [
+    "0x01A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「私の……熱心なファンの方です。いつもイベントに来てくれて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x07C5",
+   "addr": "0x07C5",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「今もアテナさんにまとわりついている、その目障りなカメラ小僧を排除してあげようとしたんじゃないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x0839",
+   "addr": "0x0839",
+   "ptrs": [
+    "0x01B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カ、カメラ小僧っ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0857",
+   "addr": "0x0857",
+   "ptrs": [
+    "0x01C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あなたが{giv}さんを……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x0878",
+   "addr": "0x0878",
+   "ptrs": [
+    "0x01D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「{giv}さんは、私の大切な――お友達です！　その人を傷つけるような真似は、許せません！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x08D5",
+   "addr": "0x08D5",
+   "ptrs": [
+    "0x01DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「どうしてだ！　どうして私の行動を理解してくれないんだ、アテナさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x092B",
+   "addr": "0x092B",
+   "ptrs": [
+    "0x01E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「あなたは――いえ、あなたも、私の大切なファンです。だからこそ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x0979",
+   "addr": "0x0979",
+   "ptrs": [
+    "0x01F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「だからこそ……私の大切な人同士で傷つけ合うようなことは、しないで下さい。お願いです……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x09DD",
+   "addr": "0x09DD",
+   "ptrs": [
+    "0x01F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x09FB",
+   "addr": "0x09FB",
+   "ptrs": [
+    "0x01FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L09:0x0A0B",
+   "addr": "0x0A0B",
+   "ptrs": [
+    "0x020D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「どうやらアテナさんを悲しませてしまったようだ……仕方ない。今日のところは引き下がろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x0A75",
+   "addr": "0x0A75",
+   "ptrs": [
+    "0x0213"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「だがカメラ小僧よ、私はお前を認めたわけではないからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_L09:0x0ABF",
+   "addr": "0x0ABF",
+   "ptrs": [
+    "0x0234"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「ごめんなさい……{giv}さん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L09:0x0AE2",
+   "addr": "0x0AE2",
+   "ptrs": [
+    "0x023A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『麻宮さんが悪いわけじゃないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

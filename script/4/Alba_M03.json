@@ -1,0 +1,277 @@
+{
+ "source": "4/scr/Alba_M03.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_M03:0x010E",
+   "addr": "0x010E",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふぁあ。早く寝よ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x012E",
+   "addr": "0x012E",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、アルバさんまだ起きてるの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x015A",
+   "addr": "0x015A",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ああ、さっき、お父さんから家族のアルバムを見せてもらってね。{giv}は小さい頃から可愛いかったんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃー！！　そんなの、見ないでくださいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x01FB",
+   "addr": "0x01FB",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「どうしてだ。こんなに幸せな光景、どこに出しても恥ずかしくないだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『恥ずかしいですよー。だったら、アルバさんの写真も見せてくださいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x0299",
+   "addr": "0x0299",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「私のは……ないんだ。３つのときに、父と母を亡くしたからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x02DF",
+   "addr": "0x02DF",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……。じゃあ、アルバさんの家族って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x030F",
+   "addr": "0x030F",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「双子の弟がひとりいるだけだ。今はサウスタウンで、私に代わり町と会社を支えている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x036B",
+   "addr": "0x036B",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "弟がいるなんてうらやましい#親がいないのはさみしいね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_M03:0x039F",
+   "addr": "0x039F",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『弟さん？　わたし、兄弟いないからうらやましいなぁ。ステキな弟さんなんでしょうね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x03FB",
+   "addr": "0x03FB",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「周りを困らせてばかりの、しょうがない弟だがな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x0435",
+   "addr": "0x0435",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと言って、すごく幸せそうな顔してますよ。大好きなんですね、弟さんのこと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x048F",
+   "addr": "0x048F",
+   "ptrs": [
+    "0x00AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「ム……。も、もう遅い。明日も早いから寝よう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x04C7",
+   "addr": "0x04C7",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ふふ、アルバさん、弟さんには弱いのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x04FB",
+   "addr": "0x04FB",
+   "ptrs": [
+    "0x00CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……両親がいないなんて、大変だったんだろうな。それで、あんなにも大人に見えるのかなぁ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x055D",
+   "addr": "0x055D",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えー、ママもパパもいないなんて、わたしなら考えられない。さみしいね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x05AB",
+   "addr": "0x05AB",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「そうだな……。でも、さみしいなんて考えるヒマはなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x05EF",
+   "addr": "0x05EF",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっか。その年でアメリカ支社のトップだなんて、若いころから働いてた証拠だもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_M03:0x0649",
+   "addr": "0x0649",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「働くのが当たり前だったからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_M03:0x0673",
+   "addr": "0x0673",
+   "ptrs": [
+    "0x00F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うーん、わたしには想像もできない世界だなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

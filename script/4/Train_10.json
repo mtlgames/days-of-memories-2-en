@@ -1,0 +1,160 @@
+{
+ "source": "4/scr/Train_10.sbd",
+ "entries": [
+  {
+   "id": "4/Train_10:0x00E0",
+   "addr": "0x00E0",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「今日で学校も終わりね、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_10:0x0107",
+   "addr": "0x0107",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリってば、いつも元気なんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_10:0x0135",
+   "addr": "0x0135",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「何よ、そのシケた顔。さては成績表がよくなかったんだな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_10:0x0179",
+   "addr": "0x0179",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ドキッ。そ、そんなことないよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_10:0x01A3",
+   "addr": "0x01A3",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「まぁまぁ、ヤなことは忘れて。{giv}はこの夏、恋愛をがんばるんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_10:0x01F4",
+   "addr": "0x01F4",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "積極的に#自然に",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_10:0x0204",
+   "addr": "0x0204",
+   "ptrs": [
+    "0x0067"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ま、まぁ、いつもよりはがんばる……かなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_10:0x0238",
+   "addr": "0x0238",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「その意気よ！　やっと本気になってくれたのね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_10:0x0272",
+   "addr": "0x0272",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……元気な方が、あの人も好きだよね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_10:0x02A0",
+   "addr": "0x02A0",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないよ。わたしはいつもどおりだもん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_10:0x02D8",
+   "addr": "0x02D8",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「え～。いつまでも止まってたら、置いてけぼりばっかくらうわよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_10:0x0322",
+   "addr": "0x0322",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも……自然体でいる方がきっと、いっしょにいられそうだもん）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

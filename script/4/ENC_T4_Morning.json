@@ -1,0 +1,31 @@
+{
+ "source": "4/scr/ENC_T4_Morning.sbd",
+ "entries": [
+  {
+   "id": "4/ENC_T4_Morning:0x003E",
+   "addr": "0x003E",
+   "ptrs": [
+    "0x002E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うぅ～ん、朝か。眠いけど、夏休みだからってダラダラしちゃいけないな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Morning:0x008C",
+   "addr": "0x008C",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日もイイ天気。布団干して、シャワー浴びよっと！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

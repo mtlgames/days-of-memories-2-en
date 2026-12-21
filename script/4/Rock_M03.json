@@ -1,0 +1,250 @@
+{
+ "source": "4/scr/Rock_M03.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_M03:0x00F9",
+   "addr": "0x00F9",
+   "ptrs": [
+    "0x0028"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれ、ロック君だ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x0119",
+   "addr": "0x0119",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "教師{r}「じゃあわかったね、ハワード君」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "教師"
+  },
+  {
+   "id": "4/Rock_M03:0x0141",
+   "addr": "0x0141",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「はい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x0153",
+   "addr": "0x0153",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カッカッカッ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M03:0x0166",
+   "addr": "0x0166",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君、おはよう！　先生に呼び出し？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x0198",
+   "addr": "0x0198",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……ああ、またアンタか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x01BC",
+   "addr": "0x01BC",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君の苗字って、ハワードって言うんだね。なんかかっこいい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x0204",
+   "addr": "0x0204",
+   "ptrs": [
+    "0x006D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「かっこよくなんかない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x0228",
+   "addr": "0x0228",
+   "ptrs": [
+    "0x0073"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ええっ？　わたし、何か怒らすようなこと言った？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x0262",
+   "addr": "0x0262",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "素直に謝る#そんなに怒らなくても",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_M03:0x0282",
+   "addr": "0x0282",
+   "ptrs": [
+    "0x0089"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ごめん。わたし、何か失礼なこと言っちゃったかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x02BC",
+   "addr": "0x02BC",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「いや、オレのほうこそ悪かった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x02E6",
+   "addr": "0x02E6",
+   "ptrs": [
+    "0x00A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「その、これからも、かまわないならファーストネームで呼んでくれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x0330",
+   "addr": "0x0330",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「そっちは、呼ばれなれてないから……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君……。両親がいないってことと、関係あるのかな……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x03A6",
+   "addr": "0x03A6",
+   "ptrs": [
+    "0x00CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『誉めたのに、そんなに怒らなくても……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_M03:0x03D6",
+   "addr": "0x03D6",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「２度とその名で呼ばないでくれ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x0402",
+   "addr": "0x0402",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「あいつと俺は関係ない……！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_M03:0x042A",
+   "addr": "0x042A",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あいつ？　ロック君……イヤなこと思い出させちゃったのかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

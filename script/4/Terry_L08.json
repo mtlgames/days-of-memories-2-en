@@ -1,0 +1,404 @@
+{
+ "source": "4/scr/Terry_L08.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_L08:0x016D",
+   "addr": "0x016D",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ヘイ、パス！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_L08:0x0186",
+   "addr": "0x0186",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ＯＫ、テリー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Terry_L08:0x019F",
+   "addr": "0x019F",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダムダム……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L08:0x01AE",
+   "addr": "0x01AE",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガコンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L08:0x01B9",
+   "addr": "0x01B9",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　あそこで子供たちとバスケしてるのって……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x01F5",
+   "addr": "0x01F5",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＯＫ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x0209",
+   "addr": "0x0209",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ナイスシュート、テリー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x022F",
+   "addr": "0x022F",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "子供１{r}「ちぇ、また入れられた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "子供１"
+  },
+  {
+   "id": "4/Terry_L08:0x0251",
+   "addr": "0x0251",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "子供２{r}「ずるいよ、身長が違うもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "子供２"
+  },
+  {
+   "id": "4/Terry_L08:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「でも、こっちはふたりだけだぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x02A1",
+   "addr": "0x02A1",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「そうだよ。練習すれば、背の高さなんて関係なく勝てるさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x02E3",
+   "addr": "0x02E3",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君のあんな自然な笑顔、初めて見たかも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x031D",
+   "addr": "0x031D",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「お、{giv}！　来てたのか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x0342",
+   "addr": "0x0342",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『こんにちは、テリー先生にロック君。それにしてもふたりとも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x038A",
+   "addr": "0x038A",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "すごいテクニックですね#すごいコンビネーションですね",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L08:0x03BE",
+   "addr": "0x03BE",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごいテクニックですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まあ、それほどのことはあるかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x040C",
+   "addr": "0x040C",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリーは、暇さえあればバスケばっかりやってるからな。バスケバカなんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x0460",
+   "addr": "0x0460",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「そりゃないだろう、ロック」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x0486",
+   "addr": "0x0486",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごいコンビネーションですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x04AE",
+   "addr": "0x04AE",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まあ、長い付き合いだからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x04D6",
+   "addr": "0x04D6",
+   "ptrs": [
+    "0x00F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ずっといっしょだからな。テリーのことならなんでもわかるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x051C",
+   "addr": "0x051C",
+   "ptrs": [
+    "0x00F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「俺だって、ロックのオシメまで替えてたんだ。体のすみずみまで知ってるぜ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x0570",
+   "addr": "0x0570",
+   "ptrs": [
+    "0x0106"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「そんなガキじゃなかっただろ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x059C",
+   "addr": "0x059C",
+   "ptrs": [
+    "0x010C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……なんか、聞いてる方が恥ずかしくなっちゃうくらい、仲いいんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_L08:0x05E8",
+   "addr": "0x05E8",
+   "ptrs": [
+    "0x011B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "子供１{r}「ねぇ、ロック兄ちゃん、今度はボクたちの方に入ってよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "子供１"
+  },
+  {
+   "id": "4/Terry_L08:0x0628",
+   "addr": "0x0628",
+   "ptrs": [
+    "0x0121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "子供２{r}「じゃあテリーはぼくらの方な」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "子供２"
+  },
+  {
+   "id": "4/Terry_L08:0x0650",
+   "addr": "0x0650",
+   "ptrs": [
+    "0x0139"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「わかった。テリー、覚悟しろよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Terry_L08:0x067A",
+   "addr": "0x067A",
+   "ptrs": [
+    "0x013F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ＯＫ、やる気だな。返り討ちにしてやるぜ、ルーキー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_L08:0x06BA",
+   "addr": "0x06BA",
+   "ptrs": [
+    "0x0157"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_L08:0x06C3",
+   "addr": "0x06C3",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……いいなぁ、ああいう関係って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

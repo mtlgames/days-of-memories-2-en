@@ -1,0 +1,1810 @@
+{
+ "source": "5/scr/atena_X04.sbd",
+ "entries": [
+  {
+   "id": "5/atena_X04:0x0611",
+   "addr": "0x0611",
+   "ptrs": [
+    "0x0027",
+    "0x017C",
+    "0x0382",
+    "0x04EE",
+    "0x0552",
+    "0x057C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x061A",
+   "addr": "0x061A",
+   "ptrs": [
+    "0x002D",
+    "0x005A",
+    "0x0066",
+    "0x007E",
+    "0x00BB",
+    "0x013D",
+    "0x0218",
+    "0x02B7",
+    "0x0421",
+    "0x046A",
+    "0x049A",
+    "0x053D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x062A",
+   "addr": "0x062A",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}っ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x063F",
+   "addr": "0x063F",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ってあら、起きてたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0667",
+   "addr": "0x0667",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「のん気にぐーすか寝てるようだったら、叩き起こしてやろうと思ってきたのに。つまんないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x06C9",
+   "addr": "0x06C9",
+   "ptrs": [
+    "0x006C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……はぁーあ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x06E3",
+   "addr": "0x06E3",
+   "ptrs": [
+    "0x0072"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタさぁ、うじうじしてたってどうしようもないじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0729",
+   "addr": "0x0729",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何をどうしたらいいかって、そりゃアタシもまだわかんないけどさ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0777",
+   "addr": "0x0777",
+   "ptrs": [
+    "0x0084"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタは、とりあえず、動くべきだと思うわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x07AF",
+   "addr": "0x07AF",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アテナちゃん、今頃不安がってるんじゃないかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x07EB",
+   "addr": "0x07EB",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……彼女は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0801",
+   "addr": "0x0801",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "そんなことないよ#そうなのかな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x081F",
+   "addr": "0x081F",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『プロだよ。仕事だよ。しっかりしてる子だから、きちんとこなすよ。相手が誰であってもさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x087D",
+   "addr": "0x087D",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「本気でそう思ってるワケ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x08A3",
+   "addr": "0x08A3",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう……なのかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x08BF",
+   "addr": "0x08BF",
+   "ptrs": [
+    "0x00DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アンタに撮られてる時のアテナちゃんって、傍目にもわかるほど、輝いてたもの。生き生きしてた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0925",
+   "addr": "0x0925",
+   "ptrs": [
+    "0x00E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「他の誰かの前で、あんな顔ができるとは、アタシは思えないんだけどな。商売でできる表情じゃないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0991",
+   "addr": "0x0991",
+   "ptrs": [
+    "0x00E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……断言するね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x09AD",
+   "addr": "0x09AD",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「これでも写真家の娘よ？　モデルの表情が生きてるか死んでるかなんて、飽きるほど見てきて知ってるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0A1B",
+   "addr": "0x0A1B",
+   "ptrs": [
+    "0x0107"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ま、アタシもアンタに昔、撮られた口だしね。アテナちゃんの気持ちがわからなくもない、ってところかな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0A89",
+   "addr": "0x0A89",
+   "ptrs": [
+    "0x010D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そういえば、そんなこともあったっけ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0ABB",
+   "addr": "0x0ABB",
+   "ptrs": [
+    "0x0113"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あったわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0AD3",
+   "addr": "0x0AD3",
+   "ptrs": [
+    "0x0119"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「アタシだってさ、最初はイヤだったのに、アンタが無理矢理モデルやらせるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0B29",
+   "addr": "0x0B29",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『無理矢理って、人聞き悪いなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0B51",
+   "addr": "0x0B51",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今アテナちゃんが、そんな風に思ってなければいいんだけどね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0B97",
+   "addr": "0x0B97",
+   "ptrs": [
+    "0x012B",
+    "0x037C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0BA9",
+   "addr": "0x0BA9",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「どっちにしろ、こんな所でくすぶってるヒマなんてないんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0BF7",
+   "addr": "0x0BF7",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「愚痴聞きでも雑談でもいいから、とにかく会って話してみたら？　アテナちゃんもきっと待ってるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x0C61",
+   "addr": "0x0C61",
+   "ptrs": [
+    "0x0167"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「さっきの写真――ヘンな顔だけど、でも……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_X04:0x0C97",
+   "addr": "0x0C97",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「昨日撮られたどの写真よりも……私好きですよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_X04:0x0CD1",
+   "addr": "0x0CD1",
+   "ptrs": [
+    "0x01B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0CE5",
+   "addr": "0x0CE5",
+   "ptrs": [
+    "0x01B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンに追い出されてきたけど、アテナさんの居場所がわからないことにはなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0D39",
+   "addr": "0x0D39",
+   "ptrs": [
+    "0x01C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「おい君っ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0D5B",
+   "addr": "0x0D5B",
+   "ptrs": [
+    "0x01CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、いつかのストーカー！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0D85",
+   "addr": "0x0D85",
+   "ptrs": [
+    "0x01D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「ストーカーなどと言うな、私はアテナさんのおっかけだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0DCF",
+   "addr": "0x0DCF",
+   "ptrs": [
+    "0x01D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……いやまぁいいけど）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0DEF",
+   "addr": "0x0DEF",
+   "ptrs": [
+    "0x01DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「君は一体何をやっている！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0E1D",
+   "addr": "0x0E1D",
+   "ptrs": [
+    "0x01E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや何って……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0E37",
+   "addr": "0x0E37",
+   "ptrs": [
+    "0x01EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「アテナさんが信頼しているようだから黙って見ていてやったが、彼女の危機に何もしないとは情けない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0EAB",
+   "addr": "0x0EAB",
+   "ptrs": [
+    "0x01F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『見てたのか……やっぱりストーカー……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0EDB",
+   "addr": "0x0EDB",
+   "ptrs": [
+    "0x01F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「違ぁぁうっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0EFF",
+   "addr": "0x0EFF",
+   "ptrs": [
+    "0x01FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ま、まぁ落ち着いて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0F1D",
+   "addr": "0x0F1D",
+   "ptrs": [
+    "0x020C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「む……ふぅ、いいだろう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0F49",
+   "addr": "0x0F49",
+   "ptrs": [
+    "0x0212"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「だが、君を見損なったことには違いない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0F83",
+   "addr": "0x0F83",
+   "ptrs": [
+    "0x021E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「君が撮ったアテナさんのグラビアを見たよ。……実に素晴らしかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x0FD7",
+   "addr": "0x0FD7",
+   "ptrs": [
+    "0x0224"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、それはどうも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x0FF3",
+   "addr": "0x0FF3",
+   "ptrs": [
+    "0x022A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「彼女の汚れなき魅力を、かつてないほど存分に引き出してくれていた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1047",
+   "addr": "0x1047",
+   "ptrs": [
+    "0x0230"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「私は感動のあまり、あの雑誌を７７冊購入してしまったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1091",
+   "addr": "0x1091",
+   "ptrs": [
+    "0x0236"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（薫ちゃんの言ってた、評判がいいっていう話は、本当だったんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x10D9",
+   "addr": "0x10D9",
+   "ptrs": [
+    "0x0245"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「で、あればこそ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x10FF",
+   "addr": "0x10FF",
+   "ptrs": [
+    "0x024B",
+    "0x02F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x110F",
+   "addr": "0x110F",
+   "ptrs": [
+    "0x0251"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「写真集が出ると聞いて期待したのだが……まさか君ではなく、あのような下衆がカメラマンとは……くっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1183",
+   "addr": "0x1183",
+   "ptrs": [
+    "0x0257"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（業界内だけじゃないんだな、陳秦山の評判の悪さって）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x11BF",
+   "addr": "0x11BF",
+   "ptrs": [
+    "0x025D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「あのような下衆に、アテナさんを汚させていいはずがない！　そうではないかね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x121F",
+   "addr": "0x121F",
+   "ptrs": [
+    "0x0263"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『っていうか、よく写真集の話、知ってるね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1251",
+   "addr": "0x1251",
+   "ptrs": [
+    "0x0269"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x126B",
+   "addr": "0x126B",
+   "ptrs": [
+    "0x026F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「我々、コアなファンの情報網を、甘く見ないでもらおうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x12B5",
+   "addr": "0x12B5",
+   "ptrs": [
+    "0x0275"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（自分でコアとか言っちゃうかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x12DD",
+   "addr": "0x12DD",
+   "ptrs": [
+    "0x027B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「そこで、だ。君に覚悟のほどを尋ねたい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1317",
+   "addr": "0x1317",
+   "ptrs": [
+    "0x0281"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『覚悟？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1329",
+   "addr": "0x1329",
+   "ptrs": [
+    "0x0287"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「……残念ながら、我々では、アテナさんの力にはなれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1373",
+   "addr": "0x1373",
+   "ptrs": [
+    "0x028D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、そんなことないだろ？　彼女は誰よりもファンを大切にしてる。アンタたちが何よりの励みだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x13D9",
+   "addr": "0x13D9",
+   "ptrs": [
+    "0x029C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「……ふっ。そう言ってくれると、嬉しいがな。ますます、君には勝てないと思い知らされる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1441",
+   "addr": "0x1441",
+   "ptrs": [
+    "0x02AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「これまで君ほど彼女を理解し、その心情に接して彼女を支えた者は、いなかった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x149F",
+   "addr": "0x149F",
+   "ptrs": [
+    "0x02B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「あの写真や……彼女の最近の表情や言動を見れば、それはよくわかる」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x14F3",
+   "addr": "0x14F3",
+   "ptrs": [
+    "0x02BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「君にはこれから先も、彼女を支えていくだけの覚悟があるか？　気持ちがあるか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1553",
+   "addr": "0x1553",
+   "ptrs": [
+    "0x02C3"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "ある#ない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x155D",
+   "addr": "0x155D",
+   "ptrs": [
+    "0x02DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ある！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x156F",
+   "addr": "0x156F",
+   "ptrs": [
+    "0x02E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ってうわ、思わず言っちゃったよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1599",
+   "addr": "0x1599",
+   "ptrs": [
+    "0x02F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「よくぞ言った我が同志よ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x15C9",
+   "addr": "0x15C9",
+   "ptrs": [
+    "0x02FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「君にはこれを進呈しよう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x15F7",
+   "addr": "0x15F7",
+   "ptrs": [
+    "0x0303"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……何？　ギース・タワーの案内図？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1627",
+   "addr": "0x1627",
+   "ptrs": [
+    "0x0309"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「彼女はそこに囚われている」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1655",
+   "addr": "0x1655",
+   "ptrs": [
+    "0x030F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「残念ながら我々では力及ばなかったが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1691",
+   "addr": "0x1691",
+   "ptrs": [
+    "0x0315"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（挑んだのか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x16A7",
+   "addr": "0x16A7",
+   "ptrs": [
+    "0x031B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「君ならきっと、アテナ姫を救い出すことができると信じているよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x16F9",
+   "addr": "0x16F9",
+   "ptrs": [
+    "0x0321"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お、おう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x170F",
+   "addr": "0x170F",
+   "ptrs": [
+    "0x034C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ない……かな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1727",
+   "addr": "0x1727",
+   "ptrs": [
+    "0x0352"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1745",
+   "addr": "0x1745",
+   "ptrs": [
+    "0x0358"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1759",
+   "addr": "0x1759",
+   "ptrs": [
+    "0x0367"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「この愚か者めっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x1781",
+   "addr": "0x1781",
+   "ptrs": [
+    "0x036D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジョン・フーン{r}「見損なったよ……さらばだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジョン・フーン"
+  },
+  {
+   "id": "5/atena_X04:0x17AF",
+   "addr": "0x17AF",
+   "ptrs": [
+    "0x03BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『勢いで来てしまったものの……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x17D7",
+   "addr": "0x17D7",
+   "ptrs": [
+    "0x03CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「へっへっへ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/atena_X04:0x17F1",
+   "addr": "0x17F1",
+   "ptrs": [
+    "0x03DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あんな凶悪そうなボディーガードがうろついてるビルに、どうしろっていうんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1847",
+   "addr": "0x1847",
+   "ptrs": [
+    "0x03E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「ホンマ、アホやなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_X04:0x1867",
+   "addr": "0x1867",
+   "ptrs": [
+    "0x03E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x187B",
+   "addr": "0x187B",
+   "ptrs": [
+    "0x03F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ホンマにここまで来るとは、思わんかったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x18B1",
+   "addr": "0x18B1",
+   "ptrs": [
+    "0x03FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『マネージャーの……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x18CF",
+   "addr": "0x18CF",
+   "ptrs": [
+    "0x0403"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「写真集はビジネスや。昼間もおかしな連中が押しかけてきて、中止せぇなんて叫んどったけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1933",
+   "addr": "0x1933",
+   "ptrs": [
+    "0x0409"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あのスト……いやファンの人か）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x195B",
+   "addr": "0x195B",
+   "ptrs": [
+    "0x040F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アンタ、別にアテナとなんの約束もしてへんのやろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1999",
+   "addr": "0x1999",
+   "ptrs": [
+    "0x0415"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アンタがアテナとたまたま親しいからつうて任せられるほど、世の中甘くはないんや」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x19F3",
+   "addr": "0x19F3",
+   "ptrs": [
+    "0x041B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ましてや……売り出し中のアイドルに、男の噂なんか立ってみ？　あの子は今が一番大事な時や、わかるやろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1A63",
+   "addr": "0x1A63",
+   "ptrs": [
+    "0x0427"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「それでもあんさんは、このビルに殴り込みかけるつもりなんか？　アテナが会うとも限らんのやで？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1ACB",
+   "addr": "0x1ACB",
+   "ptrs": [
+    "0x042D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……俺は』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1ADF",
+   "addr": "0x1ADF",
+   "ptrs": [
+    "0x0433"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "それでも行く#考え直す",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x1AF5",
+   "addr": "0x1AF5",
+   "ptrs": [
+    "0x044C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……俺は、それでも行くよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1B19",
+   "addr": "0x1B19",
+   "ptrs": [
+    "0x0452"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1B2B",
+   "addr": "0x1B2B",
+   "ptrs": [
+    "0x0458"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『彼女は、俺の写真を喜んでくれた。撮る時、心から笑ってくれた』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1B71",
+   "addr": "0x1B71",
+   "ptrs": [
+    "0x045E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな彼女の笑顔を、他の誰かが本当に引き出せるのか……俺は、見届けたい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1BC3",
+   "addr": "0x1BC3",
+   "ptrs": [
+    "0x0464"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……できたら、どないする？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1BEB",
+   "addr": "0x1BEB",
+   "ptrs": [
+    "0x0470"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「あんさん、自分だけがアテナの笑顔を撮れるなんて思いあがっとるのかもしれへんが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1C45",
+   "addr": "0x1C45",
+   "ptrs": [
+    "0x0476"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「そんなん、他の誰でもできることなのかもしれへんのやで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1C87",
+   "addr": "0x1C87",
+   "ptrs": [
+    "0x047C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『彼女が――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1C9D",
+   "addr": "0x1C9D",
+   "ptrs": [
+    "0x0482"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『彼女が言ってくれたんだ。俺の写真が好きだって。社交辞令でも、営業用でもない、本心からの声で』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1D03",
+   "addr": "0x1D03",
+   "ptrs": [
+    "0x0488"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺はそれを信じる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1D1F",
+   "addr": "0x1D1F",
+   "ptrs": [
+    "0x048E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1D35",
+   "addr": "0x1D35",
+   "ptrs": [
+    "0x0494"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ハァ。恋は盲目とは、よう言うたもんやな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1D69",
+   "addr": "0x1D69",
+   "ptrs": [
+    "0x04A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アテナはここにはもうおらへんで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1D95",
+   "addr": "0x1D95",
+   "ptrs": [
+    "0x04A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――えっ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1DAB",
+   "addr": "0x1DAB",
+   "ptrs": [
+    "0x04AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「昼間、おかしな連中が来た言うたやろ？　物騒やからな、別の場所へ移ることになったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1E09",
+   "addr": "0x1E09",
+   "ptrs": [
+    "0x04B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そんな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1E1F",
+   "addr": "0x1E1F",
+   "ptrs": [
+    "0x04B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「写真家のセンセとはずっと別々や。なんせ急な話やったからなぁ、部屋が取れへんかったんよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1E81",
+   "addr": "0x1E81",
+   "ptrs": [
+    "0x04BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アンタ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1E97",
+   "addr": "0x1E97",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「明日は朝から海岸で撮影やさかい、今日はみんなもう寝てるやろ。ふぁあああ……わいももう休まんとな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1F03",
+   "addr": "0x1F03",
+   "ptrs": [
+    "0x04CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アンタも今日のところは帰りぃな。今気張っても、仕方ないんちゃうか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1F51",
+   "addr": "0x1F51",
+   "ptrs": [
+    "0x04D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……わかった。信じるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x1F73",
+   "addr": "0x1F73",
+   "ptrs": [
+    "0x04D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「なんのことや。わいはさっきから独り言を言っとるんやで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x1FB5",
+   "addr": "0x1FB5",
+   "ptrs": [
+    "0x04DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「それにアテナに傷がつくような真似を、アンタだろうが写真家のセンセやろうが、許すはずないやろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x201D",
+   "addr": "0x201D",
+   "ptrs": [
+    "0x04E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「アテナのためにならんことはせん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x2049",
+   "addr": "0x2049",
+   "ptrs": [
+    "0x04E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そうだね。じゃあ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x2069",
+   "addr": "0x2069",
+   "ptrs": [
+    "0x04F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……ふう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x207F",
+   "addr": "0x207F",
+   "ptrs": [
+    "0x04FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピッ、ピッ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x2090",
+   "addr": "0x2090",
+   "ptrs": [
+    "0x0506"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……トゥルルルル……トゥルルルル……ピッ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x20BD",
+   "addr": "0x20BD",
+   "ptrs": [
+    "0x050C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "薫{r}「もしもし？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "薫"
+  },
+  {
+   "id": "5/atena_X04:0x20D1",
+   "addr": "0x20D1",
+   "ptrs": [
+    "0x0512"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ああ薫はん、ひとつ頼みたいことがあるんやけどな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x210D",
+   "addr": "0x210D",
+   "ptrs": [
+    "0x0518"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「……ああ、そうや。ホンマに来おったわ。しゃーないわな、賭けはわいの負けや」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x2163",
+   "addr": "0x2163",
+   "ptrs": [
+    "0x051E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「にしても……わいもホンマ、お人好しやで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x219B",
+   "addr": "0x219B",
+   "ptrs": [
+    "0x0531"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そんなことは、しない。出直すよ、別の方法を考える』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x21DB",
+   "addr": "0x21DB",
+   "ptrs": [
+    "0x0537"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「びびったんか？　見損なったで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x2205",
+   "addr": "0x2205",
+   "ptrs": [
+    "0x0543"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "椎拳崇{r}「ほな、さいなら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "椎拳崇"
+  },
+  {
+   "id": "5/atena_X04:0x2221",
+   "addr": "0x2221",
+   "ptrs": [
+    "0x0576"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x222E",
+   "addr": "0x222E",
+   "ptrs": [
+    "0x05AA",
+    "0x05BC",
+    "0x05D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ハァ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_X04:0x2242",
+   "addr": "0x2242",
+   "ptrs": [
+    "0x05B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "結局、アテナさんは他の写真家によって、写真集を作ることになった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x2285",
+   "addr": "0x2285",
+   "ptrs": [
+    "0x05B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "売上も評判もそこそこ、今じゃ忙しいらしくて、会うこともなくなった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_X04:0x22CA",
+   "addr": "0x22CA",
+   "ptrs": [
+    "0x05CB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……情けないわねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/atena_X04:0x22EA",
+   "addr": "0x22EA",
+   "ptrs": [
+    "0x05D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「逃がした魚は、大きかったわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  }
+ ]
+}

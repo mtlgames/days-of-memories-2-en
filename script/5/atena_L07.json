@@ -1,0 +1,303 @@
+{
+ "source": "5/scr/atena_L07.sbd",
+ "entries": [
+  {
+   "id": "5/atena_L07:0x0135",
+   "addr": "0x0135",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「がんばるのはいいけど、ほどほどにしないとダメだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x0173",
+   "addr": "0x0173",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はい、すみません……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L07:0x0195",
+   "addr": "0x0195",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、どうかしたの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L07:0x01B5",
+   "addr": "0x01B5",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「あ、{giv}さんからも言ってあげて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x01DE",
+   "addr": "0x01DE",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「アテナさん、張り切ってレッスンを受けるのはいいんだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x0222",
+   "addr": "0x0222",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「張り切りすぎて、体壊しちゃいそうだから。適度に休息を入れながらやらないと、かえってよくないって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "確かにその通り#本人の好きなように",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_L07:0x02B0",
+   "addr": "0x02B0",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『確かにその通りだね。それに、プロのキサラさんが言うことなんだから、間違いないと思うよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L07:0x0310",
+   "addr": "0x0310",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「でも……レッスンしてないと、落ち着かないっていうか、時間がもったいない気がして……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L07:0x0370",
+   "addr": "0x0370",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「気持ちはわかるけど、いつかダウンしちゃうよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x03AA",
+   "addr": "0x03AA",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『できるだけ、本人の好きなようにさせてあげてよ。がんばり屋さんなんだからさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L07:0x03FE",
+   "addr": "0x03FE",
+   "ptrs": [
+    "0x00B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「プロとして、お奨めできないよ～、そういう考え方は。いつか、気持ちに体がついてこれなくなっちゃう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x046A",
+   "addr": "0x046A",
+   "ptrs": [
+    "0x00BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「だからこそ、ボクたちがきちんと管理して指導するんだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x04AE",
+   "addr": "0x04AE",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「……そうですね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L07:0x04CA",
+   "addr": "0x04CA",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「わかりました、ここは先生の言う通りにします」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L07:0x0502",
+   "addr": "0x0502",
+   "ptrs": [
+    "0x00E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「うん、そうしてそうして」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x0526",
+   "addr": "0x0526",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「焦らなくても、アテナさんなら大丈夫だよ。これだけ熱心に取り組んでるんだもん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x057E",
+   "addr": "0x057E",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「はいっ、ありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_L07:0x05AA",
+   "addr": "0x05AA",
+   "ptrs": [
+    "0x00FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「それに比べたら……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x05CA",
+   "addr": "0x05CA",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L07:0x05DE",
+   "addr": "0x05DE",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キサラ{r}「気まぐれでたまーにしか顔を出さない、困った人もいるからネ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キサラ"
+  },
+  {
+   "id": "5/atena_L07:0x0624",
+   "addr": "0x0624",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ、俺のこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_L07:0x0642",
+   "addr": "0x0642",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「うふふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  }
+ ]
+}

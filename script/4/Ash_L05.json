@@ -1,0 +1,316 @@
+{
+ "source": "4/scr/Ash_L05.sbd",
+ "entries": [
+  {
+   "id": "4/Ash_L05:0x0107",
+   "addr": "0x0107",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『すごい日差し。日焼け止めすればよかったー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x013B",
+   "addr": "0x013B",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「アハハハハハ！　ふたりとも、あいかわらずなんだから♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/Ash_L05:0x017C",
+   "addr": "0x017C",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『この陽気な笑い声は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x019E",
+   "addr": "0x019E",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「フフ。シェンも、そんなに怒らないでヨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェン{r}「アッシュがバカなことばっか、すっからだろ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェン"
+  },
+  {
+   "id": "4/Ash_L05:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「そんな顔ばかりしてたら、またシワ増えちゃうよ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x024A",
+   "addr": "0x024A",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェン{r}「俺はそんな年じゃねぇ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェン"
+  },
+  {
+   "id": "4/Ash_L05:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「デュオロンも、何か言ってやってよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x029E",
+   "addr": "0x029E",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "デュオロン{r}「……知らぬ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "デュオロン"
+  },
+  {
+   "id": "4/Ash_L05:0x02BA",
+   "addr": "0x02BA",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……あのアッシュ君と、親しそうに歩いてる人がいる！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x02F8",
+   "addr": "0x02F8",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（友達！？　学校にはそんな人ひとりもいないのに……誰なんだろう！？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x0344",
+   "addr": "0x0344",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "声をかける#見守る",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ash_L05:0x0356",
+   "addr": "0x0356",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『お～い、アッシュくーん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x037A",
+   "addr": "0x037A",
+   "ptrs": [
+    "0x0091"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「あ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x0390",
+   "addr": "0x0390",
+   "ptrs": [
+    "0x0097"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アッシュ君にも、こんな親しい人がいたんだね？　どこの学校の人なの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x03DE",
+   "addr": "0x03DE",
+   "ptrs": [
+    "0x009D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "シェン{r}「なんだ、アッシュ。学校の子か？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "シェン"
+  },
+  {
+   "id": "4/Ash_L05:0x040A",
+   "addr": "0x040A",
+   "ptrs": [
+    "0x00A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、わたし同じクラスの者で……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x0436",
+   "addr": "0x0436",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「ち、ちがうよ。こんな子、クラスメイトでもなんでもないヨ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x047E",
+   "addr": "0x047E",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x048E",
+   "addr": "0x048E",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アッシュ{r}「いきなり話しかけないでくれる？　行こ！　シェン、デュオロン！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アッシュ"
+  },
+  {
+   "id": "4/Ash_L05:0x04DA",
+   "addr": "0x04DA",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……行っちゃった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x04F8",
+   "addr": "0x04F8",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうしたんだろう。邪魔したらいけなかったのかなぁ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x0536",
+   "addr": "0x0536",
+   "ptrs": [
+    "0x00E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……あんな、心から笑ってるアッシュ君、はじめてみるな。学校ではバカにした笑い方しかしないのに）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ash_L05:0x059E",
+   "addr": "0x059E",
+   "ptrs": [
+    "0x00EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（楽しそうなの、邪魔したら悪いよね。そっとしておこうっと）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

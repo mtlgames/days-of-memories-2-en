@@ -1,0 +1,107 @@
+{
+ "source": "4/scr/Train_03.sbd",
+ "entries": [
+  {
+   "id": "4/Train_03:0x006E",
+   "addr": "0x006E",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いっけない。早く行かないと、遅刻しちゃうっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_03:0x00A4",
+   "addr": "0x00A4",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カチャンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_03:0x00B1",
+   "addr": "0x00B1",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……。クリスマスにママに買ってもらったネックレス』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_03:0x00EF",
+   "addr": "0x00EF",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『デートのときにしなさいって言われたけど、おかげでぜんぜんつける機会がないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_03:0x0145",
+   "addr": "0x0145",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……つけちゃおっかな。制服でかくれて、先生にバレたりしないよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_03:0x0191",
+   "addr": "0x0191",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "星のネックレス#ハートのネックレス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_03:0x01B3",
+   "addr": "0x01B3",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『これ、キラキラしててかわいいよね。これにしようっと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_03:0x01F1",
+   "addr": "0x01F1",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ハートをつけたら、いいコトあるかな……。ちょっと、期待してもいいよね？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

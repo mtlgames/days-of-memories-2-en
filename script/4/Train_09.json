@@ -1,0 +1,96 @@
+{
+ "source": "4/scr/Train_09.sbd",
+ "entries": [
+  {
+   "id": "4/Train_09:0x005B",
+   "addr": "0x005B",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううっ。この時間帯が一番暑い～。死んじゃう～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_09:0x0093",
+   "addr": "0x0093",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「何バテてんのよ。そんなことじゃ、明後日の体育祭でみっともない目にあうわよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_09:0x00EB",
+   "addr": "0x00EB",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『体育祭！　忘れてた、毎年この時期だったよね。すごく暑いのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_09:0x0131",
+   "addr": "0x0131",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほんと、迷惑な話よね。毎年、真夏に町民総出で競技しないといけないなんて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_09:0x0185",
+   "addr": "0x0185",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ま、{giv}にはお似合いだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_09:0x01AA",
+   "addr": "0x01AA",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんか気になる言い方―』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_09:0x01CC",
+   "addr": "0x01CC",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（江坂体育祭か……がんばらないとな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

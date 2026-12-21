@@ -1,0 +1,212 @@
+{
+ "source": "4/scr/Terry_M02.sbd",
+ "entries": [
+  {
+   "id": "4/Terry_M02:0x00F9",
+   "addr": "0x00F9",
+   "ptrs": [
+    "0x003A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「今日からふたりにも筋トレに参加してもらう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M02:0x012F",
+   "addr": "0x012F",
+   "ptrs": [
+    "0x0049"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「えー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x0143",
+   "addr": "0x0143",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「マネージャーも体力勝負だからな。カオリ、サボるなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M02:0x0183",
+   "addr": "0x0183",
+   "ptrs": [
+    "0x0055"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そんなの、聞いてません！　あんな筋トレしたら、ナイスバディがムキムキになっちゃうじゃない！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x01EB",
+   "addr": "0x01EB",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「でも、適度な運動は女の子にも必要だぞ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M02:0x021F",
+   "addr": "0x021F",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「運動なら体育の時間にしてます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x024B",
+   "addr": "0x024B",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ほら、{giv}も何か言って！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x0076"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "カオリに味方する#テリーに味方する",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Terry_M02:0x0290",
+   "addr": "0x0290",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、わたしもマネージャーに筋トレは必要ないと思います』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M02:0x02D0",
+   "addr": "0x02D0",
+   "ptrs": [
+    "0x0095"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「う～ん、そうか……。ふたりがそう言うなら、考え直そう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M02:0x0312",
+   "addr": "0x0312",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ヤッタ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x0328",
+   "addr": "0x0328",
+   "ptrs": [
+    "0x00AA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（よかった……かなぁ？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M02:0x0348",
+   "addr": "0x0348",
+   "ptrs": [
+    "0x00B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、何をするにも体力は必要だよ、カオリ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Terry_M02:0x037C",
+   "addr": "0x037C",
+   "ptrs": [
+    "0x00C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「う、{giv}の裏切り者！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Terry_M02:0x039B",
+   "addr": "0x039B",
+   "ptrs": [
+    "0x00D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「よく言った{giv}！　じゃあ、もうワンセット追加だ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Terry_M02:0x03D6",
+   "addr": "0x03D6",
+   "ptrs": [
+    "0x00D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え～、そりゃないよぉ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

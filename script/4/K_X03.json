@@ -1,0 +1,1666 @@
+{
+ "source": "4/scr/K_X03.sbd",
+ "entries": [
+  {
+   "id": "4/K_X03:0x07A2",
+   "addr": "0x07A2",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（けーくん来てるかな……って、これって待ち合わせ？　ちょっとデート！？　きゃー！！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x07FE",
+   "addr": "0x07FE",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「オイ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/K_X03:0x080F",
+   "addr": "0x080F",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　あっ、けーくん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0831",
+   "addr": "0x0831",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「朝から騒がしい女だな。恥ずかしいだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0861",
+   "addr": "0x0861",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うぅ、ごめん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0879",
+   "addr": "0x0879",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「あら、おふたりさん、デート？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/K_X03:0x08A2",
+   "addr": "0x08A2",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カ、カオリ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x08BA",
+   "addr": "0x08BA",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いいわねぇ、若い人は。朝からお出かけなんて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/K_X03:0x08F2",
+   "addr": "0x08F2",
+   "ptrs": [
+    "0x0085"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そういうんじゃないんだよ！　カオリったら、やだな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0932",
+   "addr": "0x0932",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「いいのいいの、お姉さんうれしいんだから。{giv}もやっと目覚めてくれたのよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/K_X03:0x0985",
+   "addr": "0x0985",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『目覚める？　意味わかんないよ。ねぇ、けーくん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x09BD",
+   "addr": "0x09BD",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ！　くだらねぇ会話に付き合ってられるか。俺は行くぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x09FF",
+   "addr": "0x09FF",
+   "ptrs": [
+    "0x00B8",
+    "0x0551",
+    "0x06C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プイッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_X03:0x0A08",
+   "addr": "0x0A08",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁ！　けーくん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0A26",
+   "addr": "0x0A26",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あっちゃ～ちょっと調子に乗りすぎた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/K_X03:0x0A58",
+   "addr": "0x0A58",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう！　カオリのバカ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0A7A",
+   "addr": "0x0A7A",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うぅ……やっとけーくんに認めてもらえそうだったのに……ハァ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0AC0",
+   "addr": "0x0AC0",
+   "ptrs": [
+    "0x010F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「まぁいい。さっさと行くぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0AE4",
+   "addr": "0x0AE4",
+   "ptrs": [
+    "0x0115",
+    "0x0777"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、うん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0AF8",
+   "addr": "0x0AF8",
+   "ptrs": [
+    "0x0133"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（さて、と。クリザリッドって人の行きそうな場所は……って、ぜんぜんわからないよ。どこからさがそう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0B62",
+   "addr": "0x0B62",
+   "ptrs": [
+    "0x020E",
+    "0x0441"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「こんなところにクリザリッドがいるわけねぇだろうが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0B9E",
+   "addr": "0x0B9E",
+   "ptrs": [
+    "0x0214"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、案外ここの生徒だったり……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0BCA",
+   "addr": "0x0BCA",
+   "ptrs": [
+    "0x0223"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0BDA",
+   "addr": "0x0BDA",
+   "ptrs": [
+    "0x0229"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、なんてね。ごめん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0BFE",
+   "addr": "0x0BFE",
+   "ptrs": [
+    "0x023B",
+    "0x02D9",
+    "0x0374",
+    "0x0403",
+    "0x0465",
+    "0x0569",
+    "0x0613",
+    "0x06DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっぱりいないよね…』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0C1E",
+   "addr": "0x0C1E",
+   "ptrs": [
+    "0x0273"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/K_X03:0x0C37",
+   "addr": "0x0C37",
+   "ptrs": [
+    "0x028B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「ここで、クリザリッドがゆっくりコーヒーでも飲んでるってか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0C7D",
+   "addr": "0x0C7D",
+   "ptrs": [
+    "0x0291"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなこと思ってないよ。ちょっと休憩に寄っただけ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0CB9",
+   "addr": "0x0CB9",
+   "ptrs": [
+    "0x02A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そんな悠長なこと言ってる場合じゃねぇんだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0CF1",
+   "addr": "0x0CF1",
+   "ptrs": [
+    "0x02A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいからいいから。キングさん、わたし特大イチゴパフェください』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0D39",
+   "addr": "0x0D39",
+   "ptrs": [
+    "0x02AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「おい、よくそんな甘いもんが食えるな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0D67",
+   "addr": "0x0D67",
+   "ptrs": [
+    "0x02B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくん昔から甘いもの嫌いだよねぇ。でも、女の子は甘いおやつと甘い言葉に弱いの』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0DC1",
+   "addr": "0x0DC1",
+   "ptrs": [
+    "0x02B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「甘い言葉……くだらねぇ。俺はひとりで行くぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0DF7",
+   "addr": "0x0DF7",
+   "ptrs": [
+    "0x02C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、待ってよけーくん！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0E1F",
+   "addr": "0x0E1F",
+   "ptrs": [
+    "0x0311"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「おい、ここはまずい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0E3D",
+   "addr": "0x0E3D",
+   "ptrs": [
+    "0x0317"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、どうして？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0E57",
+   "addr": "0x0E57",
+   "ptrs": [
+    "0x031D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「お兄ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/K_X03:0x0E70",
+   "addr": "0x0E70",
+   "ptrs": [
+    "0x032C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「やれやれ、だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0E88",
+   "addr": "0x0E88",
+   "ptrs": [
+    "0x0332"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「お兄ちゃん見つけた！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_X03:0x0EAA",
+   "addr": "0x0EAA",
+   "ptrs": [
+    "0x0338"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「クーラ、今はお前と遊んでる暇はねぇぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0EDA",
+   "addr": "0x0EDA",
+   "ptrs": [
+    "0x033E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「ヤだ、クーラも行くよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_X03:0x0EFE",
+   "addr": "0x0EFE",
+   "ptrs": [
+    "0x0344"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「クーラ、おふくろを心配させるな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0F28",
+   "addr": "0x0F28",
+   "ptrs": [
+    "0x034A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「う～……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_X03:0x0F3E",
+   "addr": "0x0F3E",
+   "ptrs": [
+    "0x0350"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「いつか、俺は必ずお前のところに帰るから、今はおとなしくしてろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x0F86",
+   "addr": "0x0F86",
+   "ptrs": [
+    "0x0356"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（けーくん、本当に妹さんのこと大事なんだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x0FBA",
+   "addr": "0x0FBA",
+   "ptrs": [
+    "0x035C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "クーラ{r}「……わかった。クーラおとなしくしてるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "クーラ"
+  },
+  {
+   "id": "4/K_X03:0x0FEE",
+   "addr": "0x0FEE",
+   "ptrs": [
+    "0x0362"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わたしは、いっしょにいてもいいんだよね……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1026",
+   "addr": "0x1026",
+   "ptrs": [
+    "0x03AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「人ごみばっかだな。どいつもこいつも、暇そうな奴らだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1064",
+   "addr": "0x1064",
+   "ptrs": [
+    "0x03B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『みんな、何かに向かって生きてるんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1094",
+   "addr": "0x1094",
+   "ptrs": [
+    "0x03B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「何かってなんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x10B0",
+   "addr": "0x10B0",
+   "ptrs": [
+    "0x03BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっと……夢とか希望とか、仕事とか学校とか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x10E8",
+   "addr": "0x10E8",
+   "ptrs": [
+    "0x03C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「くだらねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x10FE",
+   "addr": "0x10FE",
+   "ptrs": [
+    "0x03CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくんはそういうのないの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1126",
+   "addr": "0x1126",
+   "ptrs": [
+    "0x03D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「クリザリッドの野郎を、ぶっ潰す」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1150",
+   "addr": "0x1150",
+   "ptrs": [
+    "0x03DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そういうんじゃなくて！　もっと明るいのは？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1186",
+   "addr": "0x1186",
+   "ptrs": [
+    "0x03E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「今はそれ以外のことに興味ねぇ。俺にとって大事なのは、今触れられる現実だけだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x11DC",
+   "addr": "0x11DC",
+   "ptrs": [
+    "0x03EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そう……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x11F4",
+   "addr": "0x11F4",
+   "ptrs": [
+    "0x03F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（きっとわたしのことも、見てくれてないんだろうな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1232",
+   "addr": "0x1232",
+   "ptrs": [
+    "0x0432"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、おかしいな、誰もいないみたい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1260",
+   "addr": "0x1260",
+   "ptrs": [
+    "0x0447"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだよねぇ。ここってある意味、世界で一番安全で危険な場所だもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x12AE",
+   "addr": "0x12AE",
+   "ptrs": [
+    "0x044D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「なんだそりゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x12C6",
+   "addr": "0x12C6",
+   "ptrs": [
+    "0x0453"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううん、なんでもない。さ、次行こう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x12F6",
+   "addr": "0x12F6",
+   "ptrs": [
+    "0x049D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううっ、やっぱりこういうとこは苦手だ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x132A",
+   "addr": "0x132A",
+   "ptrs": [
+    "0x04A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「なんだ？　周りがうるさくて聞こえねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x135C",
+   "addr": "0x135C",
+   "ptrs": [
+    "0x04A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『けーくんって、うるさいの好きだったっけ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1390",
+   "addr": "0x1390",
+   "ptrs": [
+    "0x04AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「俺は騒がしいのもわずらわしいのも好きじゃねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x13C8",
+   "addr": "0x13C8",
+   "ptrs": [
+    "0x04B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだよね。けーくん、いつもひとりで遊んでたもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1406",
+   "addr": "0x1406",
+   "ptrs": [
+    "0x04C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「あぁ……お前と出会うまではな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x142E",
+   "addr": "0x142E",
+   "ptrs": [
+    "0x04CA",
+    "0x053C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x143E",
+   "addr": "0x143E",
+   "ptrs": [
+    "0x04D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「あの頃の俺は、周りから人が消えていくことしか知らなかったからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1488",
+   "addr": "0x1488",
+   "ptrs": [
+    "0x04D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「それがどっから現れたのか知らねぇが、やたらまとわりついてくる奴がいてよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x14DA",
+   "addr": "0x14DA",
+   "ptrs": [
+    "0x04DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それってわたしのこと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x14FC",
+   "addr": "0x14FC",
+   "ptrs": [
+    "0x04EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「仕方ねぇからいっしょに遊んでやることにしたんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1538",
+   "addr": "0x1538",
+   "ptrs": [
+    "0x04F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひどーい！　仕方なしって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x155E",
+   "addr": "0x155E",
+   "ptrs": [
+    "0x0500"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「ハッ、あの時もお前はそう言ってたな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x158C",
+   "addr": "0x158C",
+   "ptrs": [
+    "0x0506"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だってけーくんがそんな意地悪言うんだもん！　ぜんぜん変わってない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x15DA",
+   "addr": "0x15DA",
+   "ptrs": [
+    "0x0515"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……変わらないものも、あったんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1608",
+   "addr": "0x1608",
+   "ptrs": [
+    "0x051B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだよ。わたしはずっと、変わらないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x163A",
+   "addr": "0x163A",
+   "ptrs": [
+    "0x052A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……お子様だな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1654",
+   "addr": "0x1654",
+   "ptrs": [
+    "0x0530"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、何よぉ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x166C",
+   "addr": "0x166C",
+   "ptrs": [
+    "0x0536"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「お前のそういうとこ、悪くねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1696",
+   "addr": "0x1696",
+   "ptrs": [
+    "0x0542"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「フン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x16A6",
+   "addr": "0x16A6",
+   "ptrs": [
+    "0x0557"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（今、ひょっとしてイイこと言われた？　聞き違いかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x16E4",
+   "addr": "0x16E4",
+   "ptrs": [
+    "0x05A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『久しぶりだねぇ、けーくんと公園に来るなんて。なんか懐かしいな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x172C",
+   "addr": "0x172C",
+   "ptrs": [
+    "0x05A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「ガキの頃は毎日来てたからな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1752",
+   "addr": "0x1752",
+   "ptrs": [
+    "0x05AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだったね。よくふたりでブランコに乗ったよねぇ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x178E",
+   "addr": "0x178E",
+   "ptrs": [
+    "0x05B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「そういえばお前、こぎ過ぎて落ちたことがあったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x17C8",
+   "addr": "0x17C8",
+   "ptrs": [
+    "0x05B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうそう、頭を打って、今も傷になってるんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1800",
+   "addr": "0x1800",
+   "ptrs": [
+    "0x05C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「昔っから、落ち着きのない奴だったな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x182E",
+   "addr": "0x182E",
+   "ptrs": [
+    "0x05CE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何よ、けーくんこそ、わたしが頭から血を流してるの見て、オロオロしてたくせに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1884",
+   "addr": "0x1884",
+   "ptrs": [
+    "0x05DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「バカヤロー、あれはちょっと驚いて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x18B4",
+   "addr": "0x18B4",
+   "ptrs": [
+    "0x05E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『フフ、心配してくれてたんだよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x18DE",
+   "addr": "0x18DE",
+   "ptrs": [
+    "0x05E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「誰が心配なんかするか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x18FE",
+   "addr": "0x18FE",
+   "ptrs": [
+    "0x05EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちゃんと覚えてるもん。あれ以来、毎日家に迎えに来てくれたの』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1944",
+   "addr": "0x1944",
+   "ptrs": [
+    "0x05F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ、余計なことまで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1968",
+   "addr": "0x1968",
+   "ptrs": [
+    "0x05FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うれしかったんだよ。わたしのこと、大切に思ってくれてるんだって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x19B2",
+   "addr": "0x19B2",
+   "ptrs": [
+    "0x0601"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「くだらねぇおしゃべりは終わりだ！　行くぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x19E8",
+   "addr": "0x19E8",
+   "ptrs": [
+    "0x064B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「おい、こんなとこにクリザリッドがいるのかよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1A1E",
+   "addr": "0x1A1E",
+   "ptrs": [
+    "0x0651"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いないけど……ちょっと落ち着いて考えることも必要でしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1A60",
+   "addr": "0x1A60",
+   "ptrs": [
+    "0x0660"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「んなヒマねぇんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1A7E",
+   "addr": "0x1A7E",
+   "ptrs": [
+    "0x0666"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そう言わないで……ほら、けーくんはわたしの部屋に入ったことってなかったじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1AD8",
+   "addr": "0x1AD8",
+   "ptrs": [
+    "0x066C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どう、ちょっとドキドキしたり』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1B00",
+   "addr": "0x1B00",
+   "ptrs": [
+    "0x067B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「いや、まったく」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1B1A",
+   "addr": "0x1B1A",
+   "ptrs": [
+    "0x0681"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そ、即答しなくてもいいのに……{r}ショック）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1B4D",
+   "addr": "0x1B4D",
+   "ptrs": [
+    "0x0687"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……これは、なんて魚だ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1B71",
+   "addr": "0x1B71",
+   "ptrs": [
+    "0x068D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？　ああ、それは昔、けーくんと縁日に行って取ってもらった金魚だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1BBF",
+   "addr": "0x1BBF",
+   "ptrs": [
+    "0x0693"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「昔って、10年以上前じゃねぇか。ウソつくなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1BF5",
+   "addr": "0x1BF5",
+   "ptrs": [
+    "0x0699"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ウソじゃないよ。けーくんが取ってくれたのがうれしくて、大事に育ててきたんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1C4F",
+   "addr": "0x1C4F",
+   "ptrs": [
+    "0x06A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……んなこと忘れちまったぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1C75",
+   "addr": "0x1C75",
+   "ptrs": [
+    "0x06AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ～けーくん、ウソついてる。顔が赤いよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1CA7",
+   "addr": "0x1CA7",
+   "ptrs": [
+    "0x06B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「チッ。そんなどうでもいいこと、いつまでも覚えてんじゃねぇ！　さっさと行くぞ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1CFF",
+   "addr": "0x1CFF",
+   "ptrs": [
+    "0x06C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あぁん、待ってよ！　……もう、わたしにとっては、とっても大切な思い出なのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1D55",
+   "addr": "0x1D55",
+   "ptrs": [
+    "0x071D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ダメだったね、結局』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1D77",
+   "addr": "0x1D77",
+   "ptrs": [
+    "0x0723"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「時間のムダだったようだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1D9B",
+   "addr": "0x1D9B",
+   "ptrs": [
+    "0x0729"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしは楽しかったけど。けーくんと久しぶりに、いっぱいいっしょにいられたし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1DF1",
+   "addr": "0x1DF1",
+   "ptrs": [
+    "0x0738"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「今日のはあくまでクリザリッドの捜索だからな。勘違いするんじゃねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1E3D",
+   "addr": "0x1E3D",
+   "ptrs": [
+    "0x073E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいはい、わかってるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1E5F",
+   "addr": "0x1E5F",
+   "ptrs": [
+    "0x074D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「にしてもあの野郎、どこに行きやがった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1E8F",
+   "addr": "0x1E8F",
+   "ptrs": [
+    "0x0753"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『このままやみくもに捜し回っても、見つからないんじゃないかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1ED5",
+   "addr": "0x1ED5",
+   "ptrs": [
+    "0x0759"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「……そうだな。どうせ向こうは俺に用があるんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1F0D",
+   "addr": "0x1F0D",
+   "ptrs": [
+    "0x075F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「今はクリザリッドから接触してくるのを待ったほうが、賢いかもしれねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x1F5B",
+   "addr": "0x1F5B",
+   "ptrs": [
+    "0x0765"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん、そうだよ。けーくんのほうから行くことないよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1F99",
+   "addr": "0x1F99",
+   "ptrs": [
+    "0x076B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（もしかしたら、このまま現れないでいてくれるかもしれないし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x1FE1",
+   "addr": "0x1FE1",
+   "ptrs": [
+    "0x0771"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「じゃ、ウロウロしてても仕方ねぇな。帰るぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x2015",
+   "addr": "0x2015",
+   "ptrs": [
+    "0x077D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（しまった。もうちょっといっしょにいたかったな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/K_X03:0x2051",
+   "addr": "0x2051",
+   "ptrs": [
+    "0x0783"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｋ´{r}「じゃあな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Ｋ´"
+  },
+  {
+   "id": "4/K_X03:0x2065",
+   "addr": "0x2065",
+   "ptrs": [
+    "0x079B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっさりだなぁ。もうちょっと何か言ってくれてもいいのに。けーくんのイジワル』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

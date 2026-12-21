@@ -1,0 +1,211 @@
+{
+ "source": "4/scr/Train_01.sbd",
+ "entries": [
+  {
+   "id": "4/Train_01:0x014D",
+   "addr": "0x014D",
+   "ptrs": [
+    "0x0027"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「学校も楽しくなったわね。イイ男が増えたし♪　この町って、けっこう男レベル高いんじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_01:0x01B3",
+   "addr": "0x01B3",
+   "ptrs": [
+    "0x002D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうかなぁ。他の学校とか、よくわからないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x01EF",
+   "addr": "0x01EF",
+   "ptrs": [
+    "0x0033"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あんたは鈍感ねぇ。それとも、キレイすぎる男はキライ？　無骨な男が趣味なの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_01:0x0247",
+   "addr": "0x0247",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、えぇっと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x0263",
+   "addr": "0x0263",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "キレイな男#無骨な男",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_01:0x0277",
+   "addr": "0x0277",
+   "ptrs": [
+    "0x004F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やっぱり、キレイな人のが魅力的かなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x02A7",
+   "addr": "0x02A7",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「おっと、{giv}も少しは色気づいてきたのかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_01:0x02DE",
+   "addr": "0x02DE",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリがそんなこと聞くからだよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『無骨なっていうか、男らしい人がいいよ。たくましい人が』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x034A",
+   "addr": "0x034A",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}はほんと、お子様だからね。付き合うなら大人の男のがいいんじゃない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_01:0x039B",
+   "addr": "0x039B",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "大人の男#同い年くらいの男",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Train_01:0x03B5",
+   "addr": "0x03B5",
+   "ptrs": [
+    "0x00DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだなぁ。頼れる人の方が合ってるかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x03E7",
+   "addr": "0x03E7",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんなことないよ。同じように楽しく遊べる人がいいよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x0425",
+   "addr": "0x0425",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}『フフッ。夏本番までにステキな彼をゲットしないとね！　じゃ、私からのプレゼント♪』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Train_01:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……これ、香水？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Train_01:0x049F",
+   "addr": "0x049F",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}もそれくらいつけなって！　女は日々美しくなるために修行しないといけないんだからッ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  }
+ ]
+}

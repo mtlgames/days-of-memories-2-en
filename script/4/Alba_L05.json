@@ -1,0 +1,416 @@
+{
+ "source": "4/scr/Alba_L05.sbd",
+ "entries": [
+  {
+   "id": "4/Alba_L05:0x0156",
+   "addr": "0x0156",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪ピンポーン、",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L05:0x0165",
+   "addr": "0x0165",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピンポーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L05:0x0172",
+   "addr": "0x0172",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？　いきなりピンポン２度押しでやってきたのは誰だろ。はーーい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x01BC",
+   "addr": "0x01BC",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L05:0x01C7",
+   "addr": "0x01C7",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「やっと会えたな、兄貴っ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_L05:0x01EC",
+   "addr": "0x01EC",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガバッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L05:0x01F5",
+   "addr": "0x01F5",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}「きゃああ！　何、この人！　いきなり抱きついて……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「おや？　あんた、兄貴じゃないのかよ。早く会わせてくれよ！　どこにいっちまったんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/Alba_L05:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アニキ？　一体、誰のこと……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x02B6",
+   "addr": "0x02B6",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……ソワレ。おまえがどうしてここにいるのだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x02EE",
+   "addr": "0x02EE",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「おっ！　いたいたっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x030E",
+   "addr": "0x030E",
+   "ptrs": [
+    "0x00A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……この人が、アルバさんの言っていた双子の弟さん？　ぜんぜん似てない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x0360",
+   "addr": "0x0360",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「兄貴、会いたかったぜ～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x0384",
+   "addr": "0x0384",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「会社はどうしたのだ。おまえが任せろと言うから、私は日本に来ているのだぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x03D8",
+   "addr": "0x03D8",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「オレ様がヘマするわけねぇだろ？{r}ちょっと会いに来るぐらい、いいじゃねーか！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x042F",
+   "addr": "0x042F",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「わかった、わかった。それより早く、{giv}にあいさつをしないか。」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x0476",
+   "addr": "0x0476",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「私がお世話になっている{fam}家のお嬢さんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x04A9",
+   "addr": "0x04A9",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「へぇ、このかわい子ちゃんが？　兄貴のめんどう、よろしく頼むぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x04F5",
+   "addr": "0x04F5",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x0509",
+   "addr": "0x0509",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「イイなぁ、兄貴。日本滞在、俺が代わってやってもいいぜ？　な、かわい子ちゃんもオレの方がイイよなぁ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x0579",
+   "addr": "0x0579",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えぇ～！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "アルバ#ソワレ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Alba_L05:0x059B",
+   "addr": "0x059B",
+   "ptrs": [
+    "0x00EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな、わたしはアルバさんで十分……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x05CB",
+   "addr": "0x05CB",
+   "ptrs": [
+    "0x00F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「そういうことだ。わかったなら、早くサウスタウンに帰るんだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x0613",
+   "addr": "0x0613",
+   "ptrs": [
+    "0x00FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「ちぇ～、しかたねぇなー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x0637",
+   "addr": "0x0637",
+   "ptrs": [
+    "0x0100"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……アルバさん、そう言いながら、すっごくうれしそう。仲良いんだなー）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x0685",
+   "addr": "0x0685",
+   "ptrs": [
+    "0x0112"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そ、そうですね……アハハ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x06A9",
+   "addr": "0x06A9",
+   "ptrs": [
+    "0x0118"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「……そうか。{giv}は私のことを快く思っていなかったのだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/Alba_L05:0x06EA",
+   "addr": "0x06EA",
+   "ptrs": [
+    "0x011E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ち、ちがいますよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Alba_L05:0x0708",
+   "addr": "0x0708",
+   "ptrs": [
+    "0x0124"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「イェイ！　兄貴、早くサウスタウンに帰ってこいよ！　兄貴がいないと退屈だぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x0760",
+   "addr": "0x0760",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ソワレ{r}「足のキレイなかわい子ちゃん、兄貴のこと頼んだぜ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ソワレ"
+  },
+  {
+   "id": "4/Alba_L05:0x079E",
+   "addr": "0x079E",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『足がキレイ？　って、どこ見てるんですか！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "source": "4/scr/HZR_T3_NONE.sbd",
+ "entries": [
+  {
+   "id": "4/HZR_T3_NONE:0x008A",
+   "addr": "0x008A",
+   "ptrs": [
+    "0x0019"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『パパもママも、アルバさんもいないや』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T3_NONE:0x00B8",
+   "addr": "0x00B8",
+   "ptrs": [
+    "0x001F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しかたない。ひとりでメタスラでもしよっと』 {eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T3_NONE:0x00ED",
+   "addr": "0x00ED",
+   "ptrs": [
+    "0x003B",
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あら、{giv}。こんなところでどうしたの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/HZR_T3_NONE:0x011E",
+   "addr": "0x011E",
+   "ptrs": [
+    "0x0041",
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『別に、用事があるわけじゃないけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/HZR_T3_NONE:0x014A",
+   "addr": "0x014A",
+   "ptrs": [
+    "0x0050",
+    "0x007D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ひとりで油売ってる場合じゃないんじゃな～い？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/HZR_T3_NONE:0x0184",
+   "addr": "0x0184",
+   "ptrs": [
+    "0x0056",
+    "0x0083"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どういうことよー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

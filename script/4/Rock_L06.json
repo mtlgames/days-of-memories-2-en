@@ -1,0 +1,449 @@
+{
+ "source": "4/scr/Rock_L06.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_L06:0x019F",
+   "addr": "0x019F",
+   "ptrs": [
+    "0x002C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ、遅いな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x01BD",
+   "addr": "0x01BD",
+   "ptrs": [
+    "0x0038"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "♪カランコロンカラ～ン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L06:0x01D6",
+   "addr": "0x01D6",
+   "ptrs": [
+    "0x0047"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ざっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L06:0x01DD",
+   "addr": "0x01DD",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「ちょっと{fam}さん、付き合ってくれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Rock_L06:0x020C",
+   "addr": "0x020C",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えっ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x021E",
+   "addr": "0x021E",
+   "ptrs": [
+    "0x0059"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（何、この娘たち？？？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x023E",
+   "addr": "0x023E",
+   "ptrs": [
+    "0x006E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「あなた、はっきり言って目障りなのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Rock_L06:0x026E",
+   "addr": "0x026E",
+   "ptrs": [
+    "0x0074"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x027E",
+   "addr": "0x027E",
+   "ptrs": [
+    "0x007A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}「何様のつもりなの？　たいしてかわいくもないくせに、王子にベタベタ近づいて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/Rock_L06:0x02D4",
+   "addr": "0x02D4",
+   "ptrs": [
+    "0x0080"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子３{r}「そうよ、そうよ。ファンクラブの会員でもないくせに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子３"
+  },
+  {
+   "id": "4/Rock_L06:0x0312",
+   "addr": "0x0312",
+   "ptrs": [
+    "0x0086"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それは、バスケ部のマネージャーとして……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x0346",
+   "addr": "0x0346",
+   "ptrs": [
+    "0x008C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子４{r}「だいたいなんで、あなたがマネージャーなの？　足手まといも、いいとこよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子４"
+  },
+  {
+   "id": "4/Rock_L06:0x0398",
+   "addr": "0x0398",
+   "ptrs": [
+    "0x0092"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「ともかく、今後一切、私たちの王子様に近づかないでちょうだい。{r}マネージャーも辞めてくれる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Rock_L06:0x03FF",
+   "addr": "0x03FF",
+   "ptrs": [
+    "0x0098"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（な、なんでわたしがそこまで言われなきゃならないのよ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x043F",
+   "addr": "0x043F",
+   "ptrs": [
+    "0x009E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも断ったら何をされるか……。女の恨みは怖いって言うし）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x00A4"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "了解する#怒鳴りかえす",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L06:0x0497",
+   "addr": "0x0497",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わ、わかっ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x04B1",
+   "addr": "0x04B1",
+   "ptrs": [
+    "0x00BA",
+    "0x011D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガラッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L06:0x04BC",
+   "addr": "0x04BC",
+   "ptrs": [
+    "0x00D2",
+    "0x0135"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x04D4",
+   "addr": "0x04D4",
+   "ptrs": [
+    "0x00D8",
+    "0x013B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「お、王子様！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Rock_L06:0x04F0",
+   "addr": "0x04F0",
+   "ptrs": [
+    "0x00DE",
+    "0x0141"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L06:0x0502",
+   "addr": "0x0502",
+   "ptrs": [
+    "0x00E4",
+    "0x0147"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「き、今日のところは引き上げるわ。覚えてなさいっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/Rock_L06:0x053E",
+   "addr": "0x053E",
+   "ptrs": [
+    "0x00EA",
+    "0x014D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「王子様、ごきげんよう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Rock_L06:0x0564",
+   "addr": "0x0564",
+   "ptrs": [
+    "0x00F0",
+    "0x0153"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピュウ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L06:0x056F",
+   "addr": "0x056F",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……何かあったのか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L06:0x0591",
+   "addr": "0x0591",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ううん、なんでもないの！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x05B5",
+   "addr": "0x05B5",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（たまたまロック君が来てくれて助かったぁ。まさに、王子様だなぁ～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x05FF",
+   "addr": "0x05FF",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんでわたしがあんたたちの言うこと聞かなきゃいけないのよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x0645",
+   "addr": "0x0645",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『マネージャーやりたきゃ、あんたたちもやればいいじゃない！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x0689",
+   "addr": "0x0689",
+   "ptrs": [
+    "0x0117"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子たち{r}「ナ、ナマイキー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子たち"
+  },
+  {
+   "id": "4/Rock_L06:0x06A9",
+   "addr": "0x06A9",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「何かあったのか？　叫んでたみたいだけど？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L06:0x06DF",
+   "addr": "0x06DF",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やだっ、聞こえた？　ううん、なんでもないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x0715",
+   "addr": "0x0715",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも、たまたまロック君が来てくれなかったら、ヤバかったかも）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L06:0x075B",
+   "addr": "0x075B",
+   "ptrs": [
+    "0x016B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（それにしても、ファンクラブってあんなにも狂信的になってたんだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

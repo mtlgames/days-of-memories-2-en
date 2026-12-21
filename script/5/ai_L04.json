@@ -1,0 +1,407 @@
+{
+ "source": "5/scr/ai_L04.sbd",
+ "entries": [
+  {
+   "id": "5/ai_L04:0x0192",
+   "addr": "0x0192",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「すみませーん、一言だけでもコメントお願いしまーす！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x01D4",
+   "addr": "0x01D4",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「下がって下がって、報道関係のみなさんは下がってってば～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x0218",
+   "addr": "0x0218",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うわっ、入り口にすごい人だかりが……何か事件があったのかな？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0260",
+   "addr": "0x0260",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「説明責任があると思うんですけど、その辺りどうお考えですか！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あとで記者会見を行いまーす、質問はそちらでお願いしまーす！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x02F0",
+   "addr": "0x02F0",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "アイに声をかける#カレンに声をかける",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/ai_L04:0x0314",
+   "addr": "0x0314",
+   "ptrs": [
+    "0x0079"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『アイ、大丈夫？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x032E",
+   "addr": "0x032E",
+   "ptrs": [
+    "0x0088"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「あ、{giv}、なんとかしてー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x0351",
+   "addr": "0x0351",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ダメダメって何度言っても、入ってこようとするの～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x038D",
+   "addr": "0x038D",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「会見まで待ってられないわ。こうなったら強行突破よ――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x03CF",
+   "addr": "0x03CF",
+   "ptrs": [
+    "0x00B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレン、一体何の騒ぎ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x03F1",
+   "addr": "0x03F1",
+   "ptrs": [
+    "0x00BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あっ、{giv}！　いいところに来たわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x041C",
+   "addr": "0x041C",
+   "ptrs": [
+    "0x00C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「怪盗SHIRANUIがまたやったらしいのよ、で、警備体制の不備に対する署長の釈明がね――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x047A",
+   "addr": "0x047A",
+   "ptrs": [
+    "0x00D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「うぅ～、私たちもがんばってるんですよ～。SHIRANUIは絶対捕まえてみせます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x04CE",
+   "addr": "0x04CE",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あーもう待て待てふたりとも！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x04F6",
+   "addr": "0x04F6",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それぞれの立場を尊重して、記者会見って場が設定されてるんだろ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0540",
+   "addr": "0x0540",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今ここで騒ぎを大きくしたって仕方ないし、誰も喜ばないと思うよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0588",
+   "addr": "0x0588",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x059C",
+   "addr": "0x059C",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x05AE",
+   "addr": "0x05AE",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "男性記者{r}「ほらどいたどいた！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男性記者"
+  },
+  {
+   "id": "5/ai_L04:0x05D0",
+   "addr": "0x05D0",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女性記者{r}「すみませーん、コメントを！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女性記者"
+  },
+  {
+   "id": "5/ai_L04:0x05FA",
+   "addr": "0x05FA",
+   "ptrs": [
+    "0x0116"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『っと、ふたりだけ怒っても仕方ないな。こりゃ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0634",
+   "addr": "0x0634",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「はぁ、いいわよ、なんだか気が抜け{r}ちゃった。アタシはおとなしく待つ{r}ことにするわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x0690",
+   "addr": "0x0690",
+   "ptrs": [
+    "0x0134"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「アイはまたがんばるよ！　わかってもらうまで何度でも説得して待ってもらうよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x06E6",
+   "addr": "0x06E6",
+   "ptrs": [
+    "0x013A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……そっか、がんばれ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0708",
+   "addr": "0x0708",
+   "ptrs": [
+    "0x0140"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「はいっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x071C",
+   "addr": "0x071C",
+   "ptrs": [
+    "0x0146"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「――はーい、さがってさがって～、ごめんなさ～い！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/ai_L04:0x0758",
+   "addr": "0x0758",
+   "ptrs": [
+    "0x0167"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ふぅ。ねぇ{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x0775",
+   "addr": "0x0775",
+   "ptrs": [
+    "0x016D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/ai_L04:0x0785",
+   "addr": "0x0785",
+   "ptrs": [
+    "0x0173"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……やっぱいいわ。それじゃね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/ai_L04:0x07AF",
+   "addr": "0x07AF",
+   "ptrs": [
+    "0x0182"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

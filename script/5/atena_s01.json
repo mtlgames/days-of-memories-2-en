@@ -1,0 +1,289 @@
+{
+ "source": "5/scr/atena_s01.sbd",
+ "entries": [
+  {
+   "id": "5/atena_s01:0x00FF",
+   "addr": "0x00FF",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガヤガヤガヤ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_s01:0x0110",
+   "addr": "0x0110",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ、なんだかすごい人だかりができてるな。なんだろう？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x0152",
+   "addr": "0x0152",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「すまないが、どいてくれないか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_s01:0x017C",
+   "addr": "0x017C",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x0190",
+   "addr": "0x0190",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「ありがとう。ファンクラブ会員としては、見逃せないイベントなんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/atena_s01:0x01DC",
+   "addr": "0x01DC",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ファンクラブ？？？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x01FA",
+   "addr": "0x01FA",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "気になる#気にならない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/atena_s01:0x0210",
+   "addr": "0x0210",
+   "ptrs": [
+    "0x007F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『気になるな……。ちょっと、覗いていこう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x0242",
+   "addr": "0x0242",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファン{r}「アテナちゃーん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ファン"
+  },
+  {
+   "id": "5/atena_s01:0x025E",
+   "addr": "0x025E",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファン{r}「可愛い～」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ファン"
+  },
+  {
+   "id": "5/atena_s01:0x0274",
+   "addr": "0x0274",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あ、麻宮さんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「はーい押さないで押さないで～！　もう、その線から前に来ちゃダメだってば！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/atena_s01:0x02E2",
+   "addr": "0x02E2",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（すごい人気だ。さすがアイドル）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x030A",
+   "addr": "0x030A",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「みなさーん、今日はお集まり頂き、ありがとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_s01:0x034E",
+   "addr": "0x034E",
+   "ptrs": [
+    "0x00B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「今日は一日署長として、精一杯がんばります！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_s01:0x0386",
+   "addr": "0x0386",
+   "ptrs": [
+    "0x00BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファン{r}「おおー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ファン"
+  },
+  {
+   "id": "5/atena_s01:0x039C",
+   "addr": "0x039C",
+   "ptrs": [
+    "0x00C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「みなさん、交通ルールを守って、安全運転でお願いしますね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_s01:0x03E0",
+   "addr": "0x03E0",
+   "ptrs": [
+    "0x00CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファン{r}「おおおー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ファン"
+  },
+  {
+   "id": "5/atena_s01:0x03F8",
+   "addr": "0x03F8",
+   "ptrs": [
+    "0x00D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アテナ{r}「お年寄りや子供に優しく。地域の安全のためにも、ご協力を！　アテナからのお願いです♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アテナ"
+  },
+  {
+   "id": "5/atena_s01:0x0458",
+   "addr": "0x0458",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ファン{r}「うおおおー！！　アテナちゃーんっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ファン"
+  },
+  {
+   "id": "5/atena_s01:0x0488",
+   "addr": "0x0488",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すごい熱気だ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/atena_s01:0x04A4",
+   "addr": "0x04A4",
+   "ptrs": [
+    "0x00EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今忙しいし、いいか。行こう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

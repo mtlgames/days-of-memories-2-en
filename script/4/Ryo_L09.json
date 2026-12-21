@@ -1,0 +1,329 @@
+{
+ "source": "4/scr/Ryo_L09.sbd",
+ "entries": [
+  {
+   "id": "4/Ryo_L09:0x0130",
+   "addr": "0x0130",
+   "ptrs": [
+    "0x003B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「{fam}、『武道天覧会』は知っているな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x015F",
+   "addr": "0x015F",
+   "ptrs": [
+    "0x0041"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい、毎年この街で行われる格闘技の大会ですよね。去年、わたしも道場の応援に行きました』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x01BF",
+   "addr": "0x01BF",
+   "ptrs": [
+    "0x0047"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「うむ。今年もその開催日が迫ってきた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x01EF",
+   "addr": "0x01EF",
+   "ptrs": [
+    "0x004D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「俺は今年も、ユリと組んでペアの部に出るつもりだ。道場の宣伝も兼ねてな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x0241",
+   "addr": "0x0241",
+   "ptrs": [
+    "0x0053"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『リョウ師範とユリ師範なら、きっと今年も優勝ですよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x027F",
+   "addr": "0x027F",
+   "ptrs": [
+    "0x0059"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「うん、そうありたいところだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x02A7",
+   "addr": "0x02A7",
+   "ptrs": [
+    "0x005F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「で、{fam}だが……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x02C2",
+   "addr": "0x02C2",
+   "ptrs": [
+    "0x0065"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はい？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x02D4",
+   "addr": "0x02D4",
+   "ptrs": [
+    "0x006B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「入門してから３年、そろそろ腕を試してみてはどうだろうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x031A",
+   "addr": "0x031A",
+   "ptrs": [
+    "0x0071"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ、わたしですか！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x033E",
+   "addr": "0x033E",
+   "ptrs": [
+    "0x0077"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "まだムリです#出ます！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Ryo_L09:0x0354",
+   "addr": "0x0354",
+   "ptrs": [
+    "0x0087"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたしなんてまだムリですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x037A",
+   "addr": "0x037A",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「いや、そんなことはない。{fam}は十分強くなっているぞ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x03B7",
+   "addr": "0x03B7",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「それに大きな試合に出ることで、新たに見えてくるものもある。大丈夫、{fam}の実力は俺が保証するよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x041E",
+   "addr": "0x041E",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……わかりました。リョウ師範がそこまで言ってくれるなら、わたしも出ます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x0470",
+   "addr": "0x0470",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ありがとう！　そう言ってくれると思ってたよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x04AA",
+   "addr": "0x04AA",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたし、リョウ師範の期待に応えるよう、がんばります！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x04EA",
+   "addr": "0x04EA",
+   "ptrs": [
+    "0x00B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わたし、出ます！　出させてください！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x051A",
+   "addr": "0x051A",
+   "ptrs": [
+    "0x00C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「よく言った、{fam}！　それでこそ、我が極限流の同志だ！　その意気で優勝を目指せ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x0573",
+   "addr": "0x0573",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いや、いきなり優勝は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x0597",
+   "addr": "0x0597",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「何を言っている。出るからには優勝を目指す！　これが武道を志す者の気迫ってものだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x05F3",
+   "addr": "0x05F3",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「大丈夫、{fam}の実力は俺が保証する」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x061E",
+   "addr": "0x061E",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！　がんばります！　リョウ師範に、早く追いつきたいから……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Ryo_L09:0x066A",
+   "addr": "0x066A",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "リョウ{r}「ん？　何か言ったか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "リョウ"
+  },
+  {
+   "id": "4/Ryo_L09:0x068C",
+   "addr": "0x068C",
+   "ptrs": [
+    "0x00F3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、なんでもありません！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

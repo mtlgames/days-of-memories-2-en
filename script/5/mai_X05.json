@@ -1,0 +1,4040 @@
+{
+ "source": "5/scr/mai_X05.sbd",
+ "entries": [
+  {
+   "id": "5/mai_X05:0x1261",
+   "addr": "0x1261",
+   "ptrs": [
+    "0x0040"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "プルルルルッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x1272",
+   "addr": "0x1272",
+   "ptrs": [
+    "0x0046"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、キングさんからだ――もしもし？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x12A2",
+   "addr": "0x12A2",
+   "ptrs": [
+    "0x004C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くんかい？　大変なんだ、北斗丸がまたいなくなった」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x12E1",
+   "addr": "0x12E1",
+   "ptrs": [
+    "0x0052"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ええっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x12F7",
+   "addr": "0x12F7",
+   "ptrs": [
+    "0x0058"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「どこにもいないし、連絡もつかないらしいんだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x132F",
+   "addr": "0x132F",
+   "ptrs": [
+    "0x005E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「だけど、舞は仕事で動けないらしくて――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x1363",
+   "addr": "0x1363",
+   "ptrs": [
+    "0x0064"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかりました、捜しに行きます！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x138D",
+   "addr": "0x138D",
+   "ptrs": [
+    "0x006A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「すまない、私と秀紀もすぐ行く」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x13B7",
+   "addr": "0x13B7",
+   "ptrs": [
+    "0x0070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はいっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x13CB",
+   "addr": "0x13CB",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「大変よ{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x13E2",
+   "addr": "0x13E2",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴメン、俺今急いで――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1404",
+   "addr": "0x1404",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「いいから聞きなさい！　怪盗SHIRANUIの予告状が出たらしいんだけど――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1454",
+   "addr": "0x1454",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『SHIRANUI？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x146A",
+   "addr": "0x146A",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「『この犯行をもって、引退することを宣言する。SHIRANUI』って！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x14B4",
+   "addr": "0x14B4",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……え、引退？　またなんで急に』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x14DE",
+   "addr": "0x14DE",
+   "ptrs": [
+    "0x00BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「知らないわよ、そんなの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1502",
+   "addr": "0x1502",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「とにかく言えるのは、これが最後のチャンスかもしれないってことね。予告されたのは今夜、ギース・タワー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1572",
+   "addr": "0x1572",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今夜！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1586",
+   "addr": "0x1586",
+   "ptrs": [
+    "0x00D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……言いたかないけどさ、アンタ、最近ろくに仕事もしないで、人捜しをしてるみたいだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x15E8",
+   "addr": "0x15E8",
+   "ptrs": [
+    "0x00DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今夜はちゃんと来るんでしょうね？　カメラだってここんとこ、構えてないんでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1644",
+   "addr": "0x1644",
+   "ptrs": [
+    "0x00E2",
+    "0x0116",
+    "0x026A",
+    "0x0968",
+    "0x0DA7",
+    "0x111B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1654",
+   "addr": "0x1654",
+   "ptrs": [
+    "0x00E8"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "舞と北斗丸が心配#取材を優先する",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x1674",
+   "addr": "0x1674",
+   "ptrs": [
+    "0x0101"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ゴメン。今、ほっとけない子がいるんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x16A8",
+   "addr": "0x16A8",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ちょっと、怪盗SHIRANUI最後の予告状なのよ？　わかってるの！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x16F2",
+   "addr": "0x16F2",
+   "ptrs": [
+    "0x0125"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「……ハァ。いいわもう、アンタの好きになさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x172A",
+   "addr": "0x172A",
+   "ptrs": [
+    "0x012B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「それだけ、大事な相手ができたってことなんでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1768",
+   "addr": "0x1768",
+   "ptrs": [
+    "0x0131"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……ゴメン、ありがと』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1788",
+   "addr": "0x1788",
+   "ptrs": [
+    "0x0137"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「謝らないでよ――バカ{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x17AB",
+   "addr": "0x17AB",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（そうだよ……俺がカメラを構えなくて、どうするんだ。写真家でやってくつもりだったのにさ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x180B",
+   "addr": "0x180B",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『本来の仕事をほったらかしにするつもりはないよ――行くさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x184D",
+   "addr": "0x184D",
+   "ptrs": [
+    "0x015F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうこなくっちゃ！　さぁ、支度しなさい、すぐ行くわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x1891",
+   "addr": "0x1891",
+   "ptrs": [
+    "0x0165"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『おうっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x18A5",
+   "addr": "0x18A5",
+   "ptrs": [
+    "0x0198",
+    "0x0285",
+    "0x031B",
+    "0x0422",
+    "0x0861",
+    "0x091A",
+    "0x097D",
+    "0x0A63",
+    "0x0A84",
+    "0x0B98",
+    "0x0E0B",
+    "0x0FBD",
+    "0x101E",
+    "0x122A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x18AE",
+   "addr": "0x18AE",
+   "ptrs": [
+    "0x01D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x18C0",
+   "addr": "0x18C0",
+   "ptrs": [
+    "0x01DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「なんだか、すごい騒ぎになってるわね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x18F0",
+   "addr": "0x18F0",
+   "ptrs": [
+    "0x01E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『怪盗SHIRANUI最後の事件――気の早いテレビ局は、そんな見出しで大々的に生中継をやってるみたいだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x195A",
+   "addr": "0x195A",
+   "ptrs": [
+    "0x01E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「そう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x196C",
+   "addr": "0x196C",
+   "ptrs": [
+    "0x01EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くんはいいの？　予告時間までもう間がないんじゃないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x19AB",
+   "addr": "0x19AB",
+   "ptrs": [
+    "0x01F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カレンは、取材に行ったけど……俺は北斗丸を捜すよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x19E7",
+   "addr": "0x19E7",
+   "ptrs": [
+    "0x0204"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くん……ごめんなさい。私のせいで……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1A16",
+   "addr": "0x1A16",
+   "ptrs": [
+    "0x020A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いいって、ほらお互いに気にしてもしょうがないって。昨夜言ったばっかりじゃない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1A6E",
+   "addr": "0x1A6E",
+   "ptrs": [
+    "0x0210"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「そうね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1A82",
+   "addr": "0x1A82",
+   "ptrs": [
+    "0x0216"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『見つかったら、すぐ連絡入れるよ。舞さんは、舞さんにしかできないことをがんばって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1ADC",
+   "addr": "0x1ADC",
+   "ptrs": [
+    "0x021C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「私にしかできないこと……か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1B00",
+   "addr": "0x1B00",
+   "ptrs": [
+    "0x0222"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ゴメン。大袈裟だったかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1B28",
+   "addr": "0x1B28",
+   "ptrs": [
+    "0x0231"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ううん――ありがと。元気出た」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1B4E",
+   "addr": "0x1B4E",
+   "ptrs": [
+    "0x0237"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『よかった』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1B62",
+   "addr": "0x1B62",
+   "ptrs": [
+    "0x023D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……{giv}くんにも、元気のおすそわけしてあげるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1B97",
+   "addr": "0x1B97",
+   "ptrs": [
+    "0x0243"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1BA9",
+   "addr": "0x1BA9",
+   "ptrs": [
+    "0x0252"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "チュッ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x1BB4",
+   "addr": "0x1BB4",
+   "ptrs": [
+    "0x0258"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「――じゃあね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x1BCA",
+   "addr": "0x1BCA",
+   "ptrs": [
+    "0x0270"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……しばらく、顔を洗わないでおこう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1BF8",
+   "addr": "0x1BF8",
+   "ptrs": [
+    "0x02CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そっちはどうだった！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1C1A",
+   "addr": "0x1C1A",
+   "ptrs": [
+    "0x02D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「ダメだぁ、いないよぉ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_X05:0x1C3A",
+   "addr": "0x1C3A",
+   "ptrs": [
+    "0x02D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「もう一度、端から見直していこう。単に行き違いになってるだけかもしれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x1C8E",
+   "addr": "0x1C8E",
+   "ptrs": [
+    "0x02DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうですね……。香澄さんの占いでも、北斗丸はまだここにいるってことだったし』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1CE4",
+   "addr": "0x1CE4",
+   "ptrs": [
+    "0x02EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「諦めずにいこう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/mai_X05:0x1D00",
+   "addr": "0x1D00",
+   "ptrs": [
+    "0x02FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "秀紀{r}「わかりました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "秀紀"
+  },
+  {
+   "id": "5/mai_X05:0x1D18",
+   "addr": "0x1D18",
+   "ptrs": [
+    "0x0303"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1D28",
+   "addr": "0x1D28",
+   "ptrs": [
+    "0x0321",
+    "0x041C",
+    "0x0FC3",
+    "0x1018"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x1D35",
+   "addr": "0x1D35",
+   "ptrs": [
+    "0x0327"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ、はぁ……くそっ、一体どこに――あれ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1D6B",
+   "addr": "0x1D6B",
+   "ptrs": [
+    "0x0348"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「ハッハー。悪い奴だぜ、おめぇも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x1D97",
+   "addr": "0x1D97",
+   "ptrs": [
+    "0x034E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「あんたほどじゃないさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x1DBB",
+   "addr": "0x1DBB",
+   "ptrs": [
+    "0x0354"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あいつら……つながってたのか！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1DE5",
+   "addr": "0x1DE5",
+   "ptrs": [
+    "0x035A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「あのガキ、何かと便利な手下だったけどな。抜けたいなんて言い出したところだから、ちょうどいいさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x1E51",
+   "addr": "0x1E51",
+   "ptrs": [
+    "0x0360"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「まさか、あの女の弟だったとはなぁ……おかげで、想いを遂げられそうだぜ、ハッハッハ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x1EAF",
+   "addr": "0x1EAF",
+   "ptrs": [
+    "0x0366"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あのガキ……弟って、まさか！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1ED7",
+   "addr": "0x1ED7",
+   "ptrs": [
+    "0x036C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「身代金は、俺たちが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x1EF9",
+   "addr": "0x1EF9",
+   "ptrs": [
+    "0x0372"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「女は、俺が」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x1F11",
+   "addr": "0x1F11",
+   "ptrs": [
+    "0x0378"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「ハッハッハ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x1F2D",
+   "addr": "0x1F2D",
+   "ptrs": [
+    "0x037E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「ハッハッハ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x1F47",
+   "addr": "0x1F47",
+   "ptrs": [
+    "0x0384"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（くそ、あいつら――）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1F65",
+   "addr": "0x1F65",
+   "ptrs": [
+    "0x038A"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "様子をみる#通報する",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x1F79",
+   "addr": "0x1F79",
+   "ptrs": [
+    "0x03A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（舞さん、警察にはあまり関わりたくないみたいだったしな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x1FB9",
+   "addr": "0x1FB9",
+   "ptrs": [
+    "0x03A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ここは焦らずに、様子をみよう……って、このビールケース邪魔だな――{r}あっ！？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2010",
+   "addr": "0x2010",
+   "ptrs": [
+    "0x03AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "――ガラゴロッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2025",
+   "addr": "0x2025",
+   "ptrs": [
+    "0x03C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（警察へ連絡しよう。あいつら、何か企んでるのは確かだもんな……携帯、携帯っと……あっ！？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2087",
+   "addr": "0x2087",
+   "ptrs": [
+    "0x03C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "――カシャンッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x209A",
+   "addr": "0x209A",
+   "ptrs": [
+    "0x03E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「誰だっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x20B4",
+   "addr": "0x20B4",
+   "ptrs": [
+    "0x03E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわ、しまった！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x20D0",
+   "addr": "0x20D0",
+   "ptrs": [
+    "0x03EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「あの小僧――捕まえろ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x20F4",
+   "addr": "0x20F4",
+   "ptrs": [
+    "0x03F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわぁぁ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x210C",
+   "addr": "0x210C",
+   "ptrs": [
+    "0x044C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x211E",
+   "addr": "0x211E",
+   "ptrs": [
+    "0x045B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「兄ちゃん、マヌケ過ぎ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2140",
+   "addr": "0x2140",
+   "ptrs": [
+    "0x0461"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『北斗丸！　無事だったんだ、よかったぁ～……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2176",
+   "addr": "0x2176",
+   "ptrs": [
+    "0x0467"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「オイラの心配より、自分の心配しな{r}よっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x21AD",
+   "addr": "0x21AD",
+   "ptrs": [
+    "0x046D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x21BF",
+   "addr": "0x21BF",
+   "ptrs": [
+    "0x0497"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「ヘイボーイ！　余計なことに首を突っ込まなきゃ、長生きできたかもしれないのによ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x2219",
+   "addr": "0x2219",
+   "ptrs": [
+    "0x049D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「まったくだぜ、へっへっへ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x2241",
+   "addr": "0x2241",
+   "ptrs": [
+    "0x04A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（くそっ……縛られてて、身動きが）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x226B",
+   "addr": "0x226B",
+   "ptrs": [
+    "0x04A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「何をどこまで聞いたか知らんが……まぁ見られただけでも、ただで帰すわけにはいかないんでな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x22CF",
+   "addr": "0x22CF",
+   "ptrs": [
+    "0x04AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「もう少し待ちゃ、そのガキの姉貴がやってくる。その後で、じっくり料理してやるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x232B",
+   "addr": "0x232B",
+   "ptrs": [
+    "0x04B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『くっそ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2341",
+   "addr": "0x2341",
+   "ptrs": [
+    "0x04BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「……それにしても、やけに表が静かじゃねえか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x237B",
+   "addr": "0x237B",
+   "ptrs": [
+    "0x04C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「……ネオブラックキャッツの連中がいるはずだぜ？　おかしいな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x23C5",
+   "addr": "0x23C5",
+   "ptrs": [
+    "0x04C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「みんな、眠ってもらったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/mai_X05:0x23EB",
+   "addr": "0x23EB",
+   "ptrs": [
+    "0x04E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「だ、誰だてめぇは！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x240D",
+   "addr": "0x240D",
+   "ptrs": [
+    "0x04EE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「――SHIRANUI」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/mai_X05:0x2427",
+   "addr": "0x2427",
+   "ptrs": [
+    "0x04F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『SHIRANUIって、怪盗の！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x244B",
+   "addr": "0x244B",
+   "ptrs": [
+    "0x04FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（まさか、どうしてこんな所に……それに今頃予告時間じゃないのか、それも最後の……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x24A5",
+   "addr": "0x24A5",
+   "ptrs": [
+    "0x0509"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「あの、有名人が、どうしてこんな場所に……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x24DB",
+   "addr": "0x24DB",
+   "ptrs": [
+    "0x0518"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「俺の可愛い子分たちに、何しやがっ{r}た！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x2512",
+   "addr": "0x2512",
+   "ptrs": [
+    "0x0539"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「――あんたたちこそ、私の――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x2546",
+   "addr": "0x2546",
+   "ptrs": [
+    "0x0551"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「超・必・殺・忍・蜂！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x2574",
+   "addr": "0x2574",
+   "ptrs": [
+    "0x057E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Mr.BIG{r}「ぎゃああああぁぁぁっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "Mr.BIG"
+  },
+  {
+   "id": "5/mai_X05:0x259A",
+   "addr": "0x259A",
+   "ptrs": [
+    "0x0584"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「ぎゃああああぁぁぁっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x25C2",
+   "addr": "0x25C2",
+   "ptrs": [
+    "0x059C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『す、すごい、一撃で……っ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x25E6",
+   "addr": "0x25E6",
+   "ptrs": [
+    "0x05B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x2602",
+   "addr": "0x2602",
+   "ptrs": [
+    "0x05BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「……あまり、お姉さんに心配かけるんじゃないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x2648",
+   "addr": "0x2648",
+   "ptrs": [
+    "0x05C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「え……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x265C",
+   "addr": "0x265C",
+   "ptrs": [
+    "0x05C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「じゃあね、おふたりさん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x268A",
+   "addr": "0x268A",
+   "ptrs": [
+    "0x05CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ちょっと――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x26A6",
+   "addr": "0x26A6",
+   "ptrs": [
+    "0x05F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「いっちゃった……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x26C4",
+   "addr": "0x26C4",
+   "ptrs": [
+    "0x05F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『SHIRANUI……かぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x26E0",
+   "addr": "0x26E0",
+   "ptrs": [
+    "0x05FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「すごいよあの姉ちゃん！　世の中にはあんな強い人がいるんだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2728",
+   "addr": "0x2728",
+   "ptrs": [
+    "0x0602"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうだね……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2740",
+   "addr": "0x2740",
+   "ptrs": [
+    "0x062C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ふたりとも、大丈夫！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2760",
+   "addr": "0x2760",
+   "ptrs": [
+    "0x0632"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「姉ちゃん！　どうして」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2782",
+   "addr": "0x2782",
+   "ptrs": [
+    "0x0638"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ふたりを捕まえたから、身代金を持って来いって言われて……でもよかった、無事で！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x27DA",
+   "addr": "0x27DA",
+   "ptrs": [
+    "0x063E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「それがさ、すっげぇ強い姉ちゃんが来てさ、あっという間に悪い奴らを退治したんだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2836",
+   "addr": "0x2836",
+   "ptrs": [
+    "0x0644"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「そう……よかったわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2854",
+   "addr": "0x2854",
+   "ptrs": [
+    "0x064A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「うん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2868",
+   "addr": "0x2868",
+   "ptrs": [
+    "0x0650"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くんも……色々、ありがとう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x288D",
+   "addr": "0x288D",
+   "ptrs": [
+    "0x0656"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いえ……あの、舞さん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x28B1",
+   "addr": "0x28B1",
+   "ptrs": [
+    "0x0665"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「何……？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x28C3",
+   "addr": "0x28C3",
+   "ptrs": [
+    "0x066B"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "SHIRANUIってまさか#なんでもないです",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x28E7",
+   "addr": "0x28E7",
+   "ptrs": [
+    "0x067B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの……まさか、怪盗SHIRANUIって……ひょっとして――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2927",
+   "addr": "0x2927",
+   "ptrs": [
+    "0x068A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2936",
+   "addr": "0x2936",
+   "ptrs": [
+    "0x0690"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x294C",
+   "addr": "0x294C",
+   "ptrs": [
+    "0x069F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……ふたりだけの秘密、ね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2970",
+   "addr": "0x2970",
+   "ptrs": [
+    "0x06A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2984",
+   "addr": "0x2984",
+   "ptrs": [
+    "0x06C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}『……いえ、なんでもないです。忘れました、ええ何もかも』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x29C2",
+   "addr": "0x29C2",
+   "ptrs": [
+    "0x06C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x29D2",
+   "addr": "0x29D2",
+   "ptrs": [
+    "0x06D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「――これだから、{giv}くんのこと、大好きよ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2A03",
+   "addr": "0x2A03",
+   "ptrs": [
+    "0x06E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「うわっ、やっぱりそうだったんだ姉ちゃん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2A39",
+   "addr": "0x2A39",
+   "ptrs": [
+    "0x06EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あはは……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2A4F",
+   "addr": "0x2A4F",
+   "ptrs": [
+    "0x06FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「うふふ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2A63",
+   "addr": "0x2A63",
+   "ptrs": [
+    "0x0755"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "あとから知ったんだけど、あの夜、怪盗SHIRANUIはやっぱり予告した現場に現れなかったらしい。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2ABE",
+   "addr": "0x2ABE",
+   "ptrs": [
+    "0x075B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "SHIRANUI逮捕に執念を燃やしていたアイはがっかりしていたし、特ダネを期待していたカレンは怒っていた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2B23",
+   "addr": "0x2B23",
+   "ptrs": [
+    "0x0761"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "で、俺たちはというと――。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2B40",
+   "addr": "0x2B40",
+   "ptrs": [
+    "0x0788",
+    "0x10A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「あなた、もう用意できてるわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2B66",
+   "addr": "0x2B66",
+   "ptrs": [
+    "0x078E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「兄ちゃん遅いよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2B84",
+   "addr": "0x2B84",
+   "ptrs": [
+    "0x0794",
+    "0x10AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ゴメンゴメン、じゃ、頂きます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2BAC",
+   "addr": "0x2BAC",
+   "ptrs": [
+    "0x079A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "北斗丸{r}「いただきます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "北斗丸"
+  },
+  {
+   "id": "5/mai_X05:0x2BC8",
+   "addr": "0x2BC8",
+   "ptrs": [
+    "0x07A0",
+    "0x10B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――ん！　舞の飯はやっぱりうまいなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2BF8",
+   "addr": "0x2BF8",
+   "ptrs": [
+    "0x07A6",
+    "0x10C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「もうっ、朝から調子いいんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2C20",
+   "addr": "0x2C20",
+   "ptrs": [
+    "0x07AC",
+    "0x10CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ははっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2C32",
+   "addr": "0x2C32",
+   "ptrs": [
+    "0x07B2",
+    "0x10D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……とまぁ、つつましく幸せに暮らしてる。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2C5D",
+   "addr": "0x2C5D",
+   "ptrs": [
+    "0x07B8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "俺もまさかこんな風に、すぐ結婚して家庭を持つ身になるとは思わなかったけど……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2CAE",
+   "addr": "0x2CAE",
+   "ptrs": [
+    "0x07BE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞と北斗丸のために働くことを、すごく幸せに感じてる。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2CE5",
+   "addr": "0x2CE5",
+   "ptrs": [
+    "0x07C4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「あなた」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2CF5",
+   "addr": "0x2CF5",
+   "ptrs": [
+    "0x07CA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2D07",
+   "addr": "0x2D07",
+   "ptrs": [
+    "0x07D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ありがとう……私たちを、幸せにしてくれて。ふふっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2D41",
+   "addr": "0x2D41",
+   "ptrs": [
+    "0x082B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "数日後……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2D50",
+   "addr": "0x2D50",
+   "ptrs": [
+    "0x0831"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……え』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x2D62",
+   "addr": "0x2D62",
+   "ptrs": [
+    "0x0837"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞さんの部屋には――……誰も、いなかった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2D8F",
+   "addr": "0x2D8F",
+   "ptrs": [
+    "0x083D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "慌てて見回すと、部屋の中央にひっそりと、１枚のメモが置かれている。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x2DD4",
+   "addr": "0x2DD4",
+   "ptrs": [
+    "0x0843"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くんへ　黙っていなくなって、ごめんなさい。会うと辛くなりそうなので……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2E25",
+   "addr": "0x2E25",
+   "ptrs": [
+    "0x0849"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「私は、これまでの仕事を辞めて、別の街でもっと収入のいい仕事に就くことにしました」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2E7D",
+   "addr": "0x2E7D",
+   "ptrs": [
+    "0x084F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「弟は、まだまだ手がかかりそうだからね。女ひとりで世話するのは何かと大変だし……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2ED5",
+   "addr": "0x2ED5",
+   "ptrs": [
+    "0x0855"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「あなたには、色々助けてもらって、本当に感謝しています」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2F13",
+   "addr": "0x2F13",
+   "ptrs": [
+    "0x085B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「こんな形でしかお礼を言えない私をお許し下さい。かしこ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x2F51",
+   "addr": "0x2F51",
+   "ptrs": [
+    "0x08D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「今日こそは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x2F69",
+   "addr": "0x2F69",
+   "ptrs": [
+    "0x08DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「怪盗SHIRANUIを」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x2F83",
+   "addr": "0x2F83",
+   "ptrs": [
+    "0x08E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「追い詰めてやるんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x2FA7",
+   "addr": "0x2FA7",
+   "ptrs": [
+    "0x08EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ぎったんぎったんの、ばたんきゅーだよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x2FD9",
+   "addr": "0x2FD9",
+   "ptrs": [
+    "0x08F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「エイ・エイ・オー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x2FF9",
+   "addr": "0x2FF9",
+   "ptrs": [
+    "0x08F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「エイ・エイ・オー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x3017",
+   "addr": "0x3017",
+   "ptrs": [
+    "0x08FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『…………』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x302B",
+   "addr": "0x302B",
+   "ptrs": [
+    "0x0902"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「何よ何よ、ノリが悪いわねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x3053",
+   "addr": "0x3053",
+   "ptrs": [
+    "0x0908"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ああ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3067",
+   "addr": "0x3067",
+   "ptrs": [
+    "0x090E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}、やる気が感じられないよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x308E",
+   "addr": "0x308E",
+   "ptrs": [
+    "0x0914"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『う、ん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x30A4",
+   "addr": "0x30A4",
+   "ptrs": [
+    "0x0950"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「明日は……あとは、私ひとりでやるわ。{giv}くんはここで手を引いて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x30E9",
+   "addr": "0x30E9",
+   "ptrs": [
+    "0x0956"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そんな！　舞さん！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3109",
+   "addr": "0x3109",
+   "ptrs": [
+    "0x095C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「勝手に巻き込んで、勝手に切り捨てて……本当にごめんなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x314B",
+   "addr": "0x314B",
+   "ptrs": [
+    "0x0962"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「でもこれ以上、あなたを巻き込めないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3179",
+   "addr": "0x3179",
+   "ptrs": [
+    "0x096E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「大丈夫よ。私はこれまでだって、ひとりでうまくやってきたんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x31C1",
+   "addr": "0x31C1",
+   "ptrs": [
+    "0x09A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ひとりで、か……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x31DD",
+   "addr": "0x31DD",
+   "ptrs": [
+    "0x09AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「{giv}ってば、一体どうしちゃったのよ？　昨日はまだやる気ありそうだったのに、今日は全然じゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x3244",
+   "addr": "0x3244",
+   "ptrs": [
+    "0x09B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「{giv}も、ギース・タワーに乗り込むんじゃないの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x327B",
+   "addr": "0x327B",
+   "ptrs": [
+    "0x09B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『俺は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x328F",
+   "addr": "0x328F",
+   "ptrs": [
+    "0x09BF"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "それでも行く#行かない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x32A5",
+   "addr": "0x32A5",
+   "ptrs": [
+    "0x09D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――ああ、行く。行くよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x32C9",
+   "addr": "0x32C9",
+   "ptrs": [
+    "0x09F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうこなくっちゃね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x32E9",
+   "addr": "0x32E9",
+   "ptrs": [
+    "0x09F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「よーし、みんなでSHIRANUIを逮捕しよーう！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x331F",
+   "addr": "0x331F",
+   "ptrs": [
+    "0x09FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ゴメンな、アイ、カレン。俺は――SHIRANUIを助けに行くんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3363",
+   "addr": "0x3363",
+   "ptrs": [
+    "0x0A02"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（舞さんがどう言おうと……一度、関わったんだ。最後まで手伝うぞ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x33AD",
+   "addr": "0x33AD",
+   "ptrs": [
+    "0x0A27"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……いや、やっぱり行かないよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x33D5",
+   "addr": "0x33D5",
+   "ptrs": [
+    "0x0A2D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「ええ～～～っ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x33F1",
+   "addr": "0x33F1",
+   "ptrs": [
+    "0x0A33"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「ちょっとアンタ何言ってんのよ！　特ダネよ？　世紀のスクープが待ってるのよ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x344B",
+   "addr": "0x344B",
+   "ptrs": [
+    "0x0A39"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もう、いいんだ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3469",
+   "addr": "0x3469",
+   "ptrs": [
+    "0x0A3F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（俺はSHIRANUIの正体を知ってしまったし……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x349D",
+   "addr": "0x349D",
+   "ptrs": [
+    "0x0A45"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（このふたりがSHIRANUI……舞さんを追い回す場面は、見たくないよ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x34E9",
+   "addr": "0x34E9",
+   "ptrs": [
+    "0x0A4B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（舞さん……どうか、無事で）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x350D",
+   "addr": "0x350D",
+   "ptrs": [
+    "0x0ABA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それにしても……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3529",
+   "addr": "0x3529",
+   "ptrs": [
+    "0x0AC9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「へっへっへ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x3543",
+   "addr": "0x3543",
+   "ptrs": [
+    "0x0ACF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ﾈｵﾌﾞﾗｯｸｷｬｯﾂ{r}「ふっふっふ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ﾈｵﾌﾞﾗｯｸｷｬｯﾂ"
+  },
+  {
+   "id": "5/mai_X05:0x3560",
+   "addr": "0x3560",
+   "ptrs": [
+    "0x0AF0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんであんな連中が、ビルを警備してるのかなぁ、ホント』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x35A0",
+   "addr": "0x35A0",
+   "ptrs": [
+    "0x0AF6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「マスコミも完全にシャットアウト」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x35CC",
+   "addr": "0x35CC",
+   "ptrs": [
+    "0x0AFC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「警察だって近寄れないなんて、おかしいよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x3600",
+   "addr": "0x3600",
+   "ptrs": [
+    "0x0B02"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（やっぱり舞さんが言うように、ギース商事は悪の巣窟で）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x363E",
+   "addr": "0x363E",
+   "ptrs": [
+    "0x0B08"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（マスコミにも警察にも、見られたくないものが山ほど中にあるってことなんだろうな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x369A",
+   "addr": "0x369A",
+   "ptrs": [
+    "0x0B0E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『くそっ、こうしちゃいられない』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x36C2",
+   "addr": "0x36C2",
+   "ptrs": [
+    "0x0B26"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「わわ、ダメだよ{giv}っ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x36E1",
+   "addr": "0x36E1",
+   "ptrs": [
+    "0x0B2C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「そうよ、今ここで慌てて乗り込んでも、騒ぎを大きくするだけよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x3729",
+   "addr": "0x3729",
+   "ptrs": [
+    "0x0B32"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『だけど――』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x373F",
+   "addr": "0x373F",
+   "ptrs": [
+    "0x0B44"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドオーン！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x374E",
+   "addr": "0x374E",
+   "ptrs": [
+    "0x0B5C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「な、何っ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x3768",
+   "addr": "0x3768",
+   "ptrs": [
+    "0x0B62"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「爆発だよ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x3780",
+   "addr": "0x3780",
+   "ptrs": [
+    "0x0B68"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ギース・タワーが……舞さん！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x37AA",
+   "addr": "0x37AA",
+   "ptrs": [
+    "0x0B6E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カレン{r}「あっ、ちょっとこら{giv}！　どこ行くのよ～っ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カレン"
+  },
+  {
+   "id": "5/mai_X05:0x37E3",
+   "addr": "0x37E3",
+   "ptrs": [
+    "0x0BD7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「ぬおぉぉぉっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x3803",
+   "addr": "0x3803",
+   "ptrs": [
+    "0x0BE6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「――ムササビの舞！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x382F",
+   "addr": "0x382F",
+   "ptrs": [
+    "0x0BF2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガツッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x383C",
+   "addr": "0x383C",
+   "ptrs": [
+    "0x0BF8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「……う、が……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x385A",
+   "addr": "0x385A",
+   "ptrs": [
+    "0x0C16"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＳＨＩＲＡＮＵＩ{r}「ふぅ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ＳＨＩＲＡＮＵＩ"
+  },
+  {
+   "id": "5/mai_X05:0x387A",
+   "addr": "0x387A",
+   "ptrs": [
+    "0x0C2E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞さんっ！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3892",
+   "addr": "0x3892",
+   "ptrs": [
+    "0x0C46"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……{giv}くん？　どうしてここに。来ちゃダメだって、言ったのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x38D5",
+   "addr": "0x38D5",
+   "ptrs": [
+    "0x0C4C"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "放っておけなくて#特ダネ求めて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x38F3",
+   "addr": "0x38F3",
+   "ptrs": [
+    "0x0C65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞さんが心配で……放っておけなくて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3925",
+   "addr": "0x3925",
+   "ptrs": [
+    "0x0C74",
+    "0x0E48"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3938",
+   "addr": "0x3938",
+   "ptrs": [
+    "0x0C87"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『せっかくの特ダネのチャンスを、みすみす逃す手はないでしょ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x397E",
+   "addr": "0x397E",
+   "ptrs": [
+    "0x0C8D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……もう、仕方ないわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x399E",
+   "addr": "0x399E",
+   "ptrs": [
+    "0x0C93"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『それにしても……すごいな、あれだけいた警備の連中を全部ひとりで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x39E8",
+   "addr": "0x39E8",
+   "ptrs": [
+    "0x0C99"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ジャック{r}「う……ううぅ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ジャック"
+  },
+  {
+   "id": "5/mai_X05:0x3A08",
+   "addr": "0x3A08",
+   "ptrs": [
+    "0x0CA8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「だから言ったでしょ、ひとりで大丈夫だって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3A3A",
+   "addr": "0x3A3A",
+   "ptrs": [
+    "0x0CAE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『の割には、予告時間より早くありません？　それに……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3A78",
+   "addr": "0x3A78",
+   "ptrs": [
+    "0x0CC0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドドーン！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x3A87",
+   "addr": "0x3A87",
+   "ptrs": [
+    "0x0CC6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わっ、また！　……なんで、ビルが爆発してるんですかっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3AC7",
+   "addr": "0x3AC7",
+   "ptrs": [
+    "0x0CD5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……うーん、実はちょっとだけ、しくじっちゃって♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3B01",
+   "addr": "0x3B01",
+   "ptrs": [
+    "0x0CDB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『しくじっちゃって♪　――じゃないですよっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3B35",
+   "addr": "0x3B35",
+   "ptrs": [
+    "0x0CEA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}（ったく、誰のこと考えてて、手元が狂ったと思ってるのかしら）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3B77",
+   "addr": "0x3B77",
+   "ptrs": [
+    "0x0CF0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3B85",
+   "addr": "0x3B85",
+   "ptrs": [
+    "0x0CFF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「まぁ大丈夫よ、今日はもう普通の社員はいないはずだし。残ってるとしたら――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3BD7",
+   "addr": "0x3BD7",
+   "ptrs": [
+    "0x0D29"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「私と、お前たち虫けらだけということだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3C09",
+   "addr": "0x3C09",
+   "ptrs": [
+    "0x0D2F",
+    "0x11FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3C19",
+   "addr": "0x3C19",
+   "ptrs": [
+    "0x0D3E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ギース……！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3C31",
+   "addr": "0x3C31",
+   "ptrs": [
+    "0x0D44"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「小娘が……よくもここまでやってくれたものだな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3C6B",
+   "addr": "0x3C6B",
+   "ptrs": [
+    "0x0D4A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「気に入ってもらえたかしら、この趣向は？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3C9B",
+   "addr": "0x3C9B",
+   "ptrs": [
+    "0x0D50"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ああ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3CB1",
+   "addr": "0x3CB1",
+   "ptrs": [
+    "0x0D5F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「褒美に――私の手で直接葬ってやろ{r}う！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3CE6",
+   "addr": "0x3CE6",
+   "ptrs": [
+    "0x0D65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うわっ……なんて迫力だ。只者じゃない……っ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3D1C",
+   "addr": "0x3D1C",
+   "ptrs": [
+    "0x0D6B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くん、あなたは逃げて」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3D3B",
+   "addr": "0x3D3B",
+   "ptrs": [
+    "0x0D71"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞さん！？　ここまできてそれは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3D65",
+   "addr": "0x3D65",
+   "ptrs": [
+    "0x0D80"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「気持ちは嬉しい、んだけどさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3D89",
+   "addr": "0x3D89",
+   "ptrs": [
+    "0x0D86"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞……さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3D9F",
+   "addr": "0x3D9F",
+   "ptrs": [
+    "0x0D95"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ここには、ありとあらゆる悪事の証拠が転がってるわ。あなたにはそれをお願いしたいの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3DF9",
+   "addr": "0x3DF9",
+   "ptrs": [
+    "0x0D9B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「そのカメラで撮ったり、書類をとにかく持ち出してくれてもいい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3E3D",
+   "addr": "0x3E3D",
+   "ptrs": [
+    "0x0DA1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「お願い――私の目的を、代わりに果たして！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3E6F",
+   "addr": "0x3E6F",
+   "ptrs": [
+    "0x0DAD"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "わかったよ……#イヤだ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x3E87",
+   "addr": "0x3E87",
+   "ptrs": [
+    "0x0DBD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わかったよ……舞さん、どうか無事で！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3EB7",
+   "addr": "0x3EB7",
+   "ptrs": [
+    "0x0DCC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「ありがとう……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3ECF",
+   "addr": "0x3ECF",
+   "ptrs": [
+    "0x0DDB",
+    "0x0E7B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「さぁいくわよ、ギース！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3EF1",
+   "addr": "0x3EF1",
+   "ptrs": [
+    "0x0DE1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「フッ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3F07",
+   "addr": "0x3F07",
+   "ptrs": [
+    "0x0E42"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『イヤだ！！　そんな、最期の別れみたいなこと言わないで下さいよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3F51",
+   "addr": "0x3F51",
+   "ptrs": [
+    "0x0E4E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ここから出る時は、一緒です』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x3F77",
+   "addr": "0x3F77",
+   "ptrs": [
+    "0x0E54"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3F85",
+   "addr": "0x3F85",
+   "ptrs": [
+    "0x0E63"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「本当、嬉しいこと言ってくれるわよね、あなたは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x3FBB",
+   "addr": "0x3FBB",
+   "ptrs": [
+    "0x0E81"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「フッ……虫けらどもが」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3FDD",
+   "addr": "0x3FDD",
+   "ptrs": [
+    "0x0E87"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ダブル烈風拳！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x3FFB",
+   "addr": "0x3FFB",
+   "ptrs": [
+    "0x0E9F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「桃花鳥つぶて！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4015",
+   "addr": "0x4015",
+   "ptrs": [
+    "0x0EB7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うわっ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x402B",
+   "addr": "0x402B",
+   "ptrs": [
+    "0x0EBD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「飛翔日輪斬！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x4047",
+   "addr": "0x4047",
+   "ptrs": [
+    "0x0EC3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「くっ――陽炎の舞！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4065",
+   "addr": "0x4065",
+   "ptrs": [
+    "0x0EED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（な、なんて戦いだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4085",
+   "addr": "0x4085",
+   "ptrs": [
+    "0x0EF3"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "何かできないか#見守るしかない",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x40A3",
+   "addr": "0x40A3",
+   "ptrs": [
+    "0x0F0C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（俺にも何かできないか……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x40C9",
+   "addr": "0x40C9",
+   "ptrs": [
+    "0x0F12"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……舞の、盾になるぐらいなら！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x40F3",
+   "addr": "0x40F3",
+   "ptrs": [
+    "0x0F18"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「喰らえいっ、邪影拳！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x4117",
+   "addr": "0x4117",
+   "ptrs": [
+    "0x0F1E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「くっ――！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x412D",
+   "addr": "0x412D",
+   "ptrs": [
+    "0x0F24"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞っ！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4141",
+   "addr": "0x4141",
+   "ptrs": [
+    "0x0F3C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x414E",
+   "addr": "0x414E",
+   "ptrs": [
+    "0x0F42"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ぐっ……う』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4164",
+   "addr": "0x4164",
+   "ptrs": [
+    "0x0F51"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くんっ！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4179",
+   "addr": "0x4179",
+   "ptrs": [
+    "0x0F57"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ふん、小僧が――」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x4197",
+   "addr": "0x4197",
+   "ptrs": [
+    "0x0F66"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「よくも――不知火流奥義！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x41B9",
+   "addr": "0x41B9",
+   "ptrs": [
+    "0x0F6C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「紅朱雀！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x41CD",
+   "addr": "0x41CD",
+   "ptrs": [
+    "0x0F84"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース{r}「ぬぉっ――うおぉぉぉっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ギース"
+  },
+  {
+   "id": "5/mai_X05:0x41F5",
+   "addr": "0x41F5",
+   "ptrs": [
+    "0x0FA8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『舞……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4207",
+   "addr": "0x4207",
+   "ptrs": [
+    "0x0FB7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「{giv}くん！　しっかりして、{r}{giv}くん！？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4232",
+   "addr": "0x4232",
+   "ptrs": [
+    "0x0FEE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ダメだ……俺が割り込めるような戦いじゃない……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x426C",
+   "addr": "0x426C",
+   "ptrs": [
+    "0x106A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "結局……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x4279",
+   "addr": "0x4279",
+   "ptrs": [
+    "0x1070"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "俺が意識を失っている間に、すべての決着はついた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x42AC",
+   "addr": "0x42AC",
+   "ptrs": [
+    "0x1076"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ギース・タワーは崩壊。ギース商事はその悪事を舞と、カレン、アイに暴かれて消滅。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x42FD",
+   "addr": "0x42FD",
+   "ptrs": [
+    "0x107C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "そして怪盗SHIRANUIは姿を消し――。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x4322",
+   "addr": "0x4322",
+   "ptrs": [
+    "0x1082",
+    "0x11A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "俺は……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x432F",
+   "addr": "0x432F",
+   "ptrs": [
+    "0x10A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞の弟{r}「兄ちゃん遅いよー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞の弟"
+  },
+  {
+   "id": "5/mai_X05:0x434D",
+   "addr": "0x434D",
+   "ptrs": [
+    "0x10B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞の弟{r}「いただきます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞の弟"
+  },
+  {
+   "id": "5/mai_X05:0x4369",
+   "addr": "0x4369",
+   "ptrs": [
+    "0x10D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "炎上するギース・タワーから、舞は俺を連れ出してくれた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x43A2",
+   "addr": "0x43A2",
+   "ptrs": [
+    "0x10DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "情けないと自分では思ったけれど、舞はそれまでのことも含めてすごく感謝してくれて……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x43F9",
+   "addr": "0x43F9",
+   "ptrs": [
+    "0x10E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "俺たちは付き合い始めてすぐ、こうして一緒に暮らすようになっていた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x443E",
+   "addr": "0x443E",
+   "ptrs": [
+    "0x10F4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「あなたと出会えてよかったわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4462",
+   "addr": "0x4462",
+   "ptrs": [
+    "0x10FA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん、何を今更』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x447A",
+   "addr": "0x447A",
+   "ptrs": [
+    "0x1109"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「だって……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x448E",
+   "addr": "0x448E",
+   "ptrs": [
+    "0x110F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「もしあなたと出会わなかったら、私は今頃どうしていたか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x44D0",
+   "addr": "0x44D0",
+   "ptrs": [
+    "0x1115"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「まだ怪盗を続けていたかもしれないし、ひょっとしたら捕まっていたかもしれない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4524",
+   "addr": "0x4524",
+   "ptrs": [
+    "0x1121"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「でも今、こうして何の心配もせず、無理もせず……幸せな気持ちいっぱいでいられるのは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x4582",
+   "addr": "0x4582",
+   "ptrs": [
+    "0x1130"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "舞{r}「全部、あなたのおかげよ……ありがとう。ふふっ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "舞"
+  },
+  {
+   "id": "5/mai_X05:0x45B8",
+   "addr": "0x45B8",
+   "ptrs": [
+    "0x118B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "――だけどあの日以来、怪盗SHIRANUI……舞さんは、ぱったりとその姿を消した。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x4605",
+   "addr": "0x4605",
+   "ptrs": [
+    "0x1191"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "噂では、ギース・タワーから転落したとも、警備の連中に捕まったとも、目的を果たして逃げ延びたとも……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x466C",
+   "addr": "0x466C",
+   "ptrs": [
+    "0x1197"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "色々言われてはいるけど、どれも確証はなかった。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x469D",
+   "addr": "0x469D",
+   "ptrs": [
+    "0x119D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "そしてギース商事は何事もなかったように存在していて……。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x46D8",
+   "addr": "0x46D8",
+   "ptrs": [
+    "0x11CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「おとなしくお縄につきなさーい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x4702",
+   "addr": "0x4702",
+   "ptrs": [
+    "0x11D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁ、はぁ……くそっ、舞さんみたいにはいかないなっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4740",
+   "addr": "0x4740",
+   "ptrs": [
+    "0x11D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アイ{r}「どこ行ったの、もうっ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アイ"
+  },
+  {
+   "id": "5/mai_X05:0x4764",
+   "addr": "0x4764",
+   "ptrs": [
+    "0x11EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "俺は、SHIRANUIの意志を告ぐ者、として……ギース商事の悪事を暴こうと、怪盗の真似事をしていた。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/mai_X05:0x47C3",
+   "addr": "0x47C3",
+   "ptrs": [
+    "0x11F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『とはいえ、こう手際が悪くちゃ、いつまで経っても……くそっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4807",
+   "addr": "0x4807",
+   "ptrs": [
+    "0x11F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「本当……見てられないわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  },
+  {
+   "id": "5/mai_X05:0x482D",
+   "addr": "0x482D",
+   "ptrs": [
+    "0x1215"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『SHIRANUI……舞さん、帰ってきてくれたんだね！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/mai_X05:0x4867",
+   "addr": "0x4867",
+   "ptrs": [
+    "0x121B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "？？？{r}「…………」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？？？"
+  }
+ ]
+}

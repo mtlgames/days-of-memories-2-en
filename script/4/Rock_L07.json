@@ -1,0 +1,419 @@
+{
+ "source": "4/scr/Rock_L07.sbd",
+ "entries": [
+  {
+   "id": "4/Rock_L07:0x0212",
+   "addr": "0x0212",
+   "ptrs": [
+    "0x001E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「次は男女ペアによる、二人三脚です。選手のみなさんは……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Rock_L07:0x0254",
+   "addr": "0x0254",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（あれぇ、テリー先生とロックだ。なんかもめてる？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x028E",
+   "addr": "0x028E",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「オレ、女と走るのなんか嫌だって言ってるだろ。なんで勝手に選手に……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x02DE",
+   "addr": "0x02DE",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「いいじゃないか、人数足りないんだから。ちょちょいと走って１位を取って来いよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L07:0x0336",
+   "addr": "0x0336",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「何ぼんやりしてるのよ。{giv}、出番{r}でしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L07:0x036A",
+   "addr": "0x036A",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　わたし？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x0384",
+   "addr": "0x0384",
+   "ptrs": [
+    "0x0078"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「アラ、ロック君とペアなんだ！　すごいじゃない、{giv}。しっかりやんなさいよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/Rock_L07:0x03D9",
+   "addr": "0x03D9",
+   "ptrs": [
+    "0x007E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『えー！　ロック君と！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x03FB",
+   "addr": "0x03FB",
+   "ptrs": [
+    "0x009F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「なんでオレが……、ぶつぶつ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x0423",
+   "addr": "0x0423",
+   "ptrs": [
+    "0x00A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの、よろしくね、ロック君』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x0449",
+   "addr": "0x0449",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……相手はアンタだったのか。足引っ張るなよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x0481",
+   "addr": "0x0481",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ひええ！　どうしよう！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x04A3",
+   "addr": "0x04A3",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「位置について、よーい……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Rock_L07:0x04C7",
+   "addr": "0x04C7",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「ドン！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Rock_L07:0x04D9",
+   "addr": "0x04D9",
+   "ptrs": [
+    "0x010B",
+    "0x01BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『１、２、１、２、……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x04F9",
+   "addr": "0x04F9",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うん、いい感じ、このままこのまま……あ、ヤダ、抜かされちゃうよ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x0545",
+   "addr": "0x0545",
+   "ptrs": [
+    "0x0117"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "抜き返す#自分たちのペースで走る",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L07:0x0565",
+   "addr": "0x0565",
+   "ptrs": [
+    "0x0127"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ロック君！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x057B",
+   "addr": "0x057B",
+   "ptrs": [
+    "0x0136"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「ん？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x058D",
+   "addr": "0x058D",
+   "ptrs": [
+    "0x013C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『行くよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x014B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……わかった。限界まで飛ばすぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x05CF",
+   "addr": "0x05CF",
+   "ptrs": [
+    "0x0166"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダダダダダッ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L07:0x05E0",
+   "addr": "0x05E0",
+   "ptrs": [
+    "0x016C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（す、すごいスピード！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x0600",
+   "addr": "0x0600",
+   "ptrs": [
+    "0x017E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "放送{r}「ゴォール！　１着はロック君、{giv}ちゃんペア！　おめでとうございます！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "放送"
+  },
+  {
+   "id": "4/Rock_L07:0x064D",
+   "addr": "0x064D",
+   "ptrs": [
+    "0x0196"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「やったぜ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x0665",
+   "addr": "0x0665",
+   "ptrs": [
+    "0x019C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『やったね！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x067B",
+   "addr": "0x067B",
+   "ptrs": [
+    "0x01A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（スゴイ！　ロック君とふたりで取った１位だ！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x06B1",
+   "addr": "0x06B1",
+   "ptrs": [
+    "0x01B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（でも、ペースを乱したら息が合わなくなっちゃうかも。このまま行こう）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/Rock_L07:0x06FD",
+   "addr": "0x06FD",
+   "ptrs": [
+    "0x01C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ワー！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/Rock_L07:0x0706",
+   "addr": "0x0706",
+   "ptrs": [
+    "0x01D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「残念だったな、３位か」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/Rock_L07:0x0728",
+   "addr": "0x0728",
+   "ptrs": [
+    "0x01F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「テリーがムリヤリ組ませるからだよ。オレひとりだったら、１位だったのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/Rock_L07:0x077A",
+   "addr": "0x077A",
+   "ptrs": [
+    "0x01FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ガーン！　そんな言い方……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

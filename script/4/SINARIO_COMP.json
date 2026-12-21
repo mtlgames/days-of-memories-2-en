@@ -1,0 +1,57 @@
+{
+ "source": "4/scr/SINARIO_COMP.sbd",
+ "entries": [
+  {
+   "id": "4/SINARIO_COMP:0x006A",
+   "addr": "0x006A",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「シナリオコンプリートか。嬉しいじゃねぇか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/SINARIO_COMP:0x009F",
+   "addr": "0x009F",
+   "ptrs": [
+    "0x003C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「これは俺たちからのプレゼントだ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/SINARIO_COMP:0x00CA",
+   "addr": "0x00CA",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}全員{r}{t13}「おめでとう！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "全員"
+  },
+  {
+   "id": "4/SINARIO_COMP:0x00E5",
+   "addr": "0x00E5",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}全員{r}{t13}「これからも、応援よろしく！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "全員"
+  }
+ ]
+}

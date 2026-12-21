@@ -1,0 +1,818 @@
+{
+ "source": "4/scr/OP_0702_3.sbd",
+ "entries": [
+  {
+   "id": "4/OP_0702_3:0x02AA",
+   "addr": "0x02AA",
+   "ptrs": [
+    "0x0015"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『――今日は、ずっとロック君の話題でもちきりだったね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x02E8",
+   "addr": "0x02E8",
+   "ptrs": [
+    "0x0024"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「そーね。ま、目の保養ができるのは、うれしいことだわ。うちの学校、ロクな男子がいないからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x034E",
+   "addr": "0x034E",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ、すごくモテるのに誰とも付き合わないもんね。ロック君ならＯＫなの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x03A2",
+   "addr": "0x03A2",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「年下だけど、あれだけの美貌ならね。お姉さんが、おいしく育ててみようかしら？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x03FA",
+   "addr": "0x03FA",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（……カオリって、ときどきコワイこと言うなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0430",
+   "addr": "0x0430",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「でも、今日はロック君だけじゃないのよ。なんか、すごくカッコイイ先生も赴任してきたんだって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0496",
+   "addr": "0x0496",
+   "ptrs": [
+    "0x0054"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ひょっとしたら私、そっちの方が好みかも！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x04CC",
+   "addr": "0x04CC",
+   "ptrs": [
+    "0x005A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『新しい先生？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x04E4",
+   "addr": "0x04E4",
+   "ptrs": [
+    "0x0060"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あっ、公園の方でまたみんなが集まってる！　{giv}、行くわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0529",
+   "addr": "0x0529",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ダッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x0530",
+   "addr": "0x0530",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああん、待ってよカオリィ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0554",
+   "addr": "0x0554",
+   "ptrs": [
+    "0x008A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ワーッ、ワーッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x0565",
+   "addr": "0x0565",
+   "ptrs": [
+    "0x0090"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「なんだ、バスケやってるだけじゃない。何事かしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x05A1",
+   "addr": "0x05A1",
+   "ptrs": [
+    "0x0096"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの金髪の人、すごい……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x05C5",
+   "addr": "0x05C5",
+   "ptrs": [
+    "0x009C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「シュートッッ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0702_3:0x05E0",
+   "addr": "0x05E0",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドカッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x05E9",
+   "addr": "0x05E9",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ワーーーッ！！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x05FA",
+   "addr": "0x05FA",
+   "ptrs": [
+    "0x00CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ヘイ！　そんなガードじゃ、俺からボールを取ることはできないぜ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0702_3:0x0645",
+   "addr": "0x0645",
+   "ptrs": [
+    "0x00D2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「キャー、スゴーイ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/OP_0702_3:0x0665",
+   "addr": "0x0665",
+   "ptrs": [
+    "0x00D8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}「テリー先生～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/OP_0702_3:0x0681",
+   "addr": "0x0681",
+   "ptrs": [
+    "0x00DE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『テリー先生？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0699",
+   "addr": "0x0699",
+   "ptrs": [
+    "0x00E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「へぇ～、あれがウワサの先生か。たくましい体してるわね。みんなが騒ぐのもわかるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x06F5",
+   "addr": "0x06F5",
+   "ptrs": [
+    "0x00EA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あの人……ロック君の』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0715",
+   "addr": "0x0715",
+   "ptrs": [
+    "0x00F0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0727",
+   "addr": "0x0727",
+   "ptrs": [
+    "0x00F6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロック！　おまえもそんなところで見てないで、こっちに来いよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0702_3:0x0771",
+   "addr": "0x0771",
+   "ptrs": [
+    "0x00FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "全女子{r}「キャアーー！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "全女子"
+  },
+  {
+   "id": "4/OP_0702_3:0x078B",
+   "addr": "0x078B",
+   "ptrs": [
+    "0x0102"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、ロック君』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x07A3",
+   "addr": "0x07A3",
+   "ptrs": [
+    "0x0123"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……バカ。いきなり目立ちすぎなんだよ、アンタ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0702_3:0x07DD",
+   "addr": "0x07DD",
+   "ptrs": [
+    "0x0132"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「みんな、俺たちを歓迎してくれてるんだろう？　期待には応えないとな」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0702_3:0x082B",
+   "addr": "0x082B",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「笑われ役は、テリーひとりでやれよな。オレはゴメンだぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0702_3:0x086D",
+   "addr": "0x086D",
+   "ptrs": [
+    "0x013E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「ちょっと、あのふたりってどういう関係なの？　家族？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/OP_0702_3:0x08AD",
+   "addr": "0x08AD",
+   "ptrs": [
+    "0x0144"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}「ううん、名前は違うし……。でも、同じアメリカ人よね？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/OP_0702_3:0x08EF",
+   "addr": "0x08EF",
+   "ptrs": [
+    "0x014A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子３{r}「なんでも、両親のいないロック君を、幼い頃からテリー先生が面倒みてたらしいわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子３"
+  },
+  {
+   "id": "4/OP_0702_3:0x0949",
+   "addr": "0x0949",
+   "ptrs": [
+    "0x0150"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子３{r}「この町でも、ふたりで寮暮らしなんだって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子３"
+  },
+  {
+   "id": "4/OP_0702_3:0x097D",
+   "addr": "0x097D",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ナニそれ！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0997",
+   "addr": "0x0997",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x09AB",
+   "addr": "0x09AB",
+   "ptrs": [
+    "0x0186"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あんな美形ふたりが、血のつながらない親子として生活してる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x09F3",
+   "addr": "0x09F3",
+   "ptrs": [
+    "0x018C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「その設定おいしすぎ！　養父と養子！　ひとつ屋根の下！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0A35",
+   "addr": "0x0A35",
+   "ptrs": [
+    "0x0192"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「手と手を取り合い、寄り添うふたり！　金髪イケメン！　周囲からの迫害！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0A87",
+   "addr": "0x0A87",
+   "ptrs": [
+    "0x01A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あ、もうダメ。たまんない。クラクラしてきた……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0AC3",
+   "addr": "0x0AC3",
+   "ptrs": [
+    "0x01A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、興奮しすぎだよカオリ！　ヘンな妄想が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0B01",
+   "addr": "0x0B01",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「あんなふたりに、たちうちできるわけないわぁ。雷門学園は彼らに牛耳られたも同然ね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0B61",
+   "addr": "0x0B61",
+   "ptrs": [
+    "0x01B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なんのこっちゃ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0B7B",
+   "addr": "0x0B7B",
+   "ptrs": [
+    "0x01B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「ヘイ、ガール！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0702_3:0x0B96",
+   "addr": "0x0B96",
+   "ptrs": [
+    "0x01BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ポーン{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x0B9F",
+   "addr": "0x0B9F",
+   "ptrs": [
+    "0x01D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガシッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0702_3:0x0BA8",
+   "addr": "0x0BA8",
+   "ptrs": [
+    "0x01D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　ボール？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0BC2",
+   "addr": "0x0BC2",
+   "ptrs": [
+    "0x01F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「キミ、昨日会った子だろう？　このスクールの子だったのかい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0702_3:0x0C08",
+   "addr": "0x0C08",
+   "ptrs": [
+    "0x01FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ……あのときはごめんなさい。わたし、動転しちゃって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0C48",
+   "addr": "0x0C48",
+   "ptrs": [
+    "0x020D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ノープロブレムさ。これからヨロシクな！　ロックとも友達になってやってくれよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0702_3:0x0CA0",
+   "addr": "0x0CA0",
+   "ptrs": [
+    "0x0213"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0CB4",
+   "addr": "0x0CB4",
+   "ptrs": [
+    "0x0234"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「やめろよな。恥ずかしい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0702_3:0x0CD8",
+   "addr": "0x0CD8",
+   "ptrs": [
+    "0x023A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ロックも遠慮するな！　わからないことがあったら、みんなに助けてもらうんだぞ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0702_3:0x0D32",
+   "addr": "0x0D32",
+   "ptrs": [
+    "0x0240"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「……ガキじゃねぇよ、もう」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0702_3:0x0D58",
+   "addr": "0x0D58",
+   "ptrs": [
+    "0x0246"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（ロック君……テリーさんと違って、恥ずかしがり屋さんみたいだなぁ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0DA2",
+   "addr": "0x0DA2",
+   "ptrs": [
+    "0x024C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子１{r}「ちょっと、{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子１"
+  },
+  {
+   "id": "4/OP_0702_3:0x0DBD",
+   "addr": "0x0DBD",
+   "ptrs": [
+    "0x0252"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0DCD",
+   "addr": "0x0DCD",
+   "ptrs": [
+    "0x0273"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子２{r}「あんた、いつの間に知り合いになってんのよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子２"
+  },
+  {
+   "id": "4/OP_0702_3:0x0E05",
+   "addr": "0x0E05",
+   "ptrs": [
+    "0x0279"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子３{r}「ズルイわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子３"
+  },
+  {
+   "id": "4/OP_0702_3:0x0E1F",
+   "addr": "0x0E1F",
+   "ptrs": [
+    "0x027F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "女子４{r}「天然な顔して、卑怯なんだから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "女子４"
+  },
+  {
+   "id": "4/OP_0702_3:0x0E4B",
+   "addr": "0x0E4B",
+   "ptrs": [
+    "0x0285"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『な、なんでわたしが……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0702_3:0x0E6D",
+   "addr": "0x0E6D",
+   "ptrs": [
+    "0x0294"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ヘェ。オクテな{giv}にしては、めずらしい光景ねー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0702_3:0x0EA6",
+   "addr": "0x0EA6",
+   "ptrs": [
+    "0x029A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ちょっと、見てないで助けてよ～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

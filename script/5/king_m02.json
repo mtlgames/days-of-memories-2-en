@@ -1,0 +1,407 @@
+{
+ "source": "5/scr/king_m02.sbd",
+ "entries": [
+  {
+   "id": "5/king_m02:0x012F",
+   "addr": "0x012F",
+   "ptrs": [
+    "0x0039"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ？　珍しいですね、こんなとこで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x015D",
+   "addr": "0x015D",
+   "ptrs": [
+    "0x003F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「いや、ちょっと散歩にね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0181",
+   "addr": "0x0181",
+   "ptrs": [
+    "0x0045"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、マロンも一緒なんだ。よう、マロン』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x01B1",
+   "addr": "0x01B1",
+   "ptrs": [
+    "0x004B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マロン{r}「にゃー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マロン"
+  },
+  {
+   "id": "5/king_m02:0x01C5",
+   "addr": "0x01C5",
+   "ptrs": [
+    "0x0051"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『暑そうだなー、マロン。夏は猫も大変だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x01F7",
+   "addr": "0x01F7",
+   "ptrs": [
+    "0x0057"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「これでもトリミングに連れてったりしてるんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0231",
+   "addr": "0x0231",
+   "ptrs": [
+    "0x005D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『へー、そうなんだ。やっぱり夏は短めにするんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x026F",
+   "addr": "0x026F",
+   "ptrs": [
+    "0x0063"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「どうかな。トリマーさんに任せてるから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x02A1",
+   "addr": "0x02A1",
+   "ptrs": [
+    "0x0069"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『マロンはどっちが好き？　短いのと、長いのとさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x02D9",
+   "addr": "0x02D9",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マロン{r}「うにゃー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マロン"
+  },
+  {
+   "id": "5/king_m02:0x02EF",
+   "addr": "0x02EF",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あはは。何言ってるのかわかんねー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x031B",
+   "addr": "0x031B",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くんは猫が好きなのかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0342",
+   "addr": "0x0342",
+   "ptrs": [
+    "0x0081"
+   ],
+   "box": "choice",
+   "max": 255,
+   "jp": "大好きです#そうでもないかな",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "5/king_m02:0x035E",
+   "addr": "0x035E",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『好きですよー。でも俺、スタジオに住み込みだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x0398",
+   "addr": "0x0398",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「あ、そうか。カレンさんの家だっけ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x03C6",
+   "addr": "0x03C6",
+   "ptrs": [
+    "0x00A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうです。だから、自分では飼えないんですよね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x03FE",
+   "addr": "0x03FE",
+   "ptrs": [
+    "0x00AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「じゃあ、今度私のかわりにマロンを散歩に連れていってみるかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0448",
+   "addr": "0x0448",
+   "ptrs": [
+    "0x00B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『散歩って、マロンは抱かれてるだけじゃないですか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x0482",
+   "addr": "0x0482",
+   "ptrs": [
+    "0x00C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「あはは。いいトレーニングだと思えば」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x04B2",
+   "addr": "0x04B2",
+   "ptrs": [
+    "0x00C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『うー、マロンもかわいいし、考えておきます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x04E6",
+   "addr": "0x04E6",
+   "ptrs": [
+    "0x00CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「よろしく頼むよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0502",
+   "addr": "0x0502",
+   "ptrs": [
+    "0x00D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マロン{r}「みゃー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マロン"
+  },
+  {
+   "id": "5/king_m02:0x0516",
+   "addr": "0x0516",
+   "ptrs": [
+    "0x00E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『猫だけが好きってわけじゃないんですけどね～。犬もかわいいし、動物は全部好きですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x0572",
+   "addr": "0x0572",
+   "ptrs": [
+    "0x00EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「そっか。だけど、猫だけの良さもたくさんあるんだよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x05B0",
+   "addr": "0x05B0",
+   "ptrs": [
+    "0x00F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そうなんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x05CC",
+   "addr": "0x05CC",
+   "ptrs": [
+    "0x00F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「そうさ。必要以上に媚びないし、だけど甘えるときは心の底から甘えたりね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x061E",
+   "addr": "0x061E",
+   "ptrs": [
+    "0x00FE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『キングさんって本当に猫が大好きなんですねえ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x0654",
+   "addr": "0x0654",
+   "ptrs": [
+    "0x0104"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「{giv}くんも、もっと猫のことを知れば、きっと好きになるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  },
+  {
+   "id": "5/king_m02:0x0695",
+   "addr": "0x0695",
+   "ptrs": [
+    "0x010A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『どうかなー。じゃあ、もっとマロンと仲良くなってみようかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "5/king_m02:0x06D9",
+   "addr": "0x06D9",
+   "ptrs": [
+    "0x0110"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マロン{r}「うにゃ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マロン"
+  },
+  {
+   "id": "5/king_m02:0x06ED",
+   "addr": "0x06ED",
+   "ptrs": [
+    "0x011F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "キング{r}「ははは。マロンもよろしくってさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "キング"
+  }
+ ]
+}

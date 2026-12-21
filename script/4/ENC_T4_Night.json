@@ -1,0 +1,122 @@
+{
+ "source": "4/scr/ENC_T4_Night.sbd",
+ "entries": [
+  {
+   "id": "4/ENC_T4_Night:0x007E",
+   "addr": "0x007E",
+   "ptrs": [
+    "0x0037"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『何の本読んでるんですか、アルバさん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x00AE",
+   "addr": "0x00AE",
+   "ptrs": [
+    "0x003D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "アルバ{r}「中国拳法の本だよ。力学へのアプローチが実に興味深い」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アルバ"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x00EE",
+   "addr": "0x00EE",
+   "ptrs": [
+    "0x0043"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うーん。好奇心旺盛なところがまた、デキル男って感じだね）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x0130",
+   "addr": "0x0130",
+   "ptrs": [
+    "0x0056"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「{giv}、寝る前に歯みがきしなさい{r}よー」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x015D",
+   "addr": "0x015D",
+   "ptrs": [
+    "0x005C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『はぁーい。また後でね～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x017F",
+   "addr": "0x017F",
+   "ptrs": [
+    "0x0062"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}母{r}{t13}「お口をきれいにしておかないと、男の子にキスしてもらえないわよー？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "母"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x01CC",
+   "addr": "0x01CC",
+   "ptrs": [
+    "0x0068"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『そーゆー脅し方はやめて、ママ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x01F6",
+   "addr": "0x01F6",
+   "ptrs": [
+    "0x0071"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今夜もぐっすり寝れそうだな。おやすみなさ……あれ？　カオリからメールが来てる』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T4_Night:0x024E",
+   "addr": "0x024E",
+   "ptrs": [
+    "0x0077"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『なになに。「早く腕枕してくれる人みつけなさい」！？　もう、カオリってばッ！』 {eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

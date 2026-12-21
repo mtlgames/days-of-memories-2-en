@@ -1,0 +1,5386 @@
+{
+ "source": "arm9.bin",
+ "entries": [
+  {
+   "id": "arm9:0x02032B94",
+   "addr": "0x02032B94",
+   "ptrs": [
+    "0x0201AFF8"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "最初からはじめる#%d月%d日からはじめる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032C44",
+   "addr": "0x02032C44",
+   "ptrs": [
+    "0x0201BFF0"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "名字",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032C4C",
+   "addr": "0x02032C4C",
+   "ptrs": [
+    "0x0201BFF4"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "を入力してください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032C64",
+   "addr": "0x02032C64",
+   "ptrs": [
+    "0x0201BFF8"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "最大３文字です。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032C78",
+   "addr": "0x02032C78",
+   "ptrs": [
+    "0x0201C2D4"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "名字",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032C80",
+   "addr": "0x02032C80",
+   "ptrs": [
+    "0x0201C2D8"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "名前",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032CD8",
+   "addr": "0x02032CD8",
+   "ptrs": [
+    "0x0201D2B8"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "移動先を選んでください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032D20",
+   "addr": "0x02032D20",
+   "ptrs": [
+    "0x0201E518"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "& Thanks for",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032D30",
+   "addr": "0x02032D30",
+   "ptrs": [
+    "0x0201E51C"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "      playing you!",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032D44",
+   "addr": "0x02032D44",
+   "ptrs": [
+    "0x0201ECC8"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "メニューから Ｅｘｔｒａ が",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02032D60",
+   "addr": "0x02032D60",
+   "ptrs": [
+    "0x0201ECCC"
+   ],
+   "box": "shared_ui",
+   "max": 0,
+   "jp": "選択できるようになりました。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033ABC",
+   "addr": "0x02033ABC",
+   "ptrs": [
+    "0x02033BF0"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "庵",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033AC0",
+   "addr": "0x02033AC0",
+   "ptrs": [
+    "0x02033BEC"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "京",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033AC4",
+   "addr": "0x02033AC4",
+   "ptrs": [
+    "0x02033BE8"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "雫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033AC8",
+   "addr": "0x02033AC8",
+   "ptrs": [
+    "0x02033BE4"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "舞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033CF8",
+   "addr": "0x02033CF8",
+   "ptrs": [
+    "0x02033AD4"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "をヲ",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033D00",
+   "addr": "0x02033D00",
+   "ptrs": [
+    "0x02033B3C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "んン",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033D08",
+   "addr": "0x02033D08",
+   "ptrs": [
+    "0x02033BD4"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "香澄",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D10",
+   "addr": "0x02033D10",
+   "ptrs": [
+    "0x02033BF4"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "Ｋ´",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D18",
+   "addr": "0x02033D18",
+   "ptrs": [
+    "0x02033BDC"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "アイ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D38",
+   "addr": "0x02033D38",
+   "ptrs": [
+    "0x02033C04"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "ロック",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D48",
+   "addr": "0x02033D48",
+   "ptrs": [
+    "0x02033BE0"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "キング",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D50",
+   "addr": "0x02033D50",
+   "ptrs": [
+    "0x02033BCC"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "カレン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D78",
+   "addr": "0x02033D78",
+   "ptrs": [
+    "0x02033BD0"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "アテナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D80",
+   "addr": "0x02033D80",
+   "ptrs": [
+    "0x02033BD8"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "キサラ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D88",
+   "addr": "0x02033D88",
+   "ptrs": [
+    "0x02033B10"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ぬヌ濡",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033D90",
+   "addr": "0x02033D90",
+   "ptrs": [
+    "0x02033C0C"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "カオリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033D98",
+   "addr": "0x02033D98",
+   "ptrs": [
+    "0x02033BFC"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "テリー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033DA8",
+   "addr": "0x02033DA8",
+   "ptrs": [
+    "0x02033C00"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "リョウ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033DC0",
+   "addr": "0x02033DC0",
+   "ptrs": [
+    "0x02033C08"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "アルバ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033DFC",
+   "addr": "0x02033DFC",
+   "ptrs": [
+    "0x02033BF8"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "アッシュ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033E20",
+   "addr": "0x02033E20",
+   "ptrs": [
+    "0x02033B9C"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "きもだめし",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033E2C",
+   "addr": "0x02033E2C",
+   "ptrs": [
+    "0x02033BA0"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "仮面の少女",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033E68",
+   "addr": "0x02033E68",
+   "ptrs": [
+    "0x02033B98"
+   ],
+   "box": "label",
+   "max": 0,
+   "jp": "ｴﾝﾄﾞﾚｽ･ｽﾊﾟｲﾗﾙ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02033E78",
+   "addr": "0x02033E78",
+   "ptrs": [
+    "0x02033B24"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "るル瑠塁涙累類",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033E88",
+   "addr": "0x02033E88",
+   "ptrs": [
+    "0x02033B4C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "むム務夢無牟矛霧鵡椋婿娘",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033EA4",
+   "addr": "0x02033EA4",
+   "ptrs": [
+    "0x02033B50"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ねネ禰祢寧葱猫熱年念捻撚燃粘",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033EC4",
+   "addr": "0x02033EC4",
+   "ptrs": [
+    "0x02033B44"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "のノ乃廼之埜嚢悩濃納能脳膿農覗蚤",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033EE8",
+   "addr": "0x02033EE8",
+   "ptrs": [
+    "0x02033B04"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "みミ味未魅巳箕岬密蜜湊蓑稔脈妙粍民眠",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033F10",
+   "addr": "0x02033F10",
+   "ptrs": [
+    "0x02033B68"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "めメ冥名命明盟迷銘鳴姪牝滅免棉綿緬面麺",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033F38",
+   "addr": "0x02033F38",
+   "ptrs": [
+    "0x02033ADC"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "わワ倭和話歪賄脇惑枠鷲亙亘鰐詫藁蕨椀湾碗腕",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033F64",
+   "addr": "0x02033F64",
+   "ptrs": [
+    "0x02033B48"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "らラ羅螺裸来莱頼雷洛絡落酪乱卵嵐欄濫藍蘭覧",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033F90",
+   "addr": "0x02033F90",
+   "ptrs": [
+    "0x02033B7C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "なナ奈那内乍凪薙謎灘捺鍋楢馴縄畷南楠軟難汝",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033FBC",
+   "addr": "0x02033FBC",
+   "ptrs": [
+    "0x02033B58"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "にニ二尼弐迩匂賑肉虹廿日乳入如尿韮任妊忍認",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02033FE8",
+   "addr": "0x02033FE8",
+   "ptrs": [
+    "0x02033B64"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "やゃヤャ也冶夜爺耶野弥矢厄役約薬訳躍靖柳薮鑓",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034018",
+   "addr": "0x02034018",
+   "ptrs": [
+    "0x02033B6C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "もモ摸模茂妄孟毛猛盲網耗蒙儲木黙目杢勿餅尤戻籾貰問悶紋門匁",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034054",
+   "addr": "0x02034054",
+   "ptrs": [
+    "0x02033B78"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ろロ呂魯櫓炉賂路露労婁廊弄朗楼榔浪漏牢狼篭老聾蝋郎六麓禄肋録論",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034094",
+   "addr": "0x02034094",
+   "ptrs": [
+    "0x02033B80"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "うぅウゥヴ右宇烏羽迂雨卯鵜窺丑碓臼渦嘘唄欝蔚鰻姥厩浦瓜閏噂云運雲",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020340D8",
+   "addr": "0x020340D8",
+   "ptrs": [
+    "0x02033AF0"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "まマ摩磨魔麻埋妹昧枚毎哩槙幕膜枕鮪柾鱒桝亦俣又抹末沫迄侭繭麿万慢満漫蔓",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034120",
+   "addr": "0x02034120",
+   "ptrs": [
+    "0x02033B34"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "つづっツヅッ津墜椎槌追鎚痛通塚栂掴槻佃漬柘辻蔦綴鍔椿潰坪壷嬬紬爪吊釣鶴",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034168",
+   "addr": "0x02034168",
+   "ptrs": [
+    "0x02033B88"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "れレ令伶例冷励嶺怜玲礼苓鈴隷零霊麗齢暦歴列劣烈裂廉恋憐漣煉簾練聯蓮連錬",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020341B0",
+   "addr": "0x020341B0",
+   "ptrs": [
+    "0x02033AE8"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ゆゅユュ愉愈油癒諭輸唯佑優勇友宥幽悠憂揖有柚湧涌猶猷由祐裕誘遊邑郵雄融夕",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020341FC",
+   "addr": "0x020341FC",
+   "ptrs": [
+    "0x02033B84"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "おぉオォ於汚甥凹央奥往応押旺横欧殴王翁襖鴬鴎黄岡沖荻億屋憶臆桶牡乙俺卸恩温穏音",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x0203424C",
+   "addr": "0x0203424C",
+   "ptrs": [
+    "0x02033AEC"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "へべぺヘベペ丙併兵塀幣平弊柄並蔽閉陛米頁僻壁癖碧別瞥蔑箆偏変片篇編辺返遍便勉娩弁鞭",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020342A0",
+   "addr": "0x020342A0",
+   "ptrs": [
+    "0x02033B70"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "すずスズ笥諏須酢図厨逗吹垂帥推水炊睡粋翠衰遂酔錐錘随瑞髄崇嵩数枢趨雛据杉椙菅頗雀裾澄摺寸",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020342FC",
+   "addr": "0x020342FC",
+   "ptrs": [
+    "0x02033AE4"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "よょヨョ予余与誉輿預傭幼妖容庸揚揺擁曜楊様洋溶熔用窯羊耀葉蓉要謡踊遥陽養慾抑欲沃浴翌翼淀",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034358",
+   "addr": "0x02034358",
+   "ptrs": [
+    "0x02033B5C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "あぁアァ亜唖娃阿哀愛挨姶逢葵茜穐悪握渥旭葦芦鯵梓圧斡扱宛姐虻飴絢綾鮎或粟袷安庵按暗案闇鞍杏",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020343B4",
+   "addr": "0x020343B4",
+   "ptrs": [
+    "0x02033B00"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもや　ゆ　よらりるれろわ　を　ん",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x0203441C",
+   "addr": "0x0203441C",
+   "ptrs": [
+    "0x02033B08"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "くぐクグ九倶句区狗玖矩苦躯駆駈駒具愚虞喰空偶寓遇隅串櫛釧屑屈掘窟沓靴轡窪熊隈粂栗繰桑鍬勲君薫訓群軍郡",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034484",
+   "addr": "0x02034484",
+   "ptrs": [
+    "0x02033B1C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "えぇエェ荏餌叡営嬰影映曳栄永泳洩瑛盈穎頴英衛詠鋭液疫益駅悦謁越閲榎厭円園堰奄宴延怨掩援沿演炎焔煙燕猿縁艶苑薗遠鉛鴛塩",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020344FC",
+   "addr": "0x020344FC",
+   "ptrs": [
+    "0x02033B0C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "いぃイィ以伊位依偉囲夷委威尉惟意慰易椅為畏異移維緯胃萎衣謂違遺医井亥域育郁磯一壱溢逸稲茨芋鰯允印咽員因姻引飲淫胤蔭院陰隠韻吋",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x0203457C",
+   "addr": "0x0203457C",
+   "ptrs": [
+    "0x02033ACC"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "りリ利吏履李梨理璃痢裏裡里離陸律率立葎掠略劉流溜琉留硫粒隆竜龍侶慮旅虜了亮僚両凌寮料梁涼猟療瞭稜糧良諒遼量陵領力緑倫厘林淋燐琳臨輪隣鱗麟",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034608",
+   "addr": "0x02034608",
+   "ptrs": [
+    "0x02033B18"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ０１２３４５６７８９＃／％！？＠－♪",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034698",
+   "addr": "0x02034698",
+   "ptrs": [
+    "0x02033B40"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "てでテデ亭低停偵剃貞呈堤定帝底庭廷弟悌抵挺提梯汀碇禎程締艇訂諦蹄逓邸鄭釘鼎泥摘擢敵滴的笛適鏑溺哲徹撤轍迭鉄典填天展店添纏甜貼転顛点伝殿澱田電",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034728",
+   "addr": "0x02034728",
+   "ptrs": [
+    "0x02033AE0"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ふぶぷフブプ不付埠夫婦富冨布府怖扶敷斧普浮父符腐膚芙譜負賦赴阜附侮撫武舞葡蕪部封楓風葺蕗伏副復幅服福腹複覆淵弗払沸仏物鮒分吻噴墳憤扮焚奮粉糞紛雰文聞",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020347C0",
+   "addr": "0x020347C0",
+   "ptrs": [
+    "0x02033B20"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ちぢチヂ値知地弛恥智池痴稚置致蜘遅馳築畜竹筑蓄逐秩窒茶嫡着中仲宙忠抽昼柱注虫衷註酎鋳駐樗瀦猪苧著貯丁兆凋喋寵帖帳庁弔張彫徴懲挑暢朝潮牒町眺聴脹腸蝶調諜超跳銚長頂鳥勅捗直朕沈珍賃鎮陳",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034878",
+   "addr": "0x02034878",
+   "ptrs": [
+    "0x02033AD0"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ひびぴヒビピ匪卑否妃庇彼悲扉批披斐比泌疲皮碑秘緋罷肥被誹費避非飛樋簸備尾微枇毘琵眉美鼻柊稗匹疋髭彦膝菱肘弼必畢筆逼桧姫媛紐百謬俵彪標氷漂瓢票表評豹廟描病秒苗錨鋲蒜蛭鰭品彬斌浜瀕貧賓頻敏瓶",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034934",
+   "addr": "0x02034934",
+   "ptrs": [
+    "0x02033AF8"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ほぼぽホボポ保舗鋪圃捕歩甫補輔穂募墓慕戊暮母簿菩倣俸包呆報奉宝峰峯崩庖抱捧放方朋法泡烹砲縫胞芳萌蓬蜂褒訪豊邦鋒飽鳳鵬乏亡傍剖坊妨帽忘忙房暴望某棒冒紡肪膨謀貌貿鉾防吠頬北僕卜墨撲朴牧睦穆釦勃没殆堀幌奔本翻凡盆",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034A04",
+   "addr": "0x02034A04",
+   "ptrs": [
+    "0x02033B74"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "そぞソゾ噌塑岨措曾曽楚狙疏疎礎祖租粗素組蘇訴阻遡鼠僧創双叢倉喪壮奏爽宋層匝惣想捜掃挿掻操早曹巣槍槽漕燥争痩相窓糟総綜聡草荘葬蒼藻装走送遭鎗霜騒像増憎臓蔵贈造促側則即息捉束測足速俗属賊族続卒袖其揃存孫尊損村遜",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034AD4",
+   "addr": "0x02034AD4",
+   "ptrs": [
+    "0x02033B30"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "けげケゲ卦袈祁係傾刑兄啓圭珪型契形径恵慶慧憩掲携敬景桂渓畦稽系経継繋罫茎荊蛍計詣警軽頚鶏芸迎鯨劇戟撃激隙桁傑欠決潔穴結血訣月件倹倦健兼券剣喧圏堅嫌建憲懸拳捲検権牽犬献研硯絹県肩見謙賢軒遣鍵険顕験鹸元原厳幻弦減源玄現絃舷言諺限",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034BB8",
+   "addr": "0x02034BB8",
+   "ptrs": [
+    "0x02033B28"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "ただタダ他多太汰詑唾堕妥惰打柁舵楕陀駄騨体堆対耐岱帯待怠態戴替泰滞胎腿苔袋貸退逮隊黛鯛代台大第醍題鷹滝瀧卓啄宅托択拓沢濯琢託鐸濁諾茸凧蛸只叩但達辰奪脱巽竪辿棚谷狸鱈樽誰丹単嘆坦担探旦歎淡湛炭短端箪綻耽胆蛋誕鍛団壇弾断暖檀段男談",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034C9C",
+   "addr": "0x02034C9C",
+   "ptrs": [
+    "0x02033B54"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "さざサザ些佐叉唆嵯左差査沙瑳砂詐鎖裟坐座挫債催再最哉塞妻宰彩才採栽歳済災采犀砕砦祭斎細菜裁載際剤在材罪財冴坂阪堺榊肴咲崎埼碕鷺作削咋搾昨朔柵窄策索錯桜鮭笹匙冊刷察拶撮擦札殺薩雑皐鯖捌錆鮫皿晒三傘参山惨撒散桟燦珊産算纂蚕讃賛酸餐斬暫残",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034D88",
+   "addr": "0x02034D88",
+   "ptrs": [
+    "0x02033AD8"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "せぜセゼ世瀬畝是凄制勢姓征性成政整星晴棲栖正清牲生盛精聖声製西誠誓請逝醒青静斉税脆隻席惜戚斥昔析石積籍績脊責赤跡蹟碩切拙接摂折設窃節説雪絶舌蝉仙先千占宣専尖川戦扇撰栓栴泉浅洗染潜煎煽旋穿箭線繊羨腺舛船薦詮賎践選遷銭銑閃鮮前善漸然全禅繕膳糎",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034E78",
+   "addr": "0x02034E78",
+   "ptrs": [
+    "0x02033AF4"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "とどトド兎吐堵塗妬屠徒斗杜渡登菟賭途都鍍砥砺努度土奴怒倒党冬凍刀唐塔塘套宕島嶋悼投搭東桃梼棟盗淘湯涛灯燈当痘祷等答筒糖統到董蕩藤討謄豆踏逃透鐙陶頭騰闘働動同堂導憧撞洞瞳童胴萄道銅峠鴇匿得徳涜特督禿篤毒独読栃橡凸突椴届鳶苫寅酉瀞噸屯惇敦沌豚遁頓呑曇鈍",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02034F74",
+   "addr": "0x02034F74",
+   "ptrs": [
+    "0x02033B60"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "はばぱハバパ巴把播覇杷波派琶破婆罵芭馬俳廃拝排敗杯盃牌背肺輩配倍培媒梅楳煤狽買売賠陪這蝿秤矧萩伯剥博拍柏泊白箔粕舶薄迫曝漠爆縛莫駁麦函箱硲箸肇筈櫨幡肌畑畠八鉢溌発醗髪伐罰抜筏閥鳩噺塙蛤隼伴判半反叛帆搬斑板氾汎版犯班畔繁般藩販範釆煩頒飯挽晩番盤磐蕃蛮",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02035070",
+   "addr": "0x02035070",
+   "ptrs": [
+    "0x02033AFC"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "こごコゴ乎個古呼固姑孤己庫弧戸故枯湖狐糊袴股胡菰虎誇跨鈷雇顧鼓五互伍午呉吾娯後御悟梧檎瑚碁語誤護醐乞鯉交佼侯候倖光公功効勾厚口向后喉坑垢好孔孝宏工巧巷幸広庚康弘恒慌抗拘控攻昂晃更杭校梗構江洪浩港溝甲皇硬稿糠紅紘絞綱耕考肯肱腔膏航荒行衡講貢購郊酵鉱砿鋼閤降項香高鴻剛劫号合壕拷濠豪轟麹克刻告国穀酷鵠黒獄漉腰甑忽惚骨狛込此頃今困坤墾婚恨懇昏昆根梱混痕紺艮魂",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x020351D4",
+   "addr": "0x020351D4",
+   "ptrs": [
+    "0x02033B2C"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "きぎキギ企伎危喜器基奇嬉寄岐希幾忌揮机旗既期棋棄機帰毅気汽畿祈季稀紀徽規記貴起軌輝飢騎鬼亀偽儀妓宜戯技擬欺犠疑祇義蟻誼議掬菊鞠吉吃喫桔橘詰砧杵黍却客脚虐逆丘久仇休及吸宮弓急救朽求汲泣灸球究窮笈級糾給旧牛去居巨拒拠挙渠虚許距鋸漁禦魚亨享京供侠僑兇競共凶協匡卿叫喬境峡強彊怯恐恭挟教橋況狂狭矯胸脅興蕎郷鏡響饗驚仰凝尭暁業局曲極玉桐粁僅勤均巾錦斤欣欽琴禁禽筋緊芹菌衿襟謹近金吟銀",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x0203534C",
+   "addr": "0x0203534C",
+   "ptrs": [
+    "0x02033B38"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "かがカガ下化仮何伽価佳加可嘉夏嫁家寡科暇果架歌河火珂禍禾稼箇花苛茄荷華菓蝦課嘩貨迦過霞蚊俄峨我牙画臥芽蛾賀雅餓駕介会解回塊壊廻快怪悔恢懐戒拐改魁晦械海灰界皆絵芥蟹開階貝凱劾外咳害崖慨概涯碍蓋街該鎧骸浬馨蛙垣柿蛎鈎劃嚇各廓拡撹格核殻獲確穫覚角赫較郭閣隔革学岳楽額顎掛笠樫橿梶鰍潟割喝恰括活渇滑葛褐轄且鰹叶椛樺鞄株兜竃蒲釜鎌噛鴨栢茅萱粥刈苅瓦乾侃冠寒刊勘勧巻喚堪姦完官寛干幹患感慣憾換敢柑桓棺款歓汗漢澗潅環甘監看竿管簡緩缶翰肝艦莞観諌貫還鑑間閑関陥韓館舘丸含岸巌玩癌眼岩翫贋雁頑顔願",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x0203552C",
+   "addr": "0x0203552C",
+   "ptrs": [
+    "0x02033B14"
+   ],
+   "box": "name_entry_jp",
+   "max": 0,
+   "jp": "しじシジ仕仔伺使刺司史嗣四士始姉姿子屍市師志思指支孜斯施旨枝止死氏獅祉私糸紙紫肢脂至視詞詩試誌諮資賜雌飼歯事似侍児字寺慈持時次滋治爾璽痔磁示而耳自蒔辞汐鹿式識鴫竺軸宍雫七叱執失嫉室悉湿漆疾質実蔀篠偲柴芝屡蕊縞舎写射捨赦斜煮社紗者謝車遮蛇邪借勺尺杓灼爵酌釈錫若寂弱惹主取守手朱殊狩珠種腫趣酒首儒受呪寿授樹綬需囚収周宗就州修愁拾洲秀秋終繍習臭舟蒐衆襲讐蹴輯週酋酬集醜什住充十従戎柔汁渋獣縦重銃叔夙宿淑祝縮粛塾熟出術述俊峻春瞬竣舜駿准循旬楯殉淳準潤盾純巡遵醇順処初所暑曙渚庶緒署書薯藷諸助叙女序徐恕鋤除傷償勝匠升召哨商唱嘗奨妾娼宵将小少尚庄床廠彰承抄招掌捷昇昌昭晶松梢樟樵沼消渉湘焼焦照症省硝礁祥称章笑粧紹肖菖蒋蕉衝裳訟証詔詳象賞醤鉦鍾鐘障鞘上丈丞乗冗剰城場壌嬢常情擾条杖浄状畳穣蒸譲醸錠嘱埴飾拭植殖燭織職色触食蝕辱尻伸信侵唇娠寝審心慎振新晋森榛浸深申疹真神秦紳臣芯薪親診身辛進針震人仁刃塵壬尋甚尽腎訊迅陣靭",
+   "en": "",
+   "status": "data"
+  },
+  {
+   "id": "arm9:0x02035BE4",
+   "addr": "0x02035BE4",
+   "ptrs": [
+    "0x020298E4"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "ロード",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035BEC",
+   "addr": "0x02035BEC",
+   "ptrs": [
+    "0x0202A3B0"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "※データが破損しています",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C0C",
+   "addr": "0x02035C0C",
+   "ptrs": [
+    "0x0202A3B8"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "／",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C10",
+   "addr": "0x02035C10",
+   "ptrs": [
+    "0x0202A3BC"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "８",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C14",
+   "addr": "0x02035C14",
+   "ptrs": [
+    "0x0202A3C0"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "１２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C1C",
+   "addr": "0x02035C1C",
+   "ptrs": [
+    "0x0202A3C4"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "１５",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C24",
+   "addr": "0x02035C24",
+   "ptrs": [
+    "0x0202A3C8"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "１７",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C2C",
+   "addr": "0x02035C2C",
+   "ptrs": [
+    "0x0202A3CC"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "２０",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C34",
+   "addr": "0x02035C34",
+   "ptrs": [
+    "0x0202A3D0"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "：００",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C3C",
+   "addr": "0x02035C3C",
+   "ptrs": [
+    "0x0202A3D4"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "それから",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C60",
+   "addr": "0x02035C60",
+   "ptrs": [
+    "0x0202A3EC"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "篇",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C64",
+   "addr": "0x02035C64",
+   "ptrs": [
+    "0x0202A3F0"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "ロード",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C6C",
+   "addr": "0x02035C6C",
+   "ptrs": [
+    "0x0202A3F4"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "セーブ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C74",
+   "addr": "0x02035C74",
+   "ptrs": [
+    "0x0202A3F8"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "するファイルを選んでください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035C94",
+   "addr": "0x02035C94",
+   "ptrs": [
+    "0x0202C5D0"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "？？？？？？？？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035CA8",
+   "addr": "0x02035CA8",
+   "ptrs": [
+    "0x0202C5D4"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "見たいエンディングを選んでください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035CD0",
+   "addr": "0x02035CD0",
+   "ptrs": [
+    "0x0202CD3C"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "？？？？？？？？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035CE4",
+   "addr": "0x02035CE4",
+   "ptrs": [
+    "0x0202CD40"
+   ],
+   "scen": "5",
+   "box": "ui",
+   "max": 0,
+   "jp": "聴きたいサウンドを選んでください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035D0C",
+   "addr": "0x02035D0C",
+   "ptrs": [
+    "0x02037364"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "薫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035D10",
+   "addr": "0x02035D10",
+   "ptrs": [
+    "0x020373AC"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "猫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035D14",
+   "addr": "0x02035D14",
+   "ptrs": [
+    "0x02037368"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "犬",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035D18",
+   "addr": "0x02035D18",
+   "ptrs": [
+    "0x020373B0"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "舞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02035D1C",
+   "addr": "0x02035D1C",
+   "ptrs": [
+    "0x02037380"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "雫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203610C",
+   "addr": "0x0203610C",
+   "ptrs": [
+    "0x02037320"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "アイ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036114",
+   "addr": "0x02036114",
+   "ptrs": [
+    "0x02037374"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "司会",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203611C",
+   "addr": "0x0203611C",
+   "ptrs": [
+    "0x02037378"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "師匠",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036124",
+   "addr": "0x02036124",
+   "ptrs": [
+    "0x02037360"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ユリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203612C",
+   "addr": "0x0203612C",
+   "ptrs": [
+    "0x0203736C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "香澄",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036134",
+   "addr": "0x02036134",
+   "ptrs": [
+    "0x02037384"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "秀紀",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203613C",
+   "addr": "0x0203613C",
+   "ptrs": [
+    "0x0203738C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女性",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036144",
+   "addr": "0x02036144",
+   "ptrs": [
+    "0x020373A8"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "店主",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203614C",
+   "addr": "0x0203614C",
+   "ptrs": [
+    "0x020373BC"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "竜白",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020361A4",
+   "addr": "0x020361A4",
+   "ptrs": [
+    "0x02037310"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "？？？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203620C",
+   "addr": "0x0203620C",
+   "ptrs": [
+    "0x02037354"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ファン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036214",
+   "addr": "0x02036214",
+   "ptrs": [
+    "0x0203732C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "カレン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036224",
+   "addr": "0x02036224",
+   "ptrs": [
+    "0x02037324"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "アテナ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203622C",
+   "addr": "0x0203622C",
+   "ptrs": [
+    "0x02037334"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "キサラ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036234",
+   "addr": "0x02036234",
+   "ptrs": [
+    "0x02037338"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "キング",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203623C",
+   "addr": "0x0203623C",
+   "ptrs": [
+    "0x0203737C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "志津子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036244",
+   "addr": "0x02036244",
+   "ptrs": [
+    "0x02037388"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女の子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203624C",
+   "addr": "0x0203624C",
+   "ptrs": [
+    "0x020373A4"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "通行人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036254",
+   "addr": "0x02036254",
+   "ptrs": [
+    "0x020373B4"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "舞の弟",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203625C",
+   "addr": "0x0203625C",
+   "ptrs": [
+    "0x020373B8"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "北斗丸",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036264",
+   "addr": "0x02036264",
+   "ptrs": [
+    "0x020373A0"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "椎拳崇",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203626C",
+   "addr": "0x0203626C",
+   "ptrs": [
+    "0x02037330"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ギース",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036294",
+   "addr": "0x02036294",
+   "ptrs": [
+    "0x0203735C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "マロン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203629C",
+   "addr": "0x0203629C",
+   "ptrs": [
+    "0x02037394"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男の声",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020362A4",
+   "addr": "0x020362A4",
+   "ptrs": [
+    "0x0203739C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "陳秦山",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020365AC",
+   "addr": "0x020365AC",
+   "ptrs": [
+    "0x02037344"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ジャック",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020365B8",
+   "addr": "0x020365B8",
+   "ptrs": [
+    "0x02037328"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ウィップ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020365DC",
+   "addr": "0x020365DC",
+   "ptrs": [
+    "0x0203734C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "チンピラ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020365E8",
+   "addr": "0x020365E8",
+   "ptrs": [
+    "0x02037358"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ホエホエ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020365F4",
+   "addr": "0x020365F4",
+   "ptrs": [
+    "0x02037370"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "香澄　雫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036618",
+   "addr": "0x02036618",
+   "ptrs": [
+    "0x02037390"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女性記者",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036720",
+   "addr": "0x02036720",
+   "ptrs": [
+    "0x02037398"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男性記者",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036CA8",
+   "addr": "0x02036CA8",
+   "ptrs": [
+    "0x0203733C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "クラウザー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036CC0",
+   "addr": "0x02036CC0",
+   "ptrs": [
+    "0x02037340"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "シェルミー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036DB0",
+   "addr": "0x02036DB0",
+   "ptrs": [
+    "0x02037350"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ﾈｵﾌﾞﾗｯｸｷｬｯﾂ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02036F1C",
+   "addr": "0x02036F1C",
+   "ptrs": [
+    "0x02037348"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ジョン・フーン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203705C",
+   "addr": "0x0203705C",
+   "ptrs": [
+    "0x0203731C"
+   ],
+   "scen": "5",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ＳＨＩＲＡＮＵＩ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037138",
+   "addr": "0x02037138",
+   "ptrs": [
+    "0x02032674"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Producer{n}{color:0F}  沢 昌彦",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037154",
+   "addr": "0x02037154",
+   "ptrs": [
+    "0x02032684"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Sound{n}{color:0F}  田垣内孝治",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037170",
+   "addr": "0x02037170",
+   "ptrs": [
+    "0x02032678"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Illustration{n}{color:0F}  TONKO",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037190",
+   "addr": "0x02037190",
+   "ptrs": [
+    "0x0203267C"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Background{n}{color:0F}  青木義和",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020375BC",
+   "addr": "0x020375BC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 0,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "恋はグッジョブ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020375DC",
+   "addr": "0x020375DC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 1,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "恋も仕事もグッジョブ！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020375FC",
+   "addr": "0x020375FC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 2,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "のっぴきならない殺伐加減",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203761C",
+   "addr": "0x0203761C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 3,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "喜びを分かち合おう",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203763C",
+   "addr": "0x0203763C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 4,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "この悲しみは未来の糧",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203765C",
+   "addr": "0x0203765C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 5,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "企みは密かに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203767C",
+   "addr": "0x0203767C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 6,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "ジャーナリズム炸裂",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203769C",
+   "addr": "0x0203769C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 7,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "アイドル一年生",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020376BC",
+   "addr": "0x020376BC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 8,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "神楽舞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020376DC",
+   "addr": "0x020376DC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 9,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "元気はつらつ体が資本",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020376FC",
+   "addr": "0x020376FC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 10,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "100メガショック！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203771C",
+   "addr": "0x0203771C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 11,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "凛々しい人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203773C",
+   "addr": "0x0203773C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 12,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "家庭も仕事も戦いです",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203775C",
+   "addr": "0x0203775C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 13,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "SHIRANUI",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203777C",
+   "addr": "0x0203777C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end1",
+   "index": 14,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "身も心もトリミング",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020377C0",
+   "addr": "0x020377C0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 0,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "思い立ったが吉日",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020377E0",
+   "addr": "0x020377E0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 1,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "これからもよろしくね！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037800",
+   "addr": "0x02037800",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 2,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "俺はといえば",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037820",
+   "addr": "0x02037820",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 3,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "写真集出来ました",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037840",
+   "addr": "0x02037840",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 4,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "逃した魚は大きいぞ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037860",
+   "addr": "0x02037860",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 5,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "晴れ姿入賞",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037880",
+   "addr": "0x02037880",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 6,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "大きな災い",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020378A0",
+   "addr": "0x020378A0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 7,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "コングラチュレーション",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020378C0",
+   "addr": "0x020378C0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 8,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "及ばぬ奇跡",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020378E0",
+   "addr": "0x020378E0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 9,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "捜査開始！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037900",
+   "addr": "0x02037900",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 10,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "一件落着！？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037920",
+   "addr": "0x02037920",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 11,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "２人で祝杯",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037940",
+   "addr": "0x02037940",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 12,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "いつかまた、どこかで",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037960",
+   "addr": "0x02037960",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 13,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "つつましく幸せに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037980",
+   "addr": "0x02037980",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 14,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "１枚のメモ書き",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020379A0",
+   "addr": "0x020379A0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 15,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "幸せな気持ちいっぱい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020379C0",
+   "addr": "0x020379C0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 16,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "意志を継ぐ者",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020379E0",
+   "addr": "0x020379E0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 17,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "目指せ王国建設",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02037A00",
+   "addr": "0x02037A00",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s5_end2",
+   "index": 18,
+   "scen": "5",
+   "box": "ending",
+   "max": 31,
+   "jp": "好きなことは続けられる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038790",
+   "addr": "0x02038790",
+   "ptrs": [
+    "0x02032690"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Web Program{n}{color:0F}  林 真司{n}{n}{color:0E}Main Program{n}{color:0F}  大音和俊",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020387D0",
+   "addr": "0x020387D0",
+   "ptrs": [
+    "0x02032688"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Scenario Planner{n}{color:0F}  北見　徹{n}{n}{color:0E}Scenario Director{n}{color:0F}  安立大騎",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038818",
+   "addr": "0x02038818",
+   "ptrs": [
+    "0x02032680"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Graphic Design{n}{color:0F}  TONKO{n}{n}{color:0E}Graphic Assistant{n}{color:0F}  kahiriman{n}  Nakasan",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038868",
+   "addr": "0x02038868",
+   "ptrs": [
+    "0x020371D0"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：8月10日{n}年齢　：21歳{n}出身地：日本{n}血液型：Ｏ型{n}身長　：162cm{n}体重　：49kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020388BC",
+   "addr": "0x020388BC",
+   "ptrs": [
+    "0x020371D4"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：3月14日{n}年齢　：18歳{n}出身地：日本{n}血液型：Ｂ型{n}身長　：163cm{n}体重　：49kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038910",
+   "addr": "0x02038910",
+   "ptrs": [
+    "0x020371D8"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：3月29日{n}年齢　：16歳{n}出身地：日本{n}血液型：Ｂ型{n}身長　：154cm{n}体重　：45kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038964",
+   "addr": "0x02038964",
+   "ptrs": [
+    "0x020371E0"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：4月17日{n}年齢　：不明{n}出身地：日本{n}血液型：Ｂ型{n}身長　：162cm{n}体重　：48kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020389B8",
+   "addr": "0x020389B8",
+   "ptrs": [
+    "0x02032694"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Scenario Script{n}{color:0F}  ﾓﾊﾞｲﾙ&ｹﾞｰﾑｽﾀｼﾞｵ{n}{n}{color:0E}Debug{n}{color:0F}  SNK PLAYMORE{n}           Staff",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038A10",
+   "addr": "0x02038A10",
+   "ptrs": [
+    "0x0203268C"
+   ],
+   "scen": "5",
+   "box": "credit",
+   "max": 0,
+   "jp": "{color:0E}Scenario{n}{color:0F}  監修 東郷光宏{n}  脚本/原案{n}    ﾁｰﾑﾄｰｺﾞｰ{n}  制作協力{n}    ﾄｰｺﾞｰﾌﾟﾛﾀﾞｸｼｮﾝ{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038A68",
+   "addr": "0x02038A68",
+   "ptrs": [
+    "0x020371EC"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：5月3日{n}年齢　：21歳{n}出身地：日本{n}血液型：Ａ(RH-)型{n}身長　：160cm{n}体重　：48kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038AC0",
+   "addr": "0x02038AC0",
+   "ptrs": [
+    "0x020371E8"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：1月1日{n}年齢　：20代前半？{n}出身地：日本{n}血液型：Ｂ型{n}身長　：165cm{n}体重　：48kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038B18",
+   "addr": "0x02038B18",
+   "ptrs": [
+    "0x020371E4"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：4月8日{n}年齢　：20代前半？{n}出身地：フランス{n}血液型：Ａ型{n}身長　：175cm{n}体重　：59kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038B74",
+   "addr": "0x02038B74",
+   "ptrs": [
+    "0x020371DC"
+   ],
+   "scen": "5",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：1月7日{n}年齢　：10代後半？{n}出身地：イギリス{n}血液型：Ｂ型{n}身長　：161cm{n}体重　：自称47kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038BD4",
+   "addr": "0x02038BD4",
+   "ptrs": [
+    "0x0202D0FC"
+   ],
+   "scen": "5",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "井崎",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038BDC",
+   "addr": "0x02038BDC",
+   "ptrs": [
+    "0x0202D100"
+   ],
+   "scen": "5",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "俊平",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038C9C",
+   "addr": "0x02038C9C",
+   "ptrs": [
+    "0x0203A32C"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "馬",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CA0",
+   "addr": "0x02038CA0",
+   "ptrs": [
+    "0x0203A314"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "薫",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CA4",
+   "addr": "0x02038CA4",
+   "ptrs": [
+    "0x0203A2DC"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CB0",
+   "addr": "0x02038CB0",
+   "ptrs": [
+    "0x0203A324"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "紫苑",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CB8",
+   "addr": "0x02038CB8",
+   "ptrs": [
+    "0x0203A310"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "禍忌",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CC0",
+   "addr": "0x02038CC0",
+   "ptrs": [
+    "0x0203A330"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "母親",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CC8",
+   "addr": "0x02038CC8",
+   "ptrs": [
+    "0x0203A300"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ママ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038CD0",
+   "addr": "0x02038CD0",
+   "ptrs": [
+    "0x0203A328"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "桃子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038D10",
+   "addr": "0x02038D10",
+   "ptrs": [
+    "0x0203A2E4"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "あやめ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038D18",
+   "addr": "0x02038D18",
+   "ptrs": [
+    "0x0203A304"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "まりん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038D30",
+   "addr": "0x02038D30",
+   "ptrs": [
+    "0x0203A2F8"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "つぐみ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038D68",
+   "addr": "0x02038D68",
+   "ptrs": [
+    "0x0203A2FC"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ニノン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038D80",
+   "addr": "0x02038D80",
+   "ptrs": [
+    "0x0203A2E8"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "アリス",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02038E50",
+   "addr": "0x02038E50",
+   "ptrs": [
+    "0x0203A320"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子ども２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02039138",
+   "addr": "0x02039138",
+   "ptrs": [
+    "0x0203A31C"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子ども１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02039144",
+   "addr": "0x02039144",
+   "ptrs": [
+    "0x0203A30C"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ルイーゼ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x020391C8",
+   "addr": "0x020391C8",
+   "ptrs": [
+    "0x0203A308"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ミニョン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02039CF0",
+   "addr": "0x02039CF0",
+   "ptrs": [
+    "0x0203A2EC"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ヴァネッサ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x02039CFC",
+   "addr": "0x02039CFC",
+   "ptrs": [
+    "0x0203A2F4"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "おばちゃん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A050",
+   "addr": "0x0203A050",
+   "ptrs": [
+    "0x0203A2F0"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "エリザベート",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A1A0",
+   "addr": "0x0203A1A0",
+   "ptrs": [
+    "0x0203A318"
+   ],
+   "scen": "6",
+   "box": "speaker",
+   "max": 0,
+   "jp": "見舞いの子ども",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A7E0",
+   "addr": "0x0203A7E0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 0,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "pure",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A800",
+   "addr": "0x0203A800",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 1,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "リノリウムの散歩道",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A820",
+   "addr": "0x0203A820",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 2,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "Full Swing!",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A840",
+   "addr": "0x0203A840",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 3,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "想いは空を越えて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A860",
+   "addr": "0x0203A860",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 4,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "慟哭",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A880",
+   "addr": "0x0203A880",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 5,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "蝕",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A8A0",
+   "addr": "0x0203A8A0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 6,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "探偵たちの茶会",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A8C0",
+   "addr": "0x0203A8C0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 7,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "風に舞うロザリオ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A8E0",
+   "addr": "0x0203A8E0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 8,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "ペルソナ空を飛ぶ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A900",
+   "addr": "0x0203A900",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 9,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "気高き誓いを胸に",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A920",
+   "addr": "0x0203A920",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 10,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "氷点下のバタフライ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A940",
+   "addr": "0x0203A940",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 11,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "クライスラー・シャウト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A960",
+   "addr": "0x0203A960",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 12,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "プリンたべたい",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A980",
+   "addr": "0x0203A980",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 13,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "我こそは不協和音",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A9A0",
+   "addr": "0x0203A9A0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 14,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "黒山羊大百科",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A9C0",
+   "addr": "0x0203A9C0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end1",
+   "index": 15,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "彗星のアリア",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203A9E4",
+   "addr": "0x0203A9E4",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 0,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "聖堂に響け賛美歌",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AA04",
+   "addr": "0x0203AA04",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 1,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "永遠の回転木馬",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AA24",
+   "addr": "0x0203AA24",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 2,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "相乗颯走",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AA44",
+   "addr": "0x0203AA44",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 3,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "伝えたい思いをあなたに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AA64",
+   "addr": "0x0203AA64",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 4,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "恋につけるクスリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AA84",
+   "addr": "0x0203AA84",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 5,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "どれみふぁでーと♪",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AAA4",
+   "addr": "0x0203AAA4",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 6,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "ハートをゲッチュー！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AAC4",
+   "addr": "0x0203AAC4",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 7,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "俺は彼女のお人形？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AAE4",
+   "addr": "0x0203AAE4",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 8,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "メイド・イン・ヘヴン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AB04",
+   "addr": "0x0203AB04",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 9,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "マジカルビーチへようこそ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AB24",
+   "addr": "0x0203AB24",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 10,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "アネゴ、愛の鞭",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AB44",
+   "addr": "0x0203AB44",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 11,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "夏の海辺を走るため",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AB64",
+   "addr": "0x0203AB64",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 12,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "ラスト・プレゼント",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203AB84",
+   "addr": "0x0203AB84",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 13,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "甘き死よ来たれ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203ABA4",
+   "addr": "0x0203ABA4",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s6_end2",
+   "index": 14,
+   "scen": "6",
+   "box": "ending",
+   "max": 31,
+   "jp": "生贄の羊",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B4A4",
+   "addr": "0x0203B4A4",
+   "ptrs": [
+    "0x020326CC"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Sound{n}{color:0F}  田垣内孝治",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B4C0",
+   "addr": "0x0203B4C0",
+   "ptrs": [
+    "0x020326C0"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Illustration{n}{color:0F}  TONKO",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B4E0",
+   "addr": "0x0203B4E0",
+   "ptrs": [
+    "0x020326BC"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Executive Producer{n}{color:0F}  沢 昌彦",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B508",
+   "addr": "0x0203B508",
+   "ptrs": [
+    "0x020326C4"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Background{n}{color:0F}  後藤久美子{n}  高田麻衣",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B534",
+   "addr": "0x0203B534",
+   "ptrs": [
+    "0x020326C8"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Graphic Design{n}{color:0F}  TONKO{n}  kahiriman{n}  Nakasan",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B568",
+   "addr": "0x0203B568",
+   "ptrs": [
+    "0x020326D0"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Producer{n}{color:0F}  北見　徹{n}{n}{color:0E}Director{n}{color:0F}  安立大騎",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B5A0",
+   "addr": "0x0203B5A0",
+   "ptrs": [
+    "0x020326D8"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Web Program{n}{color:0F}  林 真司{n}{n}{color:0E}Main Program{n}{color:0F}  大音和俊",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B5E0",
+   "addr": "0x0203B5E0",
+   "ptrs": [
+    "0x020326DC"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Script{n}{color:0F}  ﾓﾊﾞｲﾙ&ｹﾞｰﾑｽﾀｼﾞｵ{n}{n}{color:0E}Debug{n}{color:0F}  SNK PLAYMORE{n}           Staff",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B630",
+   "addr": "0x0203B630",
+   "ptrs": [
+    "0x020326D4"
+   ],
+   "scen": "6",
+   "box": "credit",
+   "max": 0,
+   "jp": "{color:0E}Scenario{n}{color:0F}  有限会社ﾌﾞﾘｭｰﾅｸ{n}  真弓創{n}  北岡雄一朗{n}  めめうたこ{n}  水野大樹",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B680",
+   "addr": "0x0203B680",
+   "ptrs": [
+    "0x0203A268"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：3月3日{n}年齢　：16歳{n}出身地：日本{n}血液型：Ｏ型{n}身長　：150cm{n}体重　：38kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B6D4",
+   "addr": "0x0203B6D4",
+   "ptrs": [
+    "0x0203A26C"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：2月4日{n}年齢　：17歳{n}出身地：大阪{n}血液型：Ｏ型{n}身長　：156cm{n}体重　：45kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B728",
+   "addr": "0x0203B728",
+   "ptrs": [
+    "0x0203A260"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：6月6日{n}年齢　：22歳{n}出身地：ドイツ{n}血液型：Ｏ型{n}身長　：175cm{n}体重　：58kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B77C",
+   "addr": "0x0203B77C",
+   "ptrs": [
+    "0x0203A254"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：7月14日{n}年齢　：18歳{n}出身地：日本{n}血液型：ＡＢ型{n}身長　：160cm{n}体重　：48kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B7D4",
+   "addr": "0x0203B7D4",
+   "ptrs": [
+    "0x0203A258"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：7月14日{n}年齢　：18歳{n}出身地：日本{n}血液型：ＡＢ型{n}身長　：160cm{n}体重　：44kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B82C",
+   "addr": "0x0203B82C",
+   "ptrs": [
+    "0x0203A25C"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：11月1日{n}年齢　：25歳{n}出身地：フランス{n}血液型：Ａ型{n}身長　：174cm{n}体重　：58kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B884",
+   "addr": "0x0203B884",
+   "ptrs": [
+    "0x0203A270"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：11月14日{n}年齢　：14歳{n}出身地：アメリカ{n}血液型：ＡＢ型{n}身長　：157cm{n}体重　：45kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B8E0",
+   "addr": "0x0203B8E0",
+   "ptrs": [
+    "0x0203A264"
+   ],
+   "scen": "6",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：6月16日{n}年齢　：17歳{n}出身地：アメリカ{n}　　　　＆　日本{n}血液型：ＡＢ型{n}身長　：158cm{n}体重　：43kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B94C",
+   "addr": "0x0203B94C",
+   "ptrs": [
+    "0x0202DCAC"
+   ],
+   "scen": "6",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "大崎",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B954",
+   "addr": "0x0203B954",
+   "ptrs": [
+    "0x0202DCB0"
+   ],
+   "scen": "6",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "涼",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203B9F8",
+   "addr": "0x0203B9F8",
+   "ptrs": [
+    "0x02032720"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}Original staff",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BA0C",
+   "addr": "0x0203BA0C",
+   "ptrs": [
+    "0x02032708"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}Nintendo DS staff",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BA24",
+   "addr": "0x0203BA24",
+   "ptrs": [
+    "0x0203271C"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Executive Producer{n}{color:0F}  soimen",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BA4C",
+   "addr": "0x0203BA4C",
+   "ptrs": [
+    "0x0203270C"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Producer{n}{color:0F}  佐藤広幸{n}  北見徹{n}{n}{color:0E}Director{n}{color:0F}  樋口浩路",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BA8C",
+   "addr": "0x0203BA8C",
+   "ptrs": [
+    "0x02032714"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{color:0E}Program{n}{color:0F}  大原貴之{n}{n}{color:0E}Graphic{n}{color:0F}  笠原健{n}  山岸悟史{n}{n}{color:0E}Sound{n}{color:0F}  園部祐輔",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BAE0",
+   "addr": "0x0203BAE0",
+   "ptrs": [
+    "0x02032718"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{color:0E}Test Team{n}{color:0F}  SARU（TYPE-XYZ）{n}  Silver{n}  maru{n}  canon{n}  F.Hiroki{n}  HIROYA ASAO",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BB34",
+   "addr": "0x0203BB34",
+   "ptrs": [
+    "0x02032710"
+   ],
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Product Manager{n}{color:0F}  M.O{n}{n}{color:0E}Assistant{n}Product Manager{n}{color:0F}  PONPOKO{n}  Keiichi Yamamoto",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBC0",
+   "addr": "0x0203BBC0",
+   "ptrs": [
+    "0x0203D5A8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBC4",
+   "addr": "0x0203BBC4",
+   "ptrs": [
+    "0x0203D620"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "庵",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBC8",
+   "addr": "0x0203BBC8",
+   "ptrs": [
+    "0x0203D70C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "母",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBCC",
+   "addr": "0x0203BBCC",
+   "ptrs": [
+    "0x0203D630"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "客",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBD0",
+   "addr": "0x0203BBD0",
+   "ptrs": [
+    "0x0203D694"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "静",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBD4",
+   "addr": "0x0203BBD4",
+   "ptrs": [
+    "0x0203D63C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "京",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBD8",
+   "addr": "0x0203BBD8",
+   "ptrs": [
+    "0x0203D664"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBDC",
+   "addr": "0x0203BBDC",
+   "ptrs": [
+    "0x0203D6E8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "父",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBE0",
+   "addr": "0x0203BBE0",
+   "ptrs": [
+    "0x0203D6C4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBE4",
+   "addr": "0x0203BBE4",
+   "ptrs": [
+    "0x0203D640"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "教師",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBEC",
+   "addr": "0x0203BBEC",
+   "ptrs": [
+    "0x0203D710"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "放送",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBF4",
+   "addr": "0x0203BBF4",
+   "ptrs": [
+    "0x0203D6D4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BBFC",
+   "addr": "0x0203BBFC",
+   "ptrs": [
+    "0x0203D64C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "紅丸",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC04",
+   "addr": "0x0203BC04",
+   "ptrs": [
+    "0x0203D6C0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "担任",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC0C",
+   "addr": "0x0203BC0C",
+   "ptrs": [
+    "0x0203D724"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "爺や",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC14",
+   "addr": "0x0203BC14",
+   "ptrs": [
+    "0x0203D5B4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "Ｋ´",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC1C",
+   "addr": "0x0203BC1C",
+   "ptrs": [
+    "0x0203D6BC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "大門",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC24",
+   "addr": "0x0203BC24",
+   "ptrs": [
+    "0x0203D6D0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC2C",
+   "addr": "0x0203BC2C",
+   "ptrs": [
+    "0x0203D6B0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "全員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC34",
+   "addr": "0x0203BC34",
+   "ptrs": [
+    "0x0203D644"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "係員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC3C",
+   "addr": "0x0203BC3C",
+   "ptrs": [
+    "0x0203D6C8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC44",
+   "addr": "0x0203BC44",
+   "ptrs": [
+    "0x0203D5B0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ＤＪ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC4C",
+   "addr": "0x0203BC4C",
+   "ptrs": [
+    "0x0203D6CC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC54",
+   "addr": "0x0203BC54",
+   "ptrs": [
+    "0x0203D650"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "香澄",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC5C",
+   "addr": "0x0203BC5C",
+   "ptrs": [
+    "0x0203D6E4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "如月",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC64",
+   "addr": "0x0203BC64",
+   "ptrs": [
+    "0x0203D60C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ユリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC6C",
+   "addr": "0x0203BC6C",
+   "ptrs": [
+    "0x0203D698"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC74",
+   "addr": "0x0203BC74",
+   "ptrs": [
+    "0x0203D688"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "審判",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC7C",
+   "addr": "0x0203BC7C",
+   "ptrs": [
+    "0x0203D68C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "真吾",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC84",
+   "addr": "0x0203BC84",
+   "ptrs": [
+    "0x0203D66C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC8C",
+   "addr": "0x0203BC8C",
+   "ptrs": [
+    "0x0203D624"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "海堂",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC94",
+   "addr": "0x0203BC94",
+   "ptrs": [
+    "0x0203D648"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "警察",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BC9C",
+   "addr": "0x0203BC9C",
+   "ptrs": [
+    "0x0203D628"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "街人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE14",
+   "addr": "0x0203BE14",
+   "ptrs": [
+    "0x0203D5FC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "テリー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE1C",
+   "addr": "0x0203BE1C",
+   "ptrs": [
+    "0x0203D660"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子供３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE24",
+   "addr": "0x0203BE24",
+   "ptrs": [
+    "0x0203D608"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "まりん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE34",
+   "addr": "0x0203BE34",
+   "ptrs": [
+    "0x0203D65C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子供２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE3C",
+   "addr": "0x0203BE3C",
+   "ptrs": [
+    "0x0203D700"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部下２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE44",
+   "addr": "0x0203BE44",
+   "ptrs": [
+    "0x0203D6FC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部下１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE5C",
+   "addr": "0x0203BE5C",
+   "ptrs": [
+    "0x0203D6D8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男子１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE6C",
+   "addr": "0x0203BE6C",
+   "ptrs": [
+    "0x0203D634"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "級友１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE74",
+   "addr": "0x0203BE74",
+   "ptrs": [
+    "0x0203D5EC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "タクマ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE7C",
+   "addr": "0x0203BE7C",
+   "ptrs": [
+    "0x0203D5C0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "アルバ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE94",
+   "addr": "0x0203BE94",
+   "ptrs": [
+    "0x0203D67C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子４",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BE9C",
+   "addr": "0x0203BE9C",
+   "ptrs": [
+    "0x0203D638"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "級友２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BECC",
+   "addr": "0x0203BECC",
+   "ptrs": [
+    "0x0203D5D4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "クーラ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BED4",
+   "addr": "0x0203BED4",
+   "ptrs": [
+    "0x0203D6B8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "全部員",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BEE4",
+   "addr": "0x0203BEE4",
+   "ptrs": [
+    "0x0203D5CC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "カオリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BEEC",
+   "addr": "0x0203BEEC",
+   "ptrs": [
+    "0x0203D5F4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ちづる",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BEF4",
+   "addr": "0x0203BEF4",
+   "ptrs": [
+    "0x0203D5DC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "シェン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BEFC",
+   "addr": "0x0203BEFC",
+   "ptrs": [
+    "0x0203D708"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部下４",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF04",
+   "addr": "0x0203BF04",
+   "ptrs": [
+    "0x0203D6DC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男子２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF14",
+   "addr": "0x0203BF14",
+   "ptrs": [
+    "0x0203D6EC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部員１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF1C",
+   "addr": "0x0203BF1C",
+   "ptrs": [
+    "0x0203D6F4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部員３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF24",
+   "addr": "0x0203BF24",
+   "ptrs": [
+    "0x0203D6B4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "全女子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF34",
+   "addr": "0x0203BF34",
+   "ptrs": [
+    "0x0203D704"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部下３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF3C",
+   "addr": "0x0203BF3C",
+   "ptrs": [
+    "0x0203D714"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "門下生",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF4C",
+   "addr": "0x0203BF4C",
+   "ptrs": [
+    "0x0203D6A0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF54",
+   "addr": "0x0203BF54",
+   "ptrs": [
+    "0x0203D614"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "リョウ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF6C",
+   "addr": "0x0203BF6C",
+   "ptrs": [
+    "0x0203D6A4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF94",
+   "addr": "0x0203BF94",
+   "ptrs": [
+    "0x0203D670"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BF9C",
+   "addr": "0x0203BF9C",
+   "ptrs": [
+    "0x0203D658"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子供１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BFAC",
+   "addr": "0x0203BFAC",
+   "ptrs": [
+    "0x0203D69C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BFC4",
+   "addr": "0x0203BFC4",
+   "ptrs": [
+    "0x0203D6E0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "男子３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BFE4",
+   "addr": "0x0203BFE4",
+   "ptrs": [
+    "0x0203D674"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BFEC",
+   "addr": "0x0203BFEC",
+   "ptrs": [
+    "0x0203D5E8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ソワレ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203BFFC",
+   "addr": "0x0203BFFC",
+   "ptrs": [
+    "0x0203D678"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子３",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C01C",
+   "addr": "0x0203C01C",
+   "ptrs": [
+    "0x0203D6A8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手４",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C03C",
+   "addr": "0x0203C03C",
+   "ptrs": [
+    "0x0203D618"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ロック",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C04C",
+   "addr": "0x0203C04C",
+   "ptrs": [
+    "0x0203D6F0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部員２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C05C",
+   "addr": "0x0203C05C",
+   "ptrs": [
+    "0x0203D5D0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "キング",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C064",
+   "addr": "0x0203C064",
+   "ptrs": [
+    "0x0203D668"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女の子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C084",
+   "addr": "0x0203C084",
+   "ptrs": [
+    "0x0203D654"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "子ども",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C08C",
+   "addr": "0x0203C08C",
+   "ptrs": [
+    "0x0203D600"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ビリー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203C4D4",
+   "addr": "0x0203C4D4",
+   "ptrs": [
+    "0x0203D71C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "門下生２",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB04",
+   "addr": "0x0203CB04",
+   "ptrs": [
+    "0x0203D5BC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "アッシュ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB10",
+   "addr": "0x0203CB10",
+   "ptrs": [
+    "0x0203D5C8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ウッキー",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB34",
+   "addr": "0x0203CB34",
+   "ptrs": [
+    "0x0203D5E4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "スタッフ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB40",
+   "addr": "0x0203CB40",
+   "ptrs": [
+    "0x0203D5F0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "タツマキ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB64",
+   "addr": "0x0203CB64",
+   "ptrs": [
+    "0x0203D604"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "マキシマ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB7C",
+   "addr": "0x0203CB7C",
+   "ptrs": [
+    "0x0203D5C4"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ウィップ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CB88",
+   "addr": "0x0203CB88",
+   "ptrs": [
+    "0x0203D61C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "ロバート",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CBAC",
+   "addr": "0x0203CBAC",
+   "ptrs": [
+    "0x0203D62C"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "観客たち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CC00",
+   "addr": "0x0203CC00",
+   "ptrs": [
+    "0x0203D680"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女子たち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CC0C",
+   "addr": "0x0203CC0C",
+   "ptrs": [
+    "0x0203D690"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "生徒たち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CC48",
+   "addr": "0x0203CC48",
+   "ptrs": [
+    "0x0203D6AC"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "選手たち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CC90",
+   "addr": "0x0203CC90",
+   "ptrs": [
+    "0x0203D6F8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "部員たち",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203CCC0",
+   "addr": "0x0203CCC0",
+   "ptrs": [
+    "0x0203D718"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "門下生１",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D0B0",
+   "addr": "0x0203D0B0",
+   "ptrs": [
+    "0x0203D720"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "門下生一同",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D0C8",
+   "addr": "0x0203D0C8",
+   "ptrs": [
+    "0x0203D5E0"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "スターター",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D0D4",
+   "addr": "0x0203D0D4",
+   "ptrs": [
+    "0x0203D5F8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "デュオロン",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D0E0",
+   "addr": "0x0203D0E0",
+   "ptrs": [
+    "0x0203D610"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "リチャード",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D148",
+   "addr": "0x0203D148",
+   "ptrs": [
+    "0x0203D5B8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "Ｍｒ．カラテ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D158",
+   "addr": "0x0203D158",
+   "ptrs": [
+    "0x0203D5D8"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "クリザリッド",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D168",
+   "addr": "0x0203D168",
+   "ptrs": [
+    "0x0203D684"
+   ],
+   "scen": "4",
+   "box": "speaker",
+   "max": 0,
+   "jp": "女性ボーカル",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D214",
+   "addr": "0x0203D214",
+   "ptrs": [
+    "0x02032744"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Producer{n}{color:0F}  沢 昌彦",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D230",
+   "addr": "0x0203D230",
+   "ptrs": [
+    "0x02032754"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Sound{n}{color:0F}  やまざきさん",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D250",
+   "addr": "0x0203D250",
+   "ptrs": [
+    "0x02032748"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Illustration{n}{color:0F}  Kagero",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D72C",
+   "addr": "0x0203D72C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 0,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "Sunflower Day",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D74C",
+   "addr": "0x0203D74C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 1,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "オレンジハート",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D76C",
+   "addr": "0x0203D76C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 2,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "Full Swing",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D78C",
+   "addr": "0x0203D78C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 3,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "想いは空を越えて",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D7AC",
+   "addr": "0x0203D7AC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 4,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "慟哭",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D7CC",
+   "addr": "0x0203D7CC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 5,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "R.E.D. Run",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D7EC",
+   "addr": "0x0203D7EC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 6,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "豺華草",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D80C",
+   "addr": "0x0203D80C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 7,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "クールドライブ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D82C",
+   "addr": "0x0203D82C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 8,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "フリュクティドール",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D84C",
+   "addr": "0x0203D84C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 9,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "新たな光",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D86C",
+   "addr": "0x0203D86C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 10,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "夜空翔ける龍",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D88C",
+   "addr": "0x0203D88C",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 11,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "レイジングファイト",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D8AC",
+   "addr": "0x0203D8AC",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end1",
+   "index": 12,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "ふたりの流星",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D930",
+   "addr": "0x0203D930",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 0,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "手をつなぐ、はじめの１歩",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D950",
+   "addr": "0x0203D950",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 1,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "背中越しの鼓動",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D970",
+   "addr": "0x0203D970",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 2,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "思い出は風に乗って",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D990",
+   "addr": "0x0203D990",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 3,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "ジュヴザンプリ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D9B0",
+   "addr": "0x0203D9B0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 4,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "アーユーレディ？",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D9D0",
+   "addr": "0x0203D9D0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 5,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "戦友と書いて、愛しい人",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203D9F0",
+   "addr": "0x0203D9F0",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 6,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "限界までふたりで！",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203DA10",
+   "addr": "0x0203DA10",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 7,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "暁に舞い降りた天使",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203DA30",
+   "addr": "0x0203DA30",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 8,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "友情は永遠に",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203DA50",
+   "addr": "0x0203DA50",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 9,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "明日へ向かって走れ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203DA70",
+   "addr": "0x0203DA70",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 10,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "追っかけ修行はほどほどに",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203DA90",
+   "addr": "0x0203DA90",
+   "ptrs": [],
+   "fixed_len": 32,
+   "table": "s4_end2",
+   "index": 11,
+   "scen": "4",
+   "box": "ending",
+   "max": 31,
+   "jp": "マキシマム・ダンディ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E900",
+   "addr": "0x0203E900",
+   "ptrs": [
+    "0x02032750"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{n}{color:0E}Graphic Design{n}{color:0F}  杉本真利子",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E928",
+   "addr": "0x0203E928",
+   "ptrs": [
+    "0x0203274C"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Background{n}{color:0F}  波多野裕典{n}  東利親",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E954",
+   "addr": "0x0203E954",
+   "ptrs": [
+    "0x0203275C"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Scenario{n}{color:0F}  北岡雄一朗{n}  時尾流之介",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E980",
+   "addr": "0x0203E980",
+   "ptrs": [
+    "0x02032764"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{n}{color:0E}Debug{n}{color:0F}  SNK PLAYMORE{n}           Staff",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E9B0",
+   "addr": "0x0203E9B0",
+   "ptrs": [
+    "0x02032758"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Scenario Planner{n}{color:0F}  真弓創{n}{n}{color:0E}Scenario Director{n}{color:0F}  めめうたこ",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203E9F8",
+   "addr": "0x0203E9F8",
+   "ptrs": [
+    "0x0203D2B8"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：不明{n}年齢　：18歳{n}出身地：不明{n}血液型：不明{n}身長　：183cm{n}体重　：65kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EA48",
+   "addr": "0x0203EA48",
+   "ptrs": [
+    "0x02032760"
+   ],
+   "scen": "4",
+   "box": "credit",
+   "max": 0,
+   "jp": "{n}{color:0E}Web Program{n}{color:0F}  Kanoe Karashima{n}{n}{color:0E}Main Program{n}Scenario Script{n}{color:0F}  art.",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EA98",
+   "addr": "0x0203EA98",
+   "ptrs": [
+    "0x0203D2C4"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：8月2日{n}年齢　：24歳{n}出身地：日本{n}血液型：Ｏ型{n}身長　：179cm{n}体重　：75kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EAEC",
+   "addr": "0x0203EAEC",
+   "ptrs": [
+    "0x0203D2B4"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：3月25日{n}年齢　：19歳{n}出身地：日本{n}血液型：Ｏ型{n}身長　：182cm{n}体重　：76kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EB40",
+   "addr": "0x0203EB40",
+   "ptrs": [
+    "0x0203D2CC"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：6月6日{n}年齢　：23歳{n}出身地：ドイツ{n}血液型：Ｏ型{n}身長　：178cm{n}体重　：66kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EB94",
+   "addr": "0x0203EB94",
+   "ptrs": [
+    "0x0203D2C0"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：3月15日{n}年齢　：35歳{n}出身地：アメリカ{n}血液型：Ｏ型{n}身長　：182cm{n}体重　：81kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EBEC",
+   "addr": "0x0203EBEC",
+   "ptrs": [
+    "0x0203D2C8"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：6月24日{n}年齢　：16歳{n}出身地：アメリカ{n}血液型：Ｂ型{n}身長　：178cm{n}体重　：70kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203EC44",
+   "addr": "0x0203EC44",
+   "ptrs": [
+    "0x0203D2B0"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：12月12日{n}年齢　：19歳{n}出身地：日本{n}血液型：Ｂ(RH-)型{n}身長　：181cm{n}体重　：75kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203ECA0",
+   "addr": "0x0203ECA0",
+   "ptrs": [
+    "0x0203D2BC"
+   ],
+   "scen": "4",
+   "box": "profile",
+   "max": 0,
+   "jp": "誕生日：2月14日{n}年齢　：17歳{n}出身地：不明{n}　　(フランス育ち)血液型：Ｏ型{n}身長　：178cm{n}体重　：59kg{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203ED08",
+   "addr": "0x0203ED08",
+   "ptrs": [
+    "0x0202FC28"
+   ],
+   "scen": "4",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "沙藤",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203ED10",
+   "addr": "0x0203ED10",
+   "ptrs": [
+    "0x0202FC2C"
+   ],
+   "scen": "4",
+   "box": "mc_name",
+   "max": 0,
+   "jp": "麻琴",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203F134",
+   "addr": "0x0203F134",
+   "ptrs": [
+    "0x02030B04"
+   ],
+   "box": "save_error",
+   "max": 0,
+   "jp": "データを読めませんでした。{n}電源を切って、{n}カードを差し込み直してください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203F180",
+   "addr": "0x0203F180",
+   "ptrs": [
+    "0x02030B1C"
+   ],
+   "box": "save_error",
+   "max": 0,
+   "jp": "データを書けませんでした。{n}電源を切って、{n}カードを差し込み直してください。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203F1CC",
+   "addr": "0x0203F1CC",
+   "ptrs": [
+    "0x02030B34"
+   ],
+   "box": "save_error",
+   "max": 0,
+   "jp": "バックアップデータが破損しています。{n}データを初期化します。",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203F218",
+   "addr": "0x0203F218",
+   "ptrs": [
+    "0x020310C4"
+   ],
+   "box": "save_error",
+   "max": 0,
+   "jp": "初期化",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "arm9:0x0203F268",
+   "addr": "0x0203F268",
+   "ptrs": [
+    "0x020313A4"
+   ],
+   "box": "save_error",
+   "max": 0,
+   "jp": "バックアップデータを初期化しています。{n}電源を切らないでください。",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

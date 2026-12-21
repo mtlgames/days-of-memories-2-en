@@ -1,0 +1,4655 @@
+{
+ "source": "6/scr/OP_02.sbd",
+ "entries": [
+  {
+   "id": "6/OP_02:0x0DFF",
+   "addr": "0x0DFF",
+   "ptrs": [
+    "0x002A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x0E06",
+   "addr": "0x0E06",
+   "ptrs": [
+    "0x0030"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x0E11",
+   "addr": "0x0E11",
+   "ptrs": [
+    "0x0036"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ん……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0E23",
+   "addr": "0x0E23",
+   "ptrs": [
+    "0x0042"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんだ？　夢？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0E3D",
+   "addr": "0x0E3D",
+   "ptrs": [
+    "0x0048"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（これは……木、か？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0E5B",
+   "addr": "0x0E5B",
+   "ptrs": [
+    "0x004E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（見たことない木だな……人みたいにも見える……？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0E95",
+   "addr": "0x0E95",
+   "ptrs": [
+    "0x006F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ん。朝、か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0EB1",
+   "addr": "0x0EB1",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「おはよう！　よく眠れた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x0ED6",
+   "addr": "0x0ED6",
+   "ptrs": [
+    "0x008D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『えっと……眠れた、かな。変な夢を見た気がするけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0F12",
+   "addr": "0x0F12",
+   "ptrs": [
+    "0x0093"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「変な夢？　そっかそっか、お年頃だもんねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x0F47",
+   "addr": "0x0F47",
+   "ptrs": [
+    "0x0099"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ち、違うって！　そういう変な夢じゃなくって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0F7F",
+   "addr": "0x0F7F",
+   "ptrs": [
+    "0x00A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「アハハ、冗談だって。そんなにムキになると逆に怪しいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x0FC0",
+   "addr": "0x0FC0",
+   "ptrs": [
+    "0x00AE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……ところで、あなた誰です？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x0FEA",
+   "addr": "0x0FEA",
+   "ptrs": [
+    "0x00B4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「見てのとおりの者だけど？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x100F",
+   "addr": "0x100F",
+   "ptrs": [
+    "0x00BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「白衣の天使、アリス・ガーネット・ナカタ。ピチピチの17歳よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1058",
+   "addr": "0x1058",
+   "ptrs": [
+    "0x00C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『変わった名前ですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1076",
+   "addr": "0x1076",
+   "ptrs": [
+    "0x00CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「そこに引っかかるかな？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x109D",
+   "addr": "0x109D",
+   "ptrs": [
+    "0x00D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、他のどこに引っかかれと？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x10C5",
+   "addr": "0x10C5",
+   "ptrs": [
+    "0x00DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「まさに白衣の天使だね、とか。歳より若く見えますね、とかあるでしょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1116",
+   "addr": "0x1116",
+   "ptrs": [
+    "0x00E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『17で歳より若く見られたいって、その思考がすでにやばいだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x115A",
+   "addr": "0x115A",
+   "ptrs": [
+    "0x00E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「なにお～！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1175",
+   "addr": "0x1175",
+   "ptrs": [
+    "0x00ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ヴァネッサ先輩！　ここはひとつガツンと言ってやってください！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x11C2",
+   "addr": "0x11C2",
+   "ptrs": [
+    "0x010B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「ガツンとって言われてもねぇ。歳の話にはあまり触れたくないんだけど」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x1217",
+   "addr": "0x1217",
+   "ptrs": [
+    "0x0111"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（お、大きい看護師さんだな。俺より背が高そうだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1253",
+   "addr": "0x1253",
+   "ptrs": [
+    "0x0120"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「大丈夫ですよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1272",
+   "addr": "0x1272",
+   "ptrs": [
+    "0x0126"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ヴァネッサ先輩、とても30過ぎて子どもがいるようには見えませんから！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x12C5",
+   "addr": "0x12C5",
+   "ptrs": [
+    "0x012C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「……それはどうも」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x12EA",
+   "addr": "0x12EA",
+   "ptrs": [
+    "0x0132",
+    "0x0471",
+    "0x089D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x12FA",
+   "addr": "0x12FA",
+   "ptrs": [
+    "0x0138"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x1313",
+   "addr": "0x1313",
+   "ptrs": [
+    "0x0147"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あ、あれ、ワタシなにかまずいこと言いました？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1350",
+   "addr": "0x1350",
+   "ptrs": [
+    "0x014D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「別に……ねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x1371",
+   "addr": "0x1371",
+   "ptrs": [
+    "0x0153"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、えぇ……たぶん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x138F",
+   "addr": "0x138F",
+   "ptrs": [
+    "0x0159"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「まぁいいわ。とりあえず、{fam}くんの血圧を測ってくれる、アリス」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x13DD",
+   "addr": "0x13DD",
+   "ptrs": [
+    "0x0168"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x13F4",
+   "addr": "0x13F4",
+   "ptrs": [
+    "0x016E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんだ？　血圧測るだけでえらく気合が入ってるな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x142E",
+   "addr": "0x142E",
+   "ptrs": [
+    "0x0174"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「大丈夫よ。失敗したって生死に関わるようなことはないから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x1479",
+   "addr": "0x1479",
+   "ptrs": [
+    "0x017A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「は、はい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1494",
+   "addr": "0x1494",
+   "ptrs": [
+    "0x0180"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、ちょっと……アリスは看護師なんだよな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x14CA",
+   "addr": "0x14CA",
+   "ptrs": [
+    "0x018F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「黙って！　動くと舌を噛むわよ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x14F9",
+   "addr": "0x14F9",
+   "ptrs": [
+    "0x0195"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんで血圧測るのに舌を噛むんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1529",
+   "addr": "0x1529",
+   "ptrs": [
+    "0x019B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「アリスはなりたての准看護師なの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x155C",
+   "addr": "0x155C",
+   "ptrs": [
+    "0x01A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「少し不手際があるかもしれないけど、そこは大目に見てあげてね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x15AB",
+   "addr": "0x15AB",
+   "ptrs": [
+    "0x01A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いやいやいや、ダメでしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x15CF",
+   "addr": "0x15CF",
+   "ptrs": [
+    "0x01AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はっ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x15E6",
+   "addr": "0x15E6",
+   "ptrs": [
+    "0x01B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『痛い痛い！　空気送り込みすぎ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1610",
+   "addr": "0x1610",
+   "ptrs": [
+    "0x01B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「いいから黙って！　血圧……147の110……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1647",
+   "addr": "0x1647",
+   "ptrs": [
+    "0x01BF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「ちょっと高いわね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x166C",
+   "addr": "0x166C",
+   "ptrs": [
+    "0x01C5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『こんだけ締められたら血圧も上がるよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x169C",
+   "addr": "0x169C",
+   "ptrs": [
+    "0x01D4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ふぅ……任務完了」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x16BD",
+   "addr": "0x16BD",
+   "ptrs": [
+    "0x01DA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『血圧測るだけでえらい騒ぎだな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x16E9",
+   "addr": "0x16E9",
+   "ptrs": [
+    "0x01E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ヴァネッサ{t13}{r}「それじゃ、あとは頼むわね、アリス」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ヴァネッサ"
+  },
+  {
+   "id": "6/OP_02:0x171E",
+   "addr": "0x171E",
+   "ptrs": [
+    "0x01E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「了解です、先輩！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x173F",
+   "addr": "0x173F",
+   "ptrs": [
+    "0x01FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "すたすたすた{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x174E",
+   "addr": "0x174E",
+   "ptrs": [
+    "0x0201"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「まったく、朝からなにを大騒ぎしてんのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x1781",
+   "addr": "0x1781",
+   "ptrs": [
+    "0x0207"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ……！　お前！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x179D",
+   "addr": "0x179D",
+   "ptrs": [
+    "0x022E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「元気？　びっくりしたよ、いきなり入院するんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x17DE",
+   "addr": "0x17DE",
+   "ptrs": [
+    "0x0234"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰のせいだと思ってんだよ。昨日は勝手に先に帰りやがって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1820",
+   "addr": "0x1820",
+   "ptrs": [
+    "0x0243"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あはは、怒らない怒らない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1849",
+   "addr": "0x1849",
+   "ptrs": [
+    "0x0249"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「つぐみって子の病室を探しに行ってたんだから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1884",
+   "addr": "0x1884",
+   "ptrs": [
+    "0x024F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「つぐみ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x189D",
+   "addr": "0x189D",
+   "ptrs": [
+    "0x025E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ん？　もしかしてキミ、壱塚つぐみのこと知ってるの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x18E0",
+   "addr": "0x18E0",
+   "ptrs": [
+    "0x0264"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「この病院じゃ知らない人なんていないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1917",
+   "addr": "0x1917",
+   "ptrs": [
+    "0x026A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんなに有名なんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1937",
+   "addr": "0x1937",
+   "ptrs": [
+    "0x0270"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「有名っていうか……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x195A",
+   "addr": "0x195A",
+   "ptrs": [
+    "0x0276"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「なに？　なんか訳あり？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1981",
+   "addr": "0x1981",
+   "ptrs": [
+    "0x027C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ちょっと……変わった子なの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x19AC",
+   "addr": "0x19AC",
+   "ptrs": [
+    "0x0282"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『どんな風に？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x19C4",
+   "addr": "0x19C4",
+   "ptrs": [
+    "0x0291"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「……いつも、仮面をかぶってるの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x19F3",
+   "addr": "0x19F3",
+   "ptrs": [
+    "0x02A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はぁ？　なにそれ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1A14",
+   "addr": "0x1A14",
+   "ptrs": [
+    "0x02AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ワタシも詳しい事情は知らないんだけどね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1A4F",
+   "addr": "0x1A4F",
+   "ptrs": [
+    "0x02B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「誰も仮面を取ったところを見たことがないっていう話よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1A92",
+   "addr": "0x1A92",
+   "ptrs": [
+    "0x02BB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あのね、そんなわけ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1AB9",
+   "addr": "0x1AB9",
+   "ptrs": [
+    "0x02C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、たぶんアリスの言ってることはほんとだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1AF1",
+   "addr": "0x1AF1",
+   "ptrs": [
+    "0x02C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「え？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1B06",
+   "addr": "0x1B06",
+   "ptrs": [
+    "0x02CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺、見たんだ……昨日の晩。仮面をかぶった人間を』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1B40",
+   "addr": "0x1B40",
+   "ptrs": [
+    "0x02D3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「マジで？　なんで仮面？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x1B67",
+   "addr": "0x1B67",
+   "ptrs": [
+    "0x02D9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「いろいろ噂はあるんだけどね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1B96",
+   "addr": "0x1B96",
+   "ptrs": [
+    "0x02DF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「そこ、患者に余計なことを言わないように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x1BC9",
+   "addr": "0x1BC9",
+   "ptrs": [
+    "0x02E5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あ……先生」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1BE4",
+   "addr": "0x1BE4",
+   "ptrs": [
+    "0x030C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「意気軒昂なのはけっこうだけど、不用意に患者を不安にさせるような発言は慎みなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1C49",
+   "addr": "0x1C49",
+   "ptrs": [
+    "0x031B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「はい……すいません」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x1C6C",
+   "addr": "0x1C6C",
+   "ptrs": [
+    "0x0330"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "とぼとぼ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x1C77",
+   "addr": "0x1C77",
+   "ptrs": [
+    "0x0336"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「さて……頭の具合はどうかしら？　痛みや吐き気はない？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1CC2",
+   "addr": "0x1CC2",
+   "ptrs": [
+    "0x033C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『んー……そうですね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1CE0",
+   "addr": "0x1CE0",
+   "ptrs": [
+    "0x0342"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おかしな夢を見たくらいで、あとは特に問題ないと思います』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1D22",
+   "addr": "0x1D22",
+   "ptrs": [
+    "0x0351"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「おかしな夢？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1D45",
+   "addr": "0x1D45",
+   "ptrs": [
+    "0x0357"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、そんな大した夢じゃないんですけどね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1D79",
+   "addr": "0x1D79",
+   "ptrs": [
+    "0x0366"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「それならいいけれど……しばらくは入院してもらうことになります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1DCC",
+   "addr": "0x1DCC",
+   "ptrs": [
+    "0x036C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『えぇ！？　そんな大したことじゃないですって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1E04",
+   "addr": "0x1E04",
+   "ptrs": [
+    "0x037B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「大したことかどうかを決めるのは、医者である私よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1E49",
+   "addr": "0x1E49",
+   "ptrs": [
+    "0x0381"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「病院内を歩くくらいは許可するけれど、外に出ることは禁止します」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1E9C",
+   "addr": "0x1E9C",
+   "ptrs": [
+    "0x0387"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そんな……いつまで入院すればいいんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1ED2",
+   "addr": "0x1ED2",
+   "ptrs": [
+    "0x0396"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「そう……１ヶ月といったところかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1F0B",
+   "addr": "0x1F0B",
+   "ptrs": [
+    "0x039C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はぁ！？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1F1F",
+   "addr": "0x1F1F",
+   "ptrs": [
+    "0x03A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ちょこっと頭を打って気を失っただけでしょ？　もう大丈夫ですって！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1F6B",
+   "addr": "0x1F6B",
+   "ptrs": [
+    "0x03B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「それを決めるのは私だと言ったはずよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1FA4",
+   "addr": "0x1FA4",
+   "ptrs": [
+    "0x03B7",
+    "0x0BA9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『は、はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x1FB8",
+   "addr": "0x1FB8",
+   "ptrs": [
+    "0x03BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「いきさつはどうあれ、私の馬が引き起こした事態です」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x1FFF",
+   "addr": "0x1FFF",
+   "ptrs": [
+    "0x03C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「最後まで私が責任を持ちます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x2030",
+   "addr": "0x2030",
+   "ptrs": [
+    "0x03C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、それはどうも……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2050",
+   "addr": "0x2050",
+   "ptrs": [
+    "0x03CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（くそっ、めんどうなことになったな……これも全部まりんの……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2096",
+   "addr": "0x2096",
+   "ptrs": [
+    "0x03D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（って、あれ？　まりんの奴、またいなくなった？）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x20CE",
+   "addr": "0x20CE",
+   "ptrs": [
+    "0x03E4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「それじゃ、なにかあればいつでも私のところに来なさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x2117",
+   "addr": "0x2117",
+   "ptrs": [
+    "0x03F9",
+    "0x0C72"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カツカツカツ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x2126",
+   "addr": "0x2126",
+   "ptrs": [
+    "0x03FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんてこった……高校生活最後の夏が入院生活かよ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2160",
+   "addr": "0x2160",
+   "ptrs": [
+    "0x0405"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「かっこ悪いし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x2179",
+   "addr": "0x2179",
+   "ptrs": [
+    "0x040B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2189",
+   "addr": "0x2189",
+   "ptrs": [
+    "0x0423"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「馬に蹴られて入院だなんて、お姉ちゃん以下かもしれないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x21D0",
+   "addr": "0x21D0",
+   "ptrs": [
+    "0x0429"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「コラ～ニノン！　そんなこと言っちゃダメでしょ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x220B",
+   "addr": "0x220B",
+   "ptrs": [
+    "0x0447"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……うざいし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x2228",
+   "addr": "0x2228",
+   "ptrs": [
+    "0x044D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だ、誰？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x223C",
+   "addr": "0x223C",
+   "ptrs": [
+    "0x045C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「おはようはミニョンの笑顔から！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x226D",
+   "addr": "0x226D",
+   "ptrs": [
+    "0x0468"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「みんなのアイドル、ミニョン・ベアールなのだ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x22AC",
+   "addr": "0x22AC",
+   "ptrs": [
+    "0x0477"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「……バカ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x22C5",
+   "addr": "0x22C5",
+   "ptrs": [
+    "0x047D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x22DC",
+   "addr": "0x22DC",
+   "ptrs": [
+    "0x048C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃ、じゃあこれで解散ということで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x230A",
+   "addr": "0x230A",
+   "ptrs": [
+    "0x049B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「え～！　なんでよぉ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x2331",
+   "addr": "0x2331",
+   "ptrs": [
+    "0x04A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「賢明な判断だし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x2350",
+   "addr": "0x2350",
+   "ptrs": [
+    "0x04A7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（はぁ……朝からなんだってんだ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2378",
+   "addr": "0x2378",
+   "ptrs": [
+    "0x04AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ちょっと気分転換に行くかな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x23A2",
+   "addr": "0x23A2",
+   "ptrs": [
+    "0x04D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『へぇ……きれいな屋上だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x23C6",
+   "addr": "0x23C6",
+   "ptrs": [
+    "0x04D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x23DA",
+   "addr": "0x23DA",
+   "ptrs": [
+    "0x04EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「あ……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x23F1",
+   "addr": "0x23F1",
+   "ptrs": [
+    "0x04F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ごしごし{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x23FC",
+   "addr": "0x23FC",
+   "ptrs": [
+    "0x0504"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ど、どうしたの？　もしかしておなか空いた？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2437",
+   "addr": "0x2437",
+   "ptrs": [
+    "0x050A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「まーねー。年頃の男の子には、病院の食事だけじゃ足りないよねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2484",
+   "addr": "0x2484",
+   "ptrs": [
+    "0x0510"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「これ、食べる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x24A3",
+   "addr": "0x24A3",
+   "ptrs": [
+    "0x0516"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんでバナナ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x24C1",
+   "addr": "0x24C1",
+   "ptrs": [
+    "0x051C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「おいしいよ、バナナ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x24E4",
+   "addr": "0x24E4",
+   "ptrs": [
+    "0x0522"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そりゃおいしいだろうけど……まぁいいか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2516",
+   "addr": "0x2516",
+   "ptrs": [
+    "0x0528"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いただきます。もぐもぐ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x253C",
+   "addr": "0x253C",
+   "ptrs": [
+    "0x0537"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「でしょ？　ワタシ、１日３本は絶対食べてるよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2577",
+   "addr": "0x2577",
+   "ptrs": [
+    "0x053D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それは食いすぎだろ。別にいいけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x25A3",
+   "addr": "0x25A3",
+   "ptrs": [
+    "0x0543"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それよりさ、もしかして落ち込んでた？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x25D3",
+   "addr": "0x25D3",
+   "ptrs": [
+    "0x0552"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「え……そ、そんなことないよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x25FE",
+   "addr": "0x25FE",
+   "ptrs": [
+    "0x0558"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だって泣いてただろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x261C",
+   "addr": "0x261C",
+   "ptrs": [
+    "0x0567"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「キミ、デリカシーって言葉を覚えた方がいいよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2657",
+   "addr": "0x2657",
+   "ptrs": [
+    "0x056D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんで怒るんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2677",
+   "addr": "0x2677",
+   "ptrs": [
+    "0x0573"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『エリザ先生に怒られて落ち込んでるんだろうなと思って、言っただけだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x26C5",
+   "addr": "0x26C5",
+   "ptrs": [
+    "0x0579"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「それがデリカシーないって言うの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x26F6",
+   "addr": "0x26F6",
+   "ptrs": [
+    "0x057F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「女の子が落ち込んでるときは、もっと優しくするもんでしょ～？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2741",
+   "addr": "0x2741",
+   "ptrs": [
+    "0x0585"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『優しく……頭をなでてやるとか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x276B",
+   "addr": "0x276B",
+   "ptrs": [
+    "0x0594"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ハァ……キミのこれまでの人生に同情したくなるね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x27AA",
+   "addr": "0x27AA",
+   "ptrs": [
+    "0x059A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な、なんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x27C2",
+   "addr": "0x27C2",
+   "ptrs": [
+    "0x05A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「優しくしたことも、されたこともないんでしょ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x27FF",
+   "addr": "0x27FF",
+   "ptrs": [
+    "0x05A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ズバリ、彼女ができたこともない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x282E",
+   "addr": "0x282E",
+   "ptrs": [
+    "0x05AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『グサッ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2842",
+   "addr": "0x2842",
+   "ptrs": [
+    "0x05B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そ、そんなこと……アリスには関係ないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2876",
+   "addr": "0x2876",
+   "ptrs": [
+    "0x05C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「まぁね。全然関係ないんだけどさ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x28A5",
+   "addr": "0x28A5",
+   "ptrs": [
+    "0x05C7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「ま、ちょっとかわいそうになっちゃって」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x28DA",
+   "addr": "0x28DA",
+   "ptrs": [
+    "0x05CD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う、うるさいな。同情なんてしてほしくないんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2914",
+   "addr": "0x2914",
+   "ptrs": [
+    "0x05DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「それ！　それなのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2937",
+   "addr": "0x2937",
+   "ptrs": [
+    "0x05E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「無責任で下手な同情は、相手を傷つけるだけよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2972",
+   "addr": "0x2972",
+   "ptrs": [
+    "0x05E8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……悪かったよ。どうも思ったことはすぐ口にしちゃうんだよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x29B8",
+   "addr": "0x29B8",
+   "ptrs": [
+    "0x05F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「素直に謝れるのはいいことだね。ワタシの方こそ、ゴメン」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x29FD",
+   "addr": "0x29FD",
+   "ptrs": [
+    "0x05FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃ、両方悪かったってことで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2A25",
+   "addr": "0x2A25",
+   "ptrs": [
+    "0x060C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「すぐ調子に乗る。きっちり反省しなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2A5A",
+   "addr": "0x2A5A",
+   "ptrs": [
+    "0x0612"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はいはい。じゃあな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2A78",
+   "addr": "0x2A78",
+   "ptrs": [
+    "0x0618"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……元気出せよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2A92",
+   "addr": "0x2A92",
+   "ptrs": [
+    "0x0627"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}アリス{t13}{r}「うん、ありがと」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "アリス"
+  },
+  {
+   "id": "6/OP_02:0x2AB1",
+   "addr": "0x2AB1",
+   "ptrs": [
+    "0x0666"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『さて、と。そろそろ昼飯だな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2ADB",
+   "addr": "0x2ADB",
+   "ptrs": [
+    "0x066C",
+    "0x09C3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "じーっ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x2AE4",
+   "addr": "0x2AE4",
+   "ptrs": [
+    "0x0672"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……また嫌な視線が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2B08",
+   "addr": "0x2B08",
+   "ptrs": [
+    "0x068A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2B1B",
+   "addr": "0x2B1B",
+   "ptrs": [
+    "0x0690"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『き、昨日の小学生』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2B37",
+   "addr": "0x2B37",
+   "ptrs": [
+    "0x069F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子、小学生じゃないもん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2B60",
+   "addr": "0x2B60",
+   "ptrs": [
+    "0x06A5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あーはいはい、そうだったな。で、なんの用だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2B98",
+   "addr": "0x2B98",
+   "ptrs": [
+    "0x06AB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「あなたのお名前は？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2BB9",
+   "addr": "0x2BB9",
+   "ptrs": [
+    "0x06B1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『{fam}{giv}だけど？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2BCF",
+   "addr": "0x2BCF",
+   "ptrs": [
+    "0x06C0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ふーん、{giv}くんかぁ。わたし桃子、よろしくね！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2C09",
+   "addr": "0x2C09",
+   "ptrs": [
+    "0x06C6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あーはいはい、桃子ちゃんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2C2F",
+   "addr": "0x2C2F",
+   "ptrs": [
+    "0x06CC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お母さんとはぐれて迷子かな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2C57",
+   "addr": "0x2C57",
+   "ptrs": [
+    "0x06DB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「違うもん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2C70",
+   "addr": "0x2C70",
+   "ptrs": [
+    "0x06E1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「桃子、薫ちゃんのお見舞いに来たんだもん！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2CA7",
+   "addr": "0x2CA7",
+   "ptrs": [
+    "0x06E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんだ、お見舞いか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2CC5",
+   "addr": "0x2CC5",
+   "ptrs": [
+    "0x06ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『じゃあ早くその薫ちゃんのとこに行ってこいよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2CFB",
+   "addr": "0x2CFB",
+   "ptrs": [
+    "0x06FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「おなか空いた……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2D1A",
+   "addr": "0x2D1A",
+   "ptrs": [
+    "0x0702"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おいおい、また俺にたかる気か？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2D44",
+   "addr": "0x2D44",
+   "ptrs": [
+    "0x0711",
+    "0x0759"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「{giv}くん、優しいから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2D64",
+   "addr": "0x2D64",
+   "ptrs": [
+    "0x0717"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『えらい気安いな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2D82",
+   "addr": "0x2D82",
+   "ptrs": [
+    "0x071D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（変なのになつかれちゃったもんだ……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2DB0",
+   "addr": "0x2DB0",
+   "ptrs": [
+    "0x0723"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁいいよ。俺の昼飯でよかったらやるよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2DE2",
+   "addr": "0x2DE2",
+   "ptrs": [
+    "0x0729"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「それ、もう食べちゃったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2E09",
+   "addr": "0x2E09",
+   "ptrs": [
+    "0x072F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はぁぁぁっ！？　俺の昼飯、勝手に食ったの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2E3F",
+   "addr": "0x2E3F",
+   "ptrs": [
+    "0x0735"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「うん！　おいしかったよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2E64",
+   "addr": "0x2E64",
+   "ptrs": [
+    "0x073B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うおっ、ほんとだ！　俺のトレイが空になってる！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2E9E",
+   "addr": "0x2E9E",
+   "ptrs": [
+    "0x0741"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「空じゃないよぉ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2EBB",
+   "addr": "0x2EBB",
+   "ptrs": [
+    "0x0747"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「ほら、デザートのみかん残ってるで{r}しょ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2EEF",
+   "addr": "0x2EEF",
+   "ptrs": [
+    "0x074D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あぁ、うん。たしかに……って、まさかお前』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2F23",
+   "addr": "0x2F23",
+   "ptrs": [
+    "0x0753"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『これまで狙ってるのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2F45",
+   "addr": "0x2F45",
+   "ptrs": [
+    "0x075F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う……めまいが』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2F5F",
+   "addr": "0x2F5F",
+   "ptrs": [
+    "0x076E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}桃子{t13}{r}「大丈夫？　これからは桃子が看病してあげるからね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "桃子"
+  },
+  {
+   "id": "6/OP_02:0x2F9C",
+   "addr": "0x2F9C",
+   "ptrs": [
+    "0x0774"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、けっこうです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2FBA",
+   "addr": "0x2FBA",
+   "ptrs": [
+    "0x077A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（はぁ……とりあえず人のいないところに行きたい……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x2FF6",
+   "addr": "0x2FF6",
+   "ptrs": [
+    "0x07AD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あれ、なんか変なとこに来ちゃったな。なんだここ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3030",
+   "addr": "0x3030",
+   "ptrs": [
+    "0x07B3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「ここはプラネタリウムよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x3053",
+   "addr": "0x3053",
+   "ptrs": [
+    "0x07B9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ……昨日のきれいなお姉さん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x307B",
+   "addr": "0x307B",
+   "ptrs": [
+    "0x07D1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「フフ、ずいぶんと光栄な覚え方をしてもらえているようね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x30C2",
+   "addr": "0x30C2",
+   "ptrs": [
+    "0x07D7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それはもう』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x30D8",
+   "addr": "0x30D8",
+   "ptrs": [
+    "0x07DD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「２日続けて違う場所で出会うなんて、これも星の導きかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3121",
+   "addr": "0x3121",
+   "ptrs": [
+    "0x07E3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『違う場所って言っても、同じ病院の敷地内でしょ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3159",
+   "addr": "0x3159",
+   "ptrs": [
+    "0x07E9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁこれだけ広いと、会いたくても会えなさそうではあるけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x319D",
+   "addr": "0x319D",
+   "ptrs": [
+    "0x07EF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「{fam}くんは運命を信じないタイプなのね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x31D1",
+   "addr": "0x31D1",
+   "ptrs": [
+    "0x07F5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん……流れ、みたいなのを感じることはありますけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3211",
+   "addr": "0x3211",
+   "ptrs": [
+    "0x07FB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『運命って言われるとちょっと違う気がするなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3247",
+   "addr": "0x3247",
+   "ptrs": [
+    "0x080A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「流れを感じられるだけでも大したものだわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3280",
+   "addr": "0x3280",
+   "ptrs": [
+    "0x0810"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「どう、今も流れに乗っていると感じる？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x32B7",
+   "addr": "0x32B7",
+   "ptrs": [
+    "0x0816"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうですね……少し、感じるかな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x32E1",
+   "addr": "0x32E1",
+   "ptrs": [
+    "0x081C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「どんな風に？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3300",
+   "addr": "0x3300",
+   "ptrs": [
+    "0x0822"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『同級生に学校のプリントを届けに来て、馬に蹴られて入院して、おかしな夢を見て、いろんな人と出会って……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3370",
+   "addr": "0x3370",
+   "ptrs": [
+    "0x0828"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ここ２日でけっこう貴重な体験をしてる気がするな……って』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x33B2",
+   "addr": "0x33B2",
+   "ptrs": [
+    "0x082E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「そう。どんな夢を見て、どんな出会いをしたのかはわからないけど……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3405",
+   "addr": "0x3405",
+   "ptrs": [
+    "0x0834"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「それはきっと、あなたにとって大切なものになるわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3446",
+   "addr": "0x3446",
+   "ptrs": [
+    "0x083A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「忘れずに、大事にしていってね……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x3479",
+   "addr": "0x3479",
+   "ptrs": [
+    "0x0840"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『は、はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3491",
+   "addr": "0x3491",
+   "ptrs": [
+    "0x0846"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんだろ、全部見透かしてるような目をする人だな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x34CF",
+   "addr": "0x34CF",
+   "ptrs": [
+    "0x084C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ルイーゼ{t13}{r}「それじゃ、わたしはこれで」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ルイーゼ"
+  },
+  {
+   "id": "6/OP_02:0x34FA",
+   "addr": "0x34FA",
+   "ptrs": [
+    "0x0861",
+    "0x0A14",
+    "0x0A59",
+    "0x0DA1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "スッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x3501",
+   "addr": "0x3501",
+   "ptrs": [
+    "0x0867"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……謎多き人、だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x351F",
+   "addr": "0x351F",
+   "ptrs": [
+    "0x086D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ぐぅ～きゅるるる{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x3532",
+   "addr": "0x3532",
+   "ptrs": [
+    "0x0873"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そろそろ腹も限界だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3552",
+   "addr": "0x3552",
+   "ptrs": [
+    "0x0879"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ラウンジにでも行って、カップラーメンでも買うかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3592",
+   "addr": "0x3592",
+   "ptrs": [
+    "0x08A3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……また迷った……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x35B0",
+   "addr": "0x35B0",
+   "ptrs": [
+    "0x08A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「あら、あなたは昨日の……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x35D5",
+   "addr": "0x35D5",
+   "ptrs": [
+    "0x08C1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、昨日の……えっと、誰でしたっけ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3605",
+   "addr": "0x3605",
+   "ptrs": [
+    "0x08D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「この病院で住み込みのシスターをしている、壱塚あやめです」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x364C",
+   "addr": "0x364C",
+   "ptrs": [
+    "0x08D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「あなたは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x3667",
+   "addr": "0x3667",
+   "ptrs": [
+    "0x08DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『俺はしばらくこの病院に入院することになった不幸な高校生、{fam}{giv}です』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x36B1",
+   "addr": "0x36B1",
+   "ptrs": [
+    "0x08EB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「……どこか悪いんですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x36DA",
+   "addr": "0x36DA",
+   "ptrs": [
+    "0x08F1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、俺はなんともないと思ってるんだけど、エリザ先生がしばらく入院しろって』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3730",
+   "addr": "0x3730",
+   "ptrs": [
+    "0x08F7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「そう……エリザベート先生がそうおっしゃるなら、きっとそうなんでしょうね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x3787",
+   "addr": "0x3787",
+   "ptrs": [
+    "0x08FD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『エリザ先生って、すごい人なの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x37B1",
+   "addr": "0x37B1",
+   "ptrs": [
+    "0x090C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「知らないのですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x37D4",
+   "addr": "0x37D4",
+   "ptrs": [
+    "0x0912"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あいにく、医学会とは縁がないもんで』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3802",
+   "addr": "0x3802",
+   "ptrs": [
+    "0x0921"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「あなたは幸運ですよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x3825",
+   "addr": "0x3825",
+   "ptrs": [
+    "0x0927"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「医学会で知らない人はいない、有名な天才外科医ですから」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x386A",
+   "addr": "0x386A",
+   "ptrs": [
+    "0x092D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はぁ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x387E",
+   "addr": "0x387E",
+   "ptrs": [
+    "0x0933"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}（その先生の愛馬に蹴られて入院してるんだけどな……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x38BF",
+   "addr": "0x38BF",
+   "ptrs": [
+    "0x0942"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「ところで{giv}さんはどうしてここへ？　神に祈りを捧げに来たのですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x390F",
+   "addr": "0x390F",
+   "ptrs": [
+    "0x0948"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『まぁ祈りたい気分ってのは間違いじゃないけど……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3949",
+   "addr": "0x3949",
+   "ptrs": [
+    "0x094E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『恥ずかしながら、また道に迷ったんだ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3977",
+   "addr": "0x3977",
+   "ptrs": [
+    "0x0954"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「でしたら、ここを出て突き当たりの道を右に曲がって行けば病棟まで戻れますよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x39D0",
+   "addr": "0x39D0",
+   "ptrs": [
+    "0x095A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『助かったぁ……ありがとう、あやめさん』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3A00",
+   "addr": "0x3A00",
+   "ptrs": [
+    "0x0969"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}あやめ{t13}{r}「いいえ。あなたに神のご加護がありますように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "あやめ"
+  },
+  {
+   "id": "6/OP_02:0x3A3B",
+   "addr": "0x3A3B",
+   "ptrs": [
+    "0x097E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（やれやれ、これでなんとかメシにありつける）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3A6F",
+   "addr": "0x3A6F",
+   "ptrs": [
+    "0x09B7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ぷは～っ！　食った食った』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3A93",
+   "addr": "0x3A93",
+   "ptrs": [
+    "0x09BD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『カップラーメンがここまでうまいってのは、ひとつの発見だな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3AD7",
+   "addr": "0x3AD7",
+   "ptrs": [
+    "0x09C9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（むむ……またもや視線！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3AF9",
+   "addr": "0x3AF9",
+   "ptrs": [
+    "0x09CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『また桃子か！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3B11",
+   "addr": "0x3B11",
+   "ptrs": [
+    "0x09D5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x3B18",
+   "addr": "0x3B18",
+   "ptrs": [
+    "0x09ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『う、うおっ！　出たっ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3B3A",
+   "addr": "0x3B3A",
+   "ptrs": [
+    "0x09F3",
+    "0x09FF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}つぐみ{t13}{r}「……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "つぐみ"
+  },
+  {
+   "id": "6/OP_02:0x3B4F",
+   "addr": "0x3B4F",
+   "ptrs": [
+    "0x09F9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『お、お前、壱塚つぐみ……だよな』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3B79",
+   "addr": "0x3B79",
+   "ptrs": [
+    "0x0A1A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、ちょっと……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3B97",
+   "addr": "0x3B97",
+   "ptrs": [
+    "0x0A20"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（なんなんだ、あいつは……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3BBB",
+   "addr": "0x3BBB",
+   "ptrs": [
+    "0x0A26"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ん？　あれ、壱塚つぐみ……壱塚って……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3BED",
+   "addr": "0x3BED",
+   "ptrs": [
+    "0x0A2C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「邪魔だ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x3C00",
+   "addr": "0x3C00",
+   "ptrs": [
+    "0x0A32"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ドンッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x3C09",
+   "addr": "0x3C09",
+   "ptrs": [
+    "0x0A38"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うわっ！　な、なんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3C2B",
+   "addr": "0x3C2B",
+   "ptrs": [
+    "0x0A47"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「……どけ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x3C40",
+   "addr": "0x3C40",
+   "ptrs": [
+    "0x0A4D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『な……！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3C54",
+   "addr": "0x3C54",
+   "ptrs": [
+    "0x0A5F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（な、なんだよあいつ……あ～怖かった）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3C82",
+   "addr": "0x3C82",
+   "ptrs": [
+    "0x0A65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「だらしないなぁ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x3C9D",
+   "addr": "0x3C9D",
+   "ptrs": [
+    "0x0A6B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3CAF",
+   "addr": "0x3CAF",
+   "ptrs": [
+    "0x0A83"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「まったく、それでも男なわけ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3CDC",
+   "addr": "0x3CDC",
+   "ptrs": [
+    "0x0A89"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うるせぇ。そんなことより今までどこ行ってたんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3D18",
+   "addr": "0x3D18",
+   "ptrs": [
+    "0x0A8F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「学校に決まってんじゃん」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3D3F",
+   "addr": "0x3D3F",
+   "ptrs": [
+    "0x0A95"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そっか、まだ夏休みに入ってないんだよな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3D75",
+   "addr": "0x3D75",
+   "ptrs": [
+    "0x0A9B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『やばいなぁ、受験前に長期入院なんて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3DA3",
+   "addr": "0x3DA3",
+   "ptrs": [
+    "0x0AA1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「キミ、もしかして大学行くつもりだったの？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3DDC",
+   "addr": "0x3DDC",
+   "ptrs": [
+    "0x0AA7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『悪いかよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3DF0",
+   "addr": "0x3DF0",
+   "ptrs": [
+    "0x0AB6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あはは、無理だって。ちゃんと現実を見た方がいいよ♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3E33",
+   "addr": "0x3E33",
+   "ptrs": [
+    "0x0ABC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うるせぇ！　お前には関係ないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3E5F",
+   "addr": "0x3E5F",
+   "ptrs": [
+    "0x0AC2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「幼なじみのよしみで言ってあげてんのに」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3E94",
+   "addr": "0x3E94",
+   "ptrs": [
+    "0x0AC8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『大きなお世話だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3EB0",
+   "addr": "0x3EB0",
+   "ptrs": [
+    "0x0AD7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「ま、いいや。アタシは用があるから、もう行くよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3EED",
+   "addr": "0x3EED",
+   "ptrs": [
+    "0x0ADD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あんまり病院をチョロチョロするなよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3F1B",
+   "addr": "0x3F1B",
+   "ptrs": [
+    "0x0AE3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「はいはい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3F34",
+   "addr": "0x3F34",
+   "ptrs": [
+    "0x0AE9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「また見舞いに来てあげるからね。さびしくて泣かないように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3F7B",
+   "addr": "0x3F7B",
+   "ptrs": [
+    "0x0AEF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『誰がだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3F8F",
+   "addr": "0x3F8F",
+   "ptrs": [
+    "0x0AFE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}まりん{t13}{r}「あはは、じゃあね♪」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "まりん"
+  },
+  {
+   "id": "6/OP_02:0x3FB2",
+   "addr": "0x3FB2",
+   "ptrs": [
+    "0x0B13"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タッタッタ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x3FBF",
+   "addr": "0x3FBF",
+   "ptrs": [
+    "0x0B19"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なにしに来たんだ、あいつは』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x3FE5",
+   "addr": "0x3FE5",
+   "ptrs": [
+    "0x0B1F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（まぁいいや。そろそろ病室に戻ろうかな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4015",
+   "addr": "0x4015",
+   "ptrs": [
+    "0x0B58"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ふぅ……なんとも疲れる１日だったな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4043",
+   "addr": "0x4043",
+   "ptrs": [
+    "0x0B5E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（まだ２日目だってのに、病室に帰ってきてほっとしてるし、俺）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4087",
+   "addr": "0x4087",
+   "ptrs": [
+    "0x0B64"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「午後の回診を無断ですっぽかすとは、いい度胸ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x40C0",
+   "addr": "0x40C0",
+   "ptrs": [
+    "0x0B7C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『エ、エリザ先生！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x40DC",
+   "addr": "0x40DC",
+   "ptrs": [
+    "0x0B82"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（やばい……回診があるの忘れてた……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x410A",
+   "addr": "0x410A",
+   "ptrs": [
+    "0x0B88"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「忘れていたという顔ね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x4135",
+   "addr": "0x4135",
+   "ptrs": [
+    "0x0B8E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「私の言うことを守らなければ、入院が１日ずつ延びると思いなさい」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x4188",
+   "addr": "0x4188",
+   "ptrs": [
+    "0x0B94"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『すいません……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x41A2",
+   "addr": "0x41A2",
+   "ptrs": [
+    "0x0BA3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「では、明日からはきっちり診察を受けるように」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x41E3",
+   "addr": "0x41E3",
+   "ptrs": [
+    "0x0BAF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「わかればいいわ。では、私は帰ります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x421C",
+   "addr": "0x421C",
+   "ptrs": [
+    "0x0BB5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『エリザ先生の家ってどこにあるんですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x424E",
+   "addr": "0x424E",
+   "ptrs": [
+    "0x0BBB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「……その質問に答える必要はあるのかしら」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x428B",
+   "addr": "0x428B",
+   "ptrs": [
+    "0x0BC1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、その……すいません』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x42AF",
+   "addr": "0x42AF",
+   "ptrs": [
+    "0x0BC7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ダ、ダメだ。なぜか謝ってしまう……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x42DD",
+   "addr": "0x42DD",
+   "ptrs": [
+    "0x0BCD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「謝るくらいなら、最初から聞かなければいいのでは？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x4324",
+   "addr": "0x4324",
+   "ptrs": [
+    "0x0BD3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『おっしゃるとおりです』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4344",
+   "addr": "0x4344",
+   "ptrs": [
+    "0x0BE2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「人の言葉にうなずくことしかできないの、あなたは」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x4389",
+   "addr": "0x4389",
+   "ptrs": [
+    "0x0BE8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『だってエリザ先生怖いし……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x43AF",
+   "addr": "0x43AF",
+   "ptrs": [
+    "0x0BEE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「怖い？　私が？　なぜ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x43DC",
+   "addr": "0x43DC",
+   "ptrs": [
+    "0x0BF4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うーん……毅然としてそうで、甘えがなさそうで、きっちりしてそうだからかなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4432",
+   "addr": "0x4432",
+   "ptrs": [
+    "0x0C03"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「すべて憶測ね。中途半端この上ないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x446B",
+   "addr": "0x446B",
+   "ptrs": [
+    "0x0C09"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『うぅ……そういうところが甘えがないっていうんですよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x44A9",
+   "addr": "0x44A9",
+   "ptrs": [
+    "0x0C0F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「甘やかされたいのなら、他を当たるのね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x44E4",
+   "addr": "0x44E4",
+   "ptrs": [
+    "0x0C15"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『……そんなに気を張ってて疲れないですか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4518",
+   "addr": "0x4518",
+   "ptrs": [
+    "0x0C1B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「疲れる？　考えたこともないわ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x454B",
+   "addr": "0x454B",
+   "ptrs": [
+    "0x0C21"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『すげぇ……まさに鉄の女』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x456D",
+   "addr": "0x456D",
+   "ptrs": [
+    "0x0C30"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「なにか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x458C",
+   "addr": "0x458C",
+   "ptrs": [
+    "0x0C36"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『い、いえ、なんでもないです！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x45B4",
+   "addr": "0x45B4",
+   "ptrs": [
+    "0x0C45"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「では、私は帰ります」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x45DD",
+   "addr": "0x45DD",
+   "ptrs": [
+    "0x0C4B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『はい』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x45ED",
+   "addr": "0x45ED",
+   "ptrs": [
+    "0x0C51"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「一応言っておくと、私の家はこの病院の敷地内よ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x4630",
+   "addr": "0x4630",
+   "ptrs": [
+    "0x0C57"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうなんですか。ありがとうございます』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4660",
+   "addr": "0x4660",
+   "ptrs": [
+    "0x0C5D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}エリザベート{t13}{r}「では」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "エリザベート"
+  },
+  {
+   "id": "6/OP_02:0x467B",
+   "addr": "0x467B",
+   "ptrs": [
+    "0x0C78"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『ふぅ、怖い人が多い病院だな、まったく……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x46AF",
+   "addr": "0x46AF",
+   "ptrs": [
+    "0x0C7E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「カッコ悪すぎるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x46CC",
+   "addr": "0x46CC",
+   "ptrs": [
+    "0x0C84"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、ニノン。聞いてたのか』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x46F0",
+   "addr": "0x46F0",
+   "ptrs": [
+    "0x0C9C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「女医にやりこめられる男の情けない声が聞こえてきてたし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4735",
+   "addr": "0x4735",
+   "ptrs": [
+    "0x0CA2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『これからガツンと言い返すつもりだったんだよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x476B",
+   "addr": "0x476B",
+   "ptrs": [
+    "0x0CA8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「現実を無視して虚勢を張る……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4798",
+   "addr": "0x4798",
+   "ptrs": [
+    "0x0CAE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「やっぱりあなた、お姉ちゃんに似てるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x47CD",
+   "addr": "0x47CD",
+   "ptrs": [
+    "0x0CB4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、あのミニョンって子とは似てないだろ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x47FF",
+   "addr": "0x47FF",
+   "ptrs": [
+    "0x0CC3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「単純バカなところがそっくりだし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x482E",
+   "addr": "0x482E",
+   "ptrs": [
+    "0x0CC9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『単純バカ……どこでそんな言葉を覚えるんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4864",
+   "addr": "0x4864",
+   "ptrs": [
+    "0x0CCF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『いや、どこでそんなこと人に言っていいって教わったんだ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x48A6",
+   "addr": "0x48A6",
+   "ptrs": [
+    "0x0CDE"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「別に誰にもそんなこと教えられてないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x48DB",
+   "addr": "0x48DB",
+   "ptrs": [
+    "0x0CE4"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そういやニノンは学校には行ってないのか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x490F",
+   "addr": "0x490F",
+   "ptrs": [
+    "0x0CEA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「そんなもの必要ないし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4934",
+   "addr": "0x4934",
+   "ptrs": [
+    "0x0CF0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『必要ないって言っても、この国には義務教育ってもんが……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4976",
+   "addr": "0x4976",
+   "ptrs": [
+    "0x0CFF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「しつこいし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4991",
+   "addr": "0x4991",
+   "ptrs": [
+    "0x0D05"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「行きたくても行けない人間がいるとも考えられないから、バカだって言われるのよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x49EC",
+   "addr": "0x49EC",
+   "ptrs": [
+    "0x0D0B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『え、そうなのか……？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4A0C",
+   "addr": "0x4A0C",
+   "ptrs": [
+    "0x0D11"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{t13}{r}「そうなの！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "6/OP_02:0x4A23",
+   "addr": "0x4A23",
+   "ptrs": [
+    "0x0D2F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あ、噂のお姉ちゃん……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4A45",
+   "addr": "0x4A45",
+   "ptrs": [
+    "0x0D35"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「面会時間終わってるし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4A6A",
+   "addr": "0x4A6A",
+   "ptrs": [
+    "0x0D44"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「ま、ま、固いことは言わないお約束」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4A9D",
+   "addr": "0x4A9D",
+   "ptrs": [
+    "0x0D4A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『それはいいけど、ニノンの病気って重い……のか？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4AD7",
+   "addr": "0x4AD7",
+   "ptrs": [
+    "0x0D59"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「よよよ……聞くも涙、語るも涙……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4B0A",
+   "addr": "0x4B0A",
+   "ptrs": [
+    "0x0D5F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「発作が起きると命に関わりかねない重病なのでございます」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4B51",
+   "addr": "0x4B51",
+   "ptrs": [
+    "0x0D65"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『なんでばあや口調だよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4B71",
+   "addr": "0x4B71",
+   "ptrs": [
+    "0x0D6B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「バカじゃない」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4B8E",
+   "addr": "0x4B8E",
+   "ptrs": [
+    "0x0D71"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「そんな妹の看病に毎日訪れる健気なミニョンちゃん……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4BD3",
+   "addr": "0x4BD3",
+   "ptrs": [
+    "0x0D77"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「これでドラマが１本できるよね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4C02",
+   "addr": "0x4C02",
+   "ptrs": [
+    "0x0D7D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『あんたが主役かよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4C1E",
+   "addr": "0x4C1E",
+   "ptrs": [
+    "0x0D83"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ニノン{t13}{r}「バカバカしい。病気なんてわたしの黒魔術で吹き飛ばすし」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ニノン"
+  },
+  {
+   "id": "6/OP_02:0x4C63",
+   "addr": "0x4C63",
+   "ptrs": [
+    "0x0DA7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}ミニョン{t13}{r}「あ、待ってよ～ニノン！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ミニョン"
+  },
+  {
+   "id": "6/OP_02:0x4C8C",
+   "addr": "0x4C8C",
+   "ptrs": [
+    "0x0DB3"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "タタタッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "6/OP_02:0x4C97",
+   "addr": "0x4C97",
+   "ptrs": [
+    "0x0DB9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『騒がしい姉妹だな、まったく』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4CBD",
+   "addr": "0x4CBD",
+   "ptrs": [
+    "0x0DBF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ただニノンの病気はほんとっぽかったな……黒魔術で吹き飛ばすとか言ってたけど）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4D13",
+   "addr": "0x4D13",
+   "ptrs": [
+    "0x0DC5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（……何事もない入院生活ってわけにはいかなさそうだな）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4D51",
+   "addr": "0x4D51",
+   "ptrs": [
+    "0x0DCB"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（ま、それも退屈しなくていいか）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4D79",
+   "addr": "0x4D79",
+   "ptrs": [
+    "0x0DD1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（こうなったら、この夏は誰も経験できないような刺激的な夏にしてやる！）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4DC7",
+   "addr": "0x4DC7",
+   "ptrs": [
+    "0x0DD7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}『そうと決まったら、今日はもう寝よう！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4DF7",
+   "addr": "0x4DF7",
+   "ptrs": [
+    "0x0DDD"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{t13}{r}（変な夢は見ませんように……）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "6/OP_02:0x4E1D",
+   "addr": "0x4E1D",
+   "ptrs": [
+    "0x0DF2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ＺＺＺ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  }
+ ]
+}

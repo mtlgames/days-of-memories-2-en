@@ -1,0 +1,134 @@
+{
+ "source": "4/scr/ENC_T3_Afternoon.sbd",
+ "entries": [
+  {
+   "id": "4/ENC_T3_Afternoon:0x00BC",
+   "addr": "0x00BC",
+   "ptrs": [
+    "0x0066"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『今日もよく晴れて……あれ、突然くもりに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x00EE",
+   "addr": "0x00EE",
+   "ptrs": [
+    "0x0075"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "マキシマ{r}「どうしたお嬢ちゃん、ボーっとして。人生の迷子にでもなったかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "マキシマ"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x013C",
+   "addr": "0x013C",
+   "ptrs": [
+    "0x007B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわっ、ごめんなさい！　ちょっと考え事してて』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x0174",
+   "addr": "0x0174",
+   "ptrs": [
+    "0x008E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "Ｐｉ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x017D",
+   "addr": "0x017D",
+   "ptrs": [
+    "0x0094"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『わわっ。こんなところに……ヒヨコ？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x01AB",
+   "addr": "0x01AB",
+   "ptrs": [
+    "0x009A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}男{r}{t13}「ＨＡ！　俺様のダンスにサプライズするなよ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x01E2",
+   "addr": "0x01E2",
+   "ptrs": [
+    "0x00A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ヘンなかっこのダンサーさん……。この人が飼い主なのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x0226",
+   "addr": "0x0226",
+   "ptrs": [
+    "0x00A9"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "男１{r}「大佐……何もこんなとこで演習しなくていいんじゃないですか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男１"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x026C",
+   "addr": "0x026C",
+   "ptrs": [
+    "0x00AF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "男２{r}「うるせぇ、とっととかかってこい！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "男２"
+  },
+  {
+   "id": "4/ENC_T3_Afternoon:0x0298",
+   "addr": "0x0298",
+   "ptrs": [
+    "0x00B5"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あれ、自衛隊の人かな？　訓練っていうより、取っ組み合いみたいだけど』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}

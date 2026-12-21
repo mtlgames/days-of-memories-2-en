@@ -1,0 +1,1033 @@
+{
+ "source": "4/scr/OP_0701_1.sbd",
+ "entries": [
+  {
+   "id": "4/OP_0701_1:0x09B0",
+   "addr": "0x09B0",
+   "ptrs": [
+    "0x0372"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "…………{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x09BB",
+   "addr": "0x09BB",
+   "ptrs": [
+    "0x0378"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "……う～ん、う～ん、{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x09D2",
+   "addr": "0x09D2",
+   "ptrs": [
+    "0x037E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "もう走れません、師範……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x09ED",
+   "addr": "0x09ED",
+   "ptrs": [
+    "0x0384"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「……コラ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x0A02",
+   "addr": "0x0A02",
+   "ptrs": [
+    "0x038A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "え、あと10周も？　そんなの死んじゃいますよ～っ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0A35",
+   "addr": "0x0A35",
+   "ptrs": [
+    "0x0390"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「……{giv}！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x0A49",
+   "addr": "0x0A49",
+   "ptrs": [
+    "0x0396"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "わかりました、走りますよ！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0A66",
+   "addr": "0x0A66",
+   "ptrs": [
+    "0x039C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "そんなに怒らなくたっていいじゃないですか……ブツブツ。{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0A9F",
+   "addr": "0x0A9F",
+   "ptrs": [
+    "0x03A2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「いい加減にしなさーーい！！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x0AC6",
+   "addr": "0x0AC6",
+   "ptrs": [
+    "0x03A8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0AD6",
+   "addr": "0x0AD6",
+   "ptrs": [
+    "0x03BA"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガッターン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0AE5",
+   "addr": "0x0AE5",
+   "ptrs": [
+    "0x03CF"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あれ？　わたし、たしか外周を走ってて……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0B1D",
+   "addr": "0x0B1D",
+   "ptrs": [
+    "0x03E7"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「いつまで寝ぼけてんのよ、バカ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x0B48",
+   "addr": "0x0B48",
+   "ptrs": [
+    "0x03ED"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！？　なんでこんなトコに……制服？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0B7C",
+   "addr": "0x0B7C",
+   "ptrs": [
+    "0x03FC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「ったく、めずらしく待ち合わせに遅れてると思って迎えに来たら、夢の中でまで稽古？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_1:0x0BD8",
+   "addr": "0x0BD8",
+   "ptrs": [
+    "0x0402"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え？　待ち合わせって……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0BFC",
+   "addr": "0x0BFC",
+   "ptrs": [
+    "0x0408"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あーーー！　学校！！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0C1C",
+   "addr": "0x0C1C",
+   "ptrs": [
+    "0x0417"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「{giv}が着替えるの待ってたら遅刻だからね。お先っ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_1:0x0C55",
+   "addr": "0x0C55",
+   "ptrs": [
+    "0x0426",
+    "0x04B0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピュウッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0C60",
+   "addr": "0x0C60",
+   "ptrs": [
+    "0x042C",
+    "0x04B6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ああ、待ってよカオリ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0C82",
+   "addr": "0x0C82",
+   "ptrs": [
+    "0x0432"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あっ、それより早く着替えないと……。うわぁん、いままで無遅刻無欠席だけが取り得だったのに！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0CE8",
+   "addr": "0x0CE8",
+   "ptrs": [
+    "0x0438"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『昨日、遅くまでランニングしたのがいけなかったかな……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0D28",
+   "addr": "0x0D28",
+   "ptrs": [
+    "0x044A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガタ、ガタ、{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0D37",
+   "addr": "0x0D37",
+   "ptrs": [
+    "0x0450"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "バタン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0D42",
+   "addr": "0x0D42",
+   "ptrs": [
+    "0x0456"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『い、い、いってきまーす！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0D66",
+   "addr": "0x0D66",
+   "ptrs": [
+    "0x045C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "父{r}「おい、{giv}。少し話が……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "父"
+  },
+  {
+   "id": "4/OP_0701_1:0x0D85",
+   "addr": "0x0D85",
+   "ptrs": [
+    "0x0462"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もぉ、そんな時間ないんだってば！　帰ってからね、パパっ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0DC7",
+   "addr": "0x0DC7",
+   "ptrs": [
+    "0x0468"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ガチャッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0DD2",
+   "addr": "0x0DD2",
+   "ptrs": [
+    "0x0486"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「アラ、けっこう早かったわね、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_1:0x0DFD",
+   "addr": "0x0DFD",
+   "ptrs": [
+    "0x048C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『カオリ！　あんなこと言って、待っててくれたの？　さっすが親友！　大好き～』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0E51",
+   "addr": "0x0E51",
+   "ptrs": [
+    "0x049B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「フフ、{giv}の寝ぼけた顔を見るのは好きだからね。でも、優しくなんかないわよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_1:0x0EA4",
+   "addr": "0x0EA4",
+   "ptrs": [
+    "0x04A1"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "カオリ{r}「学校までどっちが先に着くか競走！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "カオリ"
+  },
+  {
+   "id": "4/OP_0701_1:0x0ED2",
+   "addr": "0x0ED2",
+   "ptrs": [
+    "0x04BC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いたた……筋肉痛で、足が……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0EFA",
+   "addr": "0x0EFA",
+   "ptrs": [
+    "0x04C2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ブオオオオン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x0F0B",
+   "addr": "0x0F0B",
+   "ptrs": [
+    "0x04C8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、このバイクの音は……』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0F2F",
+   "addr": "0x0F2F",
+   "ptrs": [
+    "0x04E0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「何ボーッとしてんだよ、{giv}」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x0F53",
+   "addr": "0x0F53",
+   "ptrs": [
+    "0x04E6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『京にぃ！ 朝からバイクに乗ってどこに行くの？　大学？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x0F92",
+   "addr": "0x0F92",
+   "ptrs": [
+    "0x04EC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「朝っぱらから、そんな窮屈なトコ行くわけねーだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x0FCF",
+   "addr": "0x0FCF",
+   "ptrs": [
+    "0x04F2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「真吾でも連れて遊びに行こうと思ってな。{giv}も来るか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x100D",
+   "addr": "0x100D",
+   "ptrs": [
+    "0x04F8"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『またサボり？　そんなんじゃ留年しちゃうよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1041",
+   "addr": "0x1041",
+   "ptrs": [
+    "0x0507"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「その単語を口にするんじゃねぇ！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x106C",
+   "addr": "0x106C",
+   "ptrs": [
+    "0x050D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『え、何？　どうして怒るの？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1092",
+   "addr": "0x1092",
+   "ptrs": [
+    "0x051C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「い、いや、悪い。なんでもねぇ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x10BB",
+   "addr": "0x10BB",
+   "ptrs": [
+    "0x0522"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「……この俺が留年なんてトロいことするわけねぇだろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x10F8",
+   "addr": "0x10F8",
+   "ptrs": [
+    "0x0528"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？　う～ん、そうだね。京にぃ、　ちゃーんと高校だって卒業したもんね』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1148",
+   "addr": "0x1148",
+   "ptrs": [
+    "0x0537"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「ったりめぇだ。じゃなきゃ、大学になんて入ってねぇよ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x1187",
+   "addr": "0x1187",
+   "ptrs": [
+    "0x053D"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でも、遊んでばかりいちゃいけないんだから。静おばさんも心配してたよ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x11D5",
+   "addr": "0x11D5",
+   "ptrs": [
+    "0x0543"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「はいはい。口うるさいとこは俺のお袋とそっくりだな。おまえ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x121A",
+   "addr": "0x121A",
+   "ptrs": [
+    "0x0549"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「人の心配より、自分の心配でもしてろ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x1249",
+   "addr": "0x1249",
+   "ptrs": [
+    "0x054F"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『いっけない！　学校！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1269",
+   "addr": "0x1269",
+   "ptrs": [
+    "0x0555"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「そらみろ。後ろに乗せてやろうか？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x1296",
+   "addr": "0x1296",
+   "ptrs": [
+    "0x055B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『バイク通学なんかしたら怒られちゃうよ！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x12C8",
+   "addr": "0x12C8",
+   "ptrs": [
+    "0x0561"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「中学のときは乗せてやってたじゃねぇか」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x12F9",
+   "addr": "0x12F9",
+   "ptrs": [
+    "0x0567"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『もうムチャする年頃じゃないの！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1323",
+   "addr": "0x1323",
+   "ptrs": [
+    "0x0576"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}京{r}{t13}「何言ってんだ、まだまだガキのくせに。じゃ、もう行くぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "京"
+  },
+  {
+   "id": "4/OP_0701_1:0x1364",
+   "addr": "0x1364",
+   "ptrs": [
+    "0x057C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ブオオオン！{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x1373",
+   "addr": "0x1373",
+   "ptrs": [
+    "0x0594"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ブロロロロ……{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x1384",
+   "addr": "0x1384",
+   "ptrs": [
+    "0x059A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『きゃあ！{r}{eol}も、もう、あまり静おばさんを心配させちゃダメだからねーー！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x13D4",
+   "addr": "0x13D4",
+   "ptrs": [
+    "0x05A0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ、行っちゃった。京にぃったら、３つしか違わないのに子供あつかいばかりしちゃってさ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1438",
+   "addr": "0x1438",
+   "ptrs": [
+    "0x05A6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『でもホント、どうやって高校卒業したんだろ。勉強だってぜんぜんしてなかったのに』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1490",
+   "addr": "0x1490",
+   "ptrs": [
+    "0x05AC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『単純そうで、イマイチ謎なんだから』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x14BC",
+   "addr": "0x14BC",
+   "ptrs": [
+    "0x05B2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「へぇ……初めてきたけど、いい街じゃないの」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x14F1",
+   "addr": "0x14F1",
+   "ptrs": [
+    "0x05B8",
+    "0x05E2"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『ん？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1501",
+   "addr": "0x1501",
+   "ptrs": [
+    "0x05D0"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「この街にはどんな奴がいるかなぁ。なあロック！」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x153A",
+   "addr": "0x153A",
+   "ptrs": [
+    "0x05D6"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（うわ！　金髪の外国人さん！　大きい人だなぁ～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1572",
+   "addr": "0x1572",
+   "ptrs": [
+    "0x05DC"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}？{r}{t13}「そんなことより早く行こう、テリー。間に合わないんだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "？"
+  },
+  {
+   "id": "4/OP_0701_1:0x15B5",
+   "addr": "0x15B5",
+   "ptrs": [
+    "0x0603"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わわ！　またもや金髪！　ずいぶんキレイな子～）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x15ED",
+   "addr": "0x15ED",
+   "ptrs": [
+    "0x0612"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「それが、どうやら迷ったらしくてな……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0701_1:0x161F",
+   "addr": "0x161F",
+   "ptrs": [
+    "0x0621"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「え、じゃあどうすんだよ！　テリーが何回起こしても起きないからだぜ」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0701_1:0x166D",
+   "addr": "0x166D",
+   "ptrs": [
+    "0x0627"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ロック{r}「オレがあれだけ言ったのに！　目覚ましだってちゃんと……」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "ロック"
+  },
+  {
+   "id": "4/OP_0701_1:0x16B1",
+   "addr": "0x16B1",
+   "ptrs": [
+    "0x0636"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「まぁ、待てよ。道なんて、聞けばわかるだろ？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0701_1:0x16E9",
+   "addr": "0x16E9",
+   "ptrs": [
+    "0x063C"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「アー、そこのお嬢さん、ちょっとイイかい？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0701_1:0x171F",
+   "addr": "0x171F",
+   "ptrs": [
+    "0x0642"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}（わぁ！　話しかけられちゃった！　わたし、英語赤点なのにぃ）{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1763",
+   "addr": "0x1763",
+   "ptrs": [
+    "0x0648"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「ここらへんに『ライモンスクール』っていう場所、知らないかな？　日本のヒョウシキはわかりにくくてね」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0701_1:0x17D1",
+   "addr": "0x17D1",
+   "ptrs": [
+    "0x064E"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あ、あ、あいあむ、のーのー、えんぐりっしゅー』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x1809",
+   "addr": "0x1809",
+   "ptrs": [
+    "0x0654"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "テリー{r}「？？　なんだって？」{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "テリー"
+  },
+  {
+   "id": "4/OP_0701_1:0x1829",
+   "addr": "0x1829",
+   "ptrs": [
+    "0x065A"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『あわわ、ゴメンナサイ！　早く行かないと、遅れちゃうんで！』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x186D",
+   "addr": "0x186D",
+   "ptrs": [
+    "0x067B"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "ピューッ{eol}{n}",
+   "en": "",
+   "status": "todo"
+  },
+  {
+   "id": "4/OP_0701_1:0x1878",
+   "addr": "0x1878",
+   "ptrs": [
+    "0x0681"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『……はぁ、はぁ。あせったぁ。何を言ってたのかぜんぜんわからなかったけど、カッコイイ外国人さんだったなぁ』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  },
+  {
+   "id": "4/OP_0701_1:0x18EA",
+   "addr": "0x18EA",
+   "ptrs": [
+    "0x0687"
+   ],
+   "box": "dialogue",
+   "max": 255,
+   "jp": "{t14}{t12}{giv}{r}{t13}『サラサラの金髪とキレイな瞳……兄弟だったのかな？』{eol}{n}",
+   "en": "",
+   "status": "todo",
+   "speaker": "{giv}"
+  }
+ ]
+}
