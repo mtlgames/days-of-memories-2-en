@@ -30,7 +30,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Text coverage: `33,738/33,747` shown, `9` waived in `docs/text_unshown.tsv`, `0` failing (100% of script lines, speaker plates, and ending/sound titles).
     - Visual QA: `981/981` sheets reviewed via `vqa.py` (`antigravity:gemini-helium-high`) + controller full-res inspection of all 34 menu sheets and flagged tile crops; `qa_gate.py check` 0 missing, 0 not ok, 0 changed, 0 stale (manifest waived for `0016a2ba` after re-touring only the 2 changed runs `5_30` and `6_21`).
   - Ready for phase 9: `tools/release.py` configured, `docs/RELEASE_README.md`, `docs/jp_kept.txt`.
-- **Next:** nothing; all phases passed. v1.0 published (repo public, release `v1.0`).
+- **Next:** nothing; all phases passed. v1.0 published (repo public, release `v1.0`). Project-page screenshots (4, from the v1.0 build) added to `docs/screenshots/` 2026-12-24.
   (done) 1. Polish pass: decide/tick the optional Minor lines in `docs/polish.md` (currently 310 unticked `- [ ]` lines; `release.py` requires all ticked).
   2. Agent playtest across all 3 scenarios on the release candidate (`docs/playtester-brief.md`) and record/resolve findings in `docs/bugs.md`.
   3. Run `python -X utf8 tools/release.py --version 1.0 --force` to build, verify, audit, and zip the patch.
